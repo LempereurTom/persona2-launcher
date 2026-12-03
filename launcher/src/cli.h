@@ -1,5 +1,6 @@
 // Windowless modes for RecompLauncher: --prepare, --play=is|ep, plus --version and --check.
 #pragma once
+#include <cstdint>
 #include <map>
 #include <string>
 #include <vector>

@@ -211,7 +211,7 @@ void App::draw_wizard() {
             wiz.patch_id = std::string(gid_str(game)) + "-vo";
             for (auto* p : patches_for(game))
               if (!p->original() && p->downloadable() &&
-                  std::find(p->requires.begin(), p->requires.end(), i.disc_id) != p->requires.end())
+                  std::find(p->editions.begin(), p->editions.end(), i.disc_id) != p->editions.end())
                 wiz.patch_id = p->id;
           }
           Widget w;
@@ -239,9 +239,9 @@ void App::draw_wizard() {
           confirm(expand(p->name), p->note.empty() ? tr("p_unavail") : p->note, {{tr("ok"), [this] { modals.pop_back(); }}});
           return;
         }
-        if (p && !p->requires.empty() && wiz.detect &&
-            std::find(p->requires.begin(), p->requires.end(), wiz.detect->info.disc_id) == p->requires.end()) {
-          confirm(expand(p->name), trf("e_needed", {{"r", p->requires[0]}}), {{tr("ok"), [this] { modals.pop_back(); }}});
+        if (p && !p->editions.empty() && wiz.detect &&
+            std::find(p->editions.begin(), p->editions.end(), wiz.detect->info.disc_id) == p->editions.end()) {
+          confirm(expand(p->name), trf("e_needed", {{"r", p->editions[0]}}), {{tr("ok"), [this] { modals.pop_back(); }}});
           return;
         }
         wiz.patch_id = pid;

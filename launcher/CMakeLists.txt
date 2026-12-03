@@ -80,6 +80,7 @@ add_executable(P2Launcher WIN32
   ${CMAKE_CURRENT_BINARY_DIR}/assets.S
 )
 target_include_directories(P2Launcher PRIVATE src)
+target_link_options(P2Launcher PRIVATE -municode)
 target_compile_definitions(P2Launcher PRIVATE
   P2L_VERSION="${PROJECT_VERSION}" UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
 target_compile_options(P2Launcher PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall -Wextra -Wno-unused-parameter>)

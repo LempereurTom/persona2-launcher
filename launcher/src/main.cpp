@@ -1,6 +1,7 @@
 // P2Launcher: no argument = window; --prepare / --play=is|ep / --check / --version = no window.
 #include <SDL3/SDL.h>
 #include <windows.h>
+#include <shellapi.h>
 
 #include "cli.h"
 #include "i18n.h"

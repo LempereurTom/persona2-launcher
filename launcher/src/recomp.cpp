@@ -237,9 +237,8 @@ std::vector<SaveSlot> list_saves(const fs::path& game_dir) {
     SaveSlot s;
     s.name = n;
     auto t = fs::last_write_time(e.path(), ec);
-    s.mtime = std::chrono::duration_cast<std::chrono::seconds>(
-                  std::chrono::clock_cast<std::chrono::system_clock>(t).time_since_epoch())
-                  .count();
+    auto sys = std::chrono::system_clock::now() + (t - fs::file_time_type::clock::now());
+    s.mtime = std::chrono::duration_cast<std::chrono::seconds>(sys.time_since_epoch()).count();
     v.push_back(s);
   }
   std::sort(v.begin(), v.end(), [](auto& a, auto& b) { return a.name < b.name; });

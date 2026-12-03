@@ -171,8 +171,8 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     if (!info.ok) return fail(info.error.empty() ? "w_unknown" : info.error, 10);
     job.add_log("DISC_ID " + info.disc_id + " · " + info.title);
     if (info.game != (int)g) return fail("e_wronggame", 10);
-    if (!patch->requires.empty() &&
-        std::find(patch->requires.begin(), patch->requires.end(), info.disc_id) == patch->requires.end())
+    if (!patch->editions.empty() &&
+        std::find(patch->editions.begin(), patch->editions.end(), info.disc_id) == patch->editions.end())
       return fail("e_wrongedition", 11);
     if (!req.skip_hash && !patch->requires_sha1.empty() && info.format == "ISO") {
       if (!hash_file(req.image, &sha1, nullptr, [&](double p) {

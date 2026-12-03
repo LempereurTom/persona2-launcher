@@ -36,7 +36,7 @@ const std::vector<Patch>& catalogue() {
     p.requires_sha1 = o.value("requires_sha1", "");
     p.size = o.value("size", (uint64_t)0);
     if (o.contains("requires"))
-      for (auto& r : o["requires"]) p.requires.push_back(r.get<std::string>());
+      for (auto& r : o["requires"]) p.editions.push_back(r.get<std::string>());
     if (!p.id.empty()) g_cat.push_back(std::move(p));
   }
   return g_cat;

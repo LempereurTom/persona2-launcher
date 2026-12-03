@@ -389,7 +389,7 @@ void patch_credits(App& a, GameId g, const std::string& pid, float x, float y, f
       {tr("p_lic"), p->license.empty() ? "—" : p->license},
       {tr("p_req"), [&] {
          std::string s;
-         for (auto& r : p->requires) s += (s.empty() ? "" : ", ") + r;
+         for (auto& r : p->editions) s += (s.empty() ? "" : ", ") + r;
          return s.empty() ? std::string("—") : s;
        }()},
       {tr("p_src"), p->source.empty() ? (p->original() ? tr("p_yourdisc") : tr("p_tbd")) : p->source}};
