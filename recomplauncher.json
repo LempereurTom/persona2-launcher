@@ -1,0 +1,570 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "name": "Persona 2 Recomp",
+  "inputs": [
+    {
+      "id": "is",
+      "role": "game",
+      "optional": true,
+      "label": "Persona 2: Innocent Sin, your PSP copy (ULES-01557 Europe or ULUS-10584 USA): .iso or .cso.",
+      "help": "Dumped from your own UMD. Leave it empty if you only play Eternal Punishment.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "iso",
+            "cso"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ep",
+      "role": "game",
+      "optional": true,
+      "label": "Persona 2: Eternal Punishment, your PSP copy (Japanese release ULJM-06081 or NPJH-50581): .iso or .cso.",
+      "help": "Dumped from your own UMD. Leave it empty if you only play Innocent Sin.",
+      "formats": [
+        {
+          "type": "file",
+          "extensions": [
+            "iso",
+            "cso"
+          ]
+        }
+      ]
+    }
+  ],
+  "games": [
+    {
+      "id": "is",
+      "name": "Persona 2: Innocent Sin",
+      "args": [
+        "--play=is"
+      ],
+      "inputs": [
+        "is"
+      ],
+      "saves": [
+        "{data}/build/is/vo/ms0/PSP/SAVEDATA",
+        "{data}/build/is/fr/ms0/PSP/SAVEDATA"
+      ]
+    },
+    {
+      "id": "ep",
+      "name": "Persona 2: Eternal Punishment",
+      "args": [
+        "--play=ep"
+      ],
+      "inputs": [
+        "ep"
+      ],
+      "saves": [
+        "{data}/build/ep/vo/ms0/PSP/SAVEDATA",
+        "{data}/build/ep/en/ms0/PSP/SAVEDATA",
+        "{data}/build/ep/fr/ms0/PSP/SAVEDATA"
+      ]
+    }
+  ],
+  "start": {
+    "program": [
+      "P2Launcher.exe",
+      "Persona2Recomp-x86_64.AppImage"
+    ],
+    "args": [
+      "--data={data}"
+    ]
+  },
+  "prepare": {
+    "program": [
+      "P2Launcher.exe",
+      "Persona2Recomp-x86_64.AppImage"
+    ],
+    "args": [
+      "--prepare",
+      "--is={input:is}",
+      "--ep={input:ep}",
+      "--data={data}"
+    ],
+    "label": "Recompiling the game for your PC",
+    "done": [
+      "{data}/build/prepared.ok"
+    ],
+    "keeps_copy": true,
+    "options": [
+      {
+        "id": "is_fr",
+        "label": "Innocent Sin: French translation (Grimoire du Cœur)",
+        "note": "Downloads the fan translation from its official release during setup and applies it to a copy. Your disc image is not changed.",
+        "args": [
+          "--patch-is=fr"
+        ],
+        "license": {
+          "name": "CC BY-NC-SA 4.0",
+          "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+        }
+      },
+      {
+        "id": "ep_en",
+        "label": "Eternal Punishment: English translation (eiowlta, Sayucchi, DarTisD)",
+        "note": "Downloads the fan patch from its official repository during setup and applies it to a copy. Its authors state no license; it is never redistributed. Tick only one translation per game.",
+        "args": [
+          "--patch-ep=en"
+        ],
+        "default": false
+      },
+      {
+        "id": "ep_fr",
+        "label": "Eternal Punishment: French translation (prologue, beta)",
+        "note": "Builds on the English patch, downloaded the same way. Needs Python 3 from MSYS2. Tick only one translation per game.",
+        "args": [
+          "--patch-ep=fr"
+        ],
+        "license": {
+          "name": "MIT",
+          "url": "https://opensource.org/license/mit"
+        }
+      }
+    ]
+  },
+  "config": [
+    {
+      "id": "main",
+      "format": "ini",
+      "file": [
+        {
+          "path": "{data}/p2_config.ini"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "id": "Innocent Sin"
+    },
+    {
+      "id": "Eternal Punishment"
+    }
+  ],
+  "settings": [
+    {
+      "id": "is_res",
+      "label": "Internal resolution",
+      "group": "Innocent Sin",
+      "help": "What the game draws at. ×1 is the PSP's own 480×272.",
+      "choices": [
+        {
+          "label": "×1 · 480×272",
+          "set": {
+            "is/internal_scale": "1"
+          }
+        },
+        {
+          "label": "×2 · 960×544",
+          "set": {
+            "is/internal_scale": "2"
+          }
+        },
+        {
+          "label": "×3 · 1440×816",
+          "set": {
+            "is/internal_scale": "3"
+          }
+        },
+        {
+          "label": "×4 · 1920×1088",
+          "set": {
+            "is/internal_scale": "4"
+          }
+        }
+      ],
+      "defaults": {
+        "is/internal_scale": "4"
+      }
+    },
+    {
+      "id": "is_fps",
+      "label": "Frame rate",
+      "group": "Innocent Sin",
+      "help": "30 Hz is the PSP's own. Higher rates make menus and the field smoother.",
+      "choices": [
+        {
+          "label": "30 Hz (PSP)",
+          "set": {
+            "is/framerate_mode": "0"
+          }
+        },
+        {
+          "label": "60 Hz",
+          "set": {
+            "is/framerate_mode": "1"
+          }
+        },
+        {
+          "label": "120 Hz",
+          "set": {
+            "is/framerate_mode": "2"
+          }
+        },
+        {
+          "label": "Unlimited",
+          "set": {
+            "is/framerate_mode": "3"
+          }
+        }
+      ],
+      "defaults": {
+        "is/framerate_mode": "1"
+      }
+    },
+    {
+      "id": "is_disp",
+      "label": "Display mode",
+      "group": "Innocent Sin",
+      "choices": [
+        {
+          "label": "Windowed",
+          "set": {
+            "is/fullscreen": "0"
+          }
+        },
+        {
+          "label": "Fullscreen",
+          "set": {
+            "is/fullscreen": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "is/fullscreen": "0"
+      }
+    },
+    {
+      "id": "is_vsync",
+      "label": "V-Sync",
+      "group": "Innocent Sin",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "is/vsync": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "is/vsync": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "is/vsync": "1"
+      }
+    },
+    {
+      "id": "is_win",
+      "label": "Window size",
+      "group": "Innocent Sin",
+      "advanced": true,
+      "choices": [
+        {
+          "label": "480×272",
+          "set": {
+            "is/resolution_index": "0"
+          }
+        },
+        {
+          "label": "960×544",
+          "set": {
+            "is/resolution_index": "1"
+          }
+        },
+        {
+          "label": "1280×720",
+          "set": {
+            "is/resolution_index": "2"
+          }
+        },
+        {
+          "label": "1440×816",
+          "set": {
+            "is/resolution_index": "3"
+          }
+        },
+        {
+          "label": "1920×1080",
+          "set": {
+            "is/resolution_index": "4"
+          }
+        },
+        {
+          "label": "2560×1440",
+          "set": {
+            "is/resolution_index": "5"
+          }
+        }
+      ],
+      "defaults": {
+        "is/resolution_index": "4"
+      }
+    },
+    {
+      "id": "is_backend",
+      "label": "Renderer",
+      "group": "Innocent Sin",
+      "advanced": true,
+      "choices": [
+        {
+          "label": "Direct3D 11",
+          "set": {
+            "is/gpu_backend": "1"
+          }
+        },
+        {
+          "label": "Direct3D 12",
+          "set": {
+            "is/gpu_backend": "3"
+          }
+        },
+        {
+          "label": "Vulkan",
+          "set": {
+            "is/gpu_backend": "2"
+          }
+        },
+        {
+          "label": "Software",
+          "set": {
+            "is/gpu_backend": "0"
+          }
+        }
+      ],
+      "defaults": {
+        "is/gpu_backend": "1"
+      }
+    },
+    {
+      "id": "ep_res",
+      "label": "Internal resolution",
+      "group": "Eternal Punishment",
+      "help": "What the game draws at. ×1 is the PSP's own 480×272.",
+      "choices": [
+        {
+          "label": "×1 · 480×272",
+          "set": {
+            "ep/internal_scale": "1"
+          }
+        },
+        {
+          "label": "×2 · 960×544",
+          "set": {
+            "ep/internal_scale": "2"
+          }
+        },
+        {
+          "label": "×3 · 1440×816",
+          "set": {
+            "ep/internal_scale": "3"
+          }
+        },
+        {
+          "label": "×4 · 1920×1088",
+          "set": {
+            "ep/internal_scale": "4"
+          }
+        }
+      ],
+      "defaults": {
+        "ep/internal_scale": "2"
+      }
+    },
+    {
+      "id": "ep_fps",
+      "label": "Frame rate",
+      "group": "Eternal Punishment",
+      "help": "30 Hz is the PSP's own. Higher rates make menus and the field smoother.",
+      "choices": [
+        {
+          "label": "30 Hz (PSP)",
+          "set": {
+            "ep/framerate_mode": "0"
+          }
+        },
+        {
+          "label": "60 Hz",
+          "set": {
+            "ep/framerate_mode": "1"
+          }
+        },
+        {
+          "label": "120 Hz",
+          "set": {
+            "ep/framerate_mode": "2"
+          }
+        },
+        {
+          "label": "Unlimited",
+          "set": {
+            "ep/framerate_mode": "3"
+          }
+        }
+      ],
+      "defaults": {
+        "ep/framerate_mode": "0"
+      }
+    },
+    {
+      "id": "ep_disp",
+      "label": "Display mode",
+      "group": "Eternal Punishment",
+      "choices": [
+        {
+          "label": "Windowed",
+          "set": {
+            "ep/fullscreen": "0"
+          }
+        },
+        {
+          "label": "Fullscreen",
+          "set": {
+            "ep/fullscreen": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "ep/fullscreen": "0"
+      }
+    },
+    {
+      "id": "ep_vsync",
+      "label": "V-Sync",
+      "group": "Eternal Punishment",
+      "choices": [
+        {
+          "label": "Off",
+          "set": {
+            "ep/vsync": "0"
+          }
+        },
+        {
+          "label": "On",
+          "set": {
+            "ep/vsync": "1"
+          }
+        }
+      ],
+      "defaults": {
+        "ep/vsync": "1"
+      }
+    },
+    {
+      "id": "ep_win",
+      "label": "Window size",
+      "group": "Eternal Punishment",
+      "advanced": true,
+      "choices": [
+        {
+          "label": "480×272",
+          "set": {
+            "ep/resolution_index": "0"
+          }
+        },
+        {
+          "label": "960×544",
+          "set": {
+            "ep/resolution_index": "1"
+          }
+        },
+        {
+          "label": "1280×720",
+          "set": {
+            "ep/resolution_index": "2"
+          }
+        },
+        {
+          "label": "1440×816",
+          "set": {
+            "ep/resolution_index": "3"
+          }
+        },
+        {
+          "label": "1920×1080",
+          "set": {
+            "ep/resolution_index": "4"
+          }
+        },
+        {
+          "label": "2560×1440",
+          "set": {
+            "ep/resolution_index": "5"
+          }
+        }
+      ],
+      "defaults": {
+        "ep/resolution_index": "4"
+      }
+    },
+    {
+      "id": "ep_backend",
+      "label": "Renderer",
+      "group": "Eternal Punishment",
+      "advanced": true,
+      "choices": [
+        {
+          "label": "Direct3D 11",
+          "set": {
+            "ep/gpu_backend": "1"
+          }
+        },
+        {
+          "label": "Direct3D 12",
+          "set": {
+            "ep/gpu_backend": "3"
+          }
+        },
+        {
+          "label": "Vulkan",
+          "set": {
+            "ep/gpu_backend": "2"
+          }
+        },
+        {
+          "label": "Software",
+          "set": {
+            "ep/gpu_backend": "0"
+          }
+        }
+      ],
+      "defaults": {
+        "ep/gpu_backend": "1"
+      }
+    }
+  ],
+  "folders": {
+    "game": [
+      {
+        "path": "{data}/build"
+      }
+    ],
+    "logs": [
+      {
+        "path": "{data}/logs"
+      }
+    ]
+  },
+  "exit_codes": {
+    "2": "Pick only one translation per game, then set the game up again.",
+    "10": "This disc image isn't the game it was picked for. Pick the right copy on the game's page.",
+    "11": "This is another release of the game. Innocent Sin needs ULES-01557 (or ULUS-10584), Eternal Punishment ULJM-06081 (or NPJH-50581).",
+    "13": "This game is already running."
+  },
+  "actions": [
+    {
+      "id": "logs",
+      "label": "Logs",
+      "help": "The last runs' logs, to send with a bug report.",
+      "open": "logs"
+    }
+  ]
+}

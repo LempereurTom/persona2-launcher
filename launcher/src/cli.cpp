@@ -25,7 +25,10 @@ Args parse_args(int argc, wchar_t** argv) {
     s = s.substr(2);
     size_t eq = s.find('=');
     if (eq != std::string::npos) {
-      a.kv[s.substr(0, eq)] = s.substr(eq + 1);
+      std::string k = s.substr(0, eq), v = s.substr(eq + 1);
+      // two translations ticked for one game on RecompLauncher's setup screen
+      if (k.rfind("patch-", 0) == 0 && a.has(k) && a.get(k) != v) a.kv["_conflict"] = k.substr(6);
+      a.kv[k] = v;
     } else if ((s == "play" || s == "data" || s == "game" || s == "is" || s == "ep") && i + 1 < argc &&
                std::wstring(argv[i + 1]).rfind(L"--", 0) != 0) {
       a.kv[s] = narrow(argv[++i]);
@@ -60,6 +63,10 @@ int cli_prepare(const Args& a) {
     GameId g;
     std::string image, patch;
   };
+  if (a.has("_conflict")) {
+    cli_out("wrong-input " + a.get("_conflict") + " Pick only one translation for this game.");
+    return 2;
+  }
   std::vector<Want> wants;
   for (GameId g : {GameId::IS, GameId::EP}) {
     std::string img = a.get(gid_str(g));

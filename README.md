@@ -19,6 +19,7 @@ Un launcher PC pour les deux recompilations PSP de Persona 2 réalisées par Sau
   - `--play=is|ep` ;
   - aucune mise à jour automatique si `RECOMPLAUNCHER=1` ;
   - écriture uniquement dans `RECOMPLAUNCHER_DATA`.
+  - manifeste `recomplauncher.json` (à la racine du zip de release), validé contre le schéma officiel : une case par traduction, réglages par jeu dans `p2_config.ini` (`[is]` / `[ep]`).
 
 - Les visuels officiels (illustration `PIC1.PNG`, icône `ICON0.PNG`) sont lus **dans votre propre image** au premier lancement, puis mis en cache dans le dossier de données. À défaut, le launcher affiche un titre typographique.
 
@@ -78,6 +79,7 @@ A PC launcher for Saumayd's two Persona 2 PSP recompilations, *Innocent Sin* and
   - `--play=is|ep`;
   - no auto-update when `RECOMPLAUNCHER=1`;
   - writes only to `RECOMPLAUNCHER_DATA`.
+  - `recomplauncher.json` manifest (at the root of the release zip), validated against the official schema: one tick per translation, per-game settings in `p2_config.ini` (`[is]` / `[ep]`).
 
 - Official artwork (`PIC1.PNG` illustration, `ICON0.PNG` icon) is read **from your own image** on first run and cached in the data folder. Without it, the launcher shows a typographic title.
 
