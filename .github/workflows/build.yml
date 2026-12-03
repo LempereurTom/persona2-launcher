@@ -1,0 +1,50 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: UCRT64
+          update: true
+          install: >-
+            mingw-w64-ucrt-x86_64-gcc
+            mingw-w64-ucrt-x86_64-cmake
+            mingw-w64-ucrt-x86_64-ninja
+            mingw-w64-ucrt-x86_64-pkgconf
+            mingw-w64-ucrt-x86_64-sdl3
+            mingw-w64-ucrt-x86_64-sdl3-ttf
+            mingw-w64-ucrt-x86_64-nlohmann-json
+            mingw-w64-ucrt-x86_64-zlib
+
+      - name: Configure
+        run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build
+        run: cmake --build build
+
+      - name: Smoke test
+        run: |
+          ./build/bin/P2Launcher.exe --version
+          ls -la build/bin/P2Launcher.exe
+          # standalone exe: only Windows system DLLs may be imported
+          if objdump -p build/bin/P2Launcher.exe | grep "DLL Name" | grep -viE "kernel32|user32|gdi32|shell32|ole32|oleaut32|advapi32|comdlg32|shlwapi|imm32|setupapi|version|winmm|cfgmgr32|hid|dinput8|dxgi|d3d|uxtheme|dwmapi|msvcrt|api-ms-win|ucrtbase|ws2_32|rpcrt4|bcrypt|crypt32|winhttp|usp10|dwrite"; then
+            echo "unexpected DLL dependency"; exit 1
+          fi
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: P2Launcher-${{ github.sha }}
+          path: build/bin/P2Launcher.exe

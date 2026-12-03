@@ -1,0 +1,114 @@
+# Persona 2 Launcher
+
+**Français** · [English](#english)
+
+> **Statut : en développement.** Rien n'est encore publié ; ne pas distribuer.
+
+Un launcher PC pour les deux recompilations PSP de Persona 2 réalisées par Saumayd,
+*Innocent Sin* et *Eternal Punishment*, dans une seule application.
+
+- Un écran d'accueil avec les deux jeux, chacun avec son thème. On passe de l'un à l'autre avec une transition animée.
+- Une configuration **indépendante par jeu** : version et patch, graphismes, audio, contrôles, sauvegardes.
+- Un assistant de premier lancement. Vous donnez votre image (ISO ou CSO) ; il détecte le jeu et l'édition, choisit le patch et compile le jeu en affichant la progression.
+- Un catalogue de patchs de traduction (`patches/catalogue.json`). Chaque patch est téléchargé depuis sa release officielle, vérifié par empreinte SHA-256, puis appliqué à une **copie** de votre image.
+- Entièrement utilisable **à la manette** (SDL3 + SDL_GameControllerDB), au clavier et à la souris.
+- Interface traduite en 6 langues (FR, EN, IT, ES, DE, PT-BR) : `launcher/i18n/*.json`.
+- Compatible RecompLauncher :
+  - un seul exe ;
+  - `--prepare` sans fenêtre ;
+  - `--play=is|ep` ;
+  - aucune mise à jour automatique si `RECOMPLAUNCHER=1` ;
+  - écriture uniquement dans `RECOMPLAUNCHER_DATA`.
+
+**Aucun jeu n'est fourni.** Le dépôt ne contient ni ISO, ni EBOOT, ni asset Atlus (logo, jaquette, police du jeu). Il vous faut votre propre copie des jeux PSP.
+
+### Compiler
+
+Il faut MSYS2 dans l'environnement UCRT64 :
+
+```sh
+pacman -S mingw-w64-ucrt-x86_64-{gcc,cmake,ninja,pkgconf,sdl3,sdl3-ttf,nlohmann-json,zlib}
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+```
+
+Le résultat est `build/bin/P2Launcher.exe`, un exe autonome lié en statique (environ 12 Mo). Les polices, les traductions, les thèmes et le catalogue y sont embarqués. Un fichier placé à côté de l'exe (`i18n/<langue>.json`, `patches/catalogue.json`) remplace la version embarquée.
+
+### Ligne de commande
+
+| Option | Effet |
+|---|---|
+| *(aucune)* | ouvre l'interface |
+| `--prepare --is=<image> [--patch-is=fr] --ep=<image> [--patch-ep=fr]` | prépare et compile, sans fenêtre (progression sur stdout) ; chaque jeu est facultatif |
+| `--play=is\|ep` | lance le jeu préparé, sans fenêtre |
+| `--check` | affiche l'état : dossiers, recomp, variantes |
+| `--data=<dossier>` | dossier de données (sinon `RECOMPLAUNCHER_DATA`, puis `portable.txt`, puis `%APPDATA%`) |
+
+### Crédits
+
+- Recompilation PSP de Persona 2 : **Saumayd** (licence MIT).
+- Patch FR d'Innocent Sin : **Grimoire du Cœur** (CC BY-NC-SA 4.0). Il est téléchargé depuis leurs releases, jamais redistribué ici.
+- Travaux de traduction et de rétro-ingénierie de la communauté : **TeamGDB / Yakumo**, **sayucchin**.
+- Polices sous licence SIL OFL 1.1 : Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans (`launcher/assets/fonts/OFL-*.txt`).
+- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT).
+
+Persona est une marque d'Atlus / SEGA. Ce projet n'est ni affilié à Atlus ni approuvé par Atlus.
+
+Licence du launcher : [MIT](LICENSE).
+
+---
+
+## English
+
+> **Status: in development.** Nothing is released yet; do not distribute.
+
+A PC launcher for Saumayd's two Persona 2 PSP recompilations, *Innocent Sin* and *Eternal Punishment*, in a single application.
+
+- A home screen with both games, each with its own theme, and an animated transition between them.
+- **Separate settings per game**: version and patch, graphics, audio, controls, saves.
+- A first-run wizard. You provide your image (ISO or CSO); it detects the game and edition, picks the patch and builds the game with a progress screen.
+- A catalogue of translation patches (`patches/catalogue.json`). Each patch is downloaded from its official release, checked by SHA-256 and applied to a **copy** of your image.
+- Fully usable with a **controller** (SDL3 + SDL_GameControllerDB), keyboard and mouse.
+- UI in 6 languages (FR, EN, IT, ES, DE, PT-BR): `launcher/i18n/*.json`.
+- RecompLauncher-compatible:
+  - a single exe;
+  - windowless `--prepare`;
+  - `--play=is|ep`;
+  - no auto-update when `RECOMPLAUNCHER=1`;
+  - writes only to `RECOMPLAUNCHER_DATA`.
+
+**No game is included.** The repository holds no ISO, EBOOT or Atlus asset (logo, cover art, game font). You need your own copy of the PSP games.
+
+### Building
+
+You need MSYS2 with the UCRT64 environment:
+
+```sh
+pacman -S mingw-w64-ucrt-x86_64-{gcc,cmake,ninja,pkgconf,sdl3,sdl3-ttf,nlohmann-json,zlib}
+cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
+cmake --build build
+```
+
+This produces `build/bin/P2Launcher.exe`, a standalone static exe (about 12 MB). Fonts, translations, themes and the catalogue are embedded in it. A file next to the exe (`i18n/<lang>.json`, `patches/catalogue.json`) overrides the embedded copy.
+
+### Command line
+
+| Option | Effect |
+|---|---|
+| *(none)* | opens the UI |
+| `--prepare --is=<image> [--patch-is=fr] --ep=<image> [--patch-ep=fr]` | prepares and builds, no window (progress on stdout); each game is optional |
+| `--play=is\|ep` | starts the prepared game, no window |
+| `--check` | prints the state: folders, recomp, variants |
+| `--data=<folder>` | data folder (otherwise `RECOMPLAUNCHER_DATA`, then `portable.txt`, then `%APPDATA%`) |
+
+### Credits
+
+- Persona 2 PSP recompilation: **Saumayd** (MIT).
+- Innocent Sin French patch: **Grimoire du Cœur** (CC BY-NC-SA 4.0). It is downloaded from their releases and never redistributed here.
+- Community translation and reverse-engineering work: **TeamGDB / Yakumo**, **sayucchin**.
+- Fonts under the SIL OFL 1.1: Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
+- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT).
+
+Persona is a trademark of Atlus / SEGA. This project is not affiliated with or endorsed by Atlus.
+
+Launcher licence: [MIT](LICENSE).
