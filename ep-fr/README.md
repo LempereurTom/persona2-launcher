@@ -86,7 +86,7 @@ script). Their exporter turns them into the format above. `sync_text.py` runs it
 result and mirrors it into `text/`:
 
 ```
-python -I -B ep-fr/sync_text.py --exporter <translation tools>/export_launcher_text.py     --iso JP.iso --en-zip p2ep_en_v1.0.zip --work <temp dir> [--dry-run]
+python -I -B ep-fr/sync_text.py --exporter <translation tools>/export_launcher_text.py --iso JP.iso --en-zip p2ep_en_v1.0.zip --work <temp dir> [--dry-run]
 ```
 
 With `--iso/--en-zip/--work`, `text/` is only updated when `build_ep.py --check` reports no problem.
