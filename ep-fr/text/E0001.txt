@@ -1,4 +1,5 @@
 # E0001 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
 
 @0
  Quelque part — Salle de réunion
@@ -14,4 +15,3 @@
 {name:11}Vieil homme mystérieux{name:1}
 {ind}Eh bien, Gozen, je vous en prie.
 {1107}{clr}{wait}{end}
-

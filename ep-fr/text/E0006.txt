@@ -1,0 +1,277 @@
+# E0006 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Inspecteur de la préfecture{name:1}
+{ind}Donc, Anna Yoshizaka a mal tourné depuis que
+{ind}Kaneda l'a renversée avant de prendre la fuite...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Mme Saeko{name:1}
+{ind}Je n'ai jamais dit ça !
+{ind}Elle est juste un peu à fleur de peau.
+{ind}Ce n'est pas le genre à tuer quelqu'un !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Jeune inspecteur du secteur{name:1}
+{ind}Calmez-vous, madame.
+{ind}Nous ne considérons pas cette élève
+{ind}comme une suspecte, rassurez-vous.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Jeune inspecteur du secteur{name:1}
+{ind}Du reste, tuer de cette façon, même un homme
+{ind}costaud n'en serait pas capable...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Inspecteur de la préfecture{name:1}
+{ind}Brigadier {tatsuya}, je vous prie.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Inspecteur de la préfecture{name:1}
+{ind}Enfin, voilà ce qu'il en est.
+{ind}C'était juste pour la forme.
+{ind}Merci de votre coopération.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Mme Saeko{name:1}
+{ind}Euh... vous êtes le frère de {1121} {tatsuya} ?
+{ind}Est-ce qu'il est rentré chez lui ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}...Non. Pas encore, apparemment.
+{ind}Où peut-il bien traîner, et à faire quoi...
+{ind}Cet imbécile...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya {tatsuya}{name:1}
+{ind}{name:9}Jeune inspecteur aux crimes violents (1re section)
+{ind}du commissariat de Kounan. Grade : brigadier.
+{ind}Il aurait un petit frère, {1121}.{name:1}
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Désolé de vous causer du souci, à vous aussi.
+{ind}Sur ce, je vous laisse.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Ces types... c'étaient des flics ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Mme Saeko{name:1}
+{ind}Oui...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Mme Saeko{name:1}
+{ind}Euh, vous êtes des Éditions Kismet ?
+{ind}Mayuzumi m'a parlé de vous.
+{ind}Vous voulez interroger nos élèves, c'est ça ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Saeko Takami{name:1}
+{ind}{name:9}Professeure principale de la 3-B à Seven Sisters,
+{ind}dit "Seven". Franche et directe, appréciée pour
+{ind}sa pédagogie qui respecte l'autonomie des élèves.{name:1}
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}On fait vite et on s'en va, promis !
+{ind}C'est possible ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Mme Saeko{name:1}
+{ind}Je pense que ça ira, mais...
+{ind}évitez de trop agiter les élèves.
+{ind}Avec ces meurtres sordides, ils sont tous à cran...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala{name:1}
+{ind}Il s'est passé quelque chose... ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Mme Saeko{name:1}
+{ind}L'homme qui avait renversé une élève a été tué.
+{ind}Et ce serait lié aux meurtres sordides...
+{ind}Pourvu qu'il n'arrive rien d'autre...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Mme Saeko{name:1}
+{ind}La rumeur de Joker-sama ?
+{ind}Ah, ce dont les élèves n'arrêtent pas de parler.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Mme Saeko{name:1}
+{ind}On appelle son propre portable depuis son
+{ind}portable, on adresse sa demande à Joker-sama,
+{ind}et il tue qui on veut. C'est bien ça, non ?
+{clr}{wait}{end}
+
+@20
+{name:11}Mme Saeko{name:1}
+{ind}Je ne sais pas qui a lancé ça, mais c'est sinistre.
+{ind}Les histoires d'horoscope, c'était plus mignon...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Mme Saeko{name:1}
+{ind}En attendant, j'ai dit aux élèves
+{ind}de rester cachés dans les salles de classe.
+{ind}Pourvu que les renforts de police arrivent vite...
+{clr}{wait}{end}
+
+@22
+{name:11}Ulala{name:1}
+{ind}Au fait, tu disais que ton garçon du déjà-vu
+{ind}était élève ici, non ?
+{ind}Tu vas peut-être le croiser !
+{clr}{wait}{end}
+
+@23
+{name:11}Ulala{name:1}
+{ind}Je croyais que le Joker n'était qu'une rumeur...
+{ind}C'est pour ça que... moi...
+{ind}Jamais je n'aurais cru qu'une rumeur se réalise...
+{clr}{wait}{end}
+
+@24
+{name:11}M. Kashihara{name:1}
+{ind}Ah, bonjour !
+{ind}Je suis fan du magazine occulte de votre maison.
+{ind}Vous savez, le mensuel "Mê" ?
+{clr}{wait}{end}
+
+@25
+{name:11}Akinari Kashihara{name:1}
+{ind}{name:9}Prof d'histoire mondiale, responsable des 3e année.
+{ind}Un peu excentrique, mais apprécié pour sa gentillesse.{name:1}
+{clr}{wait}{end}
+
+@26
+{name:11}M. Kashihara{name:1}
+{ind}Moi aussi, autrefois, j'écrivais des livres comme
+{ind}"Un OVNI antique sous notre ville !"... Mais
+{ind}aujourd'hui, je les prends comme un divertissement.
+{clr}{wait}{end}
+
+@27
+{name:11}M. Kashihara{name:1}
+{ind}Le proviseur, assassiné... Quelle horreur...
+{ind}S-se pourrait-il que le Dernier Bataillon...
+{ind}N-non, c'est impossible, voyons.
+{clr}{wait}{end}
+
+@28
+{name:11}Akinari Kashihara{name:1}
+{ind}{name:9}Prof d'histoire mondiale, responsable des 3e année.
+{ind}Un peu excentrique, mais apprécié pour sa gentillesse.{name:1}
+{clr}{wait}{end}
+
+@29
+{name:11}M. Kashihara{name:1}
+{ind}Ah, bonjour !
+{ind}Je suis fan du magazine occulte de votre maison.
+{ind}Vous savez, le mensuel "Mê" ?
+{clr}{wait}{end}
+
+@30
+{name:11}M. Kashihara{name:1}
+{ind}Moi aussi, autrefois, j'écrivais des livres comme
+{ind}"Un OVNI antique sous notre ville !"... Mais
+{ind}aujourd'hui, je les prends comme un divertissement.
+{clr}{wait}{end}
+
+@31
+{name:11}M. Kashihara{name:1}
+{ind}Le proviseur, assassiné... Quelle horreur...
+{ind}S-se pourrait-il que le Dernier Bataillon...
+{ind}N-non, c'est impossible, voyons.
+{clr}{wait}{end}
+
+@32
+{name:11}M. Asô{name:1}
+{ind}Ah, c'est ça. Un reportage sur nos élèves.
+{ind}Mais les cours sont déjà finis,
+{ind}il ne reste plus grand monde.
+{clr}{wait}{end}
+
+@33
+{name:11}M. Asô{name:1}
+{ind}Ah, c'est ça, le proviseur a été tué ? Ah, c'est ça.
+{ind}...Donc l'assassin est peut-être encore
+{ind}dans le bâtiment ? Ah, c'est ça.
+{clr}{wait}{end}
+
+@34
+{name:11}M. Sôka{name:1}
+{ind}Je vois ! Encore un meurtre sordide, je vois !
+{ind}Et la victime, c'est l'homme qui a renversé Anna !
+{ind}Je vois ! Voilà pourquoi la police est là !
+{clr}{wait}{end}
+
+@35
+{name:11}M. Sôka{name:1}
+{ind}Je vois !
+{ind}Un meurtre dans le bureau du proviseur !
+{ind}Je vois ! C'est très grave !
+{clr}{wait}{end}
+
+@36
+{name:11}M. Sôka{name:1}
+{ind}...Alors, donnez-moi un coup de main !
+{ind}Je vois ! Vous acceptez !
+{ind}Merci mille fois !
+{clr}{wait}{name:11}M. Sôka{name:1}
+{ind}Je dois inspecter toutes les salles !
+{ind}Vous, allez voir la tour de l'horloge, au 4e étage !
+{ind}Tenez, {name:9}{120e}{0000}{name:1} ! Bonne chance !!
+{clr}{wait}{end}
+
+@37
+{name:11}M. Sôka{name:1}
+{ind}Alors, qu'est-ce qui se passe ?
+{ind}Hein ? La clé de la tour de l'horloge a disparu
+{ind}de la salle des profs ?
+{clr}{wait}{name:11}M. Sôka{name:1}
+{ind}Hmm !? Qui a bien pu la prendre ?
+{ind}Voici le double : {name:9}{120e}{0000}{name:1} !
+{ind}Servez-vous-en !!
+{clr}{wait}{end}
+
+@38
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@39
+{name:11}M. Sôka{name:1}
+{ind}Le coupable rôde peut-être encore !!
+{ind}Ça fait peur !
+{ind}Les élèves sont-ils en sécurité !?
+{clr}{wait}{end}
+
+@40
+{name:11}Katsuya{name:1}
+{ind}Helios... Cette chose serait un autre moi...
+{ind}Un autre moi que je ne connais pas...
+{ind}Et il faut que ce soit un chat. Quelle ironie.
+{clr}{wait}{end}

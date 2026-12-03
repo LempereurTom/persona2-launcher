@@ -116,7 +116,7 @@
       },
       {
         "id": "ep_fr",
-        "label": "Eternal Punishment: French translation (prologue, beta)",
+        "label": "Eternal Punishment: French translation (beta)",
         "note": "Builds on the English patch, downloaded the same way. Needs Python 3 from MSYS2. Tick only one translation per game.",
         "args": [
           "--patch-ep=fr"

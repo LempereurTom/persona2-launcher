@@ -1,0 +1,187 @@
+# E0007 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Proviseur Hanya{name:1}
+{ind}Anna Yoshizaka !
+{ind}C'est quoi, cette attitude insolente !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Proviseur Hanya{name:1}
+{ind}{name:9}Nouveau proviseur, muté du lycée St. Hermelin.
+{ind}Surnommé "Hannya" et détesté là-bas,
+{ind}il l'est tout autant à Seven Sisters.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Proviseur Hanya{name:1}
+{ind}Voilà pourquoi la police débarque ici !
+{ind}C'est toi la coupable, pas vrai ?
+{ind}Tu l'as tué pour te venger du délit de fuite !
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Anna{name:1}
+{ind}Je n'ai rien fait...!
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Anna Yoshizaka{name:1}
+{ind}{name:9}Élève de la 3-B.
+{ind}Elle a bien mal tourné, mais avant son accident,
+{ind}c'était l'espoir de l'athlétisme lycéen.{name:1}
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Noriko{name:1}
+{ind}C'est cruel...
+{ind}Onee-sama n'a tué personne !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Noriko Katayama{name:1}
+{ind}{name:9}Élève de la 2-B, entrée à Seven Sisters par
+{ind}admiration pour Anna. Membre du club d'athlétisme.{name:1}
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Proviseur Hanya{name:1}
+{ind}Hmph, qu'en sais-tu ?
+{ind}J'ai été indulgent, tu courais aux nationaux,
+{ind}mais si tu ne cours plus, tu ne sers à rien !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Proviseur Hanya{name:1}
+{ind}Ta démission, je l'accepte quand tu veux.
+{ind}Pars donc vite, avec ton copain {tatsuya} !!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Dis donc, toi !
+{ind}Tu vas te laisser traiter comme ça sans rien dire !?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Anna{name:1}
+{ind}Vous êtes... qui...?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Anna{name:1}
+{ind}Un magazine...? Je vois... Vous aussi, vous croyez
+{ind}que c'est moi qui l'ai tué...
+{ind}Écrivez ce que vous voulez...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Anna{name:1}
+{ind}Ce type... je vais le tuer...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}Quand même, c'était ignoble.
+{ind}Trouvons ce vieux schnock et disons-lui deux mots.
+{ind}Ma-ya !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}Le vieux se pavane sûrement dans son bureau !
+{ind}Ce genre de type, c'est ce qui m'énerve le plus.
+{ind}Il va m'entendre !
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Noriko{name:1}
+{ind}C'est trop injuste...
+{ind}Il est devenu proviseur parce qu'un horoscope
+{ind}lui prédisait une promotion, et il parle comme ça...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Noriko{name:1}
+{ind}Onee-sama est juste tombée en plein "Joka",
+{ind}elle n'a pas eu de chance, c'est tout...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Lycéen{name:1}
+{ind}Yoshizaka, elle est en "Joka" en ce moment...
+{ind}Hein ? Tu connais pas le Joka du Wang Long ?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Lycéen{name:1}
+{ind}Quand ton dragon gardien entre dans ce cycle,
+{ind}tu as la poisse. Les autres horoscopes ont aussi
+{ind}leurs mauvaises périodes. Bref, un passage à vide.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Lycéenne{name:1}
+{ind}Yoshizaka-senpai s'est vengée de son accident
+{ind}avec la malédiction du Joker, vous croyez ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Maya Okamura{name:1}
+{ind}Ce rocher a l'air mystérieux, n'est-ce pas ?
+{ind}Mais on a beau l'examiner, on ne trouve rien.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Maya Okamura{name:1}
+{ind}{name:9}Prof d'histoire mondiale, titulaire de la 2-C.
+{ind}Elle porte le même prénom que Maya.
+{ind}Il semble à Maya qu'elles se sont déjà vues...{name:1}
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Maya Okamura{name:1}
+{ind}Euh... nous sommes-nous déjà rencontrées ?
+{ind}Non, c'est juste... une impression, voilà tout.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Maya Okamura{name:1}
+{ind}Ce rocher a l'air mystérieux, n'est-ce pas ?
+{ind}Mais on a beau l'examiner, on ne trouve rien.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Maya Okamura{name:1}
+{ind}Euh... nous sommes-nous déjà rencontrées ?
+{ind}Non, c'est juste... une impression, voilà tout.
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Professeur{name:1}
+{ind}Yoshizaka était une élève si sérieuse, avant...
+{ind}Maintenant, on dit qu'elle traîne en boîte
+{ind}avec ce voyou de {tatsuya}. Ah là là...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Statue à la gloire du grand proviseur Hanya{name:1}
+{ind}{name:9}"Voyez-moi ! Suivez-moi ! Ne comptez pas sur moi !"
+{ind}Une maxime absurde et contradictoire.
+{ind}Rien qu'à la lire, on sent la moutarde monter...{name:1}
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Pierre Narurato{name:1}
+{ind}{name:9}Mégalithe mis au jour à la construction du lycée.
+{ind}Une roche de samatite, qui présente
+{ind}un magnétisme anormal.{name:1}
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Pierre Narurato{name:1}
+{ind}{name:9}Selon la légende, c'est la pierre gardienne où
+{ind}le vénérable Hiremon scella le démon maléfique
+{ind}Narurato Hotefu.{name:1}
+{1107}{clr}{wait}{end}

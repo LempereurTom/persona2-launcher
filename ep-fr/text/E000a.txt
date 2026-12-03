@@ -1,0 +1,92 @@
+# E000a - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}On est mortes, alors...?
+{ind}À quoi ça aura servi, ma vie...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Voix mystérieuse{name:1}
+{ind}Il n'en est rien...
+{ind}C'est moi... qui vous ai... appelés...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Philémon{name:1}
+{ind}Mon nom... est Philémon...
+{ind}{1205}{001e}Je demeure... entre le conscient et l'inconscient...
+{ind}C'est moi... qui vous ai donné... les Personae...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Philémon{name:1}
+{ind}{name:9}Archétype de la créativité de l'inconscient collectif,
+{ind}qui veillerait sans cesse sur le moi humain...
+{ind}Il semble affaibli, pour une raison inconnue...{name:1}
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Le 501 a prononcé le même mot...
+{ind}J'admets que c'est un rêve, et je te le demande :
+{ind}qu'est-ce que c'est, cette "Persona" ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Philémon{name:1}
+{ind}Le pouvoir que vous avez reçu...
+{ind}sommeille au plus profond du coeur humain...
+{ind}Il appelle un autre soi... dieu ou démon...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Philémon{name:1}
+{ind}Un soi... plein d'amour... tel un dieu...
+{ind}Un soi... impitoyable... tel un démon...
+{ind}L'homme vit... en portant bien des masques...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Philémon{name:1}
+{ind}Vous-mêmes... n'êtes qu'un masque parmi d'autres...
+{ind}Et la Persona... n'est qu'un de vos visages...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Un autre moi, capable d'agir sur la matière...
+{ind}Une sorte d'archétype, c'est ça...?
+{ind}Et dans quel but nous l'as-tu donnée ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}I-ils arrivent à se parler...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Philémon{name:1}
+{ind}J'ai... une requête... à vous faire...
+{ind}Mes... prévisions... étaient trop optimistes...
+{ind}Sa... machination... le fil du karma... trop profond...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Philémon{name:1}
+{ind}Ils... pleurent du sang... "ce côté-ci" qu'ils ont créé...
+{ind}Seuls... vous... pouvez le sauver...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Qu'y a-t-il ?
+{ind}Je n'entends pas bien.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Philémon{name:1}
+{ind}Attention... les rumeurs deviennent réalité...
+{ind}La lumière... dans le coeur... des hommes...
+{1107}{clr}{wait}{end}

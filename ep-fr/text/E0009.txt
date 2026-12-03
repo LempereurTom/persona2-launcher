@@ -1,0 +1,140 @@
+# E0009 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Qu... qu'est-ce que c'est que ça...?{1205}{001e}
+{ind}Qu... qu'est-ce qui se passe, à la fin !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Voix mystérieuse{name:1}
+{ind}Ça se voit pas ?
+{ind}C'est un démon. Un démon.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Un... un démon...?
+{ind}Qui êtes-vous !?
+{ind}Et puis, cette sensation...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Homme au sac en papier{name:1}
+{ind}T'as reçu ma lettre, hein ?
+{ind}C'est moi...
+{ind}Joker.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Joker{name:1}
+{ind}{name:9}Personnage mystérieux qui, selon la rumeur,
+{ind}tue sur commande quand on appelle son propre
+{ind}portable depuis son portable.{name:1}
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Joker{name:1}
+{ind}On m'a passé une commande.
+{ind}Alors je suis venu te tuer.
+{ind}C'est ce que dit la rumeur.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Qu...!?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Joker{name:1}
+{ind}Maya Amano...
+{ind}Toi, je te connais trèèès bien...
+{ind}Même ce que tu as fait de "l'autre côté".
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Joker{name:1}
+{ind}Allez, montre-moi ta Persona.
+{ind}Sinon, ces bestioles vont te bouffer, hein ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Joker{name:1}
+{ind}Tu peux te servir de ce flingue.
+{ind}Tu sais t'en servir, pas vrai ?
+{ind}BANG BANG ! à deux mains...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Malfaiteur recherché numéro 501 !
+{ind}Je vous arrête en flagrant délit pour port d'arme
+{ind}illégal et menaces !!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Joker{name:1}
+{ind}La Persona, la Persona !!
+{ind}Montre-moi ta Persona !!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce que... cette sensation !?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Helios{name:1}
+{ind}Je suis Helios... Celui qui, menant l'antique soleil,
+{ind}déchire la pénombre de l'aube de ce monde !
+{ind}Je serai le fidèle cocher de ton char !!
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Kyaaaaah !
+{ind}J'en peux plus !!
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Callisto{name:1}
+{ind}Je suis Callisto... Celle que l'on chanta comme
+{ind}la plus belle des nymphes... Toi, lasse des amours,
+{ind}je vais t'enseigner le véritable amour.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . !?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Maia{name:1}
+{ind}Je suis toi... Tu es moi...
+{ind}Je viens de l'océan de ton coeur...
+{ind}Je suis Maia, la mère sage et lumineuse...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Joker{name:1}
+{ind}Hyaha...!
+{ind}C'est ça, continue comme ça !!
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Joker{name:1}
+{ind}Mais je vais pas te tuer maintenant...
+{ind}Mes démons vont te tuer à petit feu.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Joker{name:1}
+{ind}Souviens-toi !
+{ind}On n'échappe pas à son destin !!
+{1107}{clr}{wait}{end}

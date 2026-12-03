@@ -1,0 +1,258 @@
+# E0004 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Yukino{name:1}
+{ind}Maya-san, une certaine Serizawa a appelé.
+{ind}Elle a dit qu'elle passerait te chercher à l'accueil...
+{ind}On t'appellera sûrement quand elle sera là.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Yukino Mayuzumi{name:1}
+{ind}{name:9}Photographe (apprentie), ex-binôme de Maya.
+{ind}Elle n'est pas salariée des Éditions Kismet,
+{ind}mais l'assistante payée par Fujii, un collaborateur.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Yukino{name:1}
+{ind}Au fait, tu vas à une soirée de rencontres, non ?
+{ind}Nous, les week-ends, on ne sait pas ce que c'est...
+{ind}Pour une fois, va te changer les idées à fond.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Yukino{name:1}
+{ind}Quoi ? Ta demi-journée de congé est annulée !?
+{ind}C'est de l'abus de pouvoir, ça !
+{ind}Je vais aller lui dire ma façon de penser !!
+{1107}{clr}{wait}{end}
+
+@4
+{ind}Je vais aller lui dire ma façon de penser !!
+{1208}{0002}Merci, Yukki. Mais ça va, je t'assure...
+Let's positive thinking ! Ce n'est rien !
+{1109}{wait}{end}
+
+@5
+{name:11}Yukino{name:1}
+{ind}Et en plus, elle casse notre duo...
+{ind}Cette vacherie est cousue de fil blanc...
+{ind}Ne te laisse pas abattre, Maya-san !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Yukino{name:1}
+{ind}Ah, je sais. Pour ton reportage à Seven,
+{ind}je vais prévenir mon ancienne prof, elle y est.
+{ind}Dis que tu viens de ma part, elle t'aidera.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Fujii{name:1}
+{ind}Ah là là... Cette Mizuno, quelle plaie.
+{ind}Sans Yukki, tu dois te sentir un peu seule,
+{ind}mais tu es payée pour ça. Courage, Makki.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Shunsuke Fujii{name:1}
+{ind}{name:9}Photographe indépendant qui travaille pour Coolest.
+{ind}Le patron que Yukino admire tant.
+{ind}Il surnomme Yukino "Yukki" et Maya "Makki".{name:1}
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Fujii{name:1}
+{ind}Ah là là... Cette Mizuno, quelle plaie.
+{ind}Sans Yukki, tu dois te sentir un peu seule,
+{ind}mais tu es payée pour ça. Courage, Makki.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Jeune reporter{name:1}
+{ind}Senpai, j'ai surpris une conversation...
+{ind}Tasaki-senpai et la rédac' chef disaient que vous
+{ind}êtes insolente, alors vous ferez le Joker seule.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Jeune reporter{name:1}
+{ind}Comme ça, vous auriez peur et vous vous calmeriez...
+{ind}Je devrais peut-être quitter cette boîte...
+{ind}Le boulot, c'est que de la galère...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Collègue{name:1}
+{ind}On a fait tout un foin avec la fin du siècle
+{ind}et la Croix Cosmique, et cet été... rien.
+{ind}Du coup, les lecteurs nous bombardent de plaintes.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Collègue{name:1}
+{ind}Tu m'aides à trier les lettres sur le Wang Long ?
+{ind}Ça a cartonné parce que ça tombe juste,
+{ind}alors on croule sous le courrier...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Collègue{name:1}
+{ind}Tu sais, c'est même diffusé sur les portables,
+{ind}et les lycéennes et les employées de bureau
+{ind}ne parlent plus que de leur dragon gardien.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Collègue{name:1}
+{ind}À l'origine, c'est un art secret du feng shui,
+{ind}le "Wang Long", rendu accessible à tous.
+{ind}Et ça tombe vraiment juste, tu sais.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Collègue{name:1}
+{ind}Le Wang Long, c'est une magie : on lit dans les
+{ind}astres les mouvements des 12 dragons envoyés
+{ind}par l'Empereur céleste, pour prédire l'avenir.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Collègue{name:1}
+{ind}Ces dragons, c'est un peu des veines de la terre.
+{ind}Si on fait le bien, ils nous comblent de bienfaits,
+{ind}si on fait le mal, ils déchaînent des cataclysmes.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Collègue{name:1}
+{ind}Bref, personne n'échappe à son destin, quoi.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Collègue chevronné{name:1}
+{ind}Amano, tu es née en juillet, c'est ça ?
+{ind}Donc Dragon de Lumière... Moi, je suis né en
+{ind}février, Dragon Bleu... Pas compatibles. Dommage.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Tasaki{name:1}
+{ind}Amano-san, tu enquêtes sur la rumeur du Joker ?
+{ind}Pas plus tard qu'hier, on a encore trouvé
+{ind}un cadavre, comme à moitié dévoré...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Tasaki{name:1}
+{ind}Ça fait peur, hein...
+{ind}Si ça se trouve, le Joker commande des démons...
+{ind}J'espère qu'il ne t'arrivera rien.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Tasaki{name:1}
+{ind}Amano-san, tu enquêtes sur la rumeur du Joker ?
+{ind}Pas plus tard qu'hier, on a encore trouvé
+{ind}un cadavre, comme à moitié dévoré...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Tasaki{name:1}
+{ind}Ça fait peur, hein...
+{ind}Si ça se trouve, le Joker commande des démons...
+{ind}J'espère qu'il ne t'arrivera rien.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Collègue chevronné{name:1}
+{ind}Les meurtres sordides ont fait plus de dix victimes.
+{ind}Bon sang, mais que fait la police...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Collègue chevronné{name:1}
+{ind}Un ancien à moi est au club de presse de la police.
+{ind}Apparemment, ils n'ont toujours aucun suspect.
+{ind}Pas étonnant que les rumeurs aillent bon train.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Collègue chevronné{name:1}
+{ind}Les meurtres sordides ont fait plus de dix victimes.
+{ind}Bon sang, mais que fait la police...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Collègue chevronné{name:1}
+{ind}Un ancien à moi est au club de presse de la police.
+{ind}Apparemment, ils n'ont toujours aucun suspect.
+{ind}Pas étonnant que les rumeurs aillent bon train.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Collègue chevronné{name:1}
+{ind}On a encore trouvé des ruines sur le chantier
+{ind}du métro. Il y a un truc sous cette ville, non ?
+{ind}Raah, je voudrais être au service Société...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Collègue chevronné{name:1}
+{ind}On a encore trouvé des ruines sur le chantier
+{ind}du métro. Il y a un truc sous cette ville, non ?
+{ind}Raah, je voudrais être au service Société...
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Yukino{name:1}
+{ind}Maya-san, l'accueil vient d'appeler.
+{ind}Serizawa-san est arrivée.
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Yukino{name:1}
+{ind}Maya-san, l'accueil n'a pas encore appelé.
+{ind}Tu peux souffler encore un peu, non ?
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Escalier de secours{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Tasaki{name:1}
+{ind}Amano-san, tu enquêtes sur la rumeur du Joker ?
+{ind}Pas plus tard qu'hier, on a encore trouvé
+{ind}un cadavre, comme à moitié dévoré...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Tasaki{name:1}
+{ind}Ça fait peur, hein...
+{ind}Si ça se trouve, le Joker commande des démons...
+{ind}J'espère qu'il ne t'arrivera rien.
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Collègue chevronné{name:1}
+{ind}Les meurtres sordides ont fait plus de dix victimes.
+{ind}Bon sang, mais que fait la police...
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Collègue chevronné{name:1}
+{ind}Un ancien à moi est au club de presse de la police.
+{ind}Apparemment, ils n'ont toujours aucun suspect.
+{ind}Pas étonnant que les rumeurs aillent bon train.
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Collègue chevronné{name:1}
+{ind}On a encore trouvé des ruines sur le chantier
+{ind}du métro. Il y a un truc sous cette ville, non ?
+{ind}Raah, je voudrais être au service Société...
+{1107}{clr}{wait}{end}

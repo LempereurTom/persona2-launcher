@@ -1,0 +1,149 @@
+# E000e - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Inspecteur Tani{name:1}
+{ind}Les profils de la police scientifique, c'est du vent.
+{ind}Encore un type qui a tiré le Mistigri, c'est ça ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Commissaire Shimazu{name:1}
+{ind}Ces deux-là sont les premières sur les lieux ?
+{ind}Et l'élève qui a tout vu, où est-elle ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Commissaire Shimazu{name:1}
+{ind}{name:9}Il dirige la cellule spéciale sur les meurtres
+{ind}sordides en série. Un commissaire d'élite de la
+{ind}brigade criminelle de la police préfectorale.{name:1}
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Je l'ai fait transférer à l'hôpital de la police.
+{ind}Le Mistigri en veut au témoin.
+{ind}Mettez-lui une protection.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Commissaire Shimazu{name:1}
+{ind}Vous avez été en contact avec le 501, paraît-il...
+{ind}Faites votre rapport.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Inspecteur Tani{name:1}
+{ind}{tatsuya}... Toi, va te reposer. Depuis que
+{ind}le Mistigri est apparu, tu bosses sans arrêt.
+{ind}Emmène donc ton père aux sources chaudes.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Tani-san...!!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Commissaire Shimazu{name:1}
+{ind}Brigadier {tatsuya}, à compter d'aujourd'hui,
+{ind}vous êtes retiré de l'enquête. On vous disait
+{ind}un excellent inspecteur. C'est dommage...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Commissaire Shimazu{name:1}
+{ind}"Tel père, tel fils"...{1205}{0014}
+{ind}...hein.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Je vous avais bien dit de vous calmer...
+{ind}Alors, qu'allez-vous faire ? Vous n'allez pas
+{ind}vraiment partir aux sources chaudes, si ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Absurde...
+{ind}Je suis le seul policier à l'avoir vu.
+{ind}C'est moi qui l'arrêterai.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Bon, alors...
+{ind}Et si on lançait la rumeur anti-Joker
+{ind}dont parlait le garçon du déjà-vu ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Absurde, ce n'est pas scientifique.
+{ind}Certes, il arrive que des rumeurs se réalisent,
+{ind}mais ce n'est jamais que...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}Arrêtez de dire "absurde" à tout bout de champ !
+{ind}Ce qu'on a vu, la science l'explique, peut-être !?
+{ind}Tête de mule ! Monsieur Rouflaquettes !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Rouflaquettes... Bon, faites comme vous voulez.
+{ind}Il y a aussi ce garçon qui a sauvé Amano-kun.
+{ind}Allons écouter ce détective.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Le Mistigri est un détraqué, aucun doute,
+{ind}mais ce qu'il disait me reste en travers...
+{ind}"L'autre côté" et "ce côté-ci"...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala{name:1}
+{ind}Snif...
+{ind}Adieu, la soirée de rencontres...
+{ind}Bon, tant pis...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Commissaire Shimazu{name:1}
+{ind}C'est vous qui avez découvert le corps ?
+{ind}Un enquêteur viendra prendre votre déposition.
+{ind}Indiquez-nous où vous joindre.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Noriko{name:1}
+{ind}Le proviseur est mort...?
+{ind}Mais Onee-sama n'a rien demandé à Joker-sama...
+{ind}Je le sais, moi...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Mme Saeko{name:1}
+{ind}Je cherchais Katayama, elle a disparu...
+{ind}Pourquoi faut-il que dans chaque lycée où je passe,
+{ind}il arrive des choses pareilles...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Inspecteur Tani{name:1}
+{ind}{tatsuya}, c'est un bon flic, pourtant.
+{ind}C'est à cause de son père qu'il se met
+{ind}autant de pression, sans doute...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Policier{name:1}
+{ind}Accès interdit :
+{ind}la police scientifique est sur les lieux.
+{1107}{clr}{wait}{end}

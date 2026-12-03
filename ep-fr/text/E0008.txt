@@ -1,0 +1,66 @@
+# E0008 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . ! !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Qu'est-ce... que c'est que... ça...?{1205}{001e}
+{ind}Qu'est-ce que ça veut dire !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Excusez-moi, monsieur le proviseur.
+{ind}J'aurais quelques questions à vous poser...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce que... c'est...!?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}La lettre de menace qu'il serre dans sa main...
+{ind}Cette façon de tuer... C'est lui !!
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}C'est vous qui l'avez trouvé ? Vous avez vu
+{ind}quelqu'un de suspect !? Dans quel état était-il ?
+{ind}Quand êtes-vous arrivées ici !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}J... j'en sais rien, moi !!
+{ind}Arrêtez de poser toutes ces questions à la fois !!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}T... toi...{1205}{001e}
+{ind}Ne me dis pas que...!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Anna{name:1}
+{ind}C... ce n'est pas moi...
+{ind}Je n'ai rien fait...!!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Attendez, vous !!
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}H-hé... Ma-ya !?
+{ind}Pourquoi tu me laisses toute seule !!
+{1107}{clr}{wait}{end}

@@ -1,0 +1,80 @@
+# E0005 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Ah, Maya.
+{ind}Ton amie n'est pas encore arrivée.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Ciaooo, Ma-ya !
+{ind}Bon, on y va, et on se donne à fond !
+{ind}Ce soir, on se dégote un beau mec, c'est sûr !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala Serizawa{name:9}
+{ind}Amie intime de Maya, employée chez un fabricant
+{ind}de lingerie. Une beauté maquillée, fan de voyance,
+{ind}qui se désole de sa malchance avec les hommes.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Quoiii !?
+{ind}Tu ne peux plus venir à cause du boulot !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Dis donc, toi, t'avais jamais eu l'intention
+{ind}d'y aller, avoue !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ah, j'ai compris.
+{ind}Tu penses encore à ton garçon du déjà-vu, hein ?
+{ind}Raaah, laisse tomber, je te dis !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Franchement, pourquoi t'emballer pour un gamin
+{ind}que tu as bousculé une fois devant la gare ?
+{ind}Même si t'as l'impression de l'avoir déjà vu...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Quoi, c'est vraiment pour le boulot ?
+{ind}La rumeur du Joker, au lycée Seven Sisters ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Raah, bon, tant pis ! Allez, hop !
+{ind}Si on se dépêche, on sera encore à l'heure.
+{ind}Je vais t'aider, alors on se grouille !!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Regarde, même le Wang Long le dit :
+{ind}"Aujourd'hui, jour de rencontre avec le destin."
+{ind}On ira à cette soirée, c'est juré !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Qu'est-ce qui t'arrive, Maya ? Hein ? Tu rates
+{ind}la soirée de rencontres à cause d'un reportage ?
+{ind}Ta chef est vraiment une peau de vache.
+{clr}{wait}{end}
+
+@11
+{name:11}Sortie de secours{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}

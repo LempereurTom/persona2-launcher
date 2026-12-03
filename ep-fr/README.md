@@ -79,6 +79,19 @@ P2Launcher.exe: it is used instead of the embedded one. Then run
 `P2Launcher.exe --prepare --ep=<image> --patch-ep=fr --stage-only`: this builds the game
 folder only, with nothing compiled, run or registered.
 
+## Syncing from the translation work
+
+The translators write tag-free files (speaker, then lines; the tags come from the English
+script). Their exporter turns them into the format above. `sync_text.py` runs it, checks the
+result and mirrors it into `text/`:
+
+```
+python -I -B ep-fr/sync_text.py --exporter <translation tools>/export_launcher_text.py     --iso JP.iso --en-zip p2ep_en_v1.0.zip --work <temp dir> [--dry-run]
+```
+
+With `--iso/--en-zip/--work`, `text/` is only updated when `build_ep.py --check` reports no problem.
+Files are only read on the translators' side; removed scripts are removed from `text/` too.
+
 ## Licence
 
 Code and French text: MIT (see `LICENSE` at the repository root). The English patch keeps its authors'

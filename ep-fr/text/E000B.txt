@@ -1,0 +1,130 @@
+# E000B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Vous allez bien... toutes les deux...?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Bon... on dirait qu'on est vivantes...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Ici {tatsuya}. Passez-moi le commissaire Shimazu...
+{ind}Contact avec le 501 au lycée Seven Sisters.
+{ind}Il a tué le proviseur, il est en fuite. Urgent...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Euh...
+{ind}Ma-ya... ça va...?
+{1107}{clr}{wait}{end}
+
+@4
+{ind}Ma-ya... ça va...?
+{1208}{0002}Et toi, Ulala, ça va...?
+Ça peut aller... je crois.
+{1109}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}O-oui...
+{ind}Moi, ça va, mais...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Ah... tant mieux...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Les renforts arrivent.
+{ind}Je pars après cette lycéenne, attendez ici...
+{ind}Non, impossible... Vous êtes visée, vous aussi.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Pourquoi elle ?
+{ind}Le coupable, c'est pas le type au sac en papier ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}S'il dit vrai, c'est un meurtre sur commande.
+{ind}On ne peut pas exclure qu'elle l'ait commandité.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}C'est vrai qu'elle a dit qu'elle allait le tuer...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}C'est lié à ce rêve de tout à l'heure...?
+{ind}Il a dit "les rumeurs deviennent réalité"...
+{ind}Alors la rumeur du Joker est devenue vraie...?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}J'aimerais dire que c'est impossible, mais
+{ind}après tout ce qu'on a vu, je n'en suis plus sûr.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Cela dit, que l'inconscient nous envoie des signes
+{ind}sous forme de rêves, la psychologie l'admet.
+{ind}Pour l'instant, je le prends comme ça.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}C'est pour ça que vous êtes si calme...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Vous, venez avec moi.
+{ind}Je ne peux pas vous laisser seule.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala{name:1}
+{ind}M-moi aussi, je viens...
+{ind}C'est mon amie, après tout...
+{ind}Rester toute seule ici, très peu pour moi.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Bien... Circonstances exceptionnelles.
+{ind}Je vous confie les armes qu'il a laissées.
+{ind}Ne visez personne, sauf pour vous défendre.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ulala{name:1}
+{ind}M-moi, j'en ai pas besoin... de ce truc.
+{ind}Je fais de la boxe, figurez-vous.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Mme Saeko{name:1}
+{ind}Que se passe-t-il !?
+{ind}J'ai entendu un bruit terrible...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Le proviseur a été assassiné.
+{ind}Les renforts arrivent, ne vous inquiétez pas.
+{ind}Veillez à ce que les élèves restent en classe.
+{1107}{clr}{wait}{end}
