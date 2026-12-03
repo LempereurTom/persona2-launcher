@@ -1,0 +1,124 @@
+# E0003 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+
+@0
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Te voilà... Amano.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}{name:9}Rédactrice en chef de Coolest, toujours en conflit
+{ind}avec Maya. Une carriériste vouée à son travail.
+{ind}Trente ans et quelques, et toujours célibataire.
+{name:1}{1107}{clr}{wait}{end}
+
+@2
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Tu sais pourquoi je t'ai fait venir, j'imagine ?
+{ind}Ton projet d'interview, "Le rêve des lycéens
+{ind}dont on parle"... C'est refusé.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}C'est ennuyeux.
+{ind}Ça manque de punch.
+{ind}De nos jours, qui veut lire les rêves de morveux ?
+{1107}{clr}{wait}{end}
+
+@4
+{ind}De nos jours, qui veut lire les rêves de morveux ?
+{1208}{0002}Mouais...
+Je pense pourtant que c'est important.
+{1109}{wait}{end}
+
+@5
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Quelle réponse sans entrain...
+{ind}Enfin, peu importe.
+{ind}Tu vas enquêter sur la rumeur du Joker.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}La récente série de meurtres sordides...
+{ind}Chez les gamins, on raconte que c'est l'oeuvre
+{ind}de Joker-sama. Tu es au courant ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Va au lycée Seven Sisters enquêter là-dessus.
+{ind}Je retire Mayuzumi, notre pigiste, de l'affaire.
+{ind}Tu t'en chargeras seule.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Tu t'en doutes, j'imagine...
+{ind}Ta demande de congé pour cet après-midi
+{ind}est refusée, évidemment.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Si ça ne te plaît pas, démissionne.
+{ind}Ce n'est pas les remplaçants qui manquent.
+{ind}Allez, file. J'ai du travail.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Tu comptes encore me répondre !?
+{ind}Tu vas enquêter sur la rumeur du Joker.
+{ind}C'est décidé !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}La récente série de meurtres sordides...
+{ind}Chez les gamins, on raconte que c'est l'oeuvre
+{ind}de Joker-sama. Tu es au courant !?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Va au lycée Seven Sisters enquêter là-dessus.
+{ind}Je retire Mayuzumi, notre pigiste, de l'affaire.
+{ind}Tu t'en chargeras seule !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Tu t'en doutes, j'imagine...
+{ind}Ta demande de congé pour cet après-midi
+{ind}est refusée, évidemment.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Si ça ne te plaît pas, démissionne.
+{ind}Ce n'est pas les remplaçants qui manquent.
+{ind}Allez, file. J'ai du travail.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Franchement, les jeunes d'aujourd'hui...
+{ind}Incapables de faire leur travail, mais pour
+{ind}réclamer leurs droits, il y a du monde.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Tableau des ventes de Coolest{name:1}
+{ind}{name:9}Les ventes sont en chute.
+{ind}D'où l'humeur massacrante de la rédactrice en chef.
+{ind}{name:1}
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Présentoir à magazines{name:1}
+{ind}{name:9}Il y a d'anciens numéros de Coolest.
+{name:1}
+{1107}{clr}{wait}{end}
+

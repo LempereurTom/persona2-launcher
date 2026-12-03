@@ -34,6 +34,7 @@ const std::vector<Patch>& catalogue() {
     p.status = o.value("status", "");
     p.note = o.value("note", "");
     p.requires_sha1 = o.value("requires_sha1", "");
+    p.base = o.value("base", "");
     p.size = o.value("size", (uint64_t)0);
     if (o.contains("requires"))
       for (auto& r : o["requires"]) p.editions.push_back(r.get<std::string>());
@@ -53,6 +54,12 @@ const Patch* find_patch(const std::string& id) {
   for (auto& p : catalogue())
     if (p.id == id) return &p;
   return nullptr;
+}
+
+const Patch* download_of(const Patch* p) {
+  if (p && !p->base.empty())
+    if (const Patch* b = find_patch(p->base)) return b;
+  return p;
 }
 
 }  // namespace p2

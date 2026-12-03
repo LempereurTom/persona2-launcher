@@ -243,6 +243,7 @@
  "e_download": "Der Patch-Download ist fehlgeschlagen.",
  "e_patchhash": "Der heruntergeladene Patch ist beschädigt (Prüfsumme falsch).",
  "e_noxdelta": "xdelta3 nicht gefunden.",
+ "e_nopython": "Python 3 (MSYS2) nicht gefunden: Es wird zum Neuaufbau von Eternal Punishment gebraucht. Im MSYS2-UCRT64-Terminal: pacman -S mingw-w64-ucrt-x86_64-python",
  "e_patchtool": "Das Anwenden des Patches ist fehlgeschlagen.",
  "e_encrypted": "Die EBOOT ist verschlüsselt und konnte nicht entschlüsselt werden.",
  "e_nomsys": "MSYS2 nicht gefunden: seine Toolchain wird benötigt.",

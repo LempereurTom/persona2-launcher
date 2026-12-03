@@ -267,12 +267,13 @@ void App::draw_wizard() {
         if (p && p->downloadable()) {
           std::string have;
           std::error_code ec;
-          fs::path pf = paths().cache() / "patches" / p->file;
-          bool cached = fs::exists(pf, ec) && fs::file_size(pf, ec) == p->size;
+          const Patch* d = download_of(p);
+          fs::path pf = paths().cache() / "patches" / d->file;
+          bool cached = fs::exists(pf, ec) && fs::file_size(pf, ec) == d->size;
           if (!cached) {
             confirm(tr("q_dl"),
-                    trf("q_dl_t", {{"n", expand(p->name)}, {"z", human_size(p->size, decimal_comma())}, {"s", p->source}}) +
-                        " " + trf("q_dl_lic", {{"l", p->license}}),
+                    trf("q_dl_t", {{"n", expand(p->name)}, {"z", human_size(d->size, decimal_comma())}, {"s", d->source}}) +
+                        " " + trf("q_dl_lic", {{"l", d->license}}),
                     {{tr("yes"), [this, go_prep] { modals.pop_back(); go_prep(); }}, {tr("no"), [this] { modals.pop_back(); }}});
             return;
           }

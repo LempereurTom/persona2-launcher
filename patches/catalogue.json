@@ -53,31 +53,38 @@
       "id": "ep-en",
       "game": "ep",
       "code": "EN",
-      "name": "English (sayucchin)",
-      "author": "sayucchin",
-      "license": "",
+      "name": "English (sayucchin, v1.0)",
+      "author": "eiowlta, Sayucchi, DarTisD",
+      "license": "Not stated by the authors: downloaded from their repository, never redistributed",
       "requires": [
-        "ULJM-06081"
+        "ULJM-06081",
+        "NPJH-50581"
       ],
-      "source": "",
-      "tool": "xdelta",
-      "status": "wip",
-      "note": "License not confirmed yet: not downloadable from the launcher."
+      "source": "https://github.com/sayucchin/P2-EP-PSP",
+      "url": "https://github.com/sayucchin/P2-EP-PSP/raw/5f053d2f20548b95ddf2addc5d8c9e78e5c880f3/p2ep_en_v1.0.zip",
+      "file": "p2ep_en_v1.0.zip",
+      "sha256": "564a15e30f1a10ae99c00600b886064f5a210effac010aa3a3746900602397ae",
+      "size": 2857779,
+      "tool": "ep-build",
+      "status": "dl",
+      "note": "Edited port of the official PSX translation; Tatsuya's scenario used with permission from Strange Shrimp and Ohseki Ayu. Applied by the launcher's own code (ep-fr/build_ep.py), their patcher is not run."
     },
     {
       "id": "ep-fr",
       "game": "ep",
       "code": "FR",
-      "name": "Persona 2 EP FR",
+      "name": "Persona 2 EP FR (prologue, beta)",
       "author": "persona2-launcher",
-      "license": "MIT",
+      "license": "MIT (text and tools)",
       "requires": [
-        "ULJM-06081"
+        "ULJM-06081",
+        "NPJH-50581"
       ],
-      "source": "https://github.com/LempereurTom/persona2-launcher",
-      "tool": "layer",
-      "status": "wip",
-      "note": "Work in progress (prologue only). Built from ep-fr/ in this repository."
+      "source": "https://github.com/LempereurTom/persona2-launcher/tree/main/ep-fr",
+      "base": "ep-en",
+      "tool": "ep-build",
+      "status": "dl",
+      "note": "Work in progress: the prologue is in French, the rest stays in English. Built on top of the English patch by sayucchin (downloaded too)."
     }
   ]
 }

@@ -1,0 +1,56 @@
+# E0002 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+
+@0
+{name:11}Yukino{name:1}
+{ind}Bon retour de reportage.
+{ind}Il y a une lettre pour toi, Maya-san.
+{ind}Mais l'expéditeur n'est pas indiqué...
+{1107}{clr}{wait}{end}
+
+@1
+{ind}Mais l'expéditeur n'est pas indiqué...
+{1208}{0002}Thanks, Yukki !
+Merci. Mais de qui ça peut bien venir... ?
+{1109}{wait}{end}
+
+@2
+{name:11}Maya Amano{name:1}
+{ind}{name:9}Rédactrice à Coolest, le magazine lycéen
+{ind}des Éditions Kismet. L'héroïne de ce volet.
+{name:1}{1107}{clr}{wait}{end}
+
+@3
+{name:11}Maya Amano{name:1}
+{ind}{name:9}Rédactrice à Coolest, le magazine lycéen
+{ind}des Éditions Kismet. L'héroïne de ce volet.
+{name:1}{1107}{clr}{wait}{end}
+
+@4
+{name:11}Lettre{name:1}
+{ind}c'EsT tOn tOuR...
+{ind}                   JOKER
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Jeune reporter{name:1}
+{ind}Amano-senpai, la rédactrice en chef vous demande.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Jeune reporter{name:1}
+{ind}On vous refile toujours les corvées...
+{ind}Ce n'est pas facile pour vous non plus, senpai...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Jeune reporter{name:1}
+{ind}On a beau trimer, on n'y gagne pas grand-chose.
+{ind}Le rêve et la réalité, faut croire que c'est ça...
+{ind}Pfff... Je devrais peut-être démissionner...
+{1107}{clr}{wait}{end}
+

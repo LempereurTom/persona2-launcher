@@ -1,0 +1,40 @@
+# E0000 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+
+@0
+{name:11}Vieille femme{name:1}
+{ind}Ma foi, en voilà un dos bien solitaire...
+{ind}T'aurais pas perdu quelque chose d'important ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Jeune homme{name:1}
+{ind}. . . . . . . . . .
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Vieille femme{name:1}
+{ind}Ah, je vois... Tu n'as rien perdu.
+{ind}Tu les as retrouvés... tes souvenirs.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Vieille femme{name:1}
+{ind}Les humains sont des créatures bien impies.
+{ind}Autrefois, la fête d'été animait cet endroit...
+{ind}Avec le temps, on oublie même l'essentiel.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Vieille femme{name:1}
+{ind}Vaut-il mieux rester dans l'oubli,
+{ind}ou se souvenir... ?
+{ind}Te voilà prisonnier d'un bien lourd fardeau...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Jeune homme{name:1}
+{ind}Oui... Je me suis souvenu...
+{ind}d'un péché qui n'aurait jamais dû exister...
+{ind}Comment l'expier... ?
+{1107}{clr}{wait}{end}
+

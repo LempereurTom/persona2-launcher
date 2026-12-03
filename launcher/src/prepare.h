@@ -19,6 +19,7 @@ struct PrepareRequest {
   bool force_rebuild = false; // recompile even if the exe exists
   bool allow_download = false;
   bool skip_hash = false;
+  bool stage_only = false;    // stop after step 2 (game folder ready, nothing compiled, run or registered)
   fs::path existing_dir;      // rebuild only: an already prepared game folder (steps 0-2 skipped)
 };
 

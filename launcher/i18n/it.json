@@ -243,6 +243,7 @@
  "e_download": "Il download della patch non è riuscito.",
  "e_patchhash": "La patch scaricata è corrotta (impronta diversa).",
  "e_noxdelta": "xdelta3 non trovato.",
+ "e_nopython": "Python 3 (MSYS2) non trovato: serve a ricostruire Eternal Punishment. Nel terminale MSYS2 UCRT64: pacman -S mingw-w64-ucrt-x86_64-python",
  "e_patchtool": "L'applicazione della patch non è riuscita.",
  "e_encrypted": "L'EBOOT è cifrato e non è stato possibile decifrarlo.",
  "e_nomsys": "MSYS2 non trovato: serve la sua toolchain.",

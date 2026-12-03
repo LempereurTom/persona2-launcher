@@ -327,10 +327,11 @@ void App::request_patch(GameId g, const std::string& pid) {
     start_wizard(false, pid);
     return;
   }
-  std::string src = p->source.empty() ? p->url : p->source;
+  const Patch* d = download_of(p);
+  std::string src = d->source.empty() ? d->url : d->source;
   confirm(tr("q_dl"),
-          trf("q_dl_t", {{"n", expand(p->name)}, {"z", human_size(p->size, decimal_comma())}, {"s", src}}) + " " +
-              trf("q_dl_lic", {{"l", p->license}}),
+          trf("q_dl_t", {{"n", expand(p->name)}, {"z", human_size(d->size, decimal_comma())}, {"s", src}}) + " " +
+              trf("q_dl_lic", {{"l", d->license}}),
           {{tr("yes"), [this, pid] { modals.pop_back(); start_wizard(false, pid); }},
            {tr("no"), [this] { modals.pop_back(); }}});
 }

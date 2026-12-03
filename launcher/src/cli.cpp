@@ -83,7 +83,7 @@ int cli_prepare(const Args& a) {
     std::error_code ec;
     bool done = recomp().built(w.g) && s.cur() && s.cur()->patch == w.patch && s.iso == w.image &&
                 fs::exists(u8path(s.cur()->dir) / "EBOOT.ELF", ec);
-    all_done = all_done && done && !a.has("force");
+    all_done = all_done && done && !a.has("force") && !a.has("stage-only");
   }
   if (all_done) {
     cli_out("progress 1 Already built");
@@ -98,6 +98,7 @@ int cli_prepare(const Args& a) {
     req.patch_id = wants[i].patch;
     req.allow_download = true;  // ticking the patch on RecompLauncher's setup screen is the player's consent
     req.force_rebuild = a.has("force");
+    req.stage_only = a.has("stage-only");  // dev/CI: build the game folder only
     std::thread t([&] { run_prepare(job, req); });
     int last_step = -1;
     double last_p = -1;

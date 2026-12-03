@@ -8,6 +8,7 @@
 #include <fstream>
 #include <regex>
 
+#include "epfr.h"
 #include "i18n.h"
 #include "paths.h"
 #include "recomp.h"
@@ -110,6 +111,29 @@ static fs::path find_tool(const std::string& name) {
   return {};
 }
 
+// Cached download of a patch file, checked against the catalogue's sha256. Returns an error key.
+static std::string fetch_patch(PrepareJob& job, const Patch& p, bool allow_download, double share, fs::path* out) {
+  std::error_code ec;
+  fs::path pfile = paths().cache() / "patches" / p.file;
+  std::string have;
+  if (fs::exists(pfile, ec)) hash_file(pfile, nullptr, &have);
+  if (have != p.sha256) {
+    if (!allow_download) return "e_needdl";
+    job.add_log("Download " + p.url);
+    std::string err;
+    if (!download_file(p.url, pfile, &job.cancel, [&](double v) { job.step_progress = v * share; }, &err))
+      return job.cancel ? "w_cancelled" : "e_download";
+    hash_file(pfile, nullptr, &have);
+    if (have != p.sha256) {
+      fs::remove(pfile, ec);
+      return "e_patchhash";
+    }
+  }
+  job.add_log("SHA-256 OK " + have.substr(0, 12) + "…");
+  *out = pfile;
+  return {};
+}
+
 struct Runner {
   PrepareJob& job;
   ProcOptions base;
@@ -206,27 +230,51 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
       if (source_iso != req.image) fs::rename(source_iso, disc, ec);
       else if (!hardlink_or_copy(req.image, disc, &job.error)) return fail(job.error);
     } else if (patch->tool == "xdelta") {
-      fs::path pfile = paths().cache() / "patches" / patch->file;
-      std::string have;
-      if (fs::exists(pfile, ec)) hash_file(pfile, nullptr, &have);
-      if (have != patch->sha256) {
-        if (!req.allow_download) return fail("e_needdl");
-        job.add_log("Download " + patch->url);
-        std::string err;
-        if (!download_file(patch->url, pfile, &job.cancel, [&](double p) { job.step_progress = p * .5; }, &err))
-          return fail(job.cancel ? "w_cancelled" : "e_download");
-        hash_file(pfile, nullptr, &have);
-        if (have != patch->sha256) {
-          fs::remove(pfile, ec);
-          return fail("e_patchhash");
-        }
-      }
-      job.add_log("SHA-256 OK " + have.substr(0, 12) + "…");
+      fs::path pfile;
+      std::string e = fetch_patch(job, *patch, req.allow_download, .5, &pfile);
+      if (!e.empty()) return fail(e);
       fs::path xd = find_tool("xdelta3.exe");
       if (xd.empty()) return fail("e_noxdelta");
       job.step_progress = .6;
       if (!run.run({pathstr(xd), "-d", "-f", "-s", pathstr(source_iso), pathstr(pfile), pathstr(disc)})) return fail("");
       if (source_iso != req.image) fs::remove(source_iso, ec);
+    } else if (patch->tool == "ep-build") {
+      // EP: the English patch is a set of vcdiff files plus the decryption keys, applied by our
+      // Python pipeline (ep-fr/build_ep.py); the French layer goes on top of it.
+      const Patch* en = patch->base.empty() ? patch : find_patch(patch->base);
+      if (!en) return fail("unknown patch " + patch->base);
+      fs::path zip;
+      std::string e = fetch_patch(job, *en, req.allow_download, .2, &zip);
+      if (!e.empty()) return fail(e);
+      fs::path py = find_python();
+      if (py.empty()) return fail("e_nopython");
+      std::string err;
+      fs::path tools = extract_epfr(&err);
+      if (tools.empty()) return fail(err);
+      std::vector<std::string> argv = {pathstr(py), "-I", "-B", pathstr(tools / "build_ep.py"), "--iso", pathstr(source_iso),
+                                       "--en-zip", pathstr(zip), "--work", pathstr(work / "epbuild"), "--out", pathstr(disc)};
+      if (!patch->base.empty()) {
+        fs::path text = epfr_text_dir(tools);
+        job.add_log("French text: " + pathstr(text));
+        argv.push_back("--fr");
+        argv.push_back(pathstr(text));
+      }
+      bool wrong = false;
+      std::regex prog(R"(^progress ([0-9.]+) )");
+      ProcOptions po = base;
+      po.env["PYTHONIOENCODING"] = "utf-8";
+      Runner pr{job, po};
+      bool ok = pr.run(argv, [&](const std::string& l) {
+        std::smatch m;
+        if (std::regex_search(l, m, prog)) job.step_progress = .2 + .8 * std::stod(m[1].str());
+        if (l.rfind("wrong-input", 0) == 0) wrong = true;
+      });
+      fs::remove_all(work / "epbuild", ec);
+      if (source_iso != req.image) fs::remove(source_iso, ec);
+      if (!ok) {
+        if (wrong) { job.error.clear(); return fail("e_wronggame", 10); }
+        return fail("");
+      }
     } else {
       return fail("e_patchtool");
     }
@@ -266,8 +314,13 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     if (ec) return fail("rename: " + ec.message());
     write_variant_marker(out, req.patch_id);
     job.result_dir = pathstr(out);
-
-
+    if (req.stage_only) {
+      job.add_log("Staged: " + pathstr(out));
+      job.step = PrepareJob::kSteps;
+      job.ok = true;
+      job.done = true;
+      return true;
+    }
   }
   // 3-5. recompile if the code changed ----------------------------------------------
   fs::path marker = rc.build_dir(g) / "bin" / ".p2launcher-code";

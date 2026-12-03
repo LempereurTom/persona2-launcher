@@ -1,0 +1,17 @@
+# E0001 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+
+@0
+ Quelque part — Salle de réunion
+{end}
+
+@2
+{name:11}Vieil homme mystérieux{name:1}
+{ind}Nous allons à présent procéder
+{ind}au "Rituel du Kotodama", comme de coutume.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Vieil homme mystérieux{name:1}
+{ind}Eh bien, Gozen, je vous en prie.
+{1107}{clr}{wait}{end}
+
