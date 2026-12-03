@@ -1,0 +1,43 @@
+// P2Launcher: no argument = window; --prepare / --play=is|ep / --check / --version = no window.
+#include <SDL3/SDL.h>
+#include <windows.h>
+
+#include "cli.h"
+#include "i18n.h"
+#include "paths.h"
+#include "recomp.h"
+#include "settings.h"
+#include "ui/app.h"
+
+using namespace p2;
+
+int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
+  int argc = 0;
+  wchar_t** argv = CommandLineToArgvW(GetCommandLineW(), &argc);
+  Args a = parse_args(argc, argv);
+  if (a.has("version")) {
+    cli_out("P2Launcher " P2L_VERSION);
+    return 0;
+  }
+  set_paths(resolve_paths(a.get("data")));
+  store().load();
+  i18n_init(store().launcher.lang.empty() ? system_lang() : store().launcher.lang);
+  recomp() = locate_recomp(store().launcher.recomp_dir);
+  adopt_existing_variants(GameId::IS);
+  adopt_existing_variants(GameId::EP);
+  if (a.has("check")) return cli_check(a);
+  if (a.has("prepare")) return cli_prepare(a);
+  if (a.has("play")) return cli_play(a);
+
+  SDL_SetHint(SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS, "0");
+  if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD | SDL_INIT_AUDIO)) return 1;
+  SDL_Window* win = SDL_CreateWindow("Persona 2 Launcher", 1280, 720,
+                                     SDL_WINDOW_RESIZABLE | SDL_WINDOW_HIDDEN | SDL_WINDOW_HIGH_PIXEL_DENSITY);
+  SDL_Renderer* r = win ? SDL_CreateRenderer(win, nullptr) : nullptr;
+  if (!r) return 2;
+  int rc = ui::app().run(win, r);
+  SDL_DestroyRenderer(r);
+  SDL_DestroyWindow(win);
+  SDL_Quit();
+  return rc;
+}

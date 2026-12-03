@@ -1,0 +1,9 @@
+{
+  "id": "ep",
+  "name": "Eternal Punishment",
+  "kanji": "罰",
+  "subtitle": "ETERNAL PUNISHMENT.",
+  "c": "#dfa9a0", "c2": "#e07a8a", "cd": "#f7e6df", "fg": "#1a0a0e", "fgi": "#fff8f2",
+  "ft": "#f3bfb4", "bt": "#1a0a0e", "on": "#1a0a0e", "ink": "#8e2c43",
+  "f1": "#f0a3a8", "f2": "#fbe1da", "gs": "#1a0a0e1a"
+}

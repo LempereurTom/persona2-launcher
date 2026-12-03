@@ -1,0 +1,22 @@
+#include <winver.h>
+1 VERSIONINFO
+FILEVERSION 0,1,0,0
+PRODUCTVERSION 0,1,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "Persona 2 PC launcher (Innocent Sin / Eternal Punishment)"
+      VALUE "ProductName", "persona2-launcher"
+      VALUE "FileVersion", "0.1.0"
+      VALUE "LegalCopyright", "MIT License, persona2-launcher contributors"
+      VALUE "OriginalFilename", "P2Launcher.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
+1 24 "app.manifest"

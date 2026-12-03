@@ -1,0 +1,378 @@
+#include "prepare.h"
+
+#include <windows.h>
+
+#include <chrono>
+#include <cstdio>
+#include <cstring>
+#include <fstream>
+#include <regex>
+
+#include "i18n.h"
+#include "paths.h"
+#include "recomp.h"
+#include "sha.h"
+
+namespace p2 {
+
+static long long now_ms() {
+  return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch())
+      .count();
+}
+
+double PrepareJob::progress() const {
+  double total = 0, sum = 0;
+  for (double w : kWeights) total += w;
+  int s = step.load();
+  for (int i = 0; i < s && i < kSteps; ++i) sum += kWeights[i];
+  if (s < kSteps) sum += kWeights[s] * std::clamp(step_progress.load(), 0.0, 1.0);
+  return done && ok ? 1.0 : sum / total;
+}
+
+void PrepareJob::add_log(const std::string& line) {
+  std::lock_guard lk(mu);
+  log.push_back(line);
+  while (log.size() > 200) log.pop_front();
+}
+
+std::string PrepareJob::last_log(int n) {
+  std::lock_guard lk(mu);
+  std::string out;
+  int start = std::max(0, (int)log.size() - n);
+  for (int i = start; i < (int)log.size(); ++i) out += log[i] + "\n";
+  return out;
+}
+
+fs::path variant_dir(GameId g, const std::string& patch_id) {
+  const Patch* p = find_patch(patch_id);
+  std::string code = p ? lower(p->code) : "vo";
+  if (p && p->original()) code = "vo";
+  return paths().build() / gid_str(g) / code;
+}
+
+bool download_file(const std::string& url, const fs::path& out, const bool* cancel,
+                   const std::function<void(double)>& progress, std::string* err) {
+  std::error_code ec;
+  fs::create_directories(out.parent_path(), ec);
+  fs::path part = out;
+  part += L".part";
+  ProcOptions o;
+  o.cancel = cancel;
+  std::regex pct(R"(([0-9]+(\.[0-9])?)%)");
+  auto r = run_process({"curl.exe", "-L", "--fail", "--progress-bar", "-o", pathstr(part), url}, o,
+                       [&](const std::string& l) {
+                         std::smatch m;
+                         if (std::regex_search(l, m, pct) && progress) progress(std::stod(m[1].str()) / 100.0);
+                       });
+  if (!r.started || r.exit_code != 0) {
+    if (err) *err = "curl exit " + std::to_string(r.exit_code);
+    fs::remove(part, ec);
+    return false;
+  }
+  fs::rename(part, out, ec);
+  return !ec;
+}
+
+// sha256 of the executable sections of an ELF32: tells whether two EBOOTs share the same code
+// (FR and EN patches only change data, so one exe runs them all).
+static std::string elf_code_hash(const fs::path& elf) {
+  std::string d;
+  if (!read_file(elf, d) || d.size() < 0x34 || memcmp(d.data(), "\x7f" "ELF", 4) != 0) return {};
+  auto u32 = [&](size_t o) { uint32_t v; memcpy(&v, d.data() + o, 4); return v; };
+  auto u16 = [&](size_t o) { uint16_t v; memcpy(&v, d.data() + o, 2); return v; };
+  uint32_t shoff = u32(0x20);
+  uint16_t shentsize = u16(0x2E), shnum = u16(0x30);
+  Sha256 h;
+  for (uint16_t i = 0; i < shnum; ++i) {
+    size_t sh = shoff + (size_t)i * shentsize;
+    if (sh + 0x28 > d.size()) break;
+    uint32_t flags = u32(sh + 8), off = u32(sh + 0x10), size = u32(sh + 0x14), type = u32(sh + 4);
+    if ((flags & 4) && type == 1 && (size_t)off + size <= d.size()) h.update(d.data() + off, size);
+  }
+  return h.hex();
+}
+
+static fs::path find_tool(const std::string& name) {
+  std::error_code ec;
+  const RecompInfo& r = recomp();
+  std::vector<fs::path> c;
+  if (r.ok()) c.push_back(r.root / name);
+  if (!r.msys.empty()) {
+    c.push_back(r.msys / "ucrt64" / "bin" / name);
+    c.push_back(r.msys / "usr" / "bin" / name);
+  }
+  c.push_back(paths().exe_dir / "tools" / name);
+  c.push_back(paths().data / "tools" / name);
+  for (auto& p : c)
+    if (fs::exists(p, ec)) return p;
+  wchar_t buf[MAX_PATH];
+  if (SearchPathW(nullptr, widen(name).c_str(), nullptr, MAX_PATH, buf, nullptr)) return fs::path(buf);
+  return {};
+}
+
+struct Runner {
+  PrepareJob& job;
+  ProcOptions base;
+  bool run(const std::vector<std::string>& argv, const std::function<void(const std::string&)>& extra = {}) {
+    job.add_log("$ " + argv[0].substr(argv[0].find_last_of("/\\") + 1) + (argv.size() > 1 ? " " + argv[1] : ""));
+    ProcOptions o = base;
+    o.cancel = &job.cancel;
+    auto r = run_process(argv, o, [&](const std::string& l) {
+      job.add_log(l);
+      if (extra) extra(l);
+    });
+    if (job.cancel) {
+      job.error = "w_cancelled";
+      return false;
+    }
+    if (!r.started || r.exit_code != 0) {
+      job.error = argv[0].substr(argv[0].find_last_of("/\\") + 1) + " exit " + std::to_string(r.exit_code);
+      return false;
+    }
+    return true;
+  }
+};
+
+bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
+  job.started_ms = now_ms();
+  auto fail = [&](const std::string& e, int code = 1) {
+    if (job.error.empty()) job.error = e;
+    job.exit_code = code;
+    job.done = true;
+    job.ok = false;
+    job.add_log("error: " + job.error);
+    return false;
+  };
+  const RecompInfo& rc = recomp();
+  if (!rc.ok()) return fail("e_norecomp");
+  GameId g = req.game;
+  const Patch* patch = find_patch(req.patch_id);
+  if (!patch) return fail("unknown patch " + req.patch_id);
+  std::error_code ec;
+
+  fs::path out;
+  std::string code_hash;
+  DiscInfo info;
+  std::string sha1;
+  ProcOptions base;
+  base.path_prepend = rc.msys_path();
+  if (!req.existing_dir.empty()) {
+    out = req.existing_dir;
+    code_hash = elf_code_hash(out / "EBOOT.ELF");
+    if (code_hash.empty()) return fail("e_verify");
+    job.result_dir = pathstr(out);
+    job.add_log("Rebuild for " + pathstr(out));
+  } else {
+    // 0. verify the image ----------------------------------------------------------
+    job.step = 0;
+    job.step_progress = 0;
+    job.add_log("Image: " + pathstr(req.image));
+    info = inspect_disc(req.image);
+    if (!info.ok) return fail(info.error.empty() ? "w_unknown" : info.error, 10);
+    job.add_log("DISC_ID " + info.disc_id + " · " + info.title);
+    if (info.game != (int)g) return fail("e_wronggame", 10);
+    if (!patch->requires.empty() &&
+        std::find(patch->requires.begin(), patch->requires.end(), info.disc_id) == patch->requires.end())
+      return fail("e_wrongedition", 11);
+    if (!req.skip_hash && !patch->requires_sha1.empty() && info.format == "ISO") {
+      if (!hash_file(req.image, &sha1, nullptr, [&](double p) {
+            job.step_progress = p;
+            return !job.cancel;
+          }))
+        return fail(job.cancel ? "w_cancelled" : "hash failed");
+      job.add_log("SHA-1 " + sha1);
+      if (sha1 != patch->requires_sha1) return fail("e_wrongdump", 11);
+    }
+
+    // 1. patch (or plain copy / CSO conversion) --------------------------------------
+    job.step = 1;
+    job.step_progress = 0;
+    out = variant_dir(g, req.patch_id);
+    fs::path work = out.parent_path() / (pathstr(out.filename()) + ".partial");
+    fs::remove_all(work, ec);  // leftovers of an interrupted run
+    fs::create_directories(work / "ms0" / "PSP" / "SAVEDATA", ec);
+    fs::path disc = work / "disc.iso";
+    fs::path source_iso = req.image;
+    if (info.format == "CSO") {
+      auto d = open_disc(req.image, nullptr);
+      fs::path plain = work / "source.iso";
+      std::string err;
+      if (!d || !convert_to_iso(*d, plain, [&](double p) { job.step_progress = p * (patch->original() ? 1 : .3); return !job.cancel; }, &err))
+        return fail(job.cancel ? "w_cancelled" : err);
+      source_iso = plain;
+    }
+    Runner run{job, base};
+    if (patch->original()) {
+      if (source_iso != req.image) fs::rename(source_iso, disc, ec);
+      else if (!hardlink_or_copy(req.image, disc, &job.error)) return fail(job.error);
+    } else if (patch->tool == "xdelta") {
+      fs::path pfile = paths().cache() / "patches" / patch->file;
+      std::string have;
+      if (fs::exists(pfile, ec)) hash_file(pfile, nullptr, &have);
+      if (have != patch->sha256) {
+        if (!req.allow_download) return fail("e_needdl");
+        job.add_log("Download " + patch->url);
+        std::string err;
+        if (!download_file(patch->url, pfile, &job.cancel, [&](double p) { job.step_progress = p * .5; }, &err))
+          return fail(job.cancel ? "w_cancelled" : "e_download");
+        hash_file(pfile, nullptr, &have);
+        if (have != patch->sha256) {
+          fs::remove(pfile, ec);
+          return fail("e_patchhash");
+        }
+      }
+      job.add_log("SHA-256 OK " + have.substr(0, 12) + "…");
+      fs::path xd = find_tool("xdelta3.exe");
+      if (xd.empty()) return fail("e_noxdelta");
+      job.step_progress = .6;
+      if (!run.run({pathstr(xd), "-d", "-f", "-s", pathstr(source_iso), pathstr(pfile), pathstr(disc)})) return fail("");
+      if (source_iso != req.image) fs::remove(source_iso, ec);
+    } else {
+      return fail("e_patchtool");
+    }
+    job.step_progress = 1;
+
+    // 2. EBOOT -----------------------------------------------------------------------
+    job.step = 2;
+    {
+      auto d = open_disc(disc, nullptr);
+      std::string sfo, eboot;
+      if (!d || !d->read_file("/PSP_GAME/PARAM.SFO", sfo) || !d->read_file("/PSP_GAME/SYSDIR/EBOOT.BIN", eboot))
+        return fail("w_notpsp");
+      fs::create_directories(work / "psp_game" / "sysdir", ec);
+      write_file_atomic(work / "psp_game" / "param.sfo", sfo);
+      write_file_atomic(work / "psp_game" / "sysdir" / "eboot.bin", eboot);
+      if (eboot.compare(0, 4, "\x7f" "ELF") == 0) {
+        write_file_atomic(work / "EBOOT.ELF", eboot);
+        job.add_log("EBOOT.BIN is plaintext ELF");
+      } else {
+        fs::path dec = find_tool("pspdecrypt.exe");
+        if (dec.empty()) return fail("e_encrypted");
+        if (!run.run({pathstr(dec), "-o", pathstr(work / "EBOOT.ELF"), pathstr(work / "psp_game" / "sysdir" / "eboot.bin")}))
+          return fail("");
+      }
+    }
+    code_hash = elf_code_hash(work / "EBOOT.ELF");
+    job.add_log("EBOOT code " + code_hash.substr(0, 12) + "…");
+    job.step_progress = 1;
+
+    // swap the finished folder in place; saves of a previous preparation are kept
+    if (fs::exists(out / "ms0", ec)) {
+      fs::remove_all(work / "ms0", ec);
+      fs::rename(out / "ms0", work / "ms0", ec);
+    }
+    fs::remove_all(out, ec);
+    fs::rename(work, out, ec);
+    if (ec) return fail("rename: " + ec.message());
+    write_variant_marker(out, req.patch_id);
+    job.result_dir = pathstr(out);
+
+
+  }
+  // 3-5. recompile if the code changed ----------------------------------------------
+  fs::path marker = rc.build_dir(g) / "bin" / ".p2launcher-code";
+  std::string built_code;
+  read_file(marker, built_code);
+  built_code = trim(built_code);
+  bool have_exe = rc.built(g);
+  bool need = req.force_rebuild || !have_exe || (!built_code.empty() && built_code != code_hash);
+  if (have_exe && built_code.empty() && !req.force_rebuild) write_file_atomic(marker, code_hash);  // adopt
+  ProcOptions bo = base;
+  bo.cwd = rc.source();
+  std::string ccache = getenv_str("CCACHE_DIR");
+  bo.env["CCACHE_DIR"] = ccache.empty() ? pathstr(rc.root.parent_path() / ".ccache") : ccache;
+  Runner br{job, bo};
+  std::string bdir = pathstr(rc.build_dir(g));
+  std::string ucrt = rc.msys.empty() ? "" : pathstr(rc.msys / "ucrt64");
+  std::vector<std::string> cfg = {"cmake", "-S", pathstr(rc.source()), "-B", bdir, "-G", "Ninja",
+                                  "-DCMAKE_BUILD_TYPE=Release", std::string("-DPSPRECOMP_PROFILE=") + gid_profile(g),
+                                  "-DPSPRECOMP_GENERATED_OPT_LEVEL=g", "-DPSPRECOMP_GENERATED_JOBS=6",
+                                  "-DPSPRECOMP_AOT_PRODUCTION_FASTPATHS=ON", "-DPSPRECOMP_BUILD_RECOMPILER_GUI=OFF",
+                                  "-DCMAKE_PREFIX_PATH=" + ucrt};
+  std::regex ninja(R"(^\[([0-9]+)/([0-9]+)\])");
+  if (need) {
+    if (rc.msys.empty()) return fail("e_nomsys");
+    job.step = 3;
+    job.step_progress = 0;
+    if (!br.run(cfg)) return fail("");
+    if (!br.run({"cmake", "--build", bdir, "--target", "psp_analyze", "psp_recomp", "-j", "6"})) return fail("");
+    job.step_progress = .1;
+    fs::path prof = rc.profile_dir(g);
+    fs::create_directories(prof / "analysis", ec);
+    fs::create_directories(prof / "generated", ec);
+    if (!br.run({pathstr(rc.build_dir(g) / "psp_analyze.exe"), pathstr(out / "EBOOT.ELF"),
+                 pathstr(prof / "analysis" / "report.json")}))
+      return fail("");
+    long long t0 = now_ms();
+    std::regex funcs(R"(([0-9]{3,})\s*(/|of)\s*([0-9]{3,}))");
+    if (!br.run({pathstr(rc.build_dir(g) / "psp_recomp.exe"), pathstr(out / "EBOOT.ELF"), "--auto",
+                 pathstr(prof / "generated")},
+                [&](const std::string& l) {
+                  std::smatch m;
+                  if (std::regex_search(l, m, funcs)) {
+                    job.funcs_done = std::stoll(m[1]);
+                    job.funcs_total = std::stoll(m[3]);
+                  }
+                  job.step_progress = std::min(.95, .1 + (now_ms() - t0) / 50000.0);
+                }))
+      return fail("");
+    job.step = 4;
+    job.step_progress = 0;
+    if (!br.run(cfg)) return fail("");
+    if (!br.run({"cmake", "--build", bdir, "--target", "Yakumo", "-j", "8"}, [&](const std::string& l) {
+          std::smatch m;
+          if (std::regex_search(l, m, ninja)) {
+            double a = std::stod(m[1]), b = std::stod(m[2]);
+            job.step_progress = b > 0 ? a / b : 0;
+            job.funcs_done = (long long)a;
+            job.funcs_total = (long long)b;
+          }
+        }))
+      return fail("");
+    write_file_atomic(marker, code_hash);
+  } else {
+    job.add_log("p2 exe already built for this code: no recompilation");
+  }
+  job.step = 5;
+  job.step_progress = 0;
+  ProcOptions so = game_env(g);
+  Runner sr{job, so};
+  bool smoke_ok = false;
+  sr.run({pathstr(rc.exe(g)), "--smoke"}, [&](const std::string& l) {
+    if (l.find("smoke OK") != std::string::npos) smoke_ok = true;
+  });
+  if (!smoke_ok) return fail("e_smoke");
+  job.error.clear();
+  job.step_progress = 1;
+  job.step = PrepareJob::kSteps;
+
+  // register the variant (store is touched only here, once the work is done)
+  GameState& st = store().st(g);
+  if (req.existing_dir.empty()) {
+    st.iso = pathstr(req.image);
+    st.disc_id = info.disc_id;
+    st.iso_size = info.size;
+    if (!sha1.empty()) st.iso_sha1 = sha1;
+  }
+  std::string dir = pathstr(fs::weakly_canonical(out));
+  int idx = -1;
+  for (size_t i = 0; i < st.variants.size(); ++i)
+    if (st.variants[i].dir == dir) idx = (int)i;
+  if (idx < 0) {
+    st.variants.push_back({dir, req.patch_id});
+    idx = (int)st.variants.size() - 1;
+  }
+  st.variants[idx].patch = req.patch_id;
+  st.active = idx;
+  store().save_games();
+  write_file_atomic(paths().build() / "prepared.ok", "ok\n");
+  job.ok = true;
+  job.done = true;
+  return true;
+}
+
+void start_prepare(std::shared_ptr<PrepareJob> job, PrepareRequest req) {
+  std::thread([job, req] { run_prepare(*job, req); }).detach();
+}
+
+}  // namespace p2

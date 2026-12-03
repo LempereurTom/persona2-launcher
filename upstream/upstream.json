@@ -1,0 +1,10 @@
+{
+  "repo": "Saumayd/Persona2-PSP-Recomp",
+  "tag": "v1.1",
+  "asset": "Persona2-PSP-Recompiler-v1.1-win64.zip",
+  "sha256": "72b51aebe712d7bbbf331c8cb24fcba77caa091403c5563c7d042f7fae7545d6",
+  "local_fixes": [
+    "p2_discord_rpc.cpp (exit crash, PR #4)",
+    "p2_texture_pack.cpp (PPSSPP pack keys)"
+  ]
+}

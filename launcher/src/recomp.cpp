@@ -1,0 +1,303 @@
+#include "recomp.h"
+
+#include <windows.h>
+
+#include <algorithm>
+#include <ctime>
+
+#include "catalogue.h"
+#include "paths.h"
+
+namespace p2 {
+
+static RecompInfo g_recomp;
+RecompInfo& recomp() { return g_recomp; }
+
+static bool looks_like_recomp(const fs::path& p) {
+  std::error_code ec;
+  return fs::is_directory(p / "source" / "profiles" / "p2_common", ec);
+}
+
+RecompInfo locate_recomp(const std::string& configured) {
+  RecompInfo r;
+  std::vector<fs::path> cands;
+  if (!configured.empty()) cands.push_back(u8path(configured));
+  if (auto e = getenv_str("P2_RECOMP_DIR"); !e.empty()) cands.push_back(u8path(e));
+  const fs::path& x = paths().exe_dir;
+  cands.push_back(x / "recomp");
+  fs::path up = x;
+  for (int i = 0; i < 4; ++i) {
+    cands.push_back(up / "Persona2-Recompiler-v1.1");
+    cands.push_back(up / "Persona2-Recompiler");
+    up = up.parent_path();
+  }
+  for (auto& c : cands)
+    if (looks_like_recomp(c)) {
+      r.root = fs::weakly_canonical(c);
+      break;
+    }
+  if (!r.ok()) return r;
+  std::error_code ec;
+  for (auto& m : {r.root / "msys64", r.root.parent_path() / "msys64", fs::path(L"C:\\msys64")})
+    if (fs::exists(m / "ucrt64" / "bin" / "g++.exe", ec)) {
+      r.msys = m;
+      break;
+    }
+  std::string readme;
+  r.version = "?";
+  if (read_file(r.root / "README.txt", readme)) {
+    auto pos = readme.find(" v1.");
+    if (pos != std::string::npos) r.version = trim(readme.substr(pos + 1, 5));
+  }
+  if (r.version == "?" && pathstr(r.root.filename()).find("v1.1") != std::string::npos) r.version = "v1.1";
+  return r;
+}
+
+bool RecompInfo::built(GameId g) const {
+  std::error_code ec;
+  return ok() && fs::exists(exe(g), ec);
+}
+
+std::vector<std::string> RecompInfo::msys_path() const {
+  if (msys.empty()) return {};
+  return {pathstr(msys / "ucrt64" / "bin"), pathstr(msys / "usr" / "bin")};
+}
+
+// --- variants -------------------------------------------------------------------
+
+static const char* kMarker = ".p2launcher";
+
+void write_variant_marker(const fs::path& dir, const std::string& patch_id) {
+  write_file_atomic(dir / kMarker, "patch=" + patch_id + "\n");
+}
+
+std::string guess_patch(GameId g, const fs::path& dir) {
+  std::string m;
+  if (read_file(dir / kMarker, m)) {
+    auto ini = ini_parse(m);
+    if (!ini[""]["patch"].empty()) return ini[""]["patch"];
+  }
+  std::vector<std::string> names = {lower(pathstr(dir.filename()))};
+  // disc.iso is usually a hard link to the image it was prepared from: its other names tell the patch.
+  std::wstring disc = (dir / "disc.iso").wstring();
+  wchar_t name[MAX_PATH * 2];
+  DWORD len = (DWORD)std::size(name);
+  HANDLE h = FindFirstFileNameW(disc.c_str(), 0, &len, name);
+  if (h != INVALID_HANDLE_VALUE) {
+    do {
+      names.push_back(lower(narrow(name)));
+      len = (DWORD)std::size(name);
+    } while (FindNextFileNameW(h, &len, name));
+    FindClose(h);
+  }
+  for (auto& p : patches_for(g)) {
+    if (p->original()) continue;
+    std::string code = lower(p->code);
+    for (auto& n : names)
+      if (n.find("_" + code) != std::string::npos || n.find(code + "_") != std::string::npos ||
+          n == code || n.ends_with("/" + code) || n.ends_with("\\" + code))
+        return p->id;
+  }
+  return std::string(gid_str(g)) + "-vo";
+}
+
+int adopt_existing_variants(GameId g) {
+  GameState& s = store().st(g);
+  std::vector<fs::path> roots;
+  if (recomp().ok()) roots.push_back(recomp().profile_dir(g));
+  roots.push_back(paths().build() / gid_str(g));
+  int added = 0;
+  std::error_code ec;
+  // forget variants whose folder disappeared
+  for (int i = (int)s.variants.size() - 1; i >= 0; --i)
+    if (!fs::exists(u8path(s.variants[i].dir) / "EBOOT.ELF", ec)) {
+      s.variants.erase(s.variants.begin() + i);
+      if (s.active >= i) s.active--;
+    }
+  for (auto& root : roots) {
+    if (!fs::is_directory(root, ec)) continue;
+    for (auto& e : fs::directory_iterator(root, ec)) {
+      if (!e.is_directory()) continue;
+      std::string fname = pathstr(e.path().filename());
+      bool recomp_tree = root == (recomp().ok() ? recomp().profile_dir(g) : fs::path());
+      if (recomp_tree && fname.rfind("game", 0) != 0) continue;
+      if (!fs::exists(e.path() / "EBOOT.ELF", ec) || !fs::exists(e.path() / "disc.iso", ec)) continue;
+      std::string dir = pathstr(fs::weakly_canonical(e.path()));
+      bool known = std::any_of(s.variants.begin(), s.variants.end(), [&](auto& v) { return v.dir == dir; });
+      if (known) continue;
+      s.variants.push_back({dir, guess_patch(g, e.path())});
+      ++added;
+    }
+  }
+  if (s.active < 0 && !s.variants.empty()) {
+    // prefer a translation over the original
+    s.active = 0;
+    for (size_t i = 0; i < s.variants.size(); ++i)
+      if (!s.variants[i].patch.ends_with("-vo")) {
+        s.active = (int)i;
+        break;
+      }
+  }
+  return added;
+}
+
+GameStatus game_status(GameId g) {
+  const GameState& s = store().st(g);
+  std::error_code ec;
+  if (recomp().built(g) && s.cur() && fs::exists(u8path(s.cur()->dir) / "EBOOT.ELF", ec)) return GameStatus::Ready;
+  return GameStatus::Setup;
+}
+
+// --- p2_config.ini ----------------------------------------------------------------
+
+static std::vector<fs::path> recomp_config_files(GameId g) {
+  std::vector<fs::path> v;
+  if (recomp().ok()) v.push_back(recomp().build_dir(g) / "bin" / "p2_config.ini");
+  std::string appdata = getenv_str("APPDATA");
+  if (!appdata.empty()) v.push_back(u8path(appdata) / "Persona2Recomp" / "Persona2" / "p2_config.ini");
+  return v;
+}
+
+static std::vector<std::pair<std::string, std::string>> read_flat(const fs::path& p) {
+  std::vector<std::pair<std::string, std::string>> kv;
+  std::string text;
+  if (!read_file(p, text)) return kv;
+  for (auto& raw : split(text, '\n')) {
+    std::string l = trim(raw);
+    size_t eq = l.find('=');
+    if (eq == std::string::npos || l[0] == ';' || l[0] == '[') continue;
+    kv.emplace_back(trim(l.substr(0, eq)), trim(l.substr(eq + 1)));
+  }
+  return kv;
+}
+
+static fs::path newest(const std::vector<fs::path>& files) {
+  fs::path best;
+  fs::file_time_type bt{};
+  std::error_code ec;
+  for (auto& f : files) {
+    auto t = fs::last_write_time(f, ec);
+    if (!ec && (best.empty() || t > bt)) best = f, bt = t;
+  }
+  return best;
+}
+
+void apply_recomp_config(GameId g) {
+  auto files = recomp_config_files(g);
+  auto kv = read_flat(newest(files));
+  const GameSettings& s = store().cfg(g);
+  for (auto& key : kRecompKeys) {
+    std::string val = std::to_string(s.get(key));
+    auto it = std::find_if(kv.begin(), kv.end(), [&](auto& p) { return p.first == key; });
+    if (it != kv.end()) it->second = val;
+    else kv.emplace_back(key, val);
+  }
+  std::string out;
+  for (auto& [k, v] : kv) out += k + "=" + v + "\n";
+  for (auto& f : files) write_file_atomic(f, out);
+}
+
+void read_back_recomp_config(GameId g) {
+  auto kv = read_flat(newest(recomp_config_files(g)));
+  GameSettings& s = store().cfg(g);
+  for (auto& [k, v] : kv)
+    if (std::find(kRecompKeys.begin(), kRecompKeys.end(), k) != kRecompKeys.end()) {
+      try {
+        s.set(k, std::stoi(v));
+      } catch (...) {
+      }
+    }
+  store().save_games();
+}
+
+std::vector<std::string> game_command(GameId g, const fs::path& game_dir) {
+  return {pathstr(recomp().exe(g)), pathstr(game_dir)};
+}
+
+ProcOptions game_env(GameId g) {
+  ProcOptions o;
+  o.cwd = recomp().exe(g).parent_path();
+  // The exe needs the MSYS2 runtime DLLs (copied next to it by the build); keep MSYS2 first in PATH as a fallback.
+  o.path_prepend = recomp().msys_path();
+  if (store().cfg(g).get("l_loglevel") == 1) o.env["P2_STUB_TRACE"] = "1";
+  return o;
+}
+
+// --- saves ------------------------------------------------------------------------
+
+fs::path saves_dir(const fs::path& game_dir) { return game_dir / "ms0" / "PSP" / "SAVEDATA"; }
+
+std::vector<SaveSlot> list_saves(const fs::path& game_dir) {
+  std::vector<SaveSlot> v;
+  std::error_code ec;
+  for (auto& e : fs::directory_iterator(saves_dir(game_dir), ec)) {
+    if (!e.is_directory()) continue;
+    std::string n = pathstr(e.path().filename());
+    if (n.ends_with("INST")) continue;  // UMD install data, not a save
+    SaveSlot s;
+    s.name = n;
+    auto t = fs::last_write_time(e.path(), ec);
+    s.mtime = std::chrono::duration_cast<std::chrono::seconds>(
+                  std::chrono::clock_cast<std::chrono::system_clock>(t).time_since_epoch())
+                  .count();
+    v.push_back(s);
+  }
+  std::sort(v.begin(), v.end(), [](auto& a, auto& b) { return a.name < b.name; });
+  return v;
+}
+
+int import_psp_saves(GameId g, const fs::path& from_in, const fs::path& game_dir, int* skipped) {
+  static const std::vector<std::string> kIs = {"ULUS10584", "ULES01557", "NPJH50329", "ULJM05759"};
+  static const std::vector<std::string> kEp = {"NPJH50581", "ULJM06081"};
+  const auto& prefixes = g == GameId::IS ? kIs : kEp;
+  std::error_code ec;
+  fs::path from = from_in;
+  if (fs::is_directory(from / "PSP" / "SAVEDATA", ec)) from = from / "PSP" / "SAVEDATA";
+  else if (fs::is_directory(from / "SAVEDATA", ec)) from = from / "SAVEDATA";
+  std::vector<fs::path> candidates;
+  auto is_slot = [&](const fs::path& p) {
+    std::string n = pathstr(p.filename());
+    return std::any_of(prefixes.begin(), prefixes.end(), [&](auto& pre) { return n.rfind(pre, 0) == 0; }) &&
+           fs::exists(p / "PARAM.SFO", ec);
+  };
+  if (is_slot(from)) candidates.push_back(from);
+  else
+    for (auto& e : fs::directory_iterator(from, ec))
+      if (e.is_directory() && is_slot(e.path())) candidates.push_back(e.path());
+  fs::path dst = saves_dir(game_dir);
+  fs::create_directories(dst, ec);
+  int copied = 0, skip = 0;
+  for (auto& c : candidates) {
+    fs::path target = dst / c.filename();
+    if (fs::exists(target, ec)) {  // never replace an existing slot
+      ++skip;
+      continue;
+    }
+    fs::path tmp = dst / (".import-" + pathstr(c.filename()));
+    fs::remove_all(tmp, ec);
+    fs::copy(c, tmp, fs::copy_options::recursive, ec);
+    if (!ec) fs::rename(tmp, target, ec);
+    if (ec) {
+      fs::remove_all(tmp, ec);
+      ++skip;
+    } else {
+      ++copied;
+    }
+  }
+  if (skipped) *skipped = skip;
+  return copied;
+}
+
+bool backup_saves(GameId g, const fs::path& game_dir, std::string* out_dir) {
+  std::time_t t = std::time(nullptr);
+  char stamp[32];
+  std::strftime(stamp, sizeof stamp, "%Y-%m-%d_%H%M%S", std::localtime(&t));
+  fs::path dst = paths().backups() / gid_str(g) / stamp;
+  std::error_code ec;
+  fs::create_directories(dst, ec);
+  fs::copy(saves_dir(game_dir), dst, fs::copy_options::recursive, ec);
+  if (out_dir) *out_dir = pathstr(dst);
+  return !ec;
+}
+
+}  // namespace p2

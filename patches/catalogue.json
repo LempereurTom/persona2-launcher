@@ -1,0 +1,83 @@
+{
+  "format": 1,
+  "patches": [
+    {
+      "id": "is-vo",
+      "game": "is",
+      "code": "VO",
+      "name": "{p_vo}",
+      "author": "Atlus",
+      "license": "",
+      "requires": [
+        "ULES-01557",
+        "ULUS-10584"
+      ],
+      "tool": "none",
+      "status": "inst"
+    },
+    {
+      "id": "is-fr",
+      "game": "is",
+      "code": "FR",
+      "name": "Grimoire du Cœur (v0.3.2-beta)",
+      "author": "Grimoire du Cœur",
+      "license": "CC BY-NC-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "requires": [
+        "ULES-01557"
+      ],
+      "requires_sha1": "414021df0270616b6d63226e50b36ea6b02421a7",
+      "source": "https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP",
+      "url": "https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/releases/download/v0.3.2-beta/P2IS_FR_Beta_v.0.3.2.xdelta",
+      "file": "P2IS_FR_Beta_v.0.3.2.xdelta",
+      "sha256": "1f83cf4fc83a3fbc72c43819369f1a83229e5642b24f7dca06c15513343df73a",
+      "size": 33393684,
+      "tool": "xdelta",
+      "status": "dl"
+    },
+    {
+      "id": "ep-vo",
+      "game": "ep",
+      "code": "JP",
+      "name": "{p_vo}",
+      "author": "Atlus",
+      "license": "",
+      "requires": [
+        "ULJM-06081",
+        "NPJH-50581"
+      ],
+      "tool": "none",
+      "status": "inst"
+    },
+    {
+      "id": "ep-en",
+      "game": "ep",
+      "code": "EN",
+      "name": "English (sayucchin)",
+      "author": "sayucchin",
+      "license": "",
+      "requires": [
+        "ULJM-06081"
+      ],
+      "source": "",
+      "tool": "xdelta",
+      "status": "wip",
+      "note": "License not confirmed yet: not downloadable from the launcher."
+    },
+    {
+      "id": "ep-fr",
+      "game": "ep",
+      "code": "FR",
+      "name": "Persona 2 EP FR",
+      "author": "persona2-launcher",
+      "license": "MIT",
+      "requires": [
+        "ULJM-06081"
+      ],
+      "source": "https://github.com/LempereurTom/persona2-launcher",
+      "tool": "layer",
+      "status": "wip",
+      "note": "Work in progress (prologue only). Built from ep-fr/ in this repository."
+    }
+  ]
+}

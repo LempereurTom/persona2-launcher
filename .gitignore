@@ -1,0 +1,12 @@
+build/
+out/
+*.iso
+*.cso
+*.chd
+*.xdelta
+*.ppm
+*.log
+dump/
+launcher/assets/src-fonts/
+data/
+portable.txt
