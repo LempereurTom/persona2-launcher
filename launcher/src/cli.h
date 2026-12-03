@@ -21,6 +21,7 @@ void cli_out(const std::string& line);  // stdout (pipe or parent console), UTF-
 int cli_prepare(const Args& a);
 int cli_play(const Args& a);
 int cli_check(const Args& a);
+int cli_verify(const Args& a);  // --verify=is|ep: active game folder; exit 0 ok, 1 problems
 
 // Shared by the UI: launches a game, waits, records the session. Returns the exit code.
 struct Session {

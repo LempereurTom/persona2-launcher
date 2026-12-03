@@ -8,6 +8,7 @@
 #include <string>
 #include <vector>
 
+#include "../verify.h"
 #include "iso.h"
 #include "prepare.h"
 #include "settings.h"
@@ -109,6 +110,7 @@ class App {
   std::vector<HelpItem> help;
   Wizard wiz;
   Launching launching;
+  std::shared_ptr<VerifyJob> verify;  // "verify files" running in the background
   bool quit = false;
   bool dirty = true;
   bool mouse_used = false;
@@ -188,6 +190,7 @@ class App {
   void navigate(Act a);
   void handle_mouse(const SDL_Event& e);
   void poll_launch();
+  void poll_verify();
   void fit_window();
 };
 

@@ -8,6 +8,7 @@
 #include "i18n.h"
 #include "paths.h"
 #include "prepare.h"
+#include "verify.h"
 #include "recomp.h"
 
 namespace p2 {
@@ -189,6 +190,34 @@ int cli_check(const Args& a) {
   }
   store().save_games();
   return 0;
+}
+
+int cli_verify(const Args& a) {
+  std::string which = a.get("verify");
+  if (which != "is" && which != "ep") {
+    cli_out("error --verify must be is or ep");
+    return 2;
+  }
+  GameId g = which == "is" ? GameId::IS : GameId::EP;
+  adopt_existing_variants(g);
+  const GameState& s = store().st(g);
+  if (!s.cur()) {
+    cli_out("error " + which + " is not prepared");
+    return 1;
+  }
+  double last = -1;
+  VerifyResult r = verify_variant(g, u8path(s.cur()->dir), [&](double p) {
+    if (p - last >= .05) {
+      char buf[32];
+      snprintf(buf, sizeof buf, "%.3f", p);
+      cli_out(std::string("progress ") + buf + " Verifying");
+      last = p;
+    }
+    return true;
+  });
+  for (auto& [k, d] : r.problems) cli_out("problem " + k + (d.empty() ? "" : " " + d) + " · " + trf(k, {{"f", d}}));
+  cli_out((r.problems.empty() ? "ok " : "failed ") + std::to_string(r.files) + " files" + (r.adopted ? " (manifest written)" : ""));
+  return r.problems.empty() ? 0 : 1;
 }
 
 }  // namespace p2

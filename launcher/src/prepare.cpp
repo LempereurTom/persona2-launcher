@@ -13,6 +13,7 @@
 #include "paths.h"
 #include "recomp.h"
 #include "sha.h"
+#include "verify.h"
 
 namespace p2 {
 
@@ -72,25 +73,6 @@ bool download_file(const std::string& url, const fs::path& out, const bool* canc
   }
   fs::rename(part, out, ec);
   return !ec;
-}
-
-// sha256 of the executable sections of an ELF32: tells whether two EBOOTs share the same code
-// (FR and EN patches only change data, so one exe runs them all).
-static std::string elf_code_hash(const fs::path& elf) {
-  std::string d;
-  if (!read_file(elf, d) || d.size() < 0x34 || memcmp(d.data(), "\x7f" "ELF", 4) != 0) return {};
-  auto u32 = [&](size_t o) { uint32_t v; memcpy(&v, d.data() + o, 4); return v; };
-  auto u16 = [&](size_t o) { uint16_t v; memcpy(&v, d.data() + o, 2); return v; };
-  uint32_t shoff = u32(0x20);
-  uint16_t shentsize = u16(0x2E), shnum = u16(0x30);
-  Sha256 h;
-  for (uint16_t i = 0; i < shnum; ++i) {
-    size_t sh = shoff + (size_t)i * shentsize;
-    if (sh + 0x28 > d.size()) break;
-    uint32_t flags = u32(sh + 8), off = u32(sh + 0x10), size = u32(sh + 0x14), type = u32(sh + 4);
-    if ((flags & 4) && type == 1 && (size_t)off + size <= d.size()) h.update(d.data() + off, size);
-  }
-  return h.hex();
 }
 
 static fs::path find_tool(const std::string& name) {
@@ -313,6 +295,8 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     fs::rename(work, out, ec);
     if (ec) return fail("rename: " + ec.message());
     write_variant_marker(out, req.patch_id);
+    job.add_log("Manifest (verify files)");
+    if (!write_manifest(out, [&](double p) { return !job.cancel; })) return fail(job.cancel ? "w_cancelled" : "manifest");
     job.result_dir = pathstr(out);
     if (req.stage_only) {
       job.add_log("Staged: " + pathstr(out));

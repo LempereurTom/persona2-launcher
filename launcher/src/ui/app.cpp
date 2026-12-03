@@ -1281,6 +1281,7 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
     }
     for (Act a : acts) on_action(a);
     poll_launch();
+    poll_verify();
     if (g.k != last_k) {
       text::clear_cache();
       last_k = g.k;
@@ -1303,6 +1304,31 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
   audio::shutdown();
   text::shutdown();
   return 0;
+}
+
+void App::poll_verify() {
+  if (!verify || !verify->done) return;
+  auto job = verify;
+  verify.reset();
+  const VerifyResult& r = job->result;
+  if (r.problems.empty()) {
+    audio::play("done");
+    toast(trf(r.adopted ? "t_verify_new" : "t_verify", {{"n", std::to_string(r.files)}}));
+    return;
+  }
+  audio::play("err");
+  std::string text;
+  for (size_t i = 0; i < r.problems.size() && i < 6; ++i)
+    text += "• " + trf(r.problems[i].first, {{"f", r.problems[i].second}}) + "\n";
+  if (r.problems.size() > 6) text += "…\n";
+  text += r.code_mismatch && r.problems.size() == 1 ? tr("vf_fix_code") : tr("vf_fix");
+  std::vector<ModalButton> b;
+  if (r.code_mismatch && r.problems.size() == 1)
+    b.push_back({tr("ad_recomp"), [this] { modals.pop_back(); start_wizard(true); }});
+  else
+    b.push_back({tr("ad_iso"), [this] { modals.pop_back(); start_wizard(false); }});
+  b.push_back({tr("ok"), [this] { modals.pop_back(); }});
+  confirm(tr("ad_verify"), text, b);
 }
 
 }  // namespace p2::ui

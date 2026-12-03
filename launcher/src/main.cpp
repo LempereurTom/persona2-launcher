@@ -29,6 +29,7 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
   if (a.has("check")) return cli_check(a);
   if (a.has("prepare")) return cli_prepare(a);
   if (a.has("play")) return cli_play(a);
+  if (a.has("verify")) return cli_verify(a);
 
   SDL_SetHint(SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS, "0");
   if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD | SDL_INIT_AUDIO)) return 1;

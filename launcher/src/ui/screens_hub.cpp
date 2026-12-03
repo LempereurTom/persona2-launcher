@@ -247,12 +247,18 @@ std::vector<Row> App::hub_rows(int c) {
         confirm(tr("ad_recomp"), tr("q_recomp"),
                 {{tr("yes"), [this] { modals.pop_back(); start_wizard(true); }}, {tr("no"), [this] { modals.pop_back(); }}});
       }));
-      rows.push_back(action_row(p + "ad_verify", "ad_verify", "d_verify", [this, g, gdir] {
-        std::error_code ec;
-        bool ok = !gdir.empty() && fs::exists(gdir / "EBOOT.ELF", ec) && fs::exists(gdir / "disc.iso", ec) && recomp().built(g);
-        if (ok) toast(tr("t_verify"));
-        else confirm(tr("ad_verify"), tr("e_verify"), {{tr("ok"), [this] { modals.pop_back(); }}});
-      }));
+      {
+        Row r = action_row(p + "ad_verify", "ad_verify", "d_verify", [this, g, gdir] {
+          if (verify || gdir.empty()) return nudge(foc);
+          verify = std::make_shared<VerifyJob>();
+          verify->game = g;
+          start_verify(verify, gdir);
+          audio::play("ok");
+        });
+        if (verify && verify->game == g)
+          r.value = std::to_string((int)(verify->progress.load() * 100)) + " %";
+        rows.push_back(std::move(r));
+      }
       rows.push_back(action_row(p + "ad_iso", "ad_iso", "d_iso", [this] { start_wizard(false); }));
       rows.push_back(action_row(p + "ad_logs", "ad_logs", "d_logs", [] { open_in_explorer(paths().logs()); }));
       rows.push_back(choice_row(g, p + "ad_loglvl", "ad_loglvl", "", "l_loglevel", {{0, tr("v_normal")}, {1, tr("v_verbose")}}));
