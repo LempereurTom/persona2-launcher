@@ -1,0 +1,20 @@
+# E001A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Voix d'Ulala{name:1}
+{ind}Hé, Ma-ya, qu'est-ce que tu fabriques !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Hein !?
+{ind}Une voix de fille, tu dis !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}J'ai rien entendu du tout !!
+{ind}Grouille-toi de venir !
+{ind}Il fait une chaleur d'enfer !
+{1107}{clr}{wait}{end}

@@ -1,0 +1,270 @@
+# E0034 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Hé... qu'est-ce qu'il y a ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Hein...?
+{ind}Vous ne l'avez jamais rencontré, mais
+{ind}vous avez l'impression de connaître son visage ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Ça veut dire quoi...?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Encore ce fameux déjà-vu...
+{ind}En tout cas, arrêtons cet escroc.
+{ind}Serizawa-kun ne doit pas commettre de crime.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}J'y comprends rien, mais tu le reconnaîtrais
+{ind}en le voyant, c'est ça ?
+{ind}Faudra marcher et chercher, alors...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Non... d'abord, passons par Hirasaka.
+{ind}On dit que la patronne d'une gargote retrouve
+{ind}les gens disparus. Ça peut nous aider...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Les Jokers se multiplient...
+{ind}On n'arrive déjà pas à en arrêter un seul...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}D'abord, le quartier de Hirasaka.
+{ind}On cherche la personne qui retrouve les gens.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Policier consciencieux{name:1}
+{ind}Ah, vous êtes des amis de Katsuya-san.
+{ind}Personne ici n'est aussi sérieux et juste que lui.
+{ind}Il s'inquiète un peu trop, c'est tout...
+{clr}{wait}{end}
+
+@9
+{name:11}Policier consciencieux{name:1}
+{ind}Que s'est-il passé au musée ?
+{ind}Katsuya-san est revenu trempé...
+{ind}Et pourquoi on nous laisse en attente, nous ?
+{clr}{wait}{end}
+
+@10
+{name:11}Policier consciencieux{name:1}
+{ind}Le téléphone n'arrête pas de sonner !
+{ind}Partout, des gens deviennent violents !
+{ind}On n'aura jamais assez d'agents !
+{clr}{wait}{end}
+
+@11
+{name:11}Policier consciencieux{name:1}
+{ind}Les agressions se multiplient en ville, mais
+{ind}on n'a toujours arrêté aucun suspect.
+{ind}C'est... vraiment étrange...
+{clr}{wait}{name:11}Policier consciencieux{name:1}
+{ind}Quand on arrive sur place, tout est déjà fini
+{ind}et le suspect a disparu. D'après les témoins,
+{ind}quelqu'un aurait emmené la victime...
+{clr}{wait}{end}
+
+@12
+{name:11}Policier pâle{name:1}
+{ind}Ces temps-ci, il y a trop d'affaires sinistres.
+{ind}Surtout ces meurtres qu'on ne peut pas regarder
+{ind}en face, tellement c'est... Oh, pardon.
+{clr}{wait}{end}
+
+@13
+{name:11}Policier pâle{name:1}
+{ind}Mais... un être humain peut-il faire ça ?
+{ind}Avant, même face à un crime, on savait
+{ind}au moins que le coupable était humain...
+{clr}{wait}{end}
+
+@14
+{name:11}Policier pâle{name:1}
+{ind}Katsuya-san est revenu et il a foncé
+{ind}droit au bureau du divisionnaire.
+{ind}Ça va encore faire des étincelles...
+{clr}{wait}{end}
+
+@15
+{name:11}Policier pâle{name:1}
+{ind}Évitez de sortir sans raison. Il y a des
+{ind}affaires du Joker un peu partout. Le coupable
+{ind}peut surgir n'importe quand !
+{clr}{wait}{end}
+
+@16
+{name:11}Policier pâle{name:1}
+{ind}Les enlèvements se multiplient, aussi.
+{ind}Les témoins parlent d'hommes en noir...
+{ind}Ce serait un crime organisé ?
+{clr}{wait}{end}
+
+@17
+{name:11}Policier vétéran{name:1}
+{ind}Katsuya a l'air comme ça, mais il est jeune.
+{ind}Avec son petit salaire, il paie les études
+{ind}de son vaurien de petit frère et l'entretient.
+{clr}{wait}{name:11}Policier vétéran{name:1}
+{ind}On le dit habile, on le dit rigide, mais au fond,
+{ind}il se sacrifie pour protéger ce qui compte.
+{ind}C'est le plus humain de nous tous.
+{clr}{wait}{end}
+
+@18
+{name:11}Policier vétéran{name:1}
+{ind}Tu connais le ministre Tatsuzô Sudô ?
+{ind}Il traîne pas mal de sales rumeurs. Ces temps-ci,
+{ind}Katsuya s'acharne à le coincer.
+{clr}{wait}{name:11}Policier vétéran{name:1}
+{ind}Lui qui est toujours si calme, dès qu'il s'agit
+{ind}de Tatsuzô, il voit rouge... Le sens de la
+{ind}justice suffit-il à expliquer ça ?
+{clr}{wait}{end}
+
+@19
+{name:11}Policier vétéran{name:1}
+{ind}Tss, le commissaire dirige l'enquête, mais
+{ind}il ne nous transmet aucune info !
+{ind}Les agents du secteur, on compte pas, ou quoi !
+{clr}{wait}{end}
+
+@20
+{name:11}Policier vétéran{name:1}
+{ind}La cellule d'enquête agit bizarrement...
+{ind}Elle multiplie les fausses pistes et dégarnit
+{ind}exprès les effectifs du secteur...
+{clr}{wait}{end}
+
+@21
+{name:11}Policier débutant{name:1}
+{ind}Pff... Moi aussi, je veux vite devenir inspecteur !
+{ind}Et travailler dur comme Katsuya-san,
+{ind}pour avoir du succès auprès des policières !
+{clr}{wait}{end}
+
+@22
+{name:11}Policier débutant{name:1}
+{ind}Mais Katsuya-san n'a pas de copine...
+{ind}Son travail, c'est sa fiancée, faut croire.
+{clr}{wait}{end}
+
+@23
+{name:11}Policier débutant{name:1}
+{ind}C'est bizarre. J'avais rêvé que le musée
+{ind}brûlait, avant que ça arrive.
+{ind}Ce serait... un rêve prémonitoire ?
+{clr}{wait}{end}
+
+@24
+{name:11}Policier débutant{name:1}
+{ind}N-non, si c'était le cas,
+{ind}le commissariat aussi devrait brûler.
+{ind}C-c'est sûrement rien.
+{clr}{wait}{end}
+
+@25
+{name:11}Policier débutant{name:1}
+{ind}B-bon, on n'est pas de l'élite, mais on
+{ind}aimerait participer un peu à l'enquête !
+{ind}M-mais avec ce commissaire, c'est fichu !!
+{clr}{wait}{end}
+
+@26
+{name:11}Policier débutant{name:1}
+{ind}Je viens de voir le divisionnaire sortir en douce.
+{ind}Il cachait son visage, mais c'était bien lui.
+{ind}Où est-ce qu'il va, et pour quoi faire ?
+{clr}{wait}{end}
+
+@27
+{name:11}Policier débutant{name:1}
+{ind}Le divisionnaire...
+{ind}Où est-ce qu'il était passé ?
+{ind}Il avait l'air triste, de dos.
+{clr}{wait}{end}
+
+@28
+{name:11}Popi-kun{name:1}
+{ind}Mets 100 \, ouaf{067e}
+{ind}Mets 100 \, ouaf{067e}
+{ind}Mets 100 \, ouaf{067e}{clr}{wait}{end}
+
+@29
+{ind}Mets 100 \ là-dedans, ouaf{067e}
+{1208}{0002}Mettre
+Ne pas mettre
+{1109}{wait}{end}
+
+@30
+{name:11}Popi-kun{name:1}
+{ind}Ah, t'as pas d'argent, ouaf{067e}
+{ind}Qui ment vole un oeuf, ouaf{067e}
+{ind}Reviens quand t'auras de quoi.{clr}{wait}{end}
+
+@31
+{name:11}Popi-kun{name:1}
+{ind}Ouaf !{1205}{000f}
+{ind}J'ai déjà 5000 \, ouaf !{1205}{000f}
+{ind}Ouaf-tastique !!{clr}{wait}{end}
+
+@32
+{name:11}Popi-kun{name:1}
+{ind}Ouaf !{1205}{000a}
+{ind}J'ai enfin récolté 10 000 \, ouaf !{1205}{000f}
+{ind}Tout ça grâce à toi, ouaf !!{clr}{wait}{end}
+
+@33
+{name:11}Popi-kun{name:1}
+{ind}Voilà pour te remercier, ouaf !
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Un cadeau qui a du chien, ouaf{067e}{clr}{wait}{end}
+
+@34
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@35
+{name:11}Popi-kun{name:1}
+{ind}Merci, ouaf{067e}{clr}{wait}{end}
+
+@36
+{name:11}Popi-kun{name:1}
+{ind}...{1205}{000f}Radine.{clr}{wait}{end}
+
+@37
+{name:11}Plan{name:1}
+{ind}SS Accueil général, aide aux étrangers
+{ind}RdC Objets trouvés, permis, accueil
+{ind}1er Victimes, catastrophes, circulation{clr}{wait}{end}
+
+@38
+{name:11}Plan{name:1}
+{ind}2e Enquêtes, prévention, affaires familiales
+{ind}3e Identification, mineurs
+{ind}4e Disparitions, enquêtes spéciales{clr}{wait}{end}
+
+@39
+{name:11}Policier débutant{name:1}
+{ind}Hé-ééééééé...!!
+{ind}Réservé au personnel !
+{ind}Vous ne pouvez pas entrer !!
+{1107}{clr}{wait}{end}

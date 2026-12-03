@@ -1,0 +1,186 @@
+# E002C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Présentateur télé{name:1}
+{ind}...La situation devient très grave !
+{ind}Le Joker ne serait donc pas une seule personne...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Présentateur télé{name:1}
+{ind}Ah... On nous signale une information urgente.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Présentateur télé{name:1}
+{ind}Aujourd'hui, vers XX heures, à Sumaru, un incendie
+{ind}dû à une explosion de gaz s'est déclaré
+{ind}à l'hôpital Morimoto, sur le mont Kagyû.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Présentateur télé{name:1}
+{ind}De nombreux corps, sans doute des employés
+{ind}et des patients, ont été retirés des décombres.
+{ind}Aucun survivant. Le nombre de victimes...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Yukino{name:1}
+{ind}Même ceux qui ont fait la malédiction
+{ind}deviendraient des Jokers...?
+{ind}C'est n'importe quoi...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Fujii{name:1}
+{ind}"Qui sème le vent récolte la tempête", dit-on...
+{ind}Mais j'ai du mal à y croire.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Collègue chevronné{name:1}
+{ind}Va savoir... Les prédictions de
+{ind}Wang Long Chizuru tombent souvent juste...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Collègue chevronné{name:1}
+{ind}En thérapie, l'état du patient peut déteindre
+{ind}sur le thérapeute, non ? Si la folie
+{ind}se propageait de la même façon...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Collègue chevronné{name:1}
+{ind}En tout cas, ça va faire un bon article...
+{ind}Alors c'était ça, l'interview de la rédac' chef.
+{ind}Encore dans les temps... J'appelle l'imprimeur !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Escalier de secours{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du mensuel
+{ind}Battle Master.{name:1}
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@13
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du magazine
+{ind}Miracle.{name:1}
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Lettre de Miracle{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@15
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre de
+{ind}Fantasy World.{name:1}
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@17
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du mensuel
+{ind}Battle Master.{name:1}
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@19
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@20
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@21
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du magazine
+{ind}Miracle.{name:1}
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Lettre de Miracle{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@23
+{name:11}Lettre de Miracle{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@24
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@25
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre de
+{ind}Fantasy World.{name:1}
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@27
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@28
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@29
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre.{name:1}
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Lettre anonyme{name:1}
+{ind}Es-tu digne de posséder ceci ?
+{clr}{wait}{end}
+
+@31
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{1107}{clr}{wait}{end}

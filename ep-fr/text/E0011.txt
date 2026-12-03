@@ -1,0 +1,169 @@
+# E0011 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}...C'est donc ça.
+{ind}Intéressant...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}...On vous a dit à peu près tout ce qu'on sait.
+{ind}À votre tour, maintenant.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}D'après mes recherches, la rumeur du Joker
+{ind}a explosé après avoir été reprise
+{ind}dans une émission de télé.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Avant ça, même le "J" de Joker
+{ind}n'était jamais apparu nulle part.
+{ind}À une exception près...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Devinez où...?
+{ind}Sur le téléphone de Tatsuzô Sudô.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}C'est qui, ce Tatsuzô Sudô ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}L'actuel ministre des Affaires étrangères...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Et comment savez-vous ça ?
+{ind}...Des écoutes ? C'est illégal.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Faites pas votre rigide...
+{ind}On dit que ce type trempe
+{ind}dans des affaires bien sales.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Et les meurtres par incendie d'il y a dix ans...
+{ind}Ce serait l'oeuvre de son fils. Une rumeur bien
+{ind}connue, chez les procureurs et les flics.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}C'est... vrai !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Quoi... vous l'ignoriez ?
+{ind}Enfin, quoi qu'il en soit, avec cette affaire,
+{ind}vous croyez encore au hasard ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Alors... ce ministre, ce Tatsuzô Sudô,
+{ind}il est mêlé aux crimes du Joker !?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}C'est ce que "nous" allons découvrir.
+{ind}Emmenez-moi avec vous.
+{ind}Je sais où se trouve le fils de Sudô.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Vous, vous aurez des pistes sur le Joker.
+{ind}Moi, en restant près de la fille qu'il vise,
+{ind}j'approche de la vérité... Pas mal, non ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}...Et une fois la vérité découverte ?
+{ind}C'est du chantage que vous visez ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Héhé... C'est par sens de la justice.
+{ind}Je ne peux pas laisser les crapules en paix...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}...Que fait-on ?
+{ind}C'est vous qui êtes visée. À vous de décider.
+{ind}{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Vous comprenez vite.
+{ind}Bon, alors, laissez-moi tester un truc...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Todoroki ?
+{ind}Je suis au Parabellum. Fais courir la rumeur
+{ind}qu'ici, on vend des armes.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Ulala{name:1}
+{ind}Attendez... qu'est-ce que vous manigancez ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Les rumeurs qui deviennent réalité, j'y crois pas...
+{ind}Alors je vérifie.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Ça alors...
+{ind}Ça a vraiment marché...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Patron{name:1}
+{ind}Nous avons bien d'autres armes en stock.
+{ind}N'hésitez pas à demander...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Ulala{name:1}
+{ind}A-alors, attends...
+{ind}La rumeur de l'emblème est devenue vraie, aussi !?
+{ind}Alors c'est bon, Ma-ya, t'es tranquille !!
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}...Et cet emblème, vous allez en faire quoi ?
+{ind}Tant que vous l'avez, le Joker reste à l'écart.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Vous ne pourrez plus voir le gamin du déjà-vu...?
+{ind}Demandez-vous pourquoi il vous l'a donné...
+{1107}{clr}{wait}{end}

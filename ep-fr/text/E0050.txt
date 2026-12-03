@@ -1,0 +1,138 @@
+# E0050 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Voix d'homme{name:1}
+{ind}Toujours à jouer les espions, Nanjô... ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nanjô{name:1}
+{ind}T-toi... Kandori !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Kandori{name:1}
+{ind}C'est banal, mais rends-moi ces données.
+{ind}Si tu tiens à la vie de ce garçon...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Takahisa Kandori{name:1}
+{ind}{name:9}Manieur de Persona qui voulait détruire
+{ind}le monde, vaincu par Nanjô, Elly et les autres.
+{ind}Il devait être mort depuis trois ans...{name:1}
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Nanjô{name:1}
+{ind}Kandori... !
+{ind}Pourquoi... pourquoi es-tu en vie !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Kandori{name:1}
+{ind}Kotodama...
+{ind}Comme tu le vois, ces gens s'intéressent
+{ind}de près à mes recherches...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Kandori{name:1}
+{ind}Ils m'ont rappelé de l'au-delà, voilà tout...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}Pourquoi persister dans le mal... ?
+{ind}À ce moment-là, tu étais... !
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Kandori{name:1}
+{ind}Hm...
+{ind}Disons... « le destin de ceux que l'ombre a séduits ».
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Kandori{name:1}
+{ind}Je ne suis plus aussi jeune que toi.
+{ind}Trop tard pour changer de vie...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Kandori{name:1}
+{ind}Alors... que décides-tu ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Nanjô{name:1}
+{ind}D'accord... je rends les données...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Tss...
+{ind}C'est pour ça que je voulais pas de boulet.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Eikichi{name:1}
+{ind}Pour moi... non, faut pas... !!
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Kandori{name:1}
+{ind}Encore un enfant... Tu me déçois.
+{ind}Perdre son but pour si peu,
+{ind}ce n'est pas digne d'un chef d'entreprise...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Kandori{name:1}
+{ind}Laisse-moi t'apprendre à sacrifier.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Nanjô{name:1}
+{ind}Arrête, Kandori !!
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}{1121} !?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}Fuyez, vite... !
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Kandori{name:1}
+{ind}Hm...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Kandori{name:1}
+{ind}De toute façon, ni eux ni toi
+{ind}n'échapperez au destin...
+{ind}Garçon « singularité »...
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}{1121}{name:1}
+{ind}Je vois...
+{ind}Toi aussi, tu t'es laissé séduire... par « lui »...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Alors dis-« lui »...
+{ind}Que Maya-nee et les autres... je les protégerai... !
+{1107}{clr}{wait}{end}

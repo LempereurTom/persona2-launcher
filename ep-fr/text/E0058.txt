@@ -1,0 +1,79 @@
+# E0058 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Brown{name:1}
+{ind}Hmm~ c'est quoi la pose qui claque le plus~ ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Brown{name:1}
+{ind}Dis, dis, et ça, patronne, ça le fait ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Yukino{name:1}
+{ind}Ah, ce que tu m'énerves !
+{ind}Choisis n'importe laquelle, et vite !!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Fujii{name:1}
+{ind}Allons, Yukki.
+{ind}Trouver la pose qui met le modèle en valeur,
+{ind}c'est aussi le travail d'une photographe.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Yukino{name:1}
+{ind}O-oui, vous avez bien raison~
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Yukino{name:1}
+{ind}C-c'est ma foi fort réussi, ne trouvez-vous point ?
+{ind}Uesugi.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Brown{name:1}
+{ind}Pff... toujours la même chose~
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Brown{name:1}
+{ind}Hein... Gyaaaaah !?
+{ind}E-E-E-Elly !?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Elly{name:1}
+{ind}Pardonnez-moi de vous interrompre.
+{ind}J'aurais un service à vous demander...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Yukino{name:1}
+{ind}Donc, on cherche ces talismans de notre côté,
+{ind}et on te dit le symbole écrit dessus, c'est ça !?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Brown{name:1}
+{ind}Facile, mais...
+{ind}Un talisman avec {0a94} écrit dessus,
+{ind}moi, j'en ai vu un sur la porte du studio 5.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Elly{name:1}
+{ind}Really ?
+{ind}Alors c'est la deuxième porte...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}C'est étrange...
+{ind}Pourriez-vous aussi aller voir
+{ind}ce que deviennent les autres talismans ?
+{1107}{clr}{wait}{end}

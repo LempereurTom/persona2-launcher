@@ -1,0 +1,103 @@
+# E0027 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Merci beaucoup d'avoir pris la peine
+{ind}de venir jusqu'ici aujourd'hui.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Amano ! Où est-ce que tu traînais !?
+{ind}Comme tu ne donnais pas de nouvelles,
+{ind}j'ai dû demander à Chizuru-san de...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Wang Long Chizuru{name:1}
+{ind}Allons, ce n'est pas bien grave.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Chizuru Ishigami{name:1}
+{ind}{name:9}Belle voyante du Wang Long, devenue célèbre
+{ind}sous le nom de "Wang Long Chizuru".{name:1}
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Wang Long Chizuru{name:1}
+{ind}Vous avez un visage intéressant...
+{ind}Laissez-moi vous prédire l'avenir.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Wang Long Chizuru{name:1}
+{ind}Vous...
+{ind}Vous avez l'impression de ne plus être vous-même ?
+{ind}Un homme plus jeune que vous vous tracasse...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Wang Long Chizuru{name:1}
+{ind}Dites-moi, vous aimez la vie ?
+{ind}Vous êtes heureuse d'être née ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Wang Long Chizuru{name:1}
+{ind}Ce monde est un lieu d'expiation.
+{ind}Un monde de pécheurs, condamnés à souffrir
+{ind}sans fin dans le cycle des réincarnations...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Wang Long Chizuru{name:1}
+{ind}Où étiez-vous donc, dans une vie antérieure ?
+{ind}Le passé ? Un autre pays ? Ou un autre monde...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Wang Long Chizuru{name:1}
+{ind}Les êtres sont liés. Au passé, mais aussi
+{ind}à eux-mêmes dans un autre monde...
+{ind}Vous allez changer... avec ce monde...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Sois reconnaissante. Ce n'est pas tous les jours
+{ind}que Chizuru-san en personne te prédit l'avenir.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Wang Long Chizuru{name:1}
+{ind}Bien, je vais prendre congé.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Franchement, toi alors...
+{ind}Enfin, soit. Fais-moi vite le compte rendu
+{ind}de ton enquête. Allez, et que ça saute !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Et ce compte rendu, il vient !?
+{ind}Au travail, et vite !
+{ind}Tu en demandes, des efforts !!
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ventes de Coolest{name:1}
+{ind}{name:9}Les ventes sont en baisse. Ce serait la
+{ind}cause de la nervosité de la rédactrice en chef.
+{name:1}
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Présentoir à magazines{name:1}
+{ind}{name:9}Il y a d'anciens numéros de Coolest.
+{name:1}
+{1107}{clr}{wait}{end}

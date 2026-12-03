@@ -1,0 +1,153 @@
+# E0064 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Garçon au piercing{name:1}
+{ind}Ça faisait longtemps...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Elly{name:1}
+{ind}Ce n'est pas possible... Pourquoi es-tu ici...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Garçon au piercing{name:1}
+{ind}Je suis venu vérifier si Elly
+{ind}avait bien tenu sa promesse...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ohh~ c'est donc lui, le...
+{end}
+
+@4
+{ind}J'en tombe des nues...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Elly{name:1}
+{ind}B-bien sûr que oui... !
+{ind}M-moi, tu sais...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Attends, ma petite...{1205}{001e}
+{end}
+
+@7
+{ind}Ce type est bien trop louche.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Tout à fait.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Garçon au piercing{name:1}
+{ind}Tu ne me fais pas confiance ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Elly{name:1}
+{ind}S-si, bien sûr... !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Garçon au piercing{name:1}
+{ind}Oh là là, regarde-moi cette tête... Un vrai masque.
+{ind}C'est censé être un sourire ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}Hein... ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Garçon au piercing{name:1}
+{ind}Quelque chose te reste sur le cœur, non ?
+{ind}C'est pour ça que tu ne sais faire que cette tête.
+{end}
+
+@14
+{ind}Dis-le... je t'écoute.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}.........
+{ind}M... moi...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Garçon au piercing{name:1}
+{ind}Tu n'es pas claire...
+{end}
+
+@17
+{ind}Alors je vais te dire à ta place
+{ind}ce qu'Elly veut le plus entendre.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Garçon au piercing{name:1}
+{ind}« Un amour à sens unique, c'est insupportable. »
+{end}
+
+@19
+{ind}« Ne t'occupe plus de moi. »{1205}{001e}
+{end}
+
+@20
+{ind}...Satisfaite ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}Te voilà !
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Chat noir{name:1}
+{ind}Gnyaaaaaah !!
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Je m'en doutais... Abruti.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Katsuya{name:1}
+{ind}Le harceleur comme ce garçon, ce sont
+{ind}des projections des peurs de Kirishima... c'est ça ?
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Katsuya{name:1}
+{ind}Hélas pour toi, le savoir s'est répandu.
+{ind}Les gens sont immunisés contre les sorts et illusions...
+{end}
+
+@26
+{ind}Tes ficelles ont cent ans de retard.
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Chat noir{name:1}
+{ind}M-maudits soyez-vouuus !
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}Comment... comment oses-tu...
+{ind}...prendre son visage... ! {1205}{003c}
+{end}
+
+@29
+{ind}Je ne te le pardonnerai pas !!
+{1107}{clr}{wait}{end}

@@ -1,0 +1,24 @@
+# E005E - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Ouf~...
+{ind}On dirait que c'était la bonne.
+{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Attention, Kirishima !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Elly{name:1}
+{ind}Kyaaah !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Harceleur{name:1}
+{ind}Gufuhii~
+{ind}Faut pas m'esquiveeeeeeeeeer !
+{1107}{clr}{wait}{end}

@@ -1,0 +1,162 @@
+# E0019 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Mince... Une sortie scolaire, ou quelque chose ?
+{ind}Il faut vite évacuer ces enfants...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Jun{name:1}
+{ind}Euh...
+{ind}Je m'appelle Jun Kashihara.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Jun Kashihara{name:1}
+{ind}{name:9}En terminale au lycée Kasugayama.
+{ind}Maya a l'impression de l'avoir déjà vu quelque part...{name:1}
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Jun{name:1}
+{ind}Pardonnez-moi cette question étrange, mais...
+{ind}on ne se serait pas déjà rencontrés ?
+{1107}{clr}{wait}{end}
+
+@4
+{ind}On ne se serait pas déjà rencontrés ?
+{1208}{0002}Maintenant que tu le dis...
+Je t'ai déjà vu devant la gare ?
+{1109}{wait}{end}
+
+@5
+{name:11}Jun{name:1}
+{ind}Vous aussi...?
+{ind}Hmm... Je suis sûr qu'on s'est déjà vus une fois.
+{ind}Mais où, déjà...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Jun{name:1}
+{ind}Ah !
+{ind}L'autre jour, devant la gare... vous avez heurté
+{ind}un grand gars du lycée Seven Sisters, non ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Jun{name:1}
+{ind}Je passais justement par là, à ce moment-là.
+{ind}Je me disais que je vous avais déjà vue...
+{ind}C'était donc là...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Jun{name:1}
+{ind}Alors ce n'est pas vous
+{ind}qui m'avez envoyé cette lettre...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Jun{name:1}
+{ind}Quelqu'un qui dit me connaître m'a écrit
+{ind}de venir ici aujourd'hui...
+{ind}Je ne vois pas du tout qui ça peut être...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Hé, on s'en fiche de ça,
+{ind}dépêche-toi de filer d'ici !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Et toi, qu'est-ce que t'as à l'écouter, l'air rêveur ?
+{ind}T'as vraiment un faible pour les plus jeunes !
+{ind}Le type aux ondes est peut-être tout près...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Jun{name:1}
+{ind}Hein...?
+{ind}Ah... c'était vous, la dernière fois !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Jun{name:1}
+{ind}L'autre jour, vous avez heurté
+{ind}un grand gars du lycée Seven Sisters, non ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Jun{name:1}
+{ind}Je me disais que je vous avais déjà vue...
+{ind}C'était donc là...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Jun{name:1}
+{ind}Alors c'est vous qui m'avez envoyé cette lettre...?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Jun{name:1}
+{ind}Quelqu'un qui dit me connaître m'a écrit
+{ind}de venir ici aujourd'hui...
+{ind}Je ne vois pas du tout qui ça peut être...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Hé, on s'en fiche de ça,
+{ind}dépêche-toi de filer d'ici !
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ulala{name:1}
+{ind}Et toi, qu'est-ce que t'as à l'écouter, l'air rêveur ?
+{ind}T'as vraiment un faible pour les plus jeunes !
+{ind}Le type aux ondes est peut-être tout près...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Voix de Tatsuya Sudô{name:1}
+{ind}Hyaaa-hahaha ! À chaque étage, des bombes
+{ind}incendiaires. Elles sautent à l'heure dite,
+{ind}d'en bas vers le haut, l'une après l'autre...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Voix de Tatsuya Sudô{name:1}
+{ind}Tu te rappelles ? C'est comme "l'autre côté".
+{ind}Allez, allez, fais monter les gamins, ou
+{ind}ils vont finir rôtis comme des cochons !!
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Voix de Tatsuya Sudô{name:1}
+{ind}...Hé{1205}{001e}
+{ind}...Hihi{1205}{001e}... Hyaha !{1205}{001e}
+{ind}Hyaaa-hahahahaaa !!
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Tss... !
+{ind}Vite, faites monter les enfants !
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Katsuya{name:1}
+{ind}Tu t'appelles Jun, c'est ça ?
+{ind}Trouve le professeur qui les accompagne et
+{ind}monte d'abord sur le toit !
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Katsuya{name:1}
+{ind}Nous, on fait le tour des étages
+{ind}pour vérifier qu'aucun enfant n'est resté !
+{1107}{clr}{wait}{end}

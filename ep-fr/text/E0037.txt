@@ -1,0 +1,109 @@
+# E0037 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Euh... tu pourrais aller voir au fond ?
+{ind}C'est le vestiaire des femmes, alors... euh...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Tu as eu la clé ?
+{ind}Ah, merci.
+{ind}Il y avait bien une femme, comme je pensais.
+{1107}{clr}{wait}{end}
+
+@2
+{ind}Il y avait bien une femme, comme je pensais.
+{1208}{0002}Hmm... bon, si tu le dis.
+Raté, c'était un voleur de culottes.
+{1109}{wait}{end}
+
+@3
+{name:11}Voix de Katsuya{name:1}
+{ind}Police !!
+{ind}Qu'est-ce que vous faites là !?
+{ind}Q-qu'est-ce que vous avez dans les poches !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Voix du voleur de culottes{name:1}
+{ind}Aïeuuuh !
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Voix de Katsuya{name:1}
+{ind}Je vous arrête !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Merci de votre aide pour cette arrestation.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Allez, vite, allons rejoindre Serizawa-kun.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Payer si cher pour venir ici, je comprends pas...
+{ind}Moi ? J'en ai pas besoin...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Le fils de Tatsuzô a dit que
+{ind}c'est son père qui l'a changé en Joker...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Fabriquer encore plus de Jokers,
+{ind}ça ferait pas partie de leur plan, quand même...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Employé louche{name:1}
+{ind}Waah !?
+{ind}J'ai pas volé de culottes, moi !
+{ind}C'est vrai !
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Employé louche{name:1}
+{ind}Hein ?
+{ind}Vous cherchez la clé de la salle de boxe ?
+{ind}O-oui, c'est moi qui l'ai...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Employé louche{name:1}
+{ind}Je vous la prête, mais pas un mot de tout ça.
+{ind}Je compte sur vous.
+{1107}{clr}{wait}{end}
+
+@14
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@15
+{name:11}Employé louche{name:1}
+{ind}S-salut.
+{ind}Pour tout à l'heure, je compte sur vous.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Makimura{name:1}
+{ind}Ah, y a personne ici.
+{ind}On ferait mieux de sortir, hein.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Makimura{name:1}
+{ind}Hé, attendez-moi.
+{ind}V-vous êtes sûrs que ça va aller...?
+{ind}Vous me garantissez ma sécurité, hein ? Hein ?
+{1107}{clr}{wait}{end}

@@ -1,0 +1,47 @@
+# E0055 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Junko Kurosu{name:1}
+{ind}Tiens, c'est ma loge, mademoiselle.
+{ind}Perdue ? Voulez-vous que j'appelle quelqu'un ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Junko Kurosu{name:1}
+{ind}{name:9}De son vrai nom Junko Kashihara.
+{ind}Grande actrice, mère de Jun Kashihara.
+{ind}On a l'impression de la connaître...{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Junko Kurosu{name:1}
+{ind}Tiens, c'est ma loge, mademoiselle.
+{ind}Perdue ? Voulez-vous que j'appelle quelqu'un ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Kurosu... Junko, hein...
+{ind}Ah, une vraie femme, ça a du bon~
+{ind}Elle, elle a du charme, pas comme Serizawa.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Oh... c'est la mère de Jun ?
+{ind}Je vois... il tient de sa mère.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Kyaa~ Junko Kurosu !
+{ind}Maya, un autographe, un autographe !
+{ind}Les vieux vont se l'arracher à prix d'or !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Elly{name:1}
+{ind}Quelle prestance, une vraie grande actrice.
+{ind}Retirons-nous avant de la déranger.
+{1107}{clr}{wait}{end}

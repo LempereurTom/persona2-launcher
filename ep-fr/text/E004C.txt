@@ -1,0 +1,152 @@
+# E004C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}...Alors tu as escaladé le mur pour suivre
+{ind}ton ami, devenu JOKER et enlevé ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}T'es pas un peu inconscient, toi...
+{ind}C'est pas toi, d'ailleurs,
+{ind}qu'il avait maudit en JOKER ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Eikichi{name:1}
+{ind}Ouais, il m'en a fait baver, mais
+{ind}j'peux pas le laisser tomber.
+{ind}C'est moi le chef, quand même.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Nanjô{name:1}
+{ind}J'ai coupé la sécurité.
+{ind}On devrait tromper les alarmes un moment.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Eikichi, laisse-nous ton ami et rentre chez toi.
+{ind}Ce n'est pas un endroit pour un gamin.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Eikichi{name:1}
+{ind}Vous rigolez !
+{ind}J'vais pas me défiler comme ça !
+{ind}Emmenez-moi aussi !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Eikichi{name:1}
+{ind}Sinon, j'fais un scandale, hein !?
+{ind}Au secouuuurs !!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nanjô{name:1}
+{ind}Tant pis... emmenons-le.
+{ind}Je comprends ce qu'il ressent.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}En échange...
+{ind}Ne nous gêne pas, petit.
+{ind}Si on te dit de rentrer, tu rentres.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Eikichi{name:1}
+{ind}Ça marche !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Nanjô{name:1}
+{ind}Vouloir sauver un ami, c'est admirable...
+{ind}Il faut prendre soin des siens.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Pff... encore un boulet à traîner.
+{ind}Moi, je réponds de rien...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Des expériences humaines...
+{ind}Enlèvement, séquestration, homicide...
+{ind}Ce sont des crimes graves.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Remarque, nous aussi, on commet bien pire
+{ind}qu'une simple violation de domicile...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}Maya a bon cœur, mais lui, c'est pas mieux...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Bon, les grandes sœurs vont t'aider
+{ind}à sauver ton idiot de copain !
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Eikichi{name:1}
+{ind}Dites... on se serait pas déjà vus, quelque part ?
+{ind}J'ai l'impression de vous connaître.
+{1107}{clr}{wait}{end}
+
+@17
+{ind}J'ai l'impression de vous connaître.
+{1208}{0002}Moi aussi...
+Devant la gare, peut-être ?
+{1109}{wait}{end}
+
+@18
+{name:11}Eikichi{name:1}
+{ind}Vous aussi... ?
+{ind}C'était où, déjà...
+{ind}Vous aimez le crabe en boîte, par hasard ?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Eikichi{name:1}
+{ind}J'en étais sûr...
+{ind}Mais comment je sais ça, moi ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Eikichi{name:1}
+{ind}Ah, je me souviens !
+{ind}Vous êtes rentrée dans {tatsuya} de Seven...
+{ind}C'est pour ça... ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Eikichi{name:1}
+{ind}Non... J'ai l'impression de vous connaître
+{ind}depuis bien plus longtemps que ça...
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Eikichi{name:1}
+{ind}J'vous gênerai pas, promis.
+{ind}Alors je compte sur vous, grande sœur !
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Nanjô{name:1}
+{ind}Où comptes-tu aller ?
+{ind}On n'a plus le temps de faire demi-tour.
+{ind}Il n'y a plus qu'à avancer.
+{clr}{wait}{end}

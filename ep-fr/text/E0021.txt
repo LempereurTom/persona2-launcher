@@ -1,0 +1,202 @@
+# E0021 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}{1121}{name:1}
+{ind}Lâche Jun...
+{ind}Il n'a plus rien à voir avec tout ça...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Tatsuya Sudô{name:1}
+{ind}Allez, souviens-toi...
+{ind}Le Joker, c'est pas moi...
+{ind}C'est toi qui es à la hauteur !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Tatsuya Sudô{name:1}
+{ind}Guide-nous comme sur "l'autre côté"...
+{ind}Moi, je ferai pas la même bourde que l'autre moi...!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Jun{name:1}
+{ind}Une eupatoire... "Souviens-toi de ce jour-là"...?
+{end}
+
+@4
+{ind}Q... qu'est-ce que tu racontes...?
+{ind}Je ne comprends pas...!
+{1107}{clr}{wait}{end}
+
+@5
+{ind}Que... {1121}...!?
+{1208}{0002}Le g-garçon du déjà-vu !?
+Jun-kun, ça va !?
+{1109}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Quoi...!?
+{end}
+
+@7
+{ind}C-ce garçon du déjà-vu que vous cherchez, c'est...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Ça alors...
+{end}
+
+@9
+{ind}Qu'est-ce qui se passe, là !?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Atten... c'est qui, ce grand, là ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Quoi !?
+{ind}C'est lui, le garçon du déjà-vu !?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Quoi !?
+{end}
+
+@13
+{ind}Mais qu'est-ce que ça veut dire...!?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyaha... Te voilà enfin, Maya Amano !!
+{end}
+
+@15
+{ind}Ce décor, ça te dit rien...?{1205}{001e}
+{ind}Allez, souviens-toi, vite !!
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Arrête...!
+{end}
+
+@17
+{ind}Ne pense à rien... Il ne s'est... rien passé...!
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Tatsuya Sudô{name:1}
+{ind}Abruti !
+{ind}On n'échappe pas à son destin...
+{end}
+
+@19
+{ind}5... 4... 3...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}...!!
+{end}
+
+@21
+{ind}Saute !!
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}{1121}{name:1}
+{ind}Idiot... Lâche-moi...!
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyaaaa-hahaha !
+{ind}Comme sur "l'autre côté", hein ?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Tatsuya Sudô{name:1}
+{ind}Même si tu t'en souviens, c'est trop tard...
+{ind}Crève...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Jun{name:1}
+{ind}Noooon !!
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Tatsuya Sudô{name:1}
+{ind}Ouaaaaaaaaah !?
+{ind}P-pourquoiiiiiiiiii...!?
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Jun{name:1}
+{ind}Ah... ah... ah...
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Ne t'en fais pas... Ce n'est pas ta faute...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Katsuya{name:1}
+{ind}{1121} !
+{end}
+
+@30
+{ind}Où étais-tu passé !?
+{end}
+
+@31
+{ind}Qu'est-ce que tout ça veut dire !?
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Plus tard !
+{end}
+
+@33
+{ind}D'abord, on se tire d'ici.
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Ulala{name:1}
+{ind}Mais comment on sort d'ici !?
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Suivez-moi...
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Baofu{name:1}
+{ind}Hé, tu crois pas qu'une maquette va voler...
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Baofu{name:1}
+{ind}...Une rumeur !?
+{end}
+
+@38
+{ind}Tu le fais voler grâce à une rumeur, hein !?
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Katsuya{name:1}
+{ind}Qu... {1121}...!?
+{1107}{clr}{wait}{end}

@@ -1,0 +1,26 @@
+# E0062 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Il a la nuque brisée...
+{ind}Cette fois, il bougera plus...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Elly{name:1}
+{ind}Moi... pareille...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Amano... tu ne trouves pas ça bizarre ?
+{ind}Nous, on tourne en rond, et lui, comment fait-il
+{ind}pour apparaître partout où l'on va ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}C'est peut-être ça, la « terreur du Qi Men Dun Jia »
+{ind}dont parlait ce chat...
+{1107}{clr}{wait}{end}

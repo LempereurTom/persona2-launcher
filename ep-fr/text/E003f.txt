@@ -1,0 +1,100 @@
+# E003f - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Anna{name:1}
+{ind}T'inquiète...
+{ind}Tu n'es plus un Joker...
+{end}
+
+@1
+{ind}Ces gens-là t'ont sauvée.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Noriko{name:1}
+{ind}Snif... Pardon... pardon...
+{ind}Je... je...
+{clr}{wait}{end}
+
+@3
+{name:11}Anna{name:1}
+{ind}Noriko... elle va être arrêtée ?
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Quoi qu'il en soit, un crime reste un crime...
+{end}
+
+@5
+{ind}Mais pour l'instant, rien ne prouve le sien.
+{ind}Je vous la confie, en attendant.
+{clr}{wait}{end}
+
+@6
+{name:11}Anna{name:1}
+{ind}Merci...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Ooh, mais c'est qu'il est gentil !
+{ind}Moi qui comptais vous frapper
+{ind}si vous parliez de l'arrêter.
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Ça veut dire que la loi est impuissante ici...
+{end}
+
+@9
+{ind}Tu commences enfin à voir tes limites, {tatsuya} ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}D'autres doivent être jugés avant elle.
+{ind}Tatsuzô, la mafia... et leurs complices dans la
+{ind}police... Je dénoncerai cette pourriture...
+{clr}{wait}{end}
+
+@11
+{name:11}Voix d'homme{name:1}
+{ind}Katsuya {tatsuya}, n'est-ce pas... Je veux vous
+{ind}donner des informations sur votre affaire...
+{ind}Je vous attends à l'abri du parc d'Aoba, à XX h...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Quoi...!?
+{ind}Qui êtes-vous ?
+{clr}{wait}{end}
+
+@13
+{name:11}Voix d'homme{name:1}
+{ind}...Sneak.
+{ind}Retenez ce nom.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}"Sneak", hein...?
+{ind}"Le fourbe"... Ça sent l'arnaque...
+{end}
+
+@15
+{ind}Qu'est-ce que tu comptes faire ?
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}C'est peut-être un informateur de l'entourage
+{ind}de Tatsuzô... Je veux le rencontrer.
+{end}
+
+@17
+{ind}Ça vous va, Amano-kun ?
+{clr}{wait}{end}

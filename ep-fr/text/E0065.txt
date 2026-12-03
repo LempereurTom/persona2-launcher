@@ -1,0 +1,58 @@
+# E0065 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}Pardonnez-moi, tout le monde...
+{end}
+
+@1
+{ind}À cause de ma faiblesse...
+{ind}je vous ai causé du souci...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Allez, t'en fais pas pour ça.
+{end}
+
+@3
+{ind}Je comprends un peu ce que tu ressens...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Let's Positive Thinking !
+{end}
+
+@5
+{ind}Hein, Maya ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Comparé à une certaine personne
+{ind}qui est devenue JOKER,
+{end}
+
+@7
+{ind}c'est rien du tout...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Grr...
+{end}
+
+@9
+{ind}J'ai dit que j'étais désolée, non ?...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Bon, le sort de l'ennemi est brisé, on dirait...
+{end}
+
+@11
+{ind}Retournons vite de l'autre côté.
+{1107}{clr}{wait}{end}

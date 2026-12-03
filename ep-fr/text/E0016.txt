@@ -1,0 +1,97 @@
+# E0016 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}.........!!
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Hé... Où tu vas !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Tatsuya Sudô{name:1}
+{ind}Si tu t'inquiètes pour tes sbires,
+{ind}je leur ai étalé les tripes partout.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Tatsuya Sudô{name:1}
+{ind}Écoute bien, je suis libre...
+{ind}Je viens te tuer très bientôt...
+{ind}Dis bien ça à mon salaud de père !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce que tu cherches !?
+{end}
+
+@5
+{ind}Continuer à tuer !?
+{ind}Te venger de ton père !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyaha ! Avant, je tuais pour le plaisir,
+{ind}mais maintenant, je tue juste parce que
+{ind}les gens de la ville me passent un coup de fil...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Tatsuya Sudô{name:1}
+{ind}Pas vrai ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Tatsuya Sudô{name:1}
+{ind}Mon vrai rôle... c'est de réparer l'erreur.
+{end}
+
+@10
+{ind}"Ce côté-ci" est une erreur,
+{ind}et "l'autre côté" est le bon.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Tatsuya Sudô{name:1}
+{ind}Mon salaud de père pige pas ça...
+{end}
+
+@12
+{ind}Mais toi, tu comprends, hein ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Tatsuya Sudô{name:1}
+{ind}Tss... Tu vas faire semblant
+{ind}encore longtemps !?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Tatsuya Sudô{name:1}
+{ind}Je vais te rafraîchir la mémoire...
+{end}
+
+@16
+{ind}Si ce truc t'a pas bouffée,
+{ind}viens au musée de l'aérospatiale !!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Attends, Sudô !!
+{1107}{clr}{wait}{end}

@@ -1,0 +1,60 @@
+# E0023 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Tatsuya Sudô{name:1}
+{ind}Saloperie... saloperie... saloperiesaloperiesaloperie...{1205}{001e}
+{end}
+
+@1
+{ind}Mon visage... Encore mon visaaaage !!{1205}{001e}
+{end}
+
+@2
+{ind}Ça aussi... ça aussi, c'est le destin !? Hein !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Non...
+{end}
+
+@4
+{ind}Le destin n'est pas un chemin tracé d'avance...
+{end}
+
+@5
+{ind}Ne te laisse pas manipuler par lui !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Tatsuya Sudô{name:1}
+{ind}Bande d'abrutis... vous avez tous tort...{1205}{001e}
+{end}
+
+@7
+{ind}Toi ! Cette garce ! Et mon salaud de père !!
+{end}
+
+@8
+{ind}Les erreurs, faut bien les corriger !!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyaha...!!{1205}{001e} Les ondes, c'est les ondeees !!{1205}{001e}
+{end}
+
+@10
+{ind}Lesondeslesondeslesondeslesondes !!{1205}{001e}
+{end}
+
+@11
+{ind}On échappe pas aux ondeeees !!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Reculez, tous...
+{ind}Lui... je m'en charge...
+{1107}{clr}{wait}{end}

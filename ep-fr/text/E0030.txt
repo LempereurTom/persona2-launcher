@@ -1,0 +1,16 @@
+# E0030 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Beau parleur{name:1}
+{ind}Ma... ma chérie !?{1205}{001e}
+{ind}Ah, je suis si content de te revoir !
+{ind}Pas un jour sans que je pense à toi !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}La ferme. Maintenant que je te tiens,
+{ind}t'es fichu...{1205}{001e} Tu vas payer pour
+{ind}l'argent de notre mariage que t'as volé !!
+{1107}{clr}{wait}{end}

@@ -1,0 +1,42 @@
+# E0051 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Eikichi{name:1}
+{ind}Daaah !!
+{ind}Vite, vite !!
+{ind}Tout le monde est dans la voiture !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Monte dans la bagnole, gamin !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Kyaaaaah !
+{ind}Ils nous ont rattrapés !!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Sugimoto démonisé{name:1}
+{ind}GOAAAAAAAAH !!
+{ind}Eiiikichiii~ !!
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Eikichi{name:1}
+{ind}S-Sugimoto !?
+{ind}C'est toi... ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Nanjô{name:1}
+{ind}Pardonne-moi... petit...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Eikichi{name:1}
+{ind}A-arrêêête !
+{1107}{clr}{wait}{end}

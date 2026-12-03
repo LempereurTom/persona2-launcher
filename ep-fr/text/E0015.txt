@@ -1,0 +1,8 @@
+# E0015 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Homme à la cicatrice{name:1}
+{ind}Hm...?
+{ind}Ce type...
+{1107}{clr}{wait}{end}

@@ -1,0 +1,300 @@
+# E0053 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Brown{name:1}
+{ind}Yo, je t'attendais !
+{ind}Elly, ma belle.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Hidehiko Uesugi{name:1}
+{ind}{name:9}Animateur touche-à-tout surnommé Brown.
+{ind}Manieur de Persona sorti du lycée St. Hermelin,
+{ind}comme Elly et Yukino.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Elly{name:1}
+{ind}Hi Brown. Yukino.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Yukino{name:1}
+{ind}On m'a raconté, Maya-san.
+{ind}Je suis venue avec Shunsuke pour le shooting de lui,
+{ind}mais si je peux aider, compte sur moi !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Elly{name:1}
+{ind}Allons droit au but, Brown...
+{ind}Elle est déjà arrivée ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Brown{name:1}
+{ind}Ouais, Wang Long Chizuru est dans sa loge.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Brown{name:1}
+{ind}Et pour ce que tu m'as demandé :
+{ind}l'émission qui a lancé la mode de la divination,
+{ind}c'était bien du bidon, apparemment.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Yukino{name:1}
+{ind}Les magazines ont commencé à parler de Wang Long
+{ind}au moment de la première diffusion.
+{ind}De la manipulation d'info, ni plus ni moins.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Reste à savoir si cette femme est du Nouvel Ordre.
+{ind}Peut-être qu'on se sert juste d'elle.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Dites...
+{ind}Ce chat, là, il nous fixe depuis tout à l'heure...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Oh, il est mignon.
+{ind}Sans doute l'animal d'une vedette, non ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Brown{name:1}
+{ind}Ah, Wang Long Chizuru avait un chat comme ça.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Laisse tomber le chat.
+{ind}On y va.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}Il m'intrigue, ce chat...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}Mme Kurosu...
+{ind}Elle a pas fait le sort du JOKER, hein ?
+{ind}Tout le monde va vraiment devenir JOKER !?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Ce que j'aime chez les chats, c'est leurs caprices.
+{ind}Et puis parfois, ils viennent se frotter à vous...
+{ind}Non, rien que d'y penser, mon allergie... Snif.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Junko Kurosu serait devenue JOKER...
+{ind}C'est ce que disait l'assistant du 6e étage.
+{ind}Qu'est-ce que ça veut dire ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Bon, allons arracher son masque à la renarde...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Tss, un JOKER qui débarque d'un coup...
+{ind}Tout se passe comme l'a prédit cette femme...
+{ind}non, comme l'a prévu le Nouvel Ordre.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Les loges sont au 2e étage.
+{ind}Allons voir celle de Wang Long Chizuru.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Ms. Amano !
+{ind}Le Studio 1 est au 2e étage !
+{ind}...Vite, dépêchons-nous !
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Brown{name:1}
+{ind}J'ai une interview, je peux pas venir,
+{ind}mais entre collègues, on se serre les coudes !
+{ind}Déhihihihi !
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Yukino{name:1}
+{ind}Je serai dans la loge pour le shooting,
+{ind}fais-moi signe s'il y a un souci, Maya-san.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Fujii{name:1}
+{ind}Cette demoiselle aux cheveux courts,
+{ind}c'est donc Eriko Kirishima...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Fujii{name:1}
+{ind}Dis, Makky...
+{ind}Si l'occasion se présente, tu pourrais lui
+{ind}demander l'air de rien ce qui la tracasse ?
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Fujii{name:1}
+{ind}Elle a tout pour être mannequin, mais
+{ind}son sourire est crispé, et les photographes
+{ind}ne l'apprécient pas trop...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Fujii{name:1}
+{ind}Avec vous, elle a l'air de sourire naturellement,
+{ind}alors je me demande si elle n'a pas des soucis...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Vous êtes les visiteurs recommandés par Brown ?
+{ind}Je vous en prie, montez par l'ascenseur, là.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Ah, vous êtes les visiteurs ?
+{ind}Vite, vite ! Baissez-vous, ne respirez pas la fumée...
+{ind}B-bref, sortez d'ici, vite, viiite !
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Vigile apeuré{name:1}
+{ind}Il paraît que c'est la panique au studio 1...
+{ind}M-m-m-mais mes jambes refusent de bouger~
+{ind}B-bon... je... je garde la position...
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Vigile apeuré{name:1}
+{ind}...Hein !? Reiko Kashima ?
+{ind}C-c'est pas le moment, là !?
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Vigile apeuré{name:1}
+{ind}...Un troisième vendredi, un jour de pluie...
+{ind}{name:13}Reiko Kashima{name:1} est apparue ici même,
+{ind}à {name:13}Sumaru TV{name:1} ! Aucun doute, c'était elle !!
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Vigile apeuré{name:1}
+{ind}Si tu croises Reiko Kashima, il faut répondre :
+{ind}« Le Ka de Kashima, c'est le Ka de Kamen. »
+{ind}« Le Shi de Kashima, c'est le Shi de Shinin. »
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Vigile apeuré{name:1}
+{ind}« Le Ma de Kashima, c'est le Ma d'Akuma. »
+{ind}...sinon, elle te tue.
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Vigile apeuré{name:1}
+{ind}Quand il y aura des victimes, ce sera trop tard.
+{ind}Quelqu'un... quelqu'un pour l'exorciser !?
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Vigile apeuré{name:1}
+{ind}Aucun doute ! C'était Reiko Kashima !!
+{ind}Ce n'était pas qu'une rumeur.
+{ind}Quelqu'un... quelqu'un, exorcisez-la !!
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Vigile apeuré{name:1}
+{ind}Ce parapluie que tu tiens...
+{ind}c'est celui de Reiko Kashima, non !?
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Vigile apeuré{name:1}
+{ind}Tu as exorcisé Reiko Kashima...
+{ind}Tu es formidable ! Plus forte qu'un vigile !
+{ind}Je tiens à ce que tu prennes ceci.
+{1107}{clr}{wait}{end}
+
+@38
+{name:9}Maya obtient un set de cartes d'encens{name:1}.
+{clr}{wait}{end}
+
+@39
+{name:11}Vigile apeuré{name:1}
+{ind}...Tu ne peux pas accepter ? Mais si, mais si.
+{ind}C'était notre boulot, normalement.
+{ind}C'est bien le moins... non ?
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Vigile apeuré{name:1}
+{ind}Hein !?
+{ind}Il est passé où, l'autre ?
+{ind}...Un vrai abandon de poste !
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Vigile apeuré{name:1}
+{ind}C'était bien Reiko Kashima !!
+{ind}Comme je disais, pas qu'une rumeur.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Vigile flegmatique{name:1}
+{ind}...Vous me voulez quelque chose ?
+{ind}Hein, Reiko Kashima ?
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Vigile flegmatique{name:1}
+{ind}C'est l'autre qui vous en a parlé ?
+{ind}Ignorez-le.
+{ind}...Il s'est trompé sur toute la ligne.
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Vigile flegmatique{name:1}
+{ind}Vous connaissez Mme Kurosu ? La grande actrice.
+{ind}Il a pris Mme Kurosu pour Reiko Kashima.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Vigile flegmatique{name:1}
+{ind}C'est vrai qu'elle a une aura particulière,
+{ind}je peux comprendre.
+{ind}Mais les confondre, c'est malpoli, quand même.
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Vigile flegmatique{name:1}
+{ind}C'est vrai qu'elle a une aura particulière,
+{ind}je peux comprendre.
+{ind}Mais Reiko Kashima, c'est qu'une rumeur, non ?
+{1107}{clr}{wait}{end}

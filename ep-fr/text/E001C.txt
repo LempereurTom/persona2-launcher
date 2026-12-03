@@ -1,0 +1,19 @@
+# E001C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Les voilà !!
+{1107}{clr}{wait}{end}
+
+@1
+{ind}Les voilà !
+{1208}{0002}C'est fini. Montez vite sur le toit !!
+Bougez-vous les fesses jusqu'au toit !!
+{1109}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Amano-kun...{1205}{001e}
+{ind}"Les fesses"...?
+{clr}{wait}{end}

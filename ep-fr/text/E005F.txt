@@ -1,0 +1,29 @@
+# E005F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Là, ça devient plus drôle du tout...
+{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Quel type coriace...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Menotté, il ne pourra plus rien faire.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Elly{name:1}
+{ind}Pourquoi... est-ce que ça m'arrive à moi...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Allez, courage, Elly.
+{ind}C'est fini, tout va bien. On s'accroche,
+{ind}et on sort d'ici vite fait.
+{clr}{wait}{end}

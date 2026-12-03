@@ -1,0 +1,63 @@
+# E0042 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Ah, les médias...
+{ind}Maya avait raison, ils ont l'oreille partout.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Dis donc...
+{ind}Tu vas bouder encore longtemps ?
+{ind}C'est toi qui as tiré la mauvaise paille, non ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Ce genre de rôle, c'est pas mon truc...
+{ind}Fais faire ça à {tatsuya}.
+{ind}{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ton truc, hein...
+{ind}Moi, je sais pas trop ce que c'est,
+{ind}ce fameux « moi ».
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Toi, tu le sais, hein... ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}...Évidemment.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}« Pourquoi je vis ? »,
+{ind}« Qu'est-ce que je dois faire ? »...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Je croyais qu'en devenant adulte, je comprendrais.
+{ind}Mais la réalité, c'est pas si simple.
+{ind}Je m'y retrouve de moins en moins...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}...Pourquoi tu me racontes ça ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Je sais pas...
+{ind}C'est juste que t'as l'air d'avoir ton histoire.
+{ind}Je me demandais quelle vie t'avais menée...
+{1107}{clr}{wait}{end}

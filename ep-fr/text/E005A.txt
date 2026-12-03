@@ -1,0 +1,46 @@
+# E005A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}Hi, petit chat.
+{ind}Ta nature, le secret de ce monde : je sais tout.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Elly{name:1}
+{ind}C'est un peu dommage,
+{ind}mais nous allons sortir d'ici sans tarder.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Chat noir{name:1}
+{ind}Hmhm...
+{ind}Je ne pensais pas que quelqu'un percerait le sort.
+{ind}On dirait que c'est toi, le problème...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Chat noir{name:1}
+{ind}Mais la vraie terreur du Qi Men Dun Jia commence.
+{ind}Arriverez-vous vraiment à sortir... ?
+{ind}Hmhm... hmhmhmhm...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Dis... c'est quoi, cette « vraie terreur » ?
+{ind}Qu'est-ce qui peut arriver de pire ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Elly{name:1}
+{ind}Qui sait... ?
+{ind}Mais je suis là, donc no problem.{067e}
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Elly{name:1}
+{ind}Bien, ensuite {0a94}... la porte du talisman 2.
+{ind}Let's go, everybody !
+{1107}{clr}{wait}{end}

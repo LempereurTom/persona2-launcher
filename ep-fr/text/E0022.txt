@@ -1,0 +1,46 @@
+# E0022 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}{1121}, toi...
+{ind}Comment sais-tu piloter un engin pareil !?
+{clr}{wait}{end}
+
+@1
+{name:11}{1121}{name:1}
+{ind}Je l'ai vu faire une fois...
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Ouf...
+{ind}Bon, on est tirés d'affaire, on dirait ?
+{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Pas encore...
+{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Jun, prends les commandes.
+{clr}{wait}{end}
+
+@5
+{name:11}Jun{name:1}
+{ind}O-oui, d'accord...
+{ind}Mais comment tu connais mon nom ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Hé, attendez une minuuute !?
+{ind}C'est quoi, ce délire !!
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Hé, {1121} !?
+{clr}{wait}{end}

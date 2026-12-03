@@ -1,0 +1,108 @@
+# E003C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Vous autres, attendez ici...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Voix de Baofu{name:1}
+{ind}{0698}{09bb}{030a}{0a7f}{00d7}{031c}{00db}{0a80}{0464}{007f}
+{ind}(Le mot de passe.
+{ind}Je commence à perdre patience.)
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Voix d'un mafieux{name:1}
+{ind}{07d9}{0a4e}{0a81}!?{ind}{025e}{0100}!
+{ind}(Qu'est-ce que tu fais !? Non, arrête !)
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Estime-toi heureux d'être encore en vie...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Le mot de passe, c'est "{name:13}Panther{name:1}"...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Hé, vous allez trop loin !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Alors tu vas m'arrêter ?
+{ind}On saura que tu enquêtes en solo, tu sais...?
+{ind}Si ça te va, fais comme tu veux...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Arrêtez un peu, vous deux...
+{ind}On a le mot de passe, non ?
+{ind}Finissons-en vite !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Mafieux{name:1}
+{ind}Toi, pas entrer ici.
+{ind}Ici interdit.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Mafieux{name:1}
+{ind}Sortir vite !
+{ind}Casino plus loin !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Les crapules de ce genre, les honnêtes gens
+{ind}n'ont pas besoin de savoir qu'elles existent...
+{ind}Mieux vaut ne jamais l'apprendre.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}La ville de jour, la ville de nuit, les grandes
+{ind}rues, les ruelles... Une ville a bien des visages.
+{ind}Les villes aussi ont leur Persona...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Dis donc, on ne connaissait qu'une toute
+{ind}petite partie du monde, hein...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}C'est la ville où on vit tous les jours...
+{ind}Et dans l'ombre, il s'y passe des trucs flippants...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Le mot de passe, c'est "{name:13}Panther{name:1}"...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Baofu... il me fait peur.
+{ind}Qu'est-ce qui lui prend ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Il a l'air d'avoir de vieux comptes à régler...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Vérification{name:1}
+{ind}Vous avez obtenu le mot de passe.
+{1107}{clr}{wait}{end}

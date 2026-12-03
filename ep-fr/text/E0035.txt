@@ -1,0 +1,130 @@
+# E0035 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Beau parleur{name:1}
+{ind}Ce que je t'ai demandé l'autre jour...
+{ind}Alors, tu as pu t'arranger ?
+{clr}{wait}{end}
+
+@1
+{name:11}Jeune femme{name:1}
+{ind}Oui...
+{ind}Trois millions, je peux les trouver...
+{ind}Je peux te faire confiance, hein...?
+{clr}{wait}{end}
+
+@2
+{name:11}Beau parleur{name:1}
+{ind}Bien sûr...
+{ind}Grâce à toi, mes recherches vont aboutir.
+{ind}Et je deviendrai vice-directeur.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Beau parleur{name:1}
+{ind}Et toi, la femme du vice-directeur.
+{ind}Je t'aime...
+{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Vice-directeur, mon oeil...
+{ind}Et l'autre idiote s'est fait avoir
+{ind}avec un truc pareil...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Yôichi Makimura ? Vous connaissez
+{ind}Ulala Serizawa, n'est-ce pas ? Suivez-nous,
+{ind}vous êtes soupçonné d'escroquerie.
+{clr}{wait}{end}
+
+@6
+{name:11}Makimura{name:1}
+{ind}Qu-qu'est-ce que vous racontez...?
+{ind}Je connais pas cette femme.
+{ind}Vous vous trompez de personne.
+{clr}{wait}{end}
+
+@7
+{name:11}Yôichi Makimura{name:1}
+{ind}{name:9}L'escroc au mariage qui a volé les économies
+{ind}d'Ulala. "Makimura" était le faux nom
+{ind}qu'il utilisait alors.{name:1}
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{end}
+
+@9
+{ind}Une femme escroquée aurait demandé au Joker
+{ind}de la venger, voyez-vous...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Nous voulions vous protéger, mais...
+{end}
+
+@11
+{ind}Si vous n'êtes pas l'homme en question...
+{clr}{wait}{end}
+
+@12
+{name:11}Makimura{name:1}
+{ind}Hein...?
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Encore un cadavre de plus, bon sang...
+{end}
+
+@14
+{ind}C'est peut-être déjà trop tard, le pauvre...
+{clr}{wait}{end}
+
+@15
+{name:11}Jeune femme{name:1}
+{ind}Hé ! C'est quoi, cette histoire d'escroquerie !?
+{ind}C'est qui, cette Ulala !?
+{clr}{wait}{end}
+
+@16
+{name:11}Makimura{name:1}
+{ind}Hé...
+{ind}B-ben...
+{clr}{wait}{end}
+
+@17
+{name:11}Makimura{name:1}
+{ind}A-attendez...!!
+{ind}Le Joker, c'est vrai, cette histoire !?
+{ind}A-au secours ! Je veux pas mourir !!
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Il s'est trahi tout seul...
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Ma jolie, apprends à mieux choisir tes mecs...
+{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Amano-kun, où Serizawa-kun pourrait-elle aller ?
+{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}Le "GOLD"...?
+{ind}La salle de sport...?
+{ind}Bien, allons-y.
+{clr}{wait}{end}

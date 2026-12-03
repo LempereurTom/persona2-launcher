@@ -1,0 +1,96 @@
+# E0043 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Il commence à faire frais...
+{ind}Ça va ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Ces deux-là vont-ils vraiment se montrer...
+{ind}Et si oui, nos deux comparses s'en sortiront-ils...
+{ind}Je suis inquiet...
+{1107}{clr}{wait}{end}
+
+@2
+{ind}Je suis inquiet...
+{1208}{0002}Faut positiver ! Let's Think Positive{067e}{067e}
+Hmm, moi aussi, ça m'inquiète{067e}{067e}
+{1109}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Ah...
+{ind}Enfin... de toute façon, on improvisera...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Quoi... c'est si drôle que ça ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Je sais bien...
+{ind}Je réfléchis trop, je me charge
+{ind}de tout sur les épaules, c'est ma nature.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Depuis toujours...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Tu ne te lasses jamais... de ton rôle ?
+{1107}{clr}{wait}{end}
+
+@10
+{ind}Tu ne te lasses jamais... de ton rôle ?
+{1208}{0002}Ça m'arrive peut-être... ?
+C'est moi qui l'ai choisi.
+{1109}{wait}{end}
+
+@11
+{name:11}Maya{name:1}
+{ind}.........!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Maya{name:1}
+{ind}.........!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{ind}La vie ne se passe jamais vraiment comme on veut...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Au moins pour {1121}...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Je vois... Tu as raison...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Tu es... forte.
+{1107}{clr}{wait}{end}

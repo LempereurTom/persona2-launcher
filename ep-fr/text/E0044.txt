@@ -1,0 +1,96 @@
+# E0044 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Comment j'ai vécu, ça te regarde pas...
+{ind}Si tu veux qu'on te console, va voir ailleurs...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Hm... Amano... ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Cette petite, quand même...
+{ind}Elle compte me griller le scoop !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Tss... Repérés...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Bon, tant pis... on y va.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ah, mais oui, bien sûr !!
+{ind}Ça me regarde pas, hein !!
+{ind}Tu te prends pour qui !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Garde tous tes secrets, va,
+{ind}et continue de prendre les gens de haut !!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}D-drôlement convaincante, la comédie...
+{ind}B-bon...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Ç-ça me saoule qu'on se colle à moi.
+{ind}C'est pour ça que les mecs te lâchent
+{ind}toujours. Espèce de CD woman.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Quoiii !?
+{ind}De quoi je me mêle !!
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}H-hé, idiote... Frappe pas pour de vrai !
+{ind}T'es bourrée ou quoi !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}La ferme ! Espèce de sale type !!
+{ind}Tu touches là où ça fait mal !!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}M-mais non... C'est Amano...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Hé là !!
+{ind}Vos scènes de ménage, allez les faire ailleurs !!
+{ind}La cible va filer !?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Les médias{name:1}
+{ind}Quoi !?
+{ind}Où ça, où ça !?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Waaah !?
+{1107}{clr}{wait}{end}

@@ -1,0 +1,44 @@
+# E005B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}Hum...
+{ind}C'est bien la 2e porte, apparemment.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Elly{name:1}
+{ind}Mais pourquoi donc...
+{ind}Le talisman porte le trigramme {0a97} (cinq).
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}J'y comprends rien...
+{ind}Les calculs et les chiffres, ça a jamais été mon truc~
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Tss...
+{ind}Ça m'énerve...
+{ind}On n'a qu'à faire cracher le morceau à ce chat.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Je suis contre la maltraitance des chats.
+{ind}Comment peut-on vouloir du mal à un animal
+{ind}aussi adorable !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Bon, ce chat noir est peut-être un monstre, mais...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Porte de la régie{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}

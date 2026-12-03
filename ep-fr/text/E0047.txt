@@ -1,0 +1,109 @@
+# E0047 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}La porte rouge, c'est Sonomura (salle 1),
+{ind}la bleue, Kido (salle 2)...
+{ind}Appelez-les avec le talkie-walkie.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Je ne savais pas qu'il y avait ça à Sumaru...
+{ind}Vraiment, la ville a bien des visages
+{ind}que nous ne connaissons pas...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Même des égouts, quand c'est Nanjô
+{ind}qui les construit, ça donne ça...
+{ind}Quel curieux personnage.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Enfin, c'est bien d'avoir un allié solide.
+{ind}Et puis c'est un héritier, un vrai !
+{ind}C'est peut-être ma chance de bien me caser~ Hihi
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Voix de Maki{name:1}
+{ind}Amano-san ?
+{ind}J'ouvre bien cette porte-ci ?
+{ind}Pour l'autre, appelle Kido. À vous.
+{1107}{clr}{wait}{end}
+
+@5
+{ind}Pour l'autre, appelle Kido. À vous.
+{1208}{0002}Celle-ci, c'est OK ! À vous.
+Hmm, je réfléchis encore. À vous.
+{1109}{wait}{end}
+
+@6
+{name:11}Voix de Maki{name:1}
+{ind}Bien reçu, Roger...{067e}
+{ind}C'est à la mode, c'est vrai ? J'ouvre. Courage !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Voix de Maki{name:1}
+{ind}Bien reçu.
+{ind}Si tu choisis celle-ci, rappelle-moi.
+{ind}À vous.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Voix de Reiji{name:1}
+{ind}C'est toi...
+{ind}Cette porte-ci, t'es sûre ?
+{ind}Pour l'autre, appelle Sonomura.
+{1107}{clr}{wait}{end}
+
+@9
+{ind}Pour l'autre, appelle Sonomura.
+{1208}{0002}Celle-ci, c'est OK ! À vous.
+Hmm, je réfléchis encore. À vous.
+{1109}{wait}{end}
+
+@10
+{name:11}Voix de Reiji{name:1}
+{ind}« À vous »... ? À moi de quoi... ?
+{ind}B-bon, attends...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Voix de Reiji{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Voix de Reiji{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Voix de Reiji{name:1}
+{ind}Hé... C'est sur lequel qu'il faut appuyer ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Voix de Reiji{name:1}
+{ind}Tss, quelle plaie...
+{ind}Ooooraaah !!
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Voix de Reiji{name:1}
+{ind}Bon...
+{ind}Rappelle quand t'auras décidé,
+{ind}« à vous de quoi »...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Nanjô{name:1}
+{ind}Amano-san, on ne peut plus reculer.
+{ind}Il n'y a plus qu'à avancer !
+{1107}{clr}{wait}{end}

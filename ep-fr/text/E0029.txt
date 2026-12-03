@@ -1,0 +1,26 @@
+# E0029 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Planque de Baofu
+{end}
+
+@2
+{name:11}Voix sur écoute{name:1}
+{ind}C'est moi.{1205}{001e}
+{ind}............{1205}{003c}
+{ind}Je vois... cette chose-là...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Voix sur écoute{name:1}
+{ind}...Laissez-le... Il ne vaut même pas la peine.{1205}{003c}
+{ind}...Hm... Pas de changement dans nos plans.{1205}{003c}
+{ind}...Hm... Je vous laisse régler le reste.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Tatsuzô... Sudô...
+{ind}Avec qui parle-t-il, bon sang...
+{1107}{clr}{wait}{end}

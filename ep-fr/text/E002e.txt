@@ -1,0 +1,83 @@
+# E002e - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Vieil inspecteur{name:1}
+{ind}Encore interroger l'entourage des victimes...
+{ind}Ils feraient mieux de nous laisser faire...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Jeune inspecteur{name:1}
+{ind}Encore ?
+{ind}Il croit vraiment coincer le Mistigri comme ça,
+{ind}monsieur le commissaire...?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Hé... C'est une catastrophe !
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Je m'en doutais...
+{ind}La prédiction de la télé est devenue une rumeur,
+{ind}et les auteurs de la malédiction, des Jokers...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}On ne peut pas compter sur la police...
+{ind}Avec cette méthode d'enquête,
+{ind}il n'y aura que plus de victimes...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Héhé... Te voilà bien découragé...
+{ind}Allez, reste sagement à la maison.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Hors de question...
+{ind}Plutôt rendre mon insigne que fermer les yeux.
+{ind}Je viens avec vous.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Fais comme tu veux...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Voix d'Ulala{name:1}
+{ind}Ma-ya... vite... sauve-toi !
+{ind}Avant que... je change...!!
+{ind}Dé... pêche...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Quoi...?
+{ind}Elle aurait fait la malédiction du Joker,
+{ind}elle aussi !?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Si c'est le cas, Serizawa-kun va devenir une
+{ind}meurtrière... Qui pourrait-elle vouloir tuer !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}L'escroc au mariage... Il n'aura pas utilisé
+{ind}son vrai nom... Vous l'avez déjà vu !?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}N'importe quoi peut aider, essaie de te souvenir...
+{1107}{clr}{wait}{end}

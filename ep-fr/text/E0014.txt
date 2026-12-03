@@ -1,0 +1,100 @@
+# E0014 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Tatsuya Sudô{name:1}
+{ind}Tu te souviens de "l'autre côté", maintenant ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Tatsuya Sudô{name:1}
+{ind}Ah bon...
+{end}
+
+@2
+{ind}Pauvre gamin, quand même.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Tatsuya Sudô... c'est bien ça ?{1205}{001e}
+{end}
+
+@4
+{ind}Les meurtres en série... et ceux d'il y a dix ans...
+{ind}C'est bien toi qui les as commis...?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Tatsuya Sudô{name:1}
+{ind}Ceux d'avant ?
+{end}
+
+@6
+{ind}Ah... ça me rappelle des souvenirs.
+{end}
+
+@7
+{ind}Les incendies, ça leur suffisait pas... aux ondes.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Tatsuya Sudô{name:1}
+{ind}Il leur fallait un sacrifice, qu'elles disaient.
+{end}
+
+@9
+{ind}Comme ça, la poitrine ouverte, tout vivant...
+{end}
+
+@10
+{ind}Et avant, on coupe les tendons pour qu'il bouge plus.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Ordure...
+{end}
+
+@12
+{ind}Enfermé ici pendant dix ans... D'où est-ce
+{ind}que tu tiens un pouvoir pareil ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Tatsuya Sudô{name:1}
+{ind}Le Kotodama. Le pouvoir des mots.
+{end}
+
+@14
+{ind}Tu connais, non ?
+{ind}Tu le dis, et ça se réalise.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Tatsuya Sudô{name:1}
+{ind}Les ondes, elles me disent tout...
+{end}
+
+@16
+{ind}C'est mon salaud de père qui m'a fait ça.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Le Kotodama...? Les rumeurs...?{1205}{001e}
+{end}
+
+@18
+{ind}Tu dis que ton père Tatsuzô t'a fait ça ?
+{ind}Alors pourquoi veut-il ta peau ?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Tatsuya Sudô{name:1}
+{ind}Chhhhhhh...
+{end}
+
+@20
+{ind}Ça vient des types dehors.
+{1107}{clr}{wait}{end}

@@ -1,0 +1,73 @@
+# E003e - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Elle va bien ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Elle est juste évanouie, on dirait...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Il s'est enfui...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Merde...!
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Hé...
+{ind}Ce qu'il a dit... c'est vrai ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Et si c'est vrai, ça change quoi...?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}À Taïwan, on les traque pour "épurer" le pays.
+{end}
+
+@7
+{ind}Peu importe combien de crapules on tue, on
+{ind}devrait me remercier, pas me faire la morale !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Ou alors, je suis recherché par Interpol ?
+{end}
+
+@9
+{ind}De toute façon, ça dépasse les compétences
+{ind}de ta petite brigade de quartier !
+{end}
+
+@10
+{ind}Reste en dehors de ça, {tatsuya}...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Tu en sais long sur les coulisses
+{ind}de la police et de la mafia...
+{ind}Qui es-tu, au juste...?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Arrêtez, tous les deux...
+{end}
+
+@13
+{ind}Il faut vite emmener cette petite à la Velvet Room...
+{1107}{clr}{wait}{end}

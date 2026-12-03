@@ -1,0 +1,8 @@
+# E001D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Allez, allez,
+{ind}arrêtez de pleurnicher et filez vite !
+{clr}{wait}{end}

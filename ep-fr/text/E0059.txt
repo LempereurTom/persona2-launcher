@@ -1,0 +1,119 @@
+# E0059 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}5 donne 2... {0a97} donne {0a94}...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Ici, le talisman du studio 2 porte {0a97}...
+{ind}soit 5, et dans le monde réel, le studio 5 porte
+{ind}{0a94}... soit 2.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Si le studio 2 était une fausse piste...
+{ind}c'est le monde réel qui dit vrai ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Elly{name:1}
+{ind}Il y a peut-être une règle secrète...
+{ind}Si on la perçait, on n'aurait plus besoin
+{ind}de déranger Brown et les autres...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Mais si c'est le monde réel qui a raison,
+{ind}on n'a qu'à revenir ici à chaque fois
+{ind}pour que Brown et les autres nous le disent ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Tss... J'ai pas envie de m'embêter avec ça...
+{ind}Y a pas moyen de faire autrement ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Rrrh~
+{ind}Tous ces chiffres et ces symboles mélangés,
+{ind}ça me donne des démangeaisons !!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Réfléchir, ou revenir ici à chaque fois...
+{ind}Amano, tu veux bien y réfléchir aussi ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}L'« envers », l'« endroit », c'est compliqué...
+{ind}L'envers, d'accord, mais rien n'a l'air retourné.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Elly{name:1}
+{ind} ~1 {ind}~~2~~{ind}~~3~~{ind}~4~{ind}~5~~~{ind}~6~~{ind}~7~~{ind}~8
+{ind}{0a93}{ind}{0a94}{ind}{0a95}{ind}{0a96}{ind}{0a97}{ind}{0a98}{ind}{0a99}{ind}{0a9a}
+{ind}L'ordre des trigrammes, c'est bien celui-là...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Elly{name:1}
+{ind}Normalement, en passant les portes dans cet ordre,
+{ind}on devrait briser le Qi Men Dun Jia...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Brown{name:1}
+{ind}Le talisman {0a94} (2), je l'ai vu
+{ind}sur la porte du studio 5 !
+{ind}Allez, souris, c'est deux fois mieux~ !
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Yukino{name:1}
+{ind}Le talisman {0a95} (3) était collé
+{ind}sur la porte du studio 3 !
+{ind}Eh ben, Maya-san, tu en baves...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Brown{name:1}
+{ind}Trouvé, trouvé !
+{ind}Le talisman {0a96} (4), porte du studio 7 !
+{ind}On y court quatre à quatre~ hé hé !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Yukino{name:1}
+{ind}Le talisman {0a97} (5), c'est au studio 2 !
+{ind}Comme d'habitude, let's go, Maya-san !
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Brown{name:1}
+{ind}Le talisman {0a98} (6), c'est au studio 6 !
+{ind}Six ça tourne mal, c'est la faute à pas d'chance~
+{ind}Déhihihihi !
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Yukino{name:1}
+{ind}Le talisman {0a99} (7), apparemment au studio 4 !
+{ind}« Sept fois à terre, huit fois debout », courage !
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Brown{name:1}
+{ind}Le talisman {0a9a} (8), c'est au studio 8 !
+{ind}Et ça, c'est du huit-de-huit~ hé hé !!
+{ind}Alors, ma blague ? Déhihihihi !
+{1107}{clr}{wait}{end}

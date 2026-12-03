@@ -1,0 +1,125 @@
+# E0049 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}Je l'ai appris récemment : nous avons recruté
+{ind}les techniciens et le savoir-faire de SEBEC
+{ind}pour poursuivre les recherches avec l'État...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nanjô{name:1}
+{ind}Le système DEVA de Kandori, qui distord l'espace,
+{ind}et ses autres recherches pourraient rapporter
+{ind}des sommes énormes, une fois exploités...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Nanjô{name:1}
+{ind}C'est ainsi que le lien avec Tatsuzô s'est fait.
+{ind}Sans connaître le Nouvel Ordre, nous avons
+{ind}fini par en devenir les complices...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Nanjô{name:1}
+{ind}Quelle bêtise...
+{ind}Quand je pense à ceux qui ont vécu cette affaire,
+{ind}je ne pourrai jamais assez m'en excuser...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}On dirait qu'il n'y a que des maladroits, ici.
+{ind}Maladroits pour vivre... je veux dire.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}« La politique ne se fait pas qu'avec des beaux
+{ind}principes », hein... C'est l'excuse de ceux
+{ind}qui regardent d'en haut. Moi, je l'accepte pas...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Devenir adulte, c'est peut-être apprendre
+{ind}plein de trucs pas propres...
+{ind}Tromper les gens, se servir d'eux...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Et au final, on se ment à soi-même,
+{ind}et on ne comprend plus rien...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Voix de Maki{name:1}
+{ind}On dirait que c'est la dernière porte... J'ouvre ?
+{1107}{clr}{wait}{end}
+
+@9
+{ind}On dirait que c'est la dernière porte... J'ouvre ?
+{1208}{0002}Oui...
+Attends... un peu.
+{1109}{wait}{end}
+
+@10
+{name:11}Voix de Maki{name:1}
+{ind}Amano-san...
+{ind}Nanjô et moi......{1205}{001e}
+{ind}Prends soin de Nanjô. Fais bien attention...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Voix de Maki{name:1}
+{ind}Entendu... Rappelle-moi quand tu auras choisi.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Voix de Reiji{name:1}
+{ind}Ça a l'air d'être la dernière porte... J'ouvre ?
+{1107}{clr}{wait}{end}
+
+@13
+{ind}Ça a l'air d'être la dernière porte... J'ouvre ?
+{1208}{0002}Oui... ouvre.
+Attends... un peu.
+{1109}{wait}{end}
+
+@14
+{name:11}Voix de Reiji{name:1}
+{ind}Compris...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Voix de Reiji{name:1}
+{ind}Dis...
+{ind}J'ai pas le droit de te demander ça, mais...
+{ind}Je compte sur toi pour Nanjô...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Voix de Reiji{name:1}
+{ind}Il est malin, mais il s'emporte vite.
+{ind}Veille à ce qu'il fasse pas de bêtise...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Voix de Reiji{name:1}
+{ind}Ouais... prends ton temps pour décider.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Nanjô{name:1}
+{ind}Amano-san, on ne peut plus reculer.
+{ind}Il n'y a plus qu'à avancer !
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Nanjô{name:1}
+{ind}Amano-san, on ne peut plus reculer.
+{ind}Il n'y a plus qu'à avancer !
+{1107}{clr}{wait}{end}

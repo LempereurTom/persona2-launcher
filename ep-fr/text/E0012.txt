@@ -1,0 +1,121 @@
+# E0012 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Kyaaaaaaah !
+{ind}E-encore un mort !!
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Gueule pas comme ça...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Pas des civils... ils sont tous armés.
+{ind}Des Black Star... chargeurs vidés. Plaies,
+{ind}coups de couteau, contusions, crânes fracturés...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Venus attaquer, tués par les démons...
+{ind}C'est à peu près ça.
+{ind}Et ce ne sont pas des Japonais.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}C'est le Tien Tao Lien...
+{ind}La mafia taïwanaise.
+{ind}Il y a une tête que je connais...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Des amis à vous...?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Répète ça... et je te troue la figure...?
+{1107}{clr}{wait}{end}
+
+@7
+{ind}Répète ça... et je te troue la figure...?
+{1208}{0002}A-arrêtez, Katsuya-san.
+A-arrête, Baofu...
+{1109}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Tss... Ces types sont les chiens de Tatsuzô.
+{ind}Il est copain avec eux depuis qu'il était
+{ind}ministre de la Justice, il y a cinq ans.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}...Attendez.
+{ind}Pourquoi une mafia liée à Tatsuzô
+{ind}attaquerait-elle l'hôpital où est son fils ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}J'en sais rien, moi.
+{ind}C'est pour ça qu'on est venus, non ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Tss... Ces types sont les chiens de Tatsuzô.
+{ind}Il est copain avec eux depuis qu'il était
+{ind}ministre de la Justice, il y a cinq ans.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}...Attendez.
+{ind}Pourquoi une mafia liée à Tatsuzô
+{ind}attaquerait-elle l'hôpital où est son fils ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}J'en sais rien, moi.
+{ind}C'est pour ça qu'on est venus, non ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Porte cassée{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Ces temps-ci, j'ai tout le temps les jambes coupées...
+{ind}Pourquoi je dois subir tout ça, moi ?
+{ind}Pourquoi les rumeurs deviennent vraies, hein...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Vu l'état des lieux, je sais pas ce qui nous attend...
+{ind}Vous êtes prêts ?
+{ind}C'est maintenant ou jamais pour faire demi-tour.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Des démons, un tueur, et maintenant la mafia...
+{ind}On est bien au Japon, ici ?
+{ind}Je n'y comprends plus rien...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Cadavre d'un mafieux taïwanais{name:9}
+{ind}Il a été tué de façon atroce...{name:1}
+{1107}{clr}{wait}{end}

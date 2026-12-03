@@ -1,0 +1,65 @@
+# E0024 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Jun{name:1}
+{ind}C-c'est grave, on perd de l'altitude à toute vitesse !
+{end}
+
+@1
+{ind}On va s'écraser !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Hé, qu'est-ce que tu...
+{end}
+
+@3
+{ind}Waaaaaaaaaah...!?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Si vous tenez à la vie, sautez tous...!
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Jun{name:1}
+{ind}Euh...
+{end}
+
+@6
+{ind}C'est mon trésor, mais... pour te remercier
+{ind}de nous avoir sauvés, tu veux bien le prendre ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Jun{name:1}
+{ind}Je dois... te le donner.
+{ind}J'ai ce sentiment...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}.........{1205}{003c}
+{end}
+
+@9
+{ind}Désolé, je n'ai rien à t'offrir en retour...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}Il est encore temps...{1205}{001e}
+{ind}N'écoute rien... Ne regarde rien...
+{end}
+
+@11
+{ind}Et tu pourras retrouver ta vie d'avant...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Adieu...
+{1107}{clr}{wait}{end}

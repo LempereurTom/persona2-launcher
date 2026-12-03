@@ -1,0 +1,124 @@
+# E0040 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Sneak{name:1}
+{ind}Le temps presse... Écoutez sans vous retourner.
+{ind}Je ne peux pas encore vous montrer mon visage...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Sneak{name:1}
+{ind}Comme vous le savez... la police et la mafia
+{ind}servent en fait l'organisation de l'ombre
+{ind}dirigée par Tatsuzô.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Sneak{name:1}
+{ind}Pas seulement la police... Les médias,
+{ind}les télécoms, les grands groupes du pays :
+{ind}le "Nouvel Ordre" a des racines partout...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Le "Nouvel Ordre"...?
+{ind}Quel est son but ? Que manigance Tatsuzô !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Sneak{name:1}
+{ind}Question légitime... mais par où commencer...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Si vous ne parlez pas, j'irai au commissariat
+{ind}faire cracher Shimazu et Togashi moi-même.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Sneak{name:1}
+{ind}Non...!
+{ind}Seul, vous n'y arriverez pas !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Sneak{name:1}
+{ind}Ils sont hors d'atteinte de la loi...
+{ind}Si vous agissez maintenant,
+{ind}vous finirez comme votre père...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Vous connaissez... mon père !?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Sneak{name:1}
+{ind}.........
+{ind}Pour l'instant, ils vous sous-estiment encore...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Sneak{name:1}
+{ind}Trouvez des preuves du complot et dénoncez
+{ind}Tatsuzô par les voies légitimes... Tout l'État
+{ind}et toute la police ne sont pas à sa botte.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Sneak{name:1}
+{ind}En fait, d'autres que vous enquêtent
+{ind}aussi sur l'organisation...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Sneak{name:1}
+{ind}Je suis seul à le savoir, normalement.
+{ind}Alliez-vous avec eux, échangez vos infos...
+{ind}Je vous laisse leurs photos.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Attendez...!
+{ind}J'ai encore des questions...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}C'est... des photos volées ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Ça sent l'embrouille... Je lui fais pas confiance.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Non...
+{ind}On peut sans doute lui faire confiance...
+{ind}C'était la voix d'un homme plein de remords...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ulala{name:1}
+{ind}N'empêche, avec juste ces photos,
+{ind}on va jamais les trouver...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Ulala{name:1}
+{ind}Ah ! J'ai une idée !
+{ind}Il suffit de lancer une rumeur.
+{ind}Allez, on va chez Kuzunoha !
+{1107}{clr}{wait}{end}

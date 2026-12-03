@@ -1,0 +1,320 @@
+# E0045 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Homme austère{name:1}
+{ind}Faites-les entrer...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Vous y êtes allés fort, tous les deux...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Hmpf !
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Tss... !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Voici Kei Nanjô, qui loue cette chambre,
+{ind}et son amie, Eriko Kirishima.
+{ind}Je leur ai à peu près expliqué notre situation.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Nanjô{name:1}
+{ind}Enchanté... Je suis Kei Nanjô.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Kei Nanjô{name:1}
+{ind}{name:9}Héritier du groupe Nanjô, un des plus grands
+{ind}conglomérats du Japon. Manieur de Persona
+{ind}éveillé lors de l'affaire SEBEC, il y a trois ans.{name:1}
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Elly{name:1}
+{ind}Nice to meet you.
+{ind}Je suis Eriko Kirishima.
+{ind}Appelez-moi Ellie (Elly), je vous en prie.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Eriko Kirishima{name:1}
+{ind}{name:9}Manieuse de Persona éveillée, comme Nanjô,
+{ind}lors d'un incident passé. Experte en occultisme,
+{ind}revenue de l'étranger. Mannequin, mais...{name:1}
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Bon...
+{ind}Pourquoi vous fourrez votre nez
+{ind}dans les affaires du Nouvel Ordre ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Nanjô{name:1}
+{ind}Connaissez-vous un certain Hisataka Kamijô ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}De nom seulement... Le secrétaire de Tatsuzô,
+{ind}mais son passé, tout chez lui reste flou...
+{ind}Un homme comme une ombre.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Nanjô{name:1}
+{ind}En fait, ce Kamijô...
+{ind}on le soupçonne d'être Takahisa Kandori.
+{ind}C'est une rumeur dans les milieux politiques...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Le PDG de la filiale SEBEC, responsable
+{ind}de l'accident de Mikage-chô... ? On le disait
+{ind}porté disparu après cet accident...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nanjô{name:1}
+{ind}Il n'a pas disparu...
+{ind}Il y a trois ans, il a voulu détruire le monde,
+{ind}et c'est nous qui l'avons abattu...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}En suivant l'ombre d'un mort,
+{ind}vous êtes tombés sur Tatsuzô, c'est ça...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Et la demoiselle, là, aussi ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}J'enquêtais sur le lien entre les affaires
+{ind}et la divination Wang Long à la mode.
+{ind}C'est là que j'ai croisé Kei par hasard...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Elly{name:1}
+{ind}Mais en recoupant vos récits,
+{ind}j'ai compris que toutes ces affaires
+{ind}sont liées en coulisses.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Il est clair que le Nouvel Ordre a besoin
+{ind}des JOKER, pour une raison ou une autre.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Et la divination est liée à la vague JOKER...
+{ind}Ne s'en servirait-on pas pour manipuler
+{ind}l'information... les rumeurs, à grande échelle ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Nanjô{name:1}
+{ind}Les rumeurs créent des JOKER, la divination
+{ind}trie heureux et malheureux, et multiplie ceux
+{ind}qui veulent maudire... Absurde, mais c'est ça.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Ulala{name:1}
+{ind}Je vois...
+{ind}Rien n'est plus jalousé que le bonheur des autres...
+{ind}Mais pourquoi faire tout ça...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Nanjô{name:1}
+{ind}Le mieux est de le faire avouer aux intéressés.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Nanjô{name:1}
+{ind}Les JOKER enlevés auraient été transportés
+{ind}dans un laboratoire de sciences tout proche.
+{ind}Ce Kamijô y entre et sort régulièrement...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}J'ai aussi le schedule de Wang Long Chizuru.
+{ind}Elle doit enregistrer une émission
+{ind}à la télé un peu plus tard.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Katsuya{name:1}
+{ind}Alors il va falloir se séparer en deux...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Nanjô{name:1}
+{ind}J'aimerais vraiment pouvoir compter sur vous.
+{ind}Pour la voyante, on peut s'en remettre à Kirishima.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}All right.
+{ind}La chaîne de télé, je m'en charge !
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}Alors, vous m'accompagnez à la télé ?
+{ind}Le laboratoire, je le laisse à Kei.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Nanjô{name:1}
+{ind}Entendu.
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Homme austère{name:1}
+{ind}Je m'appelle Matsuoka... Une mise en garde.
+{ind}Les agissements de monsieur n'ont rien à voir
+{ind}avec le groupe Nanjô. Gravez-le-vous bien.
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Matsuoka{name:1}
+{ind}{name:9}Allure entraînée, regard perçant : le garde
+{ind}du corps de Nanjô, poli jusqu'à l'insolence.
+{ind}Il semble désapprouver ses actes...{name:1}
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Matsuoka{name:1}
+{ind}Bien entendu, pas un mot sur ses agissements.
+{ind}Sinon, il vous en coûtera.
+{ind}Ne l'oubliez surtout pas...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Ulala{name:1}
+{ind}Eh ben, c'est la classe...
+{ind}Le penthouse de l'hôtel Pléiades, forcément...
+{ind}Les riches, c'est pas pareil.
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Katsuya{name:1}
+{ind}D'habitude, je refuse que des civils s'en mêlent...
+{ind}Mais pour des manieurs de Persona,
+{ind}je n'ai pas vraiment le choix...
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Baofu{name:1}
+{ind}Dis donc, Amano...
+{ind}Qu'est-ce que tu m'as fait dire, au juste ?
+{ind}Ça veut dire quoi, « CD woman » ?
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Baofu{name:1}
+{ind}T-toi alors...
+{ind}Normal qu'elle se soit fâchée...
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Nanjô{name:1}
+{ind}Les rumeurs deviennent réalité...
+{ind}Si c'est vrai...
+{ind}Kandori... tu serais vraiment en vie... ?
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Nanjô{name:1}
+{ind}Ce laboratoire est trop surveillé pour y
+{ind}entrer par la surface. Mais on peut passer
+{ind}par la station d'épuration voisine.
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Nanjô{name:1}
+{ind}Commençons par cette station d'épuration.
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Elly{name:1}
+{ind}Mr. Kandori m'inquiète aussi, mais si
+{ind}on détourne vraiment la divination,
+{ind}je ne peux pas laisser faire Wang Long Chizuru.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Elly{name:1}
+{ind}En fait, un de nos friends est une célébrité.
+{ind}Je lui ai demandé une visite de la chaîne,
+{ind}on entrera sans problème.
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Elly{name:1}
+{ind}Allons, en route pour Aoba !
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Matsuoka{name:1}
+{ind}Une mise en garde.
+{ind}Les agissements de monsieur n'ont rien à voir
+{ind}avec le groupe Nanjô. Gravez-le-vous bien.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Matsuoka{name:1}
+{ind}Bien entendu, pas un mot sur ses agissements.
+{ind}Sinon, il vous en coûtera.
+{ind}Ne l'oubliez surtout pas...
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Enquêteur privé{name:1}
+{ind}Je surveille d'ici le cours des actions
+{ind}et les mouvements du monde politique.
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Enquêteur privé{name:1}
+{ind}Avec des adversaires pareils, impossible
+{ind}de savoir où le prochain signe apparaîtra...
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Enquêteur privé{name:1}
+{ind}L'hôtel Pléiades est connu pour
+{ind}ses élégantes boutiques de luxe...
+{ind}Y êtes-vous déjà allée ?
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Enquêteur privé{name:1}
+{ind}On y entre par l'autre côté,
+{ind}par l'entrée de l'aile sud.
+{ind}Pourquoi ne pas aller y jeter un œil ?
+{1107}{clr}{wait}{end}

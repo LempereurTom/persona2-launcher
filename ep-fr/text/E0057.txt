@@ -1,0 +1,144 @@
+# E0057 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Q-qu'est-ce que c'est que ça !?
+{ind}Qu'est-ce qui se passe !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Chat noir{name:1}
+{ind}Rrrmiaaou.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Elly{name:1}
+{ind}Wang Long Chizuru...
+{ind}Inutile de demander, c'était bien une ennemie.
+{ind}On est pris au piège du « Qi Men Dun Jia ».
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Qi... quoi ?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Elly{name:1}
+{ind}Une illusion bien réelle, cousine du feng shui...
+{ind}Il faut franchir huit portes marquées de talismans
+{ind}dans le bon ordre pour en sortir. Pas commode !
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Elly{name:1}
+{ind}Fantastic !
+{ind}C'est une première pour moi aussi~
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Euh... allô... ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Elly{name:1}
+{ind}Vu le sort, ce chat est sûrement un shikigami !
+{ind}Si tout est en noir et blanc, c'est qu'on est
+{ind}dans l'envers du monde réel... Merveilleux !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Tss...
+{ind}En gros, on est enfermés.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Si on passe ces « huit portes »
+{ind}dans l'ordre, on pourra sortir ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Elly{name:1}
+{ind}That's right ! Exactement.
+{ind}Les talismans portent les chiffres de 1 à 8,
+{ind}écrits en trigrammes.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Elly{name:1}
+{ind} ~1 {ind}~~2~~{ind}~~3~~{ind}~4~{ind}~5~~~{ind}~6~~{ind}~7~~{ind}~8
+{ind}{0a93}{ind}{0a94}{ind}{0a95}{ind}{0a96}{ind}{0a97}{ind}{0a98}{ind}{0a99}{ind}{0a9a}
+{ind}Ça donne ça, et moi, je sais les lire.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}Ils ne savaient pas que j'adore l'occult :
+{ind}c'est là que leur chance s'arrête !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Hé... ton reflet n'apparaît pas dans le miroir ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Elly{name:1}
+{ind}En magie, le miroir est vénéré depuis toujours
+{ind}comme une fenêtre sur un autre monde.
+{ind}Ce doit être le monde réel qu'on y voit.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Alors on pourrait contacter Brown et les autres,
+{ind}de l'autre côté !?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Elly{name:1}
+{ind}Avec moi, aucun souci à se faire.
+{ind}Allez, je relève le défi~ !!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Elly, une fana d'occultisme... Qui l'eût cru...
+{ind}Faut pas se fier aux apparences...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}On s'est fait avoir...
+{ind}Mais qu'un chat si mignon soit un ennemi...
+{ind}Que dois-je faire... snif...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Et ça n'arrête pas... Elle est pas drôle, celle-là...
+{ind}Je vais rater le match des Hanshin Jaguars.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Je suis fan des Hanshin, moi.
+{ind}J'ai jamais raté une retransmission.
+{ind}On se tire d'ici, et vite !
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Elly{name:1}
+{ind}D'abord {0a93}... cherchons la 1re porte.
+{ind}Let's go !
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Talisman{name:9}
+{ind}Un talisman du Qi Men Dun Jia est collé ici.
+{ind}Ils comptaient nous enfermer depuis le début...{name:1}
+{1107}{clr}{wait}{end}

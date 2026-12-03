@@ -1,0 +1,103 @@
+# E0038 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Serizawa-kun, ça va !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala recroquevillée{name:1}
+{ind}Ngh... N'appro... chez... pas...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Nous avons arrêté Yôichi Makimura.
+{end}
+
+@3
+{ind}La justice le punira.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Inutile de gâcher votre vie
+{ind}pour un homme pareil.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}{tatsuya} a raison, il vaut pas la peine d'être tué...
+{end}
+
+@6
+{ind}Avec tout ce qu'il a fait, il en prendra pour dix ans.
+{end}
+
+@7
+{ind}Alors...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala recroquevillée{name:1}
+{ind}Ma... ya... est... là...?
+{1107}{clr}{wait}{end}
+
+@9
+{ind}Ma... ya... est... là...?
+{1208}{0002}U-Ulala...?
+Je suis là, Ulala !
+{1109}{wait}{end}
+
+@10
+{name:11}Ulala Joker{name:1}
+{ind}Tu as enfin compris ?
+{end}
+
+@11
+{ind}Celle que je veux tuer, c'est toi, Ma-ya{067e}
+{end}
+
+@12
+{ind}Ahahahahahaha !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Un Joker !?
+{ind}Elle... grandit...!?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Eh ben...
+{ind}"La femme est un démon", on dit pas ça pour rien...
+{ind}Allez, on va la réveiller, celle-là...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala Joker{name:1}
+{ind}Idiote... T'as toujours pas compris ?
+{end}
+
+@16
+{ind}Celle que je veux tuer, c'est toi, Ma-ya !
+{end}
+
+@17
+{ind}Ahahahahahaha !
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Un Joker !?
+{ind}Elle... grandit...!?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}"La femme est un démon", hein... Misère...
+{ind}Pas le choix...
+{ind}On va la réveiller, celle-là...
+{1107}{clr}{wait}{end}

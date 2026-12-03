@@ -1,0 +1,64 @@
+# E004F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}Le laboratoire...
+{ind}Si on peut voir leurs données, on saura
+{ind}ce qu'ils étudiaient ici.
+{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Donne-moi trois minutes...
+{ind}Je vais te sortir le trésor.
+{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}C'est... !?
+{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}« Recherche fondamentale sur la séparation du
+{ind}JOKER et de son porteur »... « Greffe de nerfs
+{ind}spinaux humains pour piloter un bipède »...
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Séparer le JOKER de son porteur... ?
+{ind}Mais pour quoi faire !?
+{clr}{wait}{end}
+
+@5
+{name:11}Nanjô{name:1}
+{ind}Attendez.
+{ind}C'est écrit qu'il y a une recherche d'origine.
+{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}« Éveil artificiel de la Persona : recherche
+{ind}appliquée et théorie » — Takahisa Kandori
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nanjô{name:1}
+{ind}Kandori... !
+{ind}La rumeur... était donc vraie... !?
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}...Trop long à lire maintenant.
+{ind}Je copie tout sur un disque dur
+{ind}et je plante les données d'origine.
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Attends...
+{ind}C'est quoi, ce gros truc là-bas...
+{clr}{wait}{end}

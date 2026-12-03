@@ -1,0 +1,104 @@
+# E0048 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}Kirishima s'est donné une peine bien inutile...
+{ind}Je ne les avais pas contactés, justement
+{ind}parce qu'ils sont trop liés à Kandori...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nanjô{name:1}
+{ind}Mais ils le savent, et ils ont sans doute
+{ind}retenu leur envie de venir eux-mêmes...
+{ind}Ce sont bien ceux que j'estime...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Une relation où l'on se comprend sans mots...
+{ind}J'envie un peu Nanjô.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Je sais pas trop...
+{ind}Au fond, l'être humain est toujours seul...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Toi et moi aussi, ça fait un bail, hein...
+{ind}Bon, une relation, ça se mesure pas
+{ind}à sa durée, de toute façon.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Voix de Maki{name:1}
+{ind}Que me voulez-vous, messire ?
+{ind}Je rigole !
+{ind}Cette porte-ci, c'est bien ça ?
+{1107}{clr}{wait}{end}
+
+@6
+{ind}Cette porte-ci, c'est bien ça ?
+{1208}{0002}Je choisis celle-ci, messire ! Je rigole{067e}
+Patientez, messire ! Je rigole{067e}
+{1109}{wait}{end}
+
+@7
+{name:11}Voix de Maki{name:1}
+{ind}Hihi... je l'aime bien, cette ville...
+{ind}Et on a l'air de bien s'entendre...
+{ind}Bon, j'ouvre.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Voix de Maki{name:1}
+{ind}Hihi... je l'aime bien, cette ville...
+{ind}Et on a l'air de bien s'entendre...
+{ind}Rappelle-moi quand tu auras choisi.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Voix de Reiji{name:1}
+{ind}Comment ça va... ?
+{ind}J'ouvre celle-là, alors ?
+{1107}{clr}{wait}{end}
+
+@10
+{ind}J'ouvre celle-là, alors ?
+{1208}{0002}Let's go ! À vous.
+Hmm, attends encore un peu. À vous.
+{1109}{wait}{end}
+
+@11
+{name:11}Voix de Reiji{name:1}
+{ind}Bon, attends...
+{ind}Doryaaaaaah !!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Voix de Reiji{name:1}
+{ind}Gwah... !
+{ind}Ça m'a secoué... Pas mal.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Voix de Reiji{name:1}
+{ind}Tss... Je vais finir tout rouillé...
+{ind}Rappelle quand t'auras décidé...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nanjô{name:1}
+{ind}Amano-san, on ne peut plus reculer.
+{ind}Il n'y a plus qu'à avancer !
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nanjô{name:1}
+{ind}Amano-san, on ne peut plus reculer.
+{ind}Il n'y a plus qu'à avancer !
+{1107}{clr}{wait}{end}

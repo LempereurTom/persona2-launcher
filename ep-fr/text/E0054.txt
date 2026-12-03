@@ -1,0 +1,130 @@
+# E0054 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ginji{name:1}
+{ind}Qu'est-ce que vous voulez, mesdemoiselles ?
+{ind}Je sais que je suis la star du moment, mais
+{ind}me suivre jusqu'en loge, c'est un peu fort.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ginji Sasaki{name:1}
+{ind}{name:9}Jeune producteur des MUSES, dont le succès
+{ind}a été prédit par la divination.
+{ind}On croit l'avoir déjà vu, et c'est agaçant...{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ginji{name:1}
+{ind}Qu'est-ce que vous voulez, mesdemoiselles ?
+{ind}Je sais que je suis la star du moment, mais
+{ind}me suivre jusqu'en loge, c'est un peu fort.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Lisa{name:1}
+{ind}Haa...
+{ind}Fuu...
+{ind}Hoo...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Lisa Silverman{name:1}
+{ind}{name:9}Membre des MUSES, groupe de lycéennes
+{ind}lancé par Sasaki.
+{ind}Elle aussi, on croit la connaître depuis longtemps...{name:1}
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Lisa{name:1}
+{ind}Haa...
+{ind}Fuu...
+{ind}Hoo...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Mami{name:1}
+{ind}Lisa s'inquiète pour {tatsuya}-senpai qui a disparu...
+{ind}Elle n'a pas le moral.
+{ind}Elle l'aime depuis toujours, sans lui avoir parlé...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Mami Shibata{name:1}
+{ind}{name:9}Meilleure amie de Lisa, surnommée Asacchi.
+{ind}Élève du lycée Seven, comme Lisa.{name:1}
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Mami{name:1}
+{ind}Lisa s'inquiète pour {tatsuya}-senpai qui a disparu...
+{ind}Elle n'a pas le moral.
+{ind}Elle l'aime depuis toujours, sans lui avoir parlé...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Miho{name:1}
+{ind}Allez, Lisa, souris un peu~
+{ind}La divination t'a rendue idole, quand même~
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Miho{name:1}
+{ind}Je demanderai à Chizuru pour {tatsuya}-senpai~
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Miho Ogishima{name:1}
+{ind}{name:9}Meilleure amie de Lisa, surnommée Mipo.
+{ind}Élève du lycée Seven, comme Lisa.{name:1}
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Miho{name:1}
+{ind}Allez, Lisa, souris un peu~
+{ind}La divination t'a rendue idole, quand même~
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Miho{name:1}
+{ind}Je demanderai à Chizuru pour {tatsuya}-senpai~
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}C'est pas ici, on dirait...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}« Elle aime {1121} et s'inquiète pour lui »... ?
+{ind}Quelle charmante jeune fille...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Mais... si ça finit en mariage,
+{ind}avec une vedette, ce sera un sacré scandale...
+{ind}Et elle a tout l'air d'une étrangère...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Parle-t-elle japonais... et les fiançailles... ?
+{ind}Il faudrait se renseigner... marmonne, marmonne...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ulala{name:1}
+{ind}Waouh, Ginji Sasaki et les MUSES !
+{ind}Hé, Maya, un autographe, vite !
+{ind}En le revendant, on se fait un bon pécule !
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Les MUSES...
+{ind}Les déesses de la musique, en Greece (Grèce).
+{ind}Elles sont mignonnes, ça va faire un hit.
+{1107}{clr}{wait}{end}

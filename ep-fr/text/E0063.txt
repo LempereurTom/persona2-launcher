@@ -1,0 +1,74 @@
+# E0063 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}C'est bon.
+{ind}Ni le chat noir ni cet homme.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Dis, Elly...
+{ind}L'« autre » dont parlait ce harceleur, c'est qui... ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Si quelque chose te tracasse, raconte.
+{ind}Je suis là pour t'écouter.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Elly{name:1}
+{ind}Pardon de vous avoir inquiétés...
+{ind}Celui dont il parlait,
+{ind}c'est sûrement « lui »...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Elly{name:1}
+{ind}Un classmate du high school...
+{ind}Je « lui » ai fait une promesse :
+{ind}qu'on se reverrait une fois nos rêves réalisés...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Je vois... Ce garçon...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Elly{name:1}
+{ind}Mais comment cet homme peut-il savoir pour « lui »...
+{ind}Je vais devenir folle...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Je vois... Je commence à piger...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}La prochaine fois que l'homme ou le chat apparaît...
+{ind}Malmener un chat ne me plaît guère, mais...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}C'est touchant...
+{ind}Je suis à fond derrière toi, Elly.
+{ind}Une femme, c'est en amour qu'elle brille !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Elly{name:1}
+{ind}« Lui », on s'est battus ensemble il y a trois ans...
+{ind}Comme promis, je suis devenue mannequin, mais...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Porte de la régie{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}

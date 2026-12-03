@@ -1,0 +1,45 @@
+# E0010 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Serveur blasé{name:1}
+{ind}Bienvenue.
+{ind}Rabbit, c'est ça. Ouais, on m'a prévenu.
+{ind}Prenez la machine rouge, là-bas.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Je vois comment vous avez survécu.
+{ind}Trois manieurs de Persona, ça m'étonne. >Rabbit
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Hé...
+{ind}Comment t'as deviné !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}C'est... une Persona...!?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Vous venez à peine de devenir manieurs de Persona...
+{ind}Vous ne savez pas maîtriser votre énergie.
+{ind}Ça se voit comme le nez au milieu de la figure...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}{name:9}Chasseur de micros, il tient aussi une page web
+{ind}sur les rumeurs et récolte des infos dans l'ombre.
+{ind}Il serait taïwanais, paraît-il...{name:1}
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Suivez-moi...
+{1107}{clr}{wait}{end}

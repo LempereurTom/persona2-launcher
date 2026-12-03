@@ -1,0 +1,102 @@
+# E0036 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Que s'est-il passé ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Employée{name:1}
+{ind}Une cliente a mis tout le monde dehors
+{ind}et s'est enfermée dans la salle...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Serizawa... Ulala Serizawa ?
+{ind}Comment était-elle ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Employée{name:1}
+{ind}Vous êtes de la police...?
+{ind}Elle avait l'air de beaucoup souffrir.
+{ind}Mais elle hurlait "N'approchez pas !"...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Cette salle, on peut pas l'ouvrir de dehors ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Employée{name:1}
+{ind}Je ne trouve pas l'employé qui a le double.
+{ind}Il devrait pourtant être encore ici...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Je vois.
+{ind}Nous sommes des amis de Mlle Serizawa.
+{ind}Laissez-nous faire.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Il s'est passé quelque chose, c'est sûr...
+{ind}Il faut trouver l'employé qui a le double...
+{ind}Dépêchons-nous, Amano-kun.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Nous avons le double. Allons vite voir
+{ind}comment va Serizawa-kun.
+{ind}Vous êtes amies intimes, n'est-ce pas ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Elle est vraiment devenue un Joker...?
+{ind}Bah, au pire, on la laisse tuer ce type,
+{ind}et elle sera calmée.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Makimura{name:1}
+{ind}J-j'ai besoin d'aller aux toilettes...!
+{ind}J-je vais pas m'enfuir, hein...
+{ind}C-c'est non...?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Même la police est là...
+{ind}J'espère que ça ne va pas faire un scandale...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Employée{name:1}
+{ind}Je me demande si Mlle Serizawa va bien...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Client{name:1}
+{ind}Les filles se disputaient, j'ai voulu calmer
+{ind}le jeu... et on s'est tous fait jeter dehors.
+{ind}Quelle force elle a...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Client{name:1}
+{ind}Je n'ai l'air de rien, mais j'ai de la force.
+{ind}Et même à deux costauds, on n'a rien pu faire.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Cliente{name:1}
+{ind}On parlait de l'émission de télé, et d'un coup,
+{ind}elle est devenue toute pâle et nous a chassées.
+{1107}{clr}{wait}{end}

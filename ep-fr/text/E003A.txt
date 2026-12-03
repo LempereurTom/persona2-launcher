@@ -1,0 +1,100 @@
+# E003A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Igor{name:1}
+{ind}Le Joker est l'ombre du coeur...
+{ind}Le coeur n'existe que par la lumière et l'ombre.
+{ind}On ne peut pas simplement l'effacer.
+{clr}{wait}{end}
+
+@1
+{name:11}Igor{name:1}
+{ind}Il est retourné dans la mer de l'inconscient,
+{ind}mais il ressurgira à la moindre faille du coeur.
+{ind}La suite dépend de Mlle Serizawa.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Mm...
+{ind}M... Ma-ya...?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Vous voilà réveillée...
+{ind}Serizawa-kun, vous pouvez être rassurée.
+{ind}Mais...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}"La suite dépend de moi"... c'est ça ?
+{ind}J'ai un peu... entendu...
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Vraiment pardon... Ma-ya...
+{ind}Je peux pas te demander de me pardonner...
+{ind}mais... je peux venir avec vous...?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}C'est que...
+{ind}Ma grand-mère m'a toujours dit
+{ind}de rembourser mes dettes...
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Merci... Ma-ya...
+{clr}{wait}{end}
+
+@8
+{name:11}Voix d'Anna{name:1}
+{ind}Allô... Amano-san ?
+{ind}C'est... Anna Yoshizaka... J'ai eu ton numéro
+{ind}par une certaine Mayuzumi, de ton magazine...
+{clr}{wait}{end}
+
+@9
+{name:11}Voix d'Anna{name:1}
+{ind}Noriko est soudain devenue un Joker...
+{ind}Quelqu'un l'a enlevée.
+{ind}Elle a dû faire la malédiction...
+{clr}{wait}{end}
+
+@10
+{name:11}Voix d'Anna{name:1}
+{ind}Il paraît que les gens enlevés comme elle
+{ind}sont emmenés dans un club, le Zodiac...
+{ind}J'y vais tout de suite.
+{clr}{wait}{end}
+
+@11
+{name:11}Voix d'Anna{name:1}
+{ind}C'est pour te remercier pour la tour de l'horloge...
+{ind}Salut.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}C'était donc cette Noriko qui avait commandité
+{ind}le meurtre du chauffard et celui du proviseur...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Mais pourquoi enlever ceux
+{ind}qui ont fait la malédiction du Joker !?
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}On le saura en allant à ce club...
+{ind}Allons-y vite.
+{ind}J'ai un mauvais pressentiment...
+{clr}{wait}{end}

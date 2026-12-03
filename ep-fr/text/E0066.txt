@@ -1,0 +1,65 @@
+# E0066 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Sumaru TV, studio 1
+{end}
+
+@2
+{name:11}Présentateur{name:1}
+{ind}Eh bien, demandons maintenant à Wang Long Chizuru
+{ind}de prédire l'issue de l'affaire JOKER
+{ind}qui agite toute la ville.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Wang Long Chizuru{name:1}
+{ind}Ngh... !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Junko Kurosu{name:1}
+{ind}Ça va... Chizuru ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Wang Long Chizuru{name:1}
+{ind}Mon shikigami a été abattu...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Junko Kurosu{name:1}
+{ind}Pardon... ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Wang Long Chizuru{name:1}
+{ind}Non... ce n'est rien.
+{ind}Juste un petit vertige...
+{ind}Continuons.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Wang Long Chizuru{name:1}
+{ind}Ô douze dragons de la terre, envoyés du Ciel...
+{ind}Joka, qui révèle les malheurs et les souillures,
+{ind}Fukki, qui révèle le bonheur...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Wang Long Chizuru{name:1}
+{ind}Révélez-moi l'issue de l'affaire ! Kyûkyû nyoritsuryô !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Wang Long Chizuru{name:1}
+{ind}Oh... que vois-je !?
+{ind}Le signe de Joka sur tous les dragons gardiens !!
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Wang Long Chizuru{name:1}
+{ind}Ainsi, les possédés par le JOKER
+{ind}vont encore se multiplier !!
+{ind}Purifions la souillure avant qu'il soit trop tard !!
+{1107}{clr}{wait}{end}

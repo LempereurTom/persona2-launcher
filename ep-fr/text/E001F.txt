@@ -1,0 +1,9 @@
+# E001F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Allez, allez, à pleurer comme ça, vous allez y
+{ind}rester ! Filez vite sur le toit.
+{ind}Et ne perdez pas vos copains de vue.
+{clr}{wait}{end}

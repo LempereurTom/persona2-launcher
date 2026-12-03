@@ -1,0 +1,166 @@
+# E0013 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Ces photos au mur...
+{ind}Ce sont toutes des victimes des meurtres en série...
+{ind}Le fils de Sudô est bien le Mistigri, on dirait...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'il y a... Amano ?
+{ind}T'es toute pâle...
+{ind}Ce poème, là, ça te fait quelque chose...?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}"L'Oracle de Maia"...?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Aux Pléiades du ciel, le temps figé s'éveille,
+{ind}Fête des ombres dansantes, chant d'un pays lointain,
+{ind}Le feu de l'expiation illumine les cieux...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Le rugissement du lion résonne en tous lieux...
+{ind}Aux enfers brillent cinq crânes...
+{ind}Aux cieux brille la sainte croix...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Quand l'étoile montée au ciel s'arrêtera,
+{ind}Le coeur de la vierge de Maia cessera de battre,
+{ind}Ne restera que le paradis sur terre...
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}Et le temps recommencera...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce que ça veut dire...?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}La croix céleste... C'est le Grand Cross
+{ind}de cet été...?
+{ind}C'est... une sorte de prophétie...?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Quand toutes les planètes s'alignent en croix...?
+{ind}Mais il ne s'est rien passé, si...?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Qu'avez-vous, Amano-kun ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Ta poitrine te fait encore mal, Ma-ya ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Encore...?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}Depuis qu'elle a vu le garçon du déjà-vu, elle a
+{ind}une drôle de marque sur la poitrine qui lui fait mal.
+{ind}Elle ne sait pas d'où ça vient...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}"Ça va mieux", hein...
+{ind}T'es vraiment sûre que ça va ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}C'est pas normal, ici...
+{ind}L'ambiance de la pièce vous a tapé sur le système.
+{ind}On avance.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala{name:1}
+{ind}Q-qu'est-ce que c'est que cet oeil géant... Beurk !
+{ind}Nyar... quelque chose, c'est marqué...
+{ind}J'arrive pas à lire cette écriture...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Il avait l'air de vous connaître...
+{ind}Mais que sait-il donc de vous...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Je comprends que Sudô ait voulu le cacher...
+{ind}Avec un fils aussi cinglé, on peut pas lui en vouloir.
+{ind}Tel père, tel fils...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Oracle de Maia{name:1}
+{ind}{name:9}Aux Pléiades du ciel, le temps figé s'éveille,
+{ind}Fête des ombres dansantes, chant d'un pays lointain,
+{ind}Le feu de l'expiation illumine les cieux...{name:1}
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Oracle de Maia{name:1}
+{ind}{name:9}Le rugissement du lion résonne en tous lieux...
+{ind}Aux enfers brillent cinq crânes...
+{ind}Aux cieux brille la sainte croix...{name:1}
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Oracle de Maia{name:1}
+{ind}{name:9}Quand l'étoile montée au ciel s'arrêtera,
+{ind}Le coeur de la vierge de Maia cessera de battre,
+{ind}Ne restera que le paradis sur terre...{name:1}
+{clr}{wait}{name:11}Oracle de Maia{name:1}
+{ind}{name:9}Et le temps recommencera...{name:1}
+{1107}{clr}{wait}{end}
+
+@22
+{ind}{name:9}J'ai déjà entendu ça quelque part...
+{ind}La marque sur ma poitrine me lance...{name:1}
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Photos au mur{name:1}
+{ind}{name:9}Les photos des victimes des meurtres.{name:1}
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Brouillon du poème{name:1}
+{ind}{name:9}Le même texte que le poème à l'encre noire...
+{ind}Ça donne un très mauvais pressentiment...{name:1}
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce... que c'est...?
+{1107}{clr}{wait}{end}

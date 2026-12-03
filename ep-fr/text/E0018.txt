@@ -1,0 +1,52 @@
+# E0018 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Ah, le voilà !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Dis donc, toi !
+{ind}Pourquoi tu disparais au moment crucial !?
+{ind}À cause de toi...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Vous avez vos raisons, on dirait...
+{ind}Vous le connaissiez ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Laisse tomber... Même sans nous, ils finiront
+{ind}par le savoir. Et puis, un carnage pareil...
+{ind}tu comptes l'expliquer comment ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Je suis policier.
+{ind}Je ne peux pas fermer les yeux.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Héhé...
+{ind}"Je ne peux pas fermer les yeux", hein...
+{ind}T'es bien naïf...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Laissons ça à la police et aux pompiers,
+{ind}et allons au musée de l'aérospatiale.
+{ind}On ne peut pas laisser Sudô en liberté...
+{1107}{clr}{wait}{end}

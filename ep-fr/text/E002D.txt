@@ -1,0 +1,101 @@
+# E002D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce que t'as ? T'es toute pâle.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Tss... Il a fait vite...
+{ind}Ces infos, c'est du pipeau.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}C'est Tatsuzô...
+{ind}Ce salaud a brûlé l'hôpital pour effacer les preuves.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Pour le dirigeable aussi, quelqu'un devait
+{ind}surveiller son fils quelque part...
+{ind}Ce type a le bras long.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}J'ai mis son téléphone sur écoute : ils parlaient
+{ind}d'un plan pour "faire le ménage".
+{ind}Mais je sais pas qui est visé.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Bon, on fait quoi, maintenant ?
+{1107}{clr}{wait}{end}
+
+@6
+{ind}Bon, on fait quoi, maintenant ?
+{1208}{0002}Rejoignons Katsuya-san.
+Q-qu'est-ce qu'on fait...
+{1109}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Ça m'enchante pas, mais y a pas le choix...
+{ind}Pour soutirer des infos à la police,
+{ind}il n'y a que lui.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Si les prédictions de cette bonne femme sont
+{ind}passées à la télé, la ville est peut-être en danger.
+{ind}Elle nous a bien compliqué la tâche...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Ça m'enchante pas, mais faut bien
+{ind}soutirer des infos à {tatsuya}...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Si les prédictions de cette bonne femme sont
+{ind}passées à la télé, la ville est peut-être en danger.
+{ind}Elle nous a bien compliqué la tâche...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Pourquoi je cherche des noises à {tatsuya} ?
+{ind}Je lui cherche pas de noises.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}C'est juste que ce gamin trop gâté...
+{ind}m'énerve, quand je le vois...
+{ind}C'est tout...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Tu sais, Maya ? Il paraît que ceux qui ont fait
+{ind}la malédiction deviennent des Jokers, eux aussi !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Heureusement que je ne l'ai pas faite...
+{ind}Mais avoue que ça intrigue un peu, non ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Sortie de secours{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}

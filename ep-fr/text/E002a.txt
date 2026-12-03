@@ -1,0 +1,133 @@
+# E002a - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Commissariat de Kônan, bureau du divisionnaire
+{end}
+
+@2
+{name:11}Commissaire Shimazu{name:1}
+{ind}Oui... entendu.
+{ind}Alors... procédons ainsi.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Divisionnaire Togashi{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Divisionnaire Togashi{name:1}
+{ind}{name:9}Chef du commissariat de Kônan, et directeur
+{ind}en titre de la cellule spéciale sur les
+{ind}meurtres sordides en série.{name:1}
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Commissaire Shimazu{name:1}
+{ind}J'ai lu votre rapport, {tatsuya}.
+{ind}Vous devriez aller consulter
+{ind}à l'hôpital...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Commissaire !
+{ind}Et ce dirigeable, alors !? Un engin qui ne
+{ind}pouvait pas voler a volé, je vous dis !?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Commissaire Shimazu{name:1}
+{ind}Les faits sont en cours d'examen. L'incendie
+{ind}de l'hôpital serait dû à une explosion de gaz.
+{ind}Aucun survivant, corps très endommagés.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Un incendie...!?
+{ind}Tout le monde serait mort dans un incendie ?
+{ind}J'étais sur place, moi !
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Commissaire Shimazu{name:1}
+{ind}Ce n'est pas mon affaire. Et je ne suis pas
+{ind}tenu d'écouter vos divagations.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Inspecteur{name:1}
+{ind}Commissaire ! Appel du QG : des meurtres.
+{ind}Plusieurs, même mode opératoire que
+{ind}le Mistigri.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}C'est absurde...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Commissaire Shimazu{name:1}
+{ind}Reprenez l'entourage de toutes les victimes.
+{ind}Passez tout au peigne fin.
+{ind}Une par une, sans rien laisser passer.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Quadriller le terrain ne servira à rien !
+{ind}Il faut enquêter sur Tatsuzô Sudô !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Brigadier {tatsuya}... Deux semaines de mise à pied.
+{ind}Si vous entravez encore l'enquête,
+{ind}vous passerez en conseil de discipline.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Homme à la cicatrice{name:1}
+{ind}Un bon flic...
+{ind}Pas comme vous autres.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Commissaire Shimazu{name:1}
+{ind}Hmph...
+{ind}Tel père, tel fils, n'est-ce pas, monsieur ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Divisionnaire Togashi{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Commissaire Shimazu{name:1}
+{ind}Les relevés d'appels de ceux qui ont appelé
+{ind}le Joker. Livrez-les tous, sans exception.
+{ind}Je ne supporte plus les grands airs de Kamijô.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Homme à la cicatrice{name:1}
+{ind}Serizawa...?
+{ind}Elle aussi ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Commissaire Shimazu{name:1}
+{ind}Laissez-la.
+{ind}Elle et les autres ont un autre rôle à jouer.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Commissaire Shimazu{name:1}
+{ind}Héhé... Plus on a de pions, mieux c'est.
+{ind}Qu'ils s'agitent donc tant qu'ils veulent...
+{ind}Des deux côtés.
+{1107}{clr}{wait}{end}

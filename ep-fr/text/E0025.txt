@@ -1,0 +1,147 @@
+# E0025 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Bon sang... on l'a échappé belle...
+{ind}C'est un miracle qu'on s'en soit tirés...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Ah...!?
+{ind}{1121}...!?
+{ind}Quelqu'un a vu {1121} !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Du calme... Ce gamin en a vu bien plus que toi...
+{ind}Il nous a évités et il a dû regagner la terre
+{ind}ferme ailleurs...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Toi... quel est ton lien avec {1121} ?
+{ind}Il avait l'air de te connaître...
+{ind}Et c'est quoi, cet "autre côté" ?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Jun{name:1}
+{ind}Je ne sais pas...
+{ind}J'ai juste l'impression de le connaître depuis
+{ind}longtemps... qu'il comptait beaucoup pour moi...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Mais bon, le Joker est mort, non ?
+{ind}L'affaire est close, alors ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Ah, quel soulagement.
+{ind}Je vais enfin pouvoir redevenir
+{ind}une femme normale !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Idiote... Rien n'est fini...
+{ind}On ne sait toujours rien des plans de Tatsuzô.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Il a raison...
+{ind}Sur les Sudô, le Joker, {1121}...
+{ind}On ne sait encore rien.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Mais le suspect est mort.
+{ind}Je dois prévenir le QG.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Tss... Je t'ai dit de laisser tomber, {tatsuya}.
+{ind}Les flics, ça sert à rien.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Répète un peu...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}T'as la tête dure et l'oreille aussi ?
+{ind}Ou alors, sans ton insigne,
+{ind}tu sais rien faire ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Alors rentre chez toi.
+{ind}Si vous pouvez coincer Tatsuzô tout seuls, allez-y.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Très bien... Je m'en vais.
+{ind}Mais si tu gênes encore la police, c'est toi
+{ind}qui finiras au trou avant Tatsuzô.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala{name:1}
+{ind}M-moi aussi, j'arrête là.
+{ind}Si le Joker est mort, ça me regarde plus...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Ma-ya, toi aussi, arrête de te fourrer
+{ind}dans des histoires dangereuses...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Bande de mauviettes...
+{ind}Enfin, c'est déjà pas mal d'en être arrivés là...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Et toi, tu laisses tomber aussi ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Héhé... À la bonne heure...
+{ind}Moi, je retourne à ma planque
+{ind}pour suivre les faits et gestes de Tatsuzô.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Toi, repasse donc à ton boulot, un de ces jours.
+{ind}Tu peux pas t'absenter éternellement.
+{ind}Je viendrai te chercher plus tard.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Jun{name:1}
+{ind}{1121} {tatsuya}...
+{ind}Qui es-tu donc...
+{1107}{clr}{wait}{end}

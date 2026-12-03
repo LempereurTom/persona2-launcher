@@ -1,0 +1,35 @@
+# E002B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Salle de boxe GOLD
+{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Ça ne me regarde plus...{1205}{001e}
+{end}
+
+@3
+{ind}J'ai fait ma part, non...{1205}{001e}
+{end}
+
+@4
+{ind}La suite, je m'en fiche complètement...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Membre du GOLD{name:1}
+{ind}T'as vu l'émission de tout à l'heure ?
+{ind}Wang Long Chizuru disait que...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Membre du GOLD{name:1}
+{ind}Ceux qui ont fait la malédiction du Joker
+{ind}deviennent eux-mêmes des Jokers, c'est ça ?
+{end}
+
+@7
+{ind}Mais tu crois que c'est vrai ?
+{1107}{clr}{wait}{end}

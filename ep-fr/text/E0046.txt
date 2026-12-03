@@ -1,0 +1,257 @@
+# E0046 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}Cette station d'épuration ne sert que le labo,
+{ind}mais sa sécurité est plutôt légère.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nanjô{name:1}
+{ind}C'est un labyrinthe de plusieurs blocs.
+{ind}Et dans chaque bloc, un flot d'eau arrive
+{ind}à intervalles réguliers pour balayer les intrus.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Nanjô{name:1}
+{ind}Deux routes relient chaque bloc...
+{ind}Si on ne prend pas la plus courte,
+{ind}le risque d'être emporté augmente d'autant.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Nanjô{name:1}
+{ind}Les verrous de chaque route se commandent depuis
+{ind}les salles de contrôle 1 et 2. Il faut donc
+{ind}que deux personnes restent en arrière...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Tu t'es bien renseigné.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Nanjô{name:1}
+{ind}C'est notre technologie, voyez-vous...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Nanjô{name:1}
+{ind}Mon père finance la politique de Tatsuzô.
+{ind}Cette station et ce labo, c'est notre groupe
+{ind}qui les a fournis, sans poser de questions...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Les histoires de grandes personnes, hein...
+{ind}Ça te va ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}Un monde de façades et d'intérêts est bien froid...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Nanjô{name:1}
+{ind}Je suis la voie en laquelle je crois.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Parfait...
+{ind}Bon, qui reste ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Reiji{name:1}
+{ind}Laissez-moi faire...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Reiji Kido{name:1}
+{ind}{name:9}Manieur de Persona qui a combattu avec Nanjô
+{ind}et Elly. Surnommé « le légendaire Chef torse nu ».
+{ind}Demi-frère de Kandori, que traque Nanjô.{name:1}
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Maki{name:1}
+{ind}Coucou{067e}{067e}
+{ind}Je suis là, moi aussi.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Maki Sonomura{name:1}
+{ind}{name:9}Manieuse de Persona au cœur de l'affaire SEBEC.
+{ind}Elle aussi a des liens profonds avec Kandori.{name:1}
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nanjô{name:1}
+{ind}Vous deux... pourquoi... !?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Maki{name:1}
+{ind}C'est Eriko qui nous l'a demandé.
+{ind}« Nanjô a l'air tourmenté, aidez-le. »
+{ind}Franchement, tu aurais pu le dire.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Reiji{name:1}
+{ind}On parlera plus tard... Allez-y.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Maki{name:1}
+{ind}Si cet homme est vraiment encore en vie...
+{ind}Nanjô, sauve-le...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Maki{name:1}
+{ind}Nous seuls pouvons comprendre sa souffrance...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Nanjô{name:1}
+{ind}D'accord... Je vais essayer.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Nanjô{name:1}
+{ind}Laissons-leur le déverrouillage.
+{ind}On peut les joindre avec le talkie-walkie.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Nanjô{name:1}
+{ind}Quand vous aurez choisi la route A ou B,
+{ind}appelez-les.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Nanjô{name:1}
+{ind}Mais je n'ai pas pu savoir laquelle est
+{ind}la plus courte... Je compte sur votre intuition.
+{1107}{clr}{wait}{end}
+
+@24
+{name:9}Maya et les autres obtiennent {1235}{ffff}.{name:1}
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Ulala{name:1}
+{ind}Encore un beau mec qui débarque ?
+{ind}Le genre sauvage, ça me plaît...
+{ind}J'ai envie de le cogner... euh, de le draguer !
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Katsuya{name:1}
+{ind}Tu as de bons amis, Nanjô...
+{ind}Si seulement {1121} était comme ça...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Baofu{name:1}
+{ind}J'ai pas le temps pour vos jeux d'amitié.
+{ind}On y va.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Nanjô{name:1}
+{ind}La porte rouge, c'est Sonomura (salle 1),
+{ind}la bleue, Kido (salle 2)...
+{ind}Appelez-les avec le talkie-walkie.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Nanjô{name:1}
+{ind}Une fois engagés, impossible de revenir.
+{ind}Vous êtes prêts ?
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Voix de Maki{name:1}
+{ind}Amano-san ?
+{ind}J'ouvre bien cette porte-ci ?
+{ind}Pour l'autre, appelle Kido. À vous.
+{1107}{clr}{wait}{end}
+
+@31
+{ind}Pour l'autre, appelle Kido. À vous.
+{1208}{0002}Celle-ci, c'est OK ! À vous.
+Hmm, je réfléchis encore. À vous.
+{1109}{wait}{end}
+
+@32
+{name:11}Voix de Maki{name:1}
+{ind}Bien reçu, Roger...{067e}{067e}
+{ind}C'est à la mode, c'est vrai ? J'ouvre. Courage !
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Voix de Maki{name:1}
+{ind}Bien reçu.
+{ind}Si tu choisis celle-ci, rappelle-moi.
+{ind}À vous.
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Voix de Reiji{name:1}
+{ind}C'est toi...
+{ind}Cette porte-ci, t'es sûre ?
+{ind}Pour l'autre, appelle Sonomura.
+{1107}{clr}{wait}{end}
+
+@35
+{ind}Pour l'autre, appelle Sonomura.
+{1208}{0002}Celle-ci, c'est OK ! À vous.
+Hmm, je réfléchis encore. À vous.
+{1109}{wait}{end}
+
+@36
+{name:11}Voix de Reiji{name:1}
+{ind}« À vous »... ? À moi de quoi... ?
+{ind}B-bon, attends...
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Voix de Reiji{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Voix de Reiji{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Voix de Reiji{name:1}
+{ind}Hé... C'est sur lequel qu'il faut appuyer ?
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Voix de Reiji{name:1}
+{ind}Tss, quelle plaie...
+{ind}Ooooraaah !!
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Voix de Reiji{name:1}
+{ind}Bon...
+{ind}Rappelle quand t'auras décidé...
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Nanjô{name:1}
+{ind}C'est la salle de contrôle.
+{ind}Laissons ça à Sonomura et Kido.
+{1107}{clr}{wait}{end}

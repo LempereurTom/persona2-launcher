@@ -1,0 +1,176 @@
+# E0039 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}P... pardon... Ma-ya...
+{ind}Je pensais pas... que ce serait vrai...
+{ind}J'avais bu... et je t'ai maudite...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Moi... quoi que je fasse... ça rate, hein...?
+{ind}Des cours... des diplômes... j'ai tout essayé...
+{ind}et j'ai jamais trouvé... ce que je voulais faire...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}J'avais l'impression... que tu avais tout...
+{ind}tout ce que je n'ai pas... Pardon... je suis bête...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Makimura{name:1}
+{ind}Q-quelle horreur, cette femme !
+{end}
+
+@4
+{ind}Un monstre pareil, faut l'achever tout de suite !
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Makimura{name:1}
+{ind}D-d'ailleurs, tout ça, c'est à cause de
+{ind}sa dépendance affective, non !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Makimura{name:1}
+{ind}Moi, je l'ai juste comblée un moment, c'est tout !
+{ind}Et elle se venge en voulant tuer son amie...
+{end}
+
+@7
+{ind}Vous trouvez pas que c'est une horrible femme !?
+{1107}{clr}{wait}{end}
+
+@8
+{ind}Vous trouvez pas que c'est une horrible femme !?
+{1208}{0002}C'est peut-être vrai...
+Tais-toi ! Moi aussi, j'envie Ulala...
+{1109}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Te fais pas avoir.
+{ind}Ses intentions, on les voit d'ici...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Si Serizawa meurt, plus de preuve de l'escroquerie.
+{ind}Ses aveux seuls suffiront pas pour l'inculper...
+{end}
+
+@11
+{ind}L'abruti... C'est cousu de fil blanc.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Ma-ya...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Pas de chance, hein.
+{ind}Tes intentions, on les voit d'ici...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Si Serizawa meurt, plus de preuve de l'escroquerie.
+{ind}Ses aveux seuls suffiront pas pour l'inculper...
+{end}
+
+@15
+{ind}L'abruti... C'est cousu de fil blanc.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Espèce de...!!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Laisse, {tatsuya}...
+{ind}Tu enfreindrais le règlement.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Makimura{name:1}
+{ind}Aïe... m-mon visage...!?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Makimura{name:1}
+{ind}V-vous fermez les yeux sur une agression ?
+{end}
+
+@20
+{ind}V-vous êtes flic, non !?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}P... pardonne-lui...
+{end}
+
+@22
+{ind}Il a... pas tout à fait tort...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Katsuya{name:1}
+{ind}Remerciez Serizawa-kun...
+{ind}Mais si vous recommencez...
+{end}
+
+@24
+{ind}je vous traquerai sans relâche. Où que vous alliez !!
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Makimura{name:1}
+{ind}D-d'accord, je rendrai l'argent, promis !
+{end}
+
+@26
+{ind}Je n'escroquerai plus personne ! C'est vrai !
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Katsuya{name:1}
+{ind}Elle s'est évanouie...?
+{end}
+
+@28
+{ind}Vite, emmenons-la à l'hôpital.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}Attends... J'ai enfin compris.
+{end}
+
+@30
+{ind}Le Joker, c'est la même chose qu'une Persona.
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Baofu{name:1}
+{ind}L'hôpital n'y pourra rien.
+{ind}Pour l'exorciser, il y a des gens tout trouvés...
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Katsuya{name:1}
+{ind}La Velvet Room...{1205}{001e}
+{end}
+
+@33
+{ind}D'accord. Dépêchons-nous.
+{1107}{clr}{wait}{end}

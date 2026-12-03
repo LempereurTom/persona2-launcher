@@ -1,0 +1,174 @@
+# E003B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Anna{name:1}
+{ind}Vous êtes venus...
+{ind}Pour la tour de l'horloge... merci.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Anna{name:1}
+{ind}Hein...? Le frère de {1121}...?
+{ind}{1121}, il est où, en ce moment ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Anna{name:1}
+{ind}Ouais...
+{ind}{1121} et moi, on traînait souvent ici...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Anna{name:1}
+{ind}C'est un voyou, mais il est super gentil...
+{ind}Mais ces derniers temps, il était bizarre,
+{ind}et il a disparu...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Est-ce que {1121} a dit quelque chose
+{ind}avant de disparaître ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Anna{name:1}
+{ind}"Expier ses péchés"... un truc comme ça.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Ses péchés...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Et les gens enlevés, ils sont où ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Anna{name:1}
+{ind}Au fond, d'après la rumeur...
+{ind}Ce club a été racheté par la mafia taïwanaise...
+{ind}Les kidnappeurs parlaient chinois...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}.........
+{ind}Je vois...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Alors laisse-nous Noriko-chan
+{ind}et {1121}-kun.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Anna{name:1}
+{ind}...Occupez-vous d'eux.
+{ind}Les seuls avec qui je peux vraiment parler,
+{ind}c'est Noriko et lui...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Anna{name:1}
+{ind}...Occupez-vous d'eux.
+{ind}Les seuls avec qui je peux vraiment parler,
+{ind}c'est Noriko et lui...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Ils ont fait de cet endroit leur planque...
+{ind}Ils se foutent de moi...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Expier ses péchés...
+{ind}Mais quels péchés, {1121}...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Un casino de la mafia au fond d'un club...
+{ind}J'adore le jeu, ça m'intrigue un peu.
+{ind}Je te tire ta chance ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Jeune homme{name:1}
+{ind}T'as entendu ? Il y a un casino, au fond...?
+{ind}Un casino spécial, interdit au public, paraît-il.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Jeune fille{name:1}
+{ind}La mafia...?
+{ind}Tant qu'on peut danser, on s'en fiche, non ?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Jeune fille{name:1}
+{ind}Il paraît qu'au fond, c'est un vrai
+{ind}{name:13}labyrinthe{name:1}, super compliqué.
+{ind}Mais {name:13}on y trouve des trucs bien{name:1}.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Jeune fille{name:1}
+{ind}Il y a quoi, au fond, à ton avis ?
+{ind}Des types louches y passent, des fois,
+{ind}alors il court de drôles de rumeurs.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Jeune fille{name:1}
+{ind}Il y a quoi, au fond, à ton avis ?
+{ind}Des types louches y passent, des fois,
+{ind}alors il court de drôles de rumeurs.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Jeune femme{name:1}
+{ind}Mais tu vois, avec des gens énervants comme toi,
+{ind}ça donne envie de la faire, la malédiction.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Jeune fille{name:1}
+{ind}Le DJ, sa prédiction s'est réalisée, mais moi,
+{ind}au Wang Long, ça va mal en ce moment...
+{ind}Pourquoi c'est toujours sur moi que ça tombe !?
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}DJ Kanada{name:1}
+{ind}HEY YO, HEY YO ! {08d5}
+{ind}Écoute le flow de Kanada ! {08d5}
+{ind}Le style K-A-N-A-D-A !{08d5}
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}DJ Kanada{name:1}
+{ind}La voyance, c'est le top, plus besoin de choisir !{08d5}
+{ind}Au hasard de la vie, la voyance, faut l'avoir !{08d5}
+{ind}Toi aussi, moi aussi, YO YO YO ! {08d5}
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Jeune homme{name:1}
+{ind}Mon pote a fait la malédiction du Joker,
+{ind}et il est devenu un Joker.
+{ind}Pour une mauvaise prédiction. Débile, non ?
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Homme au comptoir{name:1}
+{ind}Ah, le propriétaire ?
+{ind}Ouais, c'est un Chinois ou un Taïwanais, maintenant.
+{ind}Pour nous, ça change rien.
+{1107}{clr}{wait}{end}
