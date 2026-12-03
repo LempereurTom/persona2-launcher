@@ -8,6 +8,7 @@
 #include "i18n.h"
 #include "paths.h"
 #include "prepare.h"
+#include "updates.h"
 #include "verify.h"
 #include "recomp.h"
 
@@ -189,6 +190,8 @@ int cli_check(const Args& a) {
       cli_out(std::string("  ") + ((int)i == s.active ? "*" : " ") + " " + s.variants[i].patch + " " + s.variants[i].dir);
   }
   store().save_games();
+  if (a.has("updates"))  // network: only when asked
+    for (auto& u : check_updates(true)) cli_out("update " + u.what + " " + u.current + " -> " + u.latest + " " + u.url);
   return 0;
 }
 

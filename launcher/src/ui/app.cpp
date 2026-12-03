@@ -1169,6 +1169,10 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
   g.begin(win);
   refresh_art(GameId::IS);
   refresh_art(GameId::EP);
+  if (L.check_updates && !paths().recomplauncher) {
+    update_job = std::make_shared<UpdateJob>();
+    start_update_check(update_job, false);
+  }
   game = L.last_game == "ep" ? GameId::EP : GameId::IS;
   seam.snap(game == GameId::EP ? 1.f : 0.f);
   fit_window();
@@ -1282,6 +1286,7 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
     for (Act a : acts) on_action(a);
     poll_launch();
     poll_verify();
+    poll_updates();
     if (g.k != last_k) {
       text::clear_cache();
       last_k = g.k;
@@ -1329,6 +1334,13 @@ void App::poll_verify() {
     b.push_back({tr("ad_iso"), [this] { modals.pop_back(); start_wizard(false); }});
   b.push_back({tr("ok"), [this] { modals.pop_back(); }});
   confirm(tr("ad_verify"), text, b);
+}
+
+void App::poll_updates() {
+  if (!update_job || !update_job->done) return;
+  updates = update_job->found;
+  update_job.reset();
+  for (auto& u : updates) toast(trf("t_update", {{"w", tr(u.what == "recomp" ? "u_recomp" : "u_launcher")}, {"v", u.latest}}));
 }
 
 }  // namespace p2::ui

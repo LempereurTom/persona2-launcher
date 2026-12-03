@@ -8,6 +8,7 @@
 #include <string>
 #include <vector>
 
+#include "../updates.h"
 #include "../verify.h"
 #include "iso.h"
 #include "prepare.h"
@@ -110,7 +111,9 @@ class App {
   std::vector<HelpItem> help;
   Wizard wiz;
   Launching launching;
-  std::shared_ptr<VerifyJob> verify;  // "verify files" running in the background
+  std::shared_ptr<VerifyJob> verify;
+  std::shared_ptr<UpdateJob> update_job;  // start-up check
+  std::vector<UpdateInfo> updates;        // newer releases found (settings list them)  // "verify files" running in the background
   bool quit = false;
   bool dirty = true;
   bool mouse_used = false;
@@ -191,6 +194,7 @@ class App {
   void handle_mouse(const SDL_Event& e);
   void poll_launch();
   void poll_verify();
+  void poll_updates();
   void fit_window();
 };
 

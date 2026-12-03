@@ -59,6 +59,7 @@ bool exe_running(const fs::path& exe);
 void close_spawned(Spawned& s);
 
 void open_in_explorer(const fs::path& p);
+void open_url(const std::string& url);  // https only
 bool same_volume(const fs::path& a, const fs::path& b);
 bool hardlink_or_copy(const fs::path& from, const fs::path& to, std::string* err);
 

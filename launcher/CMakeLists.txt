@@ -121,6 +121,7 @@ add_executable(P2Launcher WIN32
   src/resource.rc
   src/epfr.cpp
   src/verify.cpp
+  src/updates.cpp
   ${CMAKE_CURRENT_BINARY_DIR}/epfr_files.cpp
   ${CMAKE_CURRENT_BINARY_DIR}/assets.S
 )

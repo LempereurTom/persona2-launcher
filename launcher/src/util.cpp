@@ -312,6 +312,11 @@ void open_in_explorer(const fs::path& p) {
   ShellExecuteW(nullptr, L"open", p.c_str(), nullptr, nullptr, SW_SHOWNORMAL);
 }
 
+void open_url(const std::string& url) {
+  if (url.rfind("https://", 0) != 0) return;
+  ShellExecuteW(nullptr, L"open", widen(url).c_str(), nullptr, nullptr, SW_SHOWNORMAL);
+}
+
 bool same_volume(const fs::path& a, const fs::path& b) {
   return lower(pathstr(a.root_name())) == lower(pathstr(b.root_name()));
 }

@@ -103,6 +103,17 @@ std::vector<Row> App::settings_rows() {
       store().save_launcher();
     };
     rows.push_back(r);
+    for (auto& u : updates) {
+      Row ur;
+      ur.kind = Row::Action;
+      ur.id = "l_upd_" + u.what;
+      ur.label = trf("u_avail", {{"w", tr(u.what == "recomp" ? "u_recomp" : "u_launcher")}});
+      ur.value = u.current + " → " + u.latest;
+      ur.desc = trf("d_avail", {{"u", u.url}});
+      std::string url = u.url;
+      ur.act = [url] { open_url(url); };
+      rows.push_back(ur);
+    }
   }
   {
     Row r;
