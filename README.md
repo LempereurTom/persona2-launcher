@@ -53,7 +53,7 @@ Le résultat est `build/bin/P2Launcher.exe`, un exe autonome lié en statique (e
 - Patch FR d'Innocent Sin : **Grimoire du Cœur** (CC BY-NC-SA 4.0). Il est téléchargé depuis leurs releases, jamais redistribué ici.
 - Travaux de traduction et de rétro-ingénierie de la communauté : **TeamGDB / Yakumo**, **sayucchin**.
 - Polices sous licence SIL OFL 1.1 : Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans (`launcher/assets/fonts/OFL-*.txt`).
-- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT).
+- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT), libchdr (BSD-3-Clause, images CHD).
 
 Persona est une marque d'Atlus / SEGA. Ce projet n'est ni affilié à Atlus ni approuvé par Atlus.
 
@@ -113,7 +113,7 @@ This produces `build/bin/P2Launcher.exe`, a standalone static exe (about 12 MB).
 - Innocent Sin French patch: **Grimoire du Cœur** (CC BY-NC-SA 4.0). It is downloaded from their releases and never redistributed here.
 - Community translation and reverse-engineering work: **TeamGDB / Yakumo**, **sayucchin**.
 - Fonts under the SIL OFL 1.1: Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
-- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT).
+- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT), libchdr (BSD-3-Clause, CHD images).
 
 Persona is a trademark of Atlus / SEGA. This project is not affiliated with or endorsed by Atlus.
 

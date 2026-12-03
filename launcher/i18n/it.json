@@ -327,7 +327,7 @@
  "w_switchgame": "Installa l'altro gioco",
  "w_other": "Scegli un'altra immagine",
  "w_encrypted": "Immagine riconosciuta, ma l'EBOOT è cifrato: andrà decifrato.",
- "w_chd": "Il formato CHD non è ancora supportato: convertilo in ISO.",
+ "w_chdbad": "Questo file CHD non è leggibile o non è un'immagine PSP (CHD delta o multitraccia non supportati).",
  "w_notpsp": "Questo file non è un'immagine di gioco PSP.",
  "w_unknown": "Gioco PSP non riconosciuto: non è Persona 2.",
  "w_cancelled": "Preparazione annullata.",

@@ -1,7 +1,9 @@
 #include "iso.h"
 
+#include <libchdr/chd.h>
 #include <zlib.h>
 
+#include <cstdio>
 #include <cstring>
 #include <fstream>
 #include <vector>
@@ -104,6 +106,89 @@ class CsoDisc : public Disc {
   int64_t cached_ = -1;
 };
 
+// CHD (MAME): DVD images (chdman createdvd, 2048-byte units) and single-track data CDs
+// (createcd: 2448-byte frames, user data at 0 for MODE1, 16 for MODE1_RAW, 24 for MODE2 form 1).
+class ChdDisc : public Disc {
+ public:
+  explicit ChdDisc(const fs::path& p) : path_(p) {}
+  ~ChdDisc() override {
+    if (chd_) chd_close(chd_);
+    if (file_) fclose(file_);
+  }
+  bool open(std::string* err) {
+    file_ = _wfopen(path_.c_str(), L"rb");
+    if (!file_) return fail(err, "cannot open file");
+    if (chd_open_file(file_, CHD_OPEN_READ, nullptr, &chd_) != CHDERR_NONE) {
+      chd_ = nullptr;
+      return fail(err, "w_chdbad");  // also a CHD that needs a parent (delta CHD)
+    }
+    const chd_header* h = chd_get_header(chd_);
+    hunk_ = h->hunkbytes;
+    unit_ = h->unitbytes;
+    hunks_ = h->totalhunks;
+    char meta[256] = {};
+    uint32_t len = 0;
+    bool cd = chd_get_metadata(chd_, CDROM_TRACK_METADATA2_TAG, 0, meta, sizeof meta - 1, &len, nullptr, nullptr) == CHDERR_NONE ||
+              chd_get_metadata(chd_, CDROM_TRACK_METADATA_TAG, 0, meta, sizeof meta - 1, &len, nullptr, nullptr) == CHDERR_NONE;
+    if (cd) {
+      char extra[64] = {};
+      uint32_t l2 = 0;
+      if (chd_get_metadata(chd_, CDROM_TRACK_METADATA2_TAG, 1, extra, sizeof extra - 1, &l2, nullptr, nullptr) == CHDERR_NONE ||
+          chd_get_metadata(chd_, CDROM_TRACK_METADATA_TAG, 1, extra, sizeof extra - 1, &l2, nullptr, nullptr) == CHDERR_NONE)
+        return fail(err, "w_chdbad");  // several tracks: not a PSP image
+      std::string m(meta);
+      int frames = 0;
+      if (auto f = m.find("FRAMES:"); f != std::string::npos) frames = atoi(m.c_str() + f + 7);
+      if (m.find("TYPE:MODE1_RAW") != std::string::npos) data_ = 16;
+      else if (m.find("TYPE:MODE1") != std::string::npos) data_ = 0;
+      else if (m.find("TYPE:MODE2_FORM1") != std::string::npos) data_ = 0;
+      else if (m.find("TYPE:MODE2_RAW") != std::string::npos) data_ = 24;
+      else return fail(err, "w_chdbad");
+      sectors_ = (uint64_t)frames;
+    } else {
+      if (unit_ != 2048) return fail(err, "w_chdbad");
+      sectors_ = h->logicalbytes / 2048;
+    }
+    if (!hunk_ || !unit_ || hunk_ % unit_ != 0 || sectors_ * unit_ > (uint64_t)hunks_ * hunk_) return fail(err, "w_chdbad");
+    buf_.resize(hunk_);
+    return true;
+  }
+  uint64_t size() const override { return sectors_ * 2048; }
+  bool read(uint64_t off, void* dst, size_t n) override {
+    auto* out = (uint8_t*)dst;
+    while (n) {
+      uint64_t sec = off / 2048;
+      uint32_t in = (uint32_t)(off % 2048);
+      if (sec >= sectors_) return false;
+      uint64_t pos = sec * unit_;
+      uint32_t hunk = (uint32_t)(pos / hunk_);
+      if ((int64_t)hunk != cached_) {
+        if (chd_read(chd_, hunk, buf_.data()) != CHDERR_NONE) return false;
+        cached_ = hunk;
+      }
+      size_t take = std::min<size_t>(n, 2048 - in);
+      memcpy(out, buf_.data() + (pos % hunk_) + data_ + in, take);
+      out += take;
+      off += take;
+      n -= take;
+    }
+    return true;
+  }
+
+ private:
+  static bool fail(std::string* err, const char* e) {
+    if (err) *err = e;
+    return false;
+  }
+  fs::path path_;
+  FILE* file_ = nullptr;
+  chd_file* chd_ = nullptr;
+  uint32_t hunk_ = 0, unit_ = 0, hunks_ = 0, data_ = 0;
+  uint64_t sectors_ = 0;
+  std::vector<uint8_t> buf_;
+  int64_t cached_ = -1;
+};
+
 std::unique_ptr<Disc> open_disc(const fs::path& p, std::string* err) {
   std::string ext = lower(pathstr(p.extension()));
   if (ext == ".cso") {
@@ -112,8 +197,9 @@ std::unique_ptr<Disc> open_disc(const fs::path& p, std::string* err) {
     return d;
   }
   if (ext == ".chd") {
-    if (err) *err = "w_chd";  // CHD decoding (libchdr) not wired yet
-    return nullptr;
+    auto d = std::make_unique<ChdDisc>(p);
+    if (!d->open(err)) return nullptr;
+    return d;
   }
   auto d = std::make_unique<IsoDisc>(p);
   if (!d->good()) {

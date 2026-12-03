@@ -199,7 +199,7 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     fs::create_directories(work / "ms0" / "PSP" / "SAVEDATA", ec);
     fs::path disc = work / "disc.iso";
     fs::path source_iso = req.image;
-    if (info.format == "CSO") {
+    if (info.format == "CSO" || info.format == "CHD") {
       auto d = open_disc(req.image, nullptr);
       fs::path plain = work / "source.iso";
       std::string err;

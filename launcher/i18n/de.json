@@ -327,7 +327,7 @@
  "w_switchgame": "Das andere Spiel einrichten",
  "w_other": "Anderes Abbild wählen",
  "w_encrypted": "Abbild erkannt, aber die EBOOT ist verschlüsselt und muss entschlüsselt werden.",
- "w_chd": "CHD wird noch nicht unterstützt: bitte in ISO umwandeln.",
+ "w_chdbad": "Diese CHD-Datei ist nicht lesbar oder kein PSP-Abbild (Delta- und Mehrspur-CHDs werden nicht unterstützt).",
  "w_notpsp": "Diese Datei ist kein PSP-Spielabbild.",
  "w_unknown": "Unbekanntes PSP-Spiel: Das ist nicht Persona 2.",
  "w_cancelled": "Einrichtung abgebrochen.",

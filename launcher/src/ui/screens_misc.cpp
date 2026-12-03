@@ -275,6 +275,7 @@ void App::draw_modal(Modal& m, bool top) {
                {tr("cr_epen"), "sayucchin"},
                {tr("cr_fonts"), "Anton, Barlow, Dela Gothic One, Noto Sans (SIL OFL 1.1)"},
                {tr("cr_pads"), "SDL3 (zlib) · SDL_GameControllerDB (zlib)"},
+               {"CHD", "libchdr (BSD-3-Clause)"},
                {tr("cr_launcher"), "persona2-launcher (MIT)"}};
     bodyh = credits.size() * 44.f + 70;
   } else {

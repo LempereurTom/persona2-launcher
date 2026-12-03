@@ -132,6 +132,19 @@ target_compile_definitions(P2Launcher PRIVATE
 target_compile_options(P2Launcher PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall -Wextra -Wno-unused-parameter -Wno-missing-field-initializers>)
 target_link_libraries(P2Launcher PRIVATE nlohmann_json::nlohmann_json)
 
+# CHD images: libchdr (BSD-3-Clause), pinned commit, static, with its bundled lzma/miniz/zstd.
+include(FetchContent)
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+set(CHDR_WANT_TESTS OFF CACHE BOOL "" FORCE)
+set(WITH_SYSTEM_ZLIB OFF CACHE BOOL "" FORCE)
+set(WITH_SYSTEM_ZSTD OFF CACHE BOOL "" FORCE)
+FetchContent_Declare(libchdr
+  URL https://github.com/rtissera/libchdr/archive/72db197125ab29f1ef3bec4066884ec0e10851c8.tar.gz
+  URL_HASH SHA256=e4978b4701cba7e429789c8db51af32c8b0032f85f51c140def49556eafd867d
+  EXCLUDE_FROM_ALL)
+FetchContent_MakeAvailable(libchdr)
+target_link_libraries(P2Launcher PRIVATE chdr-static)
+
 if(P2L_STATIC)
   target_include_directories(P2Launcher PRIVATE ${SDL3TTF_INCLUDE_DIRS})
   target_link_options(P2Launcher PRIVATE -static -static-libgcc -static-libstdc++ -s)

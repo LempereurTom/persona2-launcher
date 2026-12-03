@@ -1,4 +1,4 @@
-// PSP disc images: ISO and CSO (CHD: detected, not decoded yet), ISO9660 walk, PARAM.SFO.
+// PSP disc images: ISO, CSO and CHD (libchdr), ISO9660 walk, PARAM.SFO.
 #pragma once
 #include <functional>
 #include <map>

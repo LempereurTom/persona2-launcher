@@ -7,14 +7,15 @@
       "id": "is",
       "role": "game",
       "optional": true,
-      "label": "Persona 2: Innocent Sin, your PSP copy (ULES-01557 Europe or ULUS-10584 USA): .iso or .cso.",
+      "label": "Persona 2: Innocent Sin, your PSP copy (ULES-01557 Europe or ULUS-10584 USA): .iso, .cso or .chd.",
       "help": "Dumped from your own UMD. Leave it empty if you only play Eternal Punishment.",
       "formats": [
         {
           "type": "file",
           "extensions": [
             "iso",
-            "cso"
+            "cso",
+            "chd"
           ]
         }
       ]
@@ -23,14 +24,15 @@
       "id": "ep",
       "role": "game",
       "optional": true,
-      "label": "Persona 2: Eternal Punishment, your PSP copy (Japanese release ULJM-06081 or NPJH-50581): .iso or .cso.",
+      "label": "Persona 2: Eternal Punishment, your PSP copy (Japanese release ULJM-06081 or NPJH-50581): .iso, .cso or .chd.",
       "help": "Dumped from your own UMD. Leave it empty if you only play Innocent Sin.",
       "formats": [
         {
           "type": "file",
           "extensions": [
             "iso",
-            "cso"
+            "cso",
+            "chd"
           ]
         }
       ]
