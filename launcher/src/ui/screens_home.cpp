@@ -128,6 +128,12 @@ void App::draw_home() {
     g.fill_poly({{cardx, cy}, {cardx + cw - c, cy}, {cardx + cw, cy + c}, {cardx + cw, cy + ch}, {cardx + c, cy + ch}, {cardx, cy + ch - c}},
                 {8, 8, 8, 219});
     paper_tag(cardx + 22, cy + 18, ready, -3);
+    if (SDL_Texture* icon = th[(int)game].icon) {  // official ICON0 from the user's disc, framed like a sticker
+      float iw = 118, ih = iw * 80 / 144, ix = cardx + cw - 24 - iw, iy = cy + 14;
+      g.rect(ix - 3 + 4, iy - 3 + 4, iw + 6, ih + 6, th[(int)game].c);
+      g.rect(ix - 3, iy - 3, iw + 6, ih + 6, {255, 255, 255, 255});
+      g.texture(icon, ix, iy, iw, ih, {255, 255, 255, 255});
+    }
     const Variant* v = st.cur();
     std::vector<std::pair<std::string, std::string>> dl;
     dl.push_back({tr("s_lang"), v ? patch_label(v->patch) : "—"});
@@ -136,7 +142,7 @@ void App::draw_home() {
     dl.push_back({"Recomp", recomp().ok() ? recomp().version : tr("e_norecomp_s")});
     dl.push_back({tr("s_last"), when(st.last_session)});
     dl.push_back({tr("s_time"), human_duration(st.playtime)});
-    float yy = cy + 80;
+    float yy = cy + (th[(int)game].icon ? 94 : 80);
     for (auto& [k, val] : dl) {
       draw(g, BC_SB, 16, k, cardx + 24, yy, {169, 169, 169, 255});
       float hh = draw_wrapped(g, BARLOW_SB, 17, val, cardx + 130, yy - 1, cw - 150, {255, 255, 255, 255}, 21, 2);

@@ -324,5 +324,7 @@
  "s_exe": "Ejecutable",
  "s_needbuild": "Imagen reconocida: falta compilar el juego.",
  "cr_pads": "Mandos",
- "r_us": "Norteamérica"
+ "r_us": "Norteamérica",
+ "e_already": "El juego ya está abierto",
+ "e_already_t": "Cierra la ventana del juego antes de volver a iniciarlo: dos instancias compartirían las mismas partidas."
 }

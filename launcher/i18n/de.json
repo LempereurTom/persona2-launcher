@@ -324,5 +324,7 @@
  "s_exe": "Programmdatei",
  "s_needbuild": "Abbild erkannt: Das Spiel muss noch gebaut werden.",
  "cr_pads": "Controller",
- "r_us": "Nordamerika"
+ "r_us": "Nordamerika",
+ "e_already": "Das Spiel läuft bereits",
+ "e_already_t": "Schließen Sie das Spielfenster, bevor Sie es neu starten: Zwei Instanzen würden dieselben Spielstände nutzen."
 }

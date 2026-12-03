@@ -324,5 +324,7 @@
  "s_exe": "Executável",
  "s_needbuild": "Imagem reconhecida: falta compilar o jogo.",
  "cr_pads": "Controles",
- "r_us": "América do Norte"
+ "r_us": "América do Norte",
+ "e_already": "O jogo já está aberto",
+ "e_already_t": "Feche a janela do jogo antes de iniciá-lo de novo: duas instâncias compartilhariam os mesmos saves."
 }

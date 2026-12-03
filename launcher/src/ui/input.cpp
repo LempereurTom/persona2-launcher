@@ -61,6 +61,22 @@ bool Input::handle(const SDL_Event& e, std::vector<Act>& out, double now, std::s
     }
   };
   switch (e.type) {
+    case SDL_EVENT_WINDOW_FOCUS_GAINED:
+      focused = true;
+      guard_until = now + 600;
+      held = Act::None;
+      return false;
+    case SDL_EVENT_WINDOW_FOCUS_LOST:
+      focused = false;
+      held = Act::None;
+      return false;
+    default:
+      break;
+  }
+  if ((e.type == SDL_EVENT_KEY_DOWN || e.type == SDL_EVENT_GAMEPAD_BUTTON_DOWN ||
+       e.type == SDL_EVENT_GAMEPAD_AXIS_MOTION) && (!focused || now < guard_until))
+    return false;
+  switch (e.type) {
     case SDL_EVENT_KEY_DOWN: {
       if (last != Device::Keyboard) last = Device::Keyboard;
       SDL_Keycode k = e.key.key;

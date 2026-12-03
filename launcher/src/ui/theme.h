@@ -12,6 +12,7 @@ struct Theme {
   std::string id, name, kanji, subtitle;
   Col c, c2, cd, fg, fgi, ft, bt, on, ink, f1, f2, gs;
   SDL_Texture* bg = nullptr;
+  SDL_Texture* icon = nullptr;  // ICON0 from the user's disc, if any
 };
 
 inline Theme load_theme(const std::string& sym) {

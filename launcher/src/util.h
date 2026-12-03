@@ -54,6 +54,8 @@ struct Spawned {
 };
 Spawned spawn_logged(const std::vector<std::string>& argv, const ProcOptions& opt, const fs::path& log_file);
 bool process_running(Spawned& s, int* exit_code);
+// True if a process whose image has this file name (case-insensitive) is running.
+bool exe_running(const fs::path& exe);
 void close_spawned(Spawned& s);
 
 void open_in_explorer(const fs::path& p);

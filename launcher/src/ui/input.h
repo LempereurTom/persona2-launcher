@@ -25,6 +25,10 @@ struct Input {
   int captured = -1;
   // tester: live button states
   bool btn[32] = {};
+  // Presses are ignored while the window is unfocused and just after it gains focus, so a button
+  // pressed in a game running beside the launcher never reaches it (it would start a second game).
+  bool focused = false;
+  double guard_until = 0;
   float axes[6] = {};
 
   void init();

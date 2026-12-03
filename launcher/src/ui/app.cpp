@@ -6,6 +6,7 @@
 #include <cmath>
 #include <ctime>
 
+#include "art.h"
 #include "catalogue.h"
 #include "i18n.h"
 #include "paths.h"
@@ -171,6 +172,28 @@ void App::switch_game(GameId gid) {
   foc = it != saved_focus.end() ? it->second : "";
   store().launcher.last_game = gid_str(gid);
   audio::play("sw");
+  dirty = true;
+}
+
+void App::refresh_art(GameId gid) {
+  Theme& t = th[(int)gid];
+  GameArt art = load_game_art(gid);
+  auto load = [](const std::string& png) -> SDL_Surface* {
+    return png.empty() ? nullptr : SDL_LoadPNG_IO(SDL_IOFromConstMem(png.data(), png.size()), true);
+  };
+  SDL_Surface* pic = load(art.pic1);
+  // the character sits on the right of PIC1: keep it inside the game's own panel
+  float ax = gid == GameId::IS ? -250.f : -330.f;
+  if (t.bg) SDL_DestroyTexture(t.bg);
+  t.bg = bake_background(g.r, t, pic, ax);
+  if (pic) SDL_DestroySurface(pic);
+  if (t.icon) SDL_DestroyTexture(t.icon);
+  t.icon = nullptr;
+  if (SDL_Surface* ic = load(art.icon0)) {
+    t.icon = SDL_CreateTextureFromSurface(g.r, ic);
+    if (t.icon) SDL_SetTextureScaleMode(t.icon, SDL_SCALEMODE_LINEAR);
+    SDL_DestroySurface(ic);
+  }
   dirty = true;
 }
 
@@ -1089,6 +1112,10 @@ void App::launch_game(GameId gid) {
     start_wizard(false);
     return;
   }
+  if (exe_running(recomp().exe(gid))) {  // a second instance would share saves and p2_config.ini
+    confirm(tr("e_already"), tr("e_already_t"), {{tr("ok"), [this] { modals.pop_back(); }}});
+    return;
+  }
   const GameState& s = store().st(gid);
   apply_recomp_config(gid);
   {  // automatic save backup: each launch (0) or once a day (1)
@@ -1140,8 +1167,8 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
   th[0] = load_theme("theme_is");
   th[1] = load_theme("theme_ep");
   g.begin(win);
-  th[0].bg = bake_background(r, th[0]);
-  th[1].bg = bake_background(r, th[1]);
+  refresh_art(GameId::IS);
+  refresh_art(GameId::EP);
   game = L.last_game == "ep" ? GameId::EP : GameId::IS;
   seam.snap(game == GameId::EP ? 1.f : 0.f);
   fit_window();
@@ -1166,7 +1193,11 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
         case SDL_EVENT_WINDOW_PIXEL_SIZE_CHANGED:
         case SDL_EVENT_WINDOW_EXPOSED:
         case SDL_EVENT_WINDOW_RESTORED:
-        case SDL_EVENT_WINDOW_FOCUS_GAINED: dirty = true; break;
+        case SDL_EVENT_WINDOW_FOCUS_GAINED:
+        case SDL_EVENT_WINDOW_FOCUS_LOST:
+          in.handle(e, acts, now(), &t);
+          dirty = true;
+          break;
         case SDL_EVENT_DROP_FILE:
           if (e.drop.data && screen == Screen::Wizard && wiz.step == 0) {
             wiz.image = e.drop.data;

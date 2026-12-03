@@ -324,5 +324,7 @@
  "s_exe": "Eseguibile",
  "s_needbuild": "Immagine riconosciuta: resta da compilare il gioco.",
  "cr_pads": "Controller",
- "r_us": "Nord America"
+ "r_us": "Nord America",
+ "e_already": "Il gioco è già aperto",
+ "e_already_t": "Chiudi la finestra del gioco prima di riavviarlo: due istanze condividerebbero gli stessi salvataggi."
 }

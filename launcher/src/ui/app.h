@@ -151,6 +151,7 @@ class App {
                std::function<void()> on_back = {});
   void switch_game(GameId g);
   void open_hub(int category, const std::string& focus_id = {});
+  void refresh_art(GameId g);  // (re)bakes the panel background with the disc's artwork
   void open_settings();
   void start_wizard(bool rebuild, const std::string& patch = {});
   void launch_game(GameId g);

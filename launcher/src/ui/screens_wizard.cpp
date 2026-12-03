@@ -296,6 +296,7 @@ void App::draw_wizard() {
           audio::play("done");
           adopt_existing_variants(game);
           store().save_games();
+          refresh_art(game);
           foc = "wiz_play";
         } else if (job->error == "w_cancelled") {
           wiz.step = 2;

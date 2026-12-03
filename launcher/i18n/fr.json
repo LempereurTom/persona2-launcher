@@ -324,5 +324,7 @@
  "s_exe": "Exécutable",
  "s_needbuild": "Image reconnue : il reste à compiler le jeu.",
  "cr_pads": "Manettes",
- "r_us": "Amérique du Nord"
+ "r_us": "Amérique du Nord",
+ "e_already": "Le jeu est déjà ouvert",
+ "e_already_t": "Fermez la fenêtre du jeu avant de le relancer : deux instances partageraient les mêmes sauvegardes."
 }

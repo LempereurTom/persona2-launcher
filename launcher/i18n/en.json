@@ -324,5 +324,7 @@
  "s_exe": "Executable",
  "s_needbuild": "Image recognised: the game still has to be built.",
  "cr_pads": "Controllers",
- "r_us": "North America"
+ "r_us": "North America",
+ "e_already": "The game is already open",
+ "e_already_t": "Close the game window before starting it again: two instances would share the same saves."
 }

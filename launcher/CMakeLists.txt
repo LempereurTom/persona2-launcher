@@ -63,6 +63,7 @@ add_executable(P2Launcher WIN32
   src/paths.cpp
   src/i18n.cpp
   src/settings.cpp
+  src/art.cpp
   src/catalogue.cpp
   src/iso.cpp
   src/recomp.cpp

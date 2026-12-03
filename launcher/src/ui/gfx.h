@@ -83,6 +83,7 @@ Outline make_outline(const std::string& seed, bool big);
 
 // Theme background (radial gradient + halftone + ghost name), baked once per theme.
 struct Theme;
-SDL_Texture* bake_background(SDL_Renderer* r, const Theme& t);
+// art (optional): the game's PIC1 illustration, toned to the theme and faded out before its logo.
+SDL_Texture* bake_background(SDL_Renderer* r, const Theme& t, SDL_Surface* art = nullptr, float art_x = 0);
 
 }  // namespace p2::ui

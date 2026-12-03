@@ -145,6 +145,10 @@ int cli_play(const Args& a) {
     cli_out("error " + std::string(gid_str(g)) + " is not prepared");
     return 12;
   }
+  if (exe_running(recomp().exe(g))) {
+    cli_out("error " + std::string(gid_str(g)) + " is already running");
+    return 13;
+  }
   apply_recomp_config(g);
   std::time_t t = std::time(nullptr);
   char stamp[32];
