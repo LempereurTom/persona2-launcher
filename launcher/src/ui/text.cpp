@@ -10,7 +10,7 @@ namespace p2::ui::text {
 
 static SDL_Renderer* g_r = nullptr;
 static const char* kSyms[FONT_COUNT] = {"font_anton",      "font_barlow_m", "font_barlow_sb", "font_barlow_b",
-                                        "font_barlowc_sb", "font_barlowc_b", "font_dela",      "font_noto"};
+                                        "font_barlowc_sb", "font_barlowc_b", "font_dela",      "font_noto",     "font_symbols"};
 static std::map<std::pair<int, int>, TTF_Font*> g_fonts;
 
 bool init(SDL_Renderer* r) {
@@ -31,8 +31,11 @@ TTF_Font* raw_font(Font f, int px) {
   auto it = g_fonts.find(key);
   if (it != g_fonts.end()) return it->second;
   TTF_Font* font = open(f, px);
-  if (font && f != NOTO) {
+  if (font && f != NOTO && f != SYMBOLS) {
     if (TTF_Font* fb = raw_font(NOTO, px)) TTF_AddFallbackFont(font, fb);
+  }
+  if (font && f != SYMBOLS) {  // arrows and face-button shapes, missing from the OFL fonts
+    if (TTF_Font* fb = raw_font(SYMBOLS, px)) TTF_AddFallbackFont(font, fb);
   }
   g_fonts[key] = font;
   return font;

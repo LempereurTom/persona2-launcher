@@ -8,7 +8,7 @@
 
 namespace p2::ui::text {
 
-enum Font { ANTON, BARLOW_M, BARLOW_SB, BARLOW_B, BC_SB, BC_B, DELA, NOTO, FONT_COUNT };
+enum Font { ANTON, BARLOW_M, BARLOW_SB, BARLOW_B, BC_SB, BC_B, DELA, NOTO, SYMBOLS, FONT_COUNT };
 
 bool init(SDL_Renderer* r);
 void shutdown();

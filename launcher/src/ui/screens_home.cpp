@@ -64,7 +64,7 @@ void App::draw_home() {
   g.fill_poly({{xt, -20}, {xt + 4, -20}, {xb + 4, H + 20}, {xb, H + 20}}, {255, 255, 255, 255});
 
   // --- active panel content ---
-  Theme& t = T();
+
   bool is = game == GameId::IS;
   double t0 = std::max(switch_t0, enter_t0);
   double pc = prog(t0, 550, 160);
@@ -100,7 +100,7 @@ void App::draw_home() {
                        }
                      }});
   }
-  items.push_back({pre + "game", tr("m_game"), tr("m_game_s"), [this] { open_hub(0); }});
+  items.push_back({pre + "game", tr("m_game"), tr("m_game_s"), [this] { open_hub(2); }});
   items.push_back({pre + "patch", tr("m_patch"), tr("m_patch_s"), [this] { open_hub(1); }});
   items.push_back({pre + "set", tr("m_set"), tr("m_set_s"), [this] { open_settings(); }});
   items.push_back({pre + "quit", tr("m_quit"), tr("m_quit_s"), [this] {

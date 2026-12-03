@@ -6,6 +6,7 @@
 #include <ctime>
 
 #include "catalogue.h"
+#include "iso.h"
 #include "paths.h"
 
 namespace p2 {
@@ -129,6 +130,17 @@ int adopt_existing_variants(GameId g) {
       ++added;
     }
   }
+  // Folders prepared outside the launcher: take the disc id from their PARAM.SFO.
+  if (s.disc_id.empty())
+    for (auto& v : s.variants) {
+      std::string sfo;
+      if (!read_file(u8path(v.dir) / "psp_game" / "param.sfo", sfo)) continue;
+      auto kv = parse_sfo(sfo);
+      if (!kv["DISC_ID"].empty()) {
+        s.disc_id = kv["DISC_ID"];
+        break;
+      }
+    }
   if (s.active < 0 && !s.variants.empty()) {
     // prefer a translation over the original
     s.active = 0;

@@ -25,6 +25,7 @@ set(P2L_EMBED
   font_barlowc_b        ${P2L_ASSETS}/fonts/BarlowCondensed-Bold.ttf
   font_dela             ${P2L_ASSETS}/fonts/DelaGothicOne-Regular.ttf
   font_noto             ${P2L_ASSETS}/fonts/NotoSans.ttf
+  font_symbols          ${P2L_ASSETS}/fonts/P2Symbols.ttf
   gamecontrollerdb      ${P2L_ASSETS}/gamecontrollerdb.txt
   i18n_fr               ${CMAKE_CURRENT_SOURCE_DIR}/i18n/fr.json
   i18n_en               ${CMAKE_CURRENT_SOURCE_DIR}/i18n/en.json
@@ -83,7 +84,7 @@ target_include_directories(P2Launcher PRIVATE src)
 target_link_options(P2Launcher PRIVATE -municode)
 target_compile_definitions(P2Launcher PRIVATE
   P2L_VERSION="${PROJECT_VERSION}" UNICODE _UNICODE WIN32_LEAN_AND_MEAN NOMINMAX)
-target_compile_options(P2Launcher PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall -Wextra -Wno-unused-parameter>)
+target_compile_options(P2Launcher PRIVATE $<$<COMPILE_LANGUAGE:CXX>:-Wall -Wextra -Wno-unused-parameter -Wno-missing-field-initializers>)
 target_link_libraries(P2Launcher PRIVATE nlohmann_json::nlohmann_json)
 
 if(P2L_STATIC)
