@@ -73,7 +73,7 @@ GameSettings default_game_settings(GameId g) {
   // launcher-only
   v["l_backup_mode"] = 1;  // 0 each launch, 1 daily, 2 off
   v["l_loglevel"] = 0;
-  v["l_optlevel"] = 0;  // recompiled code: 0 -Og, 1 -O1, 2 -O2 (default pending the chantier G measure)
+  v["l_optlevel"] = 2;  // recompiled code: 0 -Og, 1 -O1, 2 -O2 (chantier G: -O2 menus +11 % IS, +2-3 % EP)
   return s;
 }
 

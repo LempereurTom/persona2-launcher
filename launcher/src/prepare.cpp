@@ -20,20 +20,42 @@
 namespace p2 {
 
 // --------------------------------------------------------------------------- optimisation level
-// Default compile times (s) per level, replaced by the last measured one (cache/compile_times.json).
-static const int kCompileEstimate[3] = {180, 300, 480};
+// Compile jobs: every hardware thread but two (the measures below: 14 jobs on 16 threads).
+static int build_jobs() {
+  unsigned n = std::thread::hardware_concurrency();
+  return std::max(2, (n ? (int)n : 8) - 2);
+}
+
+// Default compile times (s) per game and level at 14 jobs, scaled to this machine's jobs, replaced by
+// the last measured one (cache/compile_times.json). -O2 measured (chantier G, 2026-12-05): IS 12 min
+// (197 units), EP about 15 min (253 units); -Og and -O1 are estimates.
+static const int kCompileEstimate[2][3] = {{300, 480, 720}, {360, 600, 900}};
 
 std::string opt_flag(int level) { return level == 1 ? "1" : level == 2 ? "2" : "g"; }
 
-// .p2launcher-code = "<code hash> O<level>"; a marker without level was written by launchers that
-// always built with -Og; "O?" marks an adopted exe of unknown level (never rebuilt for its level).
+// Level of the last configure of the build folder (CMakeCache.txt), "" if unknown.
+static std::string cache_opt_flag(GameId g) {
+  std::string c;
+  if (!read_file(recomp().build_dir(g) / "CMakeCache.txt", c)) return "";
+  std::smatch m;
+  static const std::regex re(R"(PSPRECOMP_GENERATED_OPT_LEVEL:\w+=([0-3g]))");
+  return std::regex_search(c, m, re) ? m[1].str() : "";
+}
+
+// .p2launcher-code = "<code hash> O<level>". Without a level (older launchers) or with "O?" (adopted
+// exe), the level is read from the build's CMakeCache; failing that, older markers mean -Og and
+// "?" stays unknown (never rebuilt for its level).
 static void read_marker(GameId g, std::string* code, std::string* flag) {
   std::string m;
   read_file(recomp().build_dir(g) / "bin" / ".p2launcher-code", m);
   m = trim(m);
   size_t sp = m.find(" O");
   *code = trim(m.substr(0, sp));
-  *flag = code->empty() ? "" : sp == std::string::npos ? "g" : trim(m.substr(sp + 2));
+  *flag = code->empty() ? "" : sp == std::string::npos ? "" : trim(m.substr(sp + 2));
+  if (code->empty() || (!flag->empty() && *flag != "?")) return;
+  std::string c = cache_opt_flag(g);
+  if (!c.empty()) *flag = c;
+  else if (flag->empty()) *flag = "g";
 }
 
 std::string built_opt_flag(GameId g) {
@@ -55,7 +77,7 @@ int compile_estimate_s(GameId g, int level) {
   auto j = compile_times();
   std::string k = std::string(gid_str(g)) + "_O" + opt_flag(level);
   if (j.contains(k) && j[k].is_number_integer() && j[k].get<int>() > 0) return j[k].get<int>();
-  return kCompileEstimate[level];
+  return kCompileEstimate[g == GameId::EP ? 1 : 0][level] * 14 / build_jobs();
 }
 
 static void record_compile_time(GameId g, const std::string& flag, int secs) {
@@ -402,7 +424,8 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
   std::string ucrt = rc.msys.empty() ? "" : pathstr(rc.msys / "ucrt64");
   std::vector<std::string> cfg = {"cmake", "-S", pathstr(rc.source()), "-B", bdir, "-G", "Ninja",
                                   "-DCMAKE_BUILD_TYPE=Release", std::string("-DPSPRECOMP_PROFILE=") + gid_profile(g),
-                                  "-DPSPRECOMP_GENERATED_OPT_LEVEL=" + flag, "-DPSPRECOMP_GENERATED_JOBS=6",
+                                  "-DPSPRECOMP_GENERATED_OPT_LEVEL=" + flag,
+                                  "-DPSPRECOMP_GENERATED_JOBS=" + std::to_string(build_jobs()),
                                   "-DPSPRECOMP_AOT_PRODUCTION_FASTPATHS=ON", "-DPSPRECOMP_BUILD_RECOMPILER_GUI=OFF",
                                   "-DCMAKE_PREFIX_PATH=" + ucrt};
   std::regex ninja(R"(^\[([0-9]+)/([0-9]+)\])");
@@ -413,7 +436,7 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     job.step = 3;
     job.step_progress = 0;
     if (!br.run(cfg)) return fail("");
-    if (!br.run({"cmake", "--build", bdir, "--target", "psp_analyze", "psp_recomp", "-j", "6"})) return fail("");
+    if (!br.run({"cmake", "--build", bdir, "--target", "psp_analyze", "psp_recomp", "-j", std::to_string(build_jobs())})) return fail("");
     job.step_progress = .1;
     fs::path prof = rc.profile_dir(g);
     fs::create_directories(prof / "analysis", ec);
@@ -437,7 +460,7 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     job.step = 4;
     job.step_progress = 0;
     if (!br.run(cfg)) return fail("");
-    if (!br.run({"cmake", "--build", bdir, "--target", "Yakumo", "-j", "8"}, [&](const std::string& l) {
+    if (!br.run({"cmake", "--build", bdir, "--target", "Yakumo", "-j", std::to_string(build_jobs())}, [&](const std::string& l) {
           std::smatch m;
           if (std::regex_search(l, m, ninja)) {
             double a = std::stod(m[1]), b = std::stod(m[2]);

@@ -29,8 +29,9 @@ First public version of the launcher for Saumayd's PSP recompilations of Persona
 - File verification (`.p2manifest`), with a fix: recompile or prepare again.
 - New patch versions are detected: a game prepared from an older patch (or older French layer)
   shows "Update the translation", which prepares it again and keeps the saves.
-- Optimisation level of the recompiled code per game (Advanced: -Og, -O1, -O2); changing it
-  recompiles, and the compile time shown is the last measured one.
+- Optimisation level of the recompiled code per game (Advanced: -Og, -O1, -O2; default -O2, smoother
+  menus); changing it recompiles, on every CPU thread but two, and the compile time shown is the
+  last measured one.
 - Update check for the launcher and the recompilation (GitHub releases, once a day, never with
   `RECOMPLAUNCHER=1`).
 

@@ -56,8 +56,12 @@ Checked:
 - Zip built by `tools/make_release.sh`, unzipped into an empty folder: `--version` prints 1.0.0.
 
 Still open:
-- Default optimisation level: waiting for the chantier G measure (-Og vs -O1/-O2, IS menu lag);
-  replace `kCompileEstimate` with its timings.
+- Default optimisation level set to -O2 for both games (chantier G, 2026-12-05: IS menus +11 %,
+  EP +2-3 %; -O2 build 12 min IS / 15 min EP on 14 jobs), jobs = hardware threads - 2. The IS menu
+  lag itself came from the HD texture pack copying its image on every draw: fixed in the recomp
+  v1.1 sources used by the launcher ([local P2 FR]). -O1 not measured. Builds made before the level
+  was recorded read it from their CMakeCache (the current IS/EP builds are already -O2: no rebuild).
+- Never export `P2_DUMP_TEXTURES` (even `=0` turns the texture dump on).
 - Recomp **v1.2** (pre-release, 2026-12-03) exists; `upstream.json` still pins v1.1.
 - The installed IS FR of the test machine was built from Grimoire v0.3.2 (crash after Ramen
   Shiraishi): prepare it again (Advanced › Update the translation) once the game is closed.
