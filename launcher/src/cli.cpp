@@ -191,10 +191,12 @@ int cli_check(const Args& a) {
   for (GameId g : {GameId::IS, GameId::EP}) {
     adopt_existing_variants(g);
     const GameState& s = store().st(g);
-    cli_out(std::string(gid_str(g)) + ": exe=" + (r.built(g) ? "yes" : "no") + " status=" +
-            (game_status(g) == GameStatus::Ready ? "ready" : "setup"));
+    std::string opt = built_opt_flag(g);
+    cli_out(std::string(gid_str(g)) + ": exe=" + (r.built(g) ? "yes" : "no") + (opt.empty() ? "" : " opt=O" + opt) +
+            " status=" + (game_status(g) == GameStatus::Ready ? "ready" : "setup"));
     for (size_t i = 0; i < s.variants.size(); ++i)
-      cli_out(std::string("  ") + ((int)i == s.active ? "*" : " ") + " " + s.variants[i].patch + " " + s.variants[i].dir);
+      cli_out(std::string("  ") + ((int)i == s.active ? "*" : " ") + " " + s.variants[i].patch + " " + s.variants[i].dir +
+              ((int)i == s.active && variant_outdated(g) ? "  (outdated patch: prepare again)" : ""));
   }
   store().save_games();
   if (a.has("updates"))  // network: only when asked

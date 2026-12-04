@@ -57,6 +57,11 @@ std::string opt_flag(int level);                 // "g", "1", "2": PSPRECOMP_GEN
 std::string built_opt_flag(GameId g);            // level of the exe in place ("" none, "?" unknown)
 int compile_estimate_s(GameId g, int level);     // last measured compile time, else a default
 
+// Version of what a patch installs: its download's SHA-256, plus the embedded French layer for
+// ep-fr. "" for the untouched games. A variant built from another version is outdated.
+std::string patch_version(const Patch& p);
+bool variant_outdated(GameId g);  // the active variant was built from an older patch
+
 // Variant folder for a game + patch: {data}/build/<g>/<code>.
 fs::path variant_dir(GameId g, const std::string& patch_id);
 

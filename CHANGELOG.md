@@ -21,17 +21,22 @@ First public version of the launcher for Saumayd's PSP recompilations of Persona
 - Images: ISO, CSO and CHD (libchdr).
 - Translation catalogue (`patches/catalogue.json`): each patch is downloaded from its official
   release, checked by SHA-256 and applied to a **copy** of the image.
-  - *Innocent Sin*, French: Grimoire du Cœur.
+  - *Innocent Sin*, French: Grimoire du Cœur, v0.3.3-beta (fixes the crash when leaving Ramen Shiraishi).
   - *Eternal Punishment*, English: sayucchin's patch, rebuilt from the Japanese image by our pipeline.
   - *Eternal Punishment*, French (beta): dialogue (360 scripts), menus (2 905 ENG.BIN strings),
     accented glyphs in both fonts, and the 26 text images, redrawn from the player's own image.
     Needs Python 3 and Pillow from MSYS2.
 - File verification (`.p2manifest`), with a fix: recompile or prepare again.
+- New patch versions are detected: a game prepared from an older patch (or older French layer)
+  shows "Update the translation", which prepares it again and keeps the saves.
+- Optimisation level of the recompiled code per game (Advanced: -Og, -O1, -O2); changing it
+  recompiles, and the compile time shown is the last measured one.
 - Update check for the launcher and the recompilation (GitHub releases, once a day, never with
   `RECOMPLAUNCHER=1`).
 
 ### RecompLauncher
 - `recomplauncher.json` manifest validated against the official schema: one option per translation,
   per-game settings in `p2_config.ini`, documented exit codes.
-- Command line: `--prepare` (no window), `--play=is|ep`, `--verify=is|ep`, `--check`,
-  `--stage-only`; writes only to `RECOMPLAUNCHER_DATA`.
+- Command line: `--prepare` (no window, `--force`, `--stage-only`), `--play=is|ep`, `--verify=is|ep`,
+  `--check [--updates]` (also shows the optimisation level and outdated patches); with
+  `RECOMPLAUNCHER=1`, writes only to `RECOMPLAUNCHER_DATA` and never checks for updates.

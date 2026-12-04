@@ -4,6 +4,8 @@ The repository is private and nothing is published until every box is ticked **a
 decides to publish. `tools/make_release.sh` only builds a local zip: it tags, pushes and uploads nothing.
 
 ## 1. Code and data
+- [ ] Every catalogue patch is at its latest release (GitHub API `releases`), and `upstream/upstream.json` at the recomp version to ship.
+- [ ] Default optimisation level (`l_optlevel` in `settings.cpp`) and the default compile times (`kCompileEstimate` in `prepare.cpp`) set from measurements.
 - [ ] `main` is green on CI (build + single-exe check).
 - [ ] Version set in `CMakeLists.txt` (`project(... VERSION x.y.z)`) and matching section in `CHANGELOG.md` (date filled in).
 - [ ] `recomplauncher.json` validates against the official RecompLauncher schema (0 errors).
@@ -16,7 +18,9 @@ decides to publish. `tools/make_release.sh` only builds a local zip: it tags, pu
 - [ ] `--verify=is` and `--verify=ep` report no problem on the prepared folders.
 - [ ] Each variant starts from the launcher (controller and keyboard), a save is written and read back.
 - [ ] First run with an empty data folder, and with `RECOMPLAUNCHER=1` + `RECOMPLAUNCHER_DATA` (no update check, writes only there).
-- [ ] Missing dependencies give a clear message: no MSYS2 Python (`e_nopython`), no Pillow (`e_nopillow`).
+- [ ] Missing dependencies give a clear message: no MSYS2 Python (`e_nopython`), no Pillow (`e_nopillow`), no Windows fonts (`e_nofonts`).
+- [ ] A variant prepared from an older patch shows "Update the translation" (`--check` prints `outdated patch`).
+- [ ] The optimisation level chosen in Advanced is the one built (`--check` prints `opt=O…`).
 
 ## 3. Package
 - [ ] `bash tools/make_release.sh` in an MSYS2 UCRT64 shell (build in `build-release/`) → `dist/P2Launcher-vX.Y.Z-win64.zip` + `.sha256`.
@@ -33,3 +37,30 @@ decides to publish. `tools/make_release.sh` only builds a local zip: it tags, pu
 - [ ] Decide on the repository's visibility (it stays private until then).
 - [ ] Tag `vX.Y.Z`, create the GitHub release, attach the zip and its `.sha256`.
 - [ ] Check that the launcher's update check sees the new release.
+
+---
+
+## State on 2026-12-04 (v1.0.0, not published)
+
+Checked:
+- CI green; `recomplauncher.json` valid against the schema (0 errors).
+- Catalogue: both download URLs answer, sizes match; `is-fr` moved to Grimoire **v0.3.3-beta**
+  (download + SHA-256 checked by a stage-only prepare); `ep-en` SHA-256 matches.
+- No Atlus asset, personal path, e-mail or token in `git ls-files` / `git grep`.
+- `--prepare` from untouched images: IS FR, EP FR, EP EN, exit 0 with the smoke test (recomp already
+  built for this code, so no recompilation in that run); `--verify=is|ep` OK.
+- EP FR: identical byte for byte to the translation work's build with the same Python (3.14, Pillow 12.3).
+- `RECOMPLAUNCHER=1` + `RECOMPLAUNCHER_DATA`: writes only there, nothing in `%APPDATA%`.
+- Outdated-patch detection (`--check`); a re-prepare into a new folder copies the saves of the
+  variant with the same patch (old folder kept).
+- Zip built by `tools/make_release.sh`, unzipped into an empty folder: `--version` prints 1.0.0.
+
+Still open:
+- Default optimisation level: waiting for the chantier G measure (-Og vs -O1/-O2, IS menu lag);
+  replace `kCompileEstimate` with its timings.
+- Recomp **v1.2** (pre-release, 2026-12-03) exists; `upstream.json` still pins v1.1.
+- The installed IS FR of the test machine was built from Grimoire v0.3.2 (crash after Ramen
+  Shiraishi): prepare it again (Advanced › Update the translation) once the game is closed.
+- Not tested by hand: messages for a missing Python / Pillow / fonts, controller play of each
+  variant with a save written and read back.
+- Owner's steps: tell the translation teams, remove the README banner, choose the visibility, tag and release.

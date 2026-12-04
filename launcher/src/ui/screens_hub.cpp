@@ -245,6 +245,12 @@ std::vector<Row> App::hub_rows(int c) {
     }
     case 6: {  // advanced
       auto mins = [](int s) { return std::to_string(std::max(1, (s + 30) / 60)) + " min"; };
+      if (v && variant_outdated(g)) {
+        std::string pid = v->patch;
+        Row r = action_row(p + "ad_patchupd", "ad_patchupd", "d_patchupd", [this, pid] { start_wizard(false, pid); });
+        r.value = patch_label(pid, true);
+        rows.push_back(std::move(r));
+      }
       int lvl = std::clamp(store().cfg(g).get("l_optlevel"), 0, 2);
       {
         Row r = action_row(p + "ad_recomp", "ad_recomp", "d_recomp", [this] {

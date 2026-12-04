@@ -272,7 +272,8 @@ void App::draw_modal(Modal& m, bool top) {
   if (m.kind == Modal::Credits) {
     credits = {{tr("cr_recomp"), "Saumayd · Persona2-PSP-Recomp (MIT) · TeamGDB-Yakumo"},
                {tr("cr_isfr"), "Grimoire du Cœur (CC BY-NC-SA 4.0)"},
-               {tr("cr_epen"), "sayucchin"},
+               {tr("cr_epen"), "sayucchin (eiowlta, Sayucchi, DarTisD)"},
+               {tr("cr_epfr"), "persona2-launcher (MIT)"},
                {tr("cr_fonts"), "Anton, Barlow, Dela Gothic One, Noto Sans (SIL OFL 1.1)"},
                {tr("cr_pads"), "SDL3 (zlib) · SDL_GameControllerDB (zlib)"},
                {"CHD", "libchdr (BSD-3-Clause)"},

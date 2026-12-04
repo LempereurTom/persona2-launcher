@@ -8,14 +8,21 @@
 
 namespace p2 {
 
+std::string epfr_stamp() {
+  static const std::string stamp = [] {
+    Sha1 h;
+    for (auto& f : epfr_files()) {
+      h.update(f.path, std::strlen(f.path) + 1);
+      h.update(f.begin, size_t(f.end - f.begin));
+    }
+    return h.hex();
+  }();
+  return stamp;
+}
+
 fs::path extract_epfr(std::string* err) {
   fs::path dir = paths().data / "tools" / "ep-fr";
-  Sha1 h;
-  for (auto& f : epfr_files()) {
-    h.update(f.path, std::strlen(f.path) + 1);
-    h.update(f.begin, size_t(f.end - f.begin));
-  }
-  std::string stamp = h.hex();
+  std::string stamp = epfr_stamp();
   std::string have;
   std::error_code ec;
   if (read_file(dir / ".stamp", have) && trim(have) == stamp) return dir;

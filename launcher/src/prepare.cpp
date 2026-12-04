@@ -64,6 +64,22 @@ static void record_compile_time(GameId g, const std::string& flag, int secs) {
   write_file_atomic(paths().cache() / "compile_times.json", j.dump(1));
 }
 
+std::string patch_version(const Patch& p) {
+  if (p.tool == "ep-build" && !p.base.empty()) {
+    const Patch* b = find_patch(p.base);
+    return (b ? b->sha256.substr(0, 16) : std::string("?")) + "+fr" + epfr_stamp().substr(0, 16);
+  }
+  return p.sha256.substr(0, 16);
+}
+
+bool variant_outdated(GameId g) {
+  const Variant* v = store().st(g).cur();
+  const Patch* p = v ? find_patch(v->patch) : nullptr;
+  if (!p) return false;
+  std::string want = patch_version(*p);
+  return !want.empty() && variant_patch_version(u8path(v->dir)) != want;
+}
+
 static long long now_ms() {
   return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch())
       .count();
@@ -341,11 +357,22 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     if (fs::exists(out / "ms0", ec)) {
       fs::remove_all(work / "ms0", ec);
       fs::rename(out / "ms0", work / "ms0", ec);
+    } else {
+      // new folder (e.g. a patch update of an adopted folder): copy the saves of the variant with
+      // the same patch, which is left as it is
+      for (const Variant& v : store().st(g).variants) {
+        fs::path from = u8path(v.dir) / "ms0";
+        if (v.patch != req.patch_id || fs::equivalent(u8path(v.dir), out, ec) || !fs::exists(from, ec)) continue;
+        fs::copy(from, work / "ms0", fs::copy_options::recursive | fs::copy_options::overwrite_existing, ec);
+        job.add_log("Saves copied from " + v.dir + (ec ? " (" + ec.message() + ")" : ""));
+        ec.clear();
+        break;
+      }
     }
     fs::remove_all(out, ec);
     fs::rename(work, out, ec);
     if (ec) return fail("rename: " + ec.message());
-    write_variant_marker(out, req.patch_id);
+    write_variant_marker(out, req.patch_id, patch ? patch_version(*patch) : "");
     job.add_log("Manifest (verify files)");
     if (!write_manifest(out, [&](double p) { return !job.cancel; })) return fail(job.cancel ? "w_cancelled" : "manifest");
     job.result_dir = pathstr(out);

@@ -68,8 +68,14 @@ std::vector<std::string> RecompInfo::msys_path() const {
 
 static const char* kMarker = ".p2launcher";
 
-void write_variant_marker(const fs::path& dir, const std::string& patch_id) {
-  write_file_atomic(dir / kMarker, "patch=" + patch_id + "\n");
+void write_variant_marker(const fs::path& dir, const std::string& patch_id, const std::string& version) {
+  write_file_atomic(dir / kMarker, "patch=" + patch_id + "\n" + (version.empty() ? "" : "version=" + version + "\n"));
+}
+
+std::string variant_patch_version(const fs::path& dir) {
+  std::string m;
+  if (!read_file(dir / kMarker, m)) return "";
+  return ini_parse(m)[""]["version"];
 }
 
 std::string guess_patch(GameId g, const fs::path& dir) {

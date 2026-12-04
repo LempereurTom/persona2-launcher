@@ -28,7 +28,9 @@ RecompInfo& recomp();
 int adopt_existing_variants(GameId g);
 // Guesses which catalogue patch a prepared folder holds (marker file, folder suffix, hard-link names).
 std::string guess_patch(GameId g, const fs::path& dir);
-void write_variant_marker(const fs::path& dir, const std::string& patch_id);
+// .p2launcher: patch id, and the version of the patch the folder was built from (see patch_version).
+void write_variant_marker(const fs::path& dir, const std::string& patch_id, const std::string& version = "");
+std::string variant_patch_version(const fs::path& dir);  // "" for folders built before it was recorded
 
 enum class GameStatus { Ready, Setup };
 GameStatus game_status(GameId g);

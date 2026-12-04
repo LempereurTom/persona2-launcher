@@ -1173,6 +1173,8 @@ int App::run(SDL_Window* w, SDL_Renderer* r) {
     update_job = std::make_shared<UpdateJob>();
     start_update_check(update_job, false);
   }
+  for (GameId gg : {GameId::IS, GameId::EP})
+    if (variant_outdated(gg)) toast(trf("t_patchupd", {{"g", th[(int)gg].name}}));
   game = L.last_game == "ep" ? GameId::EP : GameId::IS;
   seam.snap(game == GameId::EP ? 1.f : 0.f);
   fit_window();
