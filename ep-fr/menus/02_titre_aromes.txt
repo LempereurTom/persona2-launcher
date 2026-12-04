@@ -1,0 +1,359 @@
+# ENG.BIN 7328–21272 : écran-titre, installation, import IS, quêtes, dragons, arômes, tirages (noms d'objets gardés en EN pour l'instant).
+@ 7328
+Fuir
+@ 7344
+Config
+@ 7360
+Analys.
+@ 7376
+Contact
+@ 7392
+Strat.
+@ 7412
+Combat
+@ 7428 w=600
+Affronter un donjon supplémentaire.
+@ 7496 w=600
+Nouvelle partie avec import de sauvegarde.
+@ 7576 w=600
+Style musical (modifiable)
+@ 7648 w=600
+Créer et envoyer des quêtes
+@ 7700 w=600
+Difficulté des combats (modifiable)
+@ 7784 w=600
+Installer les données du jeu.
+@ 7824 w=600
+Régler les options.
+@ 7876 w=600
+Films et musiques.
+@ 7920 w=600
+Voir les films
+@ 7944 w=600
+Télécharger des quêtes
+@ 7976 w=600
+Reprendre une partie.
+@ 8024 w=600
+Commencer une nouvelle partie.
+@ 8060
+Voulez-vous les écraser ?
+@ 8124
+Données déjà installées.
+@ 8188
+Installer les données ?
+@ 8252
+Il faut au moins 257 Mo d'espace libre.
+@ 8332
+ni passer en veille.
+@ 8380
+retirer le Memory Stick{04b1}, 
+@ 8436
+Ne pas : éteindre la console,
+@ 8496
+L'installation dure 1 à 5 minutes.
+@ 8572
+car il utilise l'UMD{04b1} et le support.
+@ 8664
+sur le support, le chargement est plus court,
+@ 8768
+En installant certaines données via Installation
+@ 8876
+Installation : chargements plus courts
+@ 8964
+Merci de votre compréhension.
+@ 9024
+{0005}Nom et prénom du héros de Persona 2: Innocent Sin
+@ 9148
+{0005}Statistiques du héros d'Innocent Sin
+@ 9248
+Ces données seront donc réinitialisées :
+@ 9340
+L'import de ces données peut poser problème.
+@ 9448
+ {n}Importer la sauvegarde de
+@ 9528
+Persona 2: Innocent Sin ?
+@ 9580
+Marcher ne rend pas de SP.
+@ 9652
+Impossible de fuir les combats.
+@ 9716
+Les ennemis frappent plus fort et vous moins fort.
+@ 9840
+En Difficile, ces règles s'appliquent :
+@ 9932
+l'ancienne sera perdue.
+@ 9996
+En écrasant une sauvegarde existante,
+@ 10084
+Ensuite, le jeu se déroule normalement.
+@ 10200
+vous pouvez reprendre au début de l'histoire.
+@ 10308
+En important une ancienne sauvegarde,
+@ 10388
+une sauvegarde dont vous êtes sûr.
+@ 10460
+Nous conseillons de l'affronter avec
+@ 10544
+C'est un donjon très difficile,
+@ 10608
+via une sauvegarde.
+@ 10656
+Le donjon EX est accessible
+@ 10724
+Installation...{n}Ne retirez pas le Memory Stick{04b1}
+@ 10824
+Renom.
+@ 10840
+Réseau
+@ 10856
+Nom :
+@ 10880
+Échange quêtes
+@ 10912
+Créer quête
+@ 10944 w=600
+Se connecter au réseau
+@ 10984
+Écrire nom
+@ 11008
+Aller au salon d'échange
+@ 11052
+Charger
+@ 11076
+Nouvelle
+@ 11100
+Nommer la quête
+@ 11132 w=600
+Envoyer ou recevoir des quêtes
+@ 11184
+Modifier
+@ 11212
+Créer une quête
+@ 11244
+Système chargé.
+@ 11284
+Ce jeu sauvegarde automatiquement. Pendant une{n}sauvegarde auto, le voyant du Memory Stick{04b1}{n}clignote. Ne retirez pas le Memory Stick{04b1}{n}et n'éteignez pas la console à ce moment-là.
+@ 11640
+Dragon argent{n}Plus de chances de contact.
+@ 11740
+Dragon rouge{n}Plus de mutations.
+@ 11812
+Dragon bleu{n}Inverse le caractère des démons.
+@ 11896
+Dragon jaune{n}Chance x2.
+@ 11952
+Dragon noir{n}Argent x2, expérience /2.
+@ 12052
+Dragon lumière{n}Expérience x2, argent /2.
+@ 12152
+Dragon argent
+@ 12180
+Dragon rouge
+@ 12204
+Dragon bleu
+@ 12228
+Dragon jaune
+@ 12256
+Dragon noir
+@ 12284 w=120
+Dragon lumière
+@ 12312
+Sureau{n}Moins de démons de type Monde un temps.
+@ 12452
+Hysope{n}Plus de démons de type Monde un temps.
+@ 12584
+Bergamote{n}Moins de démons de type Jugement un temps.
+@ 12724
+Pin{n}Plus de démons de type Jugement un temps.
+@ 12860
+Laurier{n}Moins de démons de type Lune un temps.
+@ 12984
+Cannelle{n}Plus de démons de type Lune un temps.
+@ 13120
+Santal{n}Moins de démons de type Étoile un temps.
+@ 13252
+Coriandre{n}Plus de démons de type Étoile un temps.
+@ 13388
+Jasmin{n}Moins de démons de type Tour un temps.
+@ 13516
+Graine de carotte{n}Plus de démons de type Tour un temps.
+@ 13660
+Girofle{n}Moins de démons de type Diable un temps.
+@ 13784
+Romarin{n}Plus de démons de type Diable un temps.
+@ 13920
+Camomille{n}Moins de démons de type Tempérance un temps.
+@ 14076
+Bois de rose{n}Plus de démons de type Tempérance un temps.
+@ 14224
+Basilic{n}Moins de démons de type Mort un temps.
+@ 14348
+Citronnelle{n}Plus de démons de type Mort un temps.
+@ 14492
+Lavande{n}Moins de démons de type Pendu un temps.
+@ 14632
+Eucalyptus{n}Plus de démons de type Pendu un temps.
+@ 14784
+Marjolaine{n}Moins de démons de type Fortune un temps.
+@ 14920
+Rose{n}Plus de démons de type Fortune un temps.
+@ 15052
+Menthe{n}Moins de démons de type Ermite un temps.
+@ 15188
+Néroli{n}Plus de démons de type Ermite un temps.
+@ 15324
+Arbre à thé{n}Moins de démons de type Force un temps.
+@ 15460
+Géranium{n}Plus de démons de type Force un temps.
+@ 15604
+Orange douce{n}Moins de démons de type Chariot un temps.
+@ 15748
+Genièvre{n}Plus de démons de type Chariot un temps.
+@ 15900
+Mauve{n}Moins de démons de type Amants un temps.
+@ 16028
+Cyprès{n}Plus de démons de type Amants un temps.
+@ 16164
+Sauge{n}Moins de démons de type Bateleur un temps.
+@ 16304
+Ylang-ylang{n}Plus de démons de type Bateleur un temps.
+@ 16452
+Sureau
+@ 16480
+Hysope
+@ 16496
+Bergamote
+@ 16516
+Pin
+@ 16528
+Laurier
+@ 16544
+Cannelle
+@ 16564
+Santal
+@ 16588
+Coriandre
+@ 16608
+Jasmin
+@ 16624
+Graine de carotte
+@ 16648
+Girofle
+@ 16660
+Romarin
+@ 16680
+Camomille
+@ 16716
+Bois de rose
+@ 16736 w=53
+Basilic
+@ 16748
+Citronnelle
+@ 16772
+Lavande
+@ 16792
+Eucalyptus
+@ 16816
+Marjolaine
+@ 16836
+Rose
+@ 16848
+Menthe
+@ 16872
+Néroli
+@ 16888
+Arbre à thé
+@ 16908
+Géranium
+@ 16928
+Orange douce
+@ 16956
+Genièvre
+@ 16984
+Mauve
+@ 17000
+Cyprès
+@ 17016
+Sauge
+@ 17040
+Ylang-ylang
+@ 17064
+{ff2d}Grand tirage !{ff21}{n}Super lots !{n}
+@ 17124
+{ff2d}Lots du mois :{ff21}{n}{ff43}Attack Mirror Card{n}{ff43}Magic Mirror Card{n}
+@ 17256
+{ff2d}Lots du mois :{ff21}{n}{ff43}Holylight Card{n}{ff43}Sacrifice Card{n}
+@ 17372
+{ff2d}Lots du mois :{ff21}{n}{ff43}Healing Card{n}{ff43}Blessing Card{n}
+@ 17484
+{ff2d}Lots du mois :{ff21}{n}{ff43}Pressure Card{n}{ff43}Annihilation Card{n}
+@ 17604
+{ff2d}Lots du mois :{ff21}{n}{ff43}Scorching Card{n}{ff43}Wavelength Card{n}
+@ 17724
+{ff2d}Lots du mois :{ff21}{n}{ff43}Frigid Card{n}{ff43}Thunderbolt Card{n}
+@ 17840
+{ff2d}Lots du mois :{ff21}{n}{ff43}Gale Card{n}{ff43}Quake Card{n}
+@ 17940
+{ff2d}Lots du mois :{ff21}{n}{ff43}Inferno Card{n}{ff43}Torrent Card{n}
+@ 18048
+{ff2d}Lots du mois :{ff21}{n}{ff43}Recarm Card{n}{ff43}Media Card{n}
+@ 18152
+{ff2d}Lots du mois :{ff21}{n}{ff43}Tarukaja Card{n}{ff43}Mafui Card{n}
+@ 18260
+{ff2d}Lots du mois :{ff21}{n}{ff43}Balzac Card{n}{ff43}Rakukaja Card{n}
+@ 18368
+{ff2d}Lots du mois :{ff21}{n}{ff43}Mediarama Card{n}{ff43}Estoma Card{n}
+@ 18480
+{ff2d}Lots du mois :{ff21}{n}{ff43}Megidola Card{n}{ff43}Diarama Card{n}
+@ 18592
+{ff2d}Lots du mois :{ff21}{n}{ff43}Freila Card{n}{ff43}Gryva Card{n}
+@ 18696
+{ff2d}Lots du mois :{ff21}{n}{ff43}Magarula Card{n}{ff43}Mamagnara Card{n}
+@ 18812
+{ff2d}Lots du mois :{ff21}{n}{ff43}Maragion Card{n}{ff43}Malaques Card{n}
+@ 18924
+{ff2d}Lots du mois :{ff21}{n}{ff41}Beyondite{n}{ff41}Obsidian{n}
+@ 19020
+{ff2d}Lots du mois :{ff21}{n}{ff41}Yamatano Drink{n}{ff41}Bead Chain{n}
+@ 19128
+{ff2d}Lots du mois :{ff21}{n}{ff41}Disguise Kit{n}{ff41}Medical Powder{n}
+@ 19240
+{ff2d}Lots du mois :{ff21}{n}{ff41}Item Breeder{n}{ff41}Awaken{n}
+@ 19336
+{ff2d}Lots du mois :{ff21}{n}{ff41}Annihilation Magatama{n}{ff41}Open Sesame{n}
+@ 19460
+{ff2d}Lots du mois :{ff21}{n}{ff41}Gale Magatama{n}{ff41}Quake Magatama{n}
+@ 19576
+{ff2d}Lots du mois :{ff21}{n}{ff41}Inferno Magatama{n}{ff41}Torrent Magatama{n}
+@ 19700
+{ff2d}Lots du mois :{ff21}{n}{ff41}Holy Magatama{n}{ff41}Dark Magatama{n}
+@ 19812
+{ff2d}Lots du mois :{ff21}{n}{ff41}Four{001d}D Eraser{n}
+@ 19896
+{ff2d}Lots du mois :{ff21}{n}{ff41}Bead Chain{n}{ff41}Damascus Steel{n}
+@ 20004
+{ff2d}Lots du mois :{ff21}{n}{ff41}Medical Powder{n}{ff41}Yamatano Drink{n}
+@ 20120
+{ff2d}Lots du mois :{ff21}{n}{ff41}Awaken{n}{ff41}Disguise Kit{n}
+@ 20216
+{ff2d}Lots du mois :{ff21}{n}{ff41}Open Sesame{n}{ff41}Item Breeder{n}
+@ 20324
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Orb of Solving{n}{ff4e}Police Gloves{n}
+@ 20440
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Anotheright{n}{ff4e}All{001d}Round Earring{n}
+@ 20556
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Ring of Admirer{n}{ff4e}Master Earring{n}
+@ 20676
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Mutation Gear{n}{ff4e}Adjustment Gear{n}
+@ 20792
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Spirit Source{n}{ff4e}Synchronize Gear{n}
+@ 20912
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Pure White Bandana{n}{ff4e}Hadda Pendant{n}
+@ 21036
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Adjustment Gear{n}{ff4e}Police Gloves{n}
+@ 21152
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Synchronize Gear{n}{ff4e}Mutation Gear{n}
+@ 21272
+{ff2d}Lots du mois :{ff21}{n}{ff4e}Pure White Bandana{n}{ff4e}Spirit Source{n}

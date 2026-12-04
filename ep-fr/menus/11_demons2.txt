@@ -1,0 +1,301 @@
+# ENG.BIN 158564–176224 : encyclopédie des Personae et démons (2).
+@ 158564 w=480
+Duc de l'Enfer sous les traits d'un chasseur.{n}Il connaît le passé et l'avenir.
+@ 158704 w=480
+Scribe de l'Enfer et premier ministre{n}des démons. Vu comme un paon.{n}
+@ 158844 w=480
+Enchaîné à un rocher des siècles durant pour{n}avoir défié Zeus en donnant le feu aux hommes.
+@ 159000 w=480
+Chef des anges déchus appelés Grigori.{n}Il apporta la connaissance aux hommes.
+@ 159160 w=480
+Dieu du soleil grec.{n}Il mène un char solaire aux roues d'or.
+@ 159288 w=480
+Dieu romain de la guerre et de l'agriculture.
+@ 159356 w=480
+Combattant à trois têtes et huit bras{n}qui se bat avec des Pao{001d}Pei.{n}
+@ 159512 w=480
+L'un des cinq Rois de Sagesse bouddhistes.{n}Incarnation de Ratnasambhava.
+@ 159664 w=480
+Dieu hindou de la guerre. Sous le nom{n}d'Idaten, il défend aussi le bouddhisme.
+@ 159796 w=480
+L'un des Quatre Rois célestes et des{n}sept dieux du Bonheur bouddhistes.
+@ 159908 w=480
+L'un des douze Titans.{n}Père d'Hélios.
+@ 159992 w=480
+L'une des douze divinités de l'Olympe.{n}Elle préside à la sagesse et aux arts.
+@ 160128 w=480
+Chien de garde d'Hadès (légendes grecques).{n}Il a trois têtes et une queue de serpent.
+@ 160264 w=480
+L'une des trois Nornes nordiques{n}du destin. Elle préside au passé.
+@ 160396 w=480
+L'une des trois Nornes nordiques{n}du destin. Elle préside au présent.
+@ 160536 w=480
+L'une des trois Nornes nordiques{n}du destin. Elle préside à l'avenir.
+@ 160672 w=480
+Loup géant qui avala Odin{n}au Ragnarok (légendes nordiques).
+@ 160800 w=480
+Divinité taoïste qui décide du destin{n}de tous les êtres vivants.
+@ 160916 w=480
+Esprit chat à la queue fendue. Sa longue{n}vie lui a donné des pouvoirs magiques.
+@ 161076 w=480
+Autre nom de Zhu Bajie, compagnon{n}de Sanzang Fashi dans son voyage vers l'ouest.{n}
+@ 161220 w=480
+Sanglier d'or de Freyr, dieu nordique{n}de la fertilité.
+@ 161328 w=480
+L'un des Quatre Symboles. Bête{n}sacrée qui protège l'ouest.
+@ 161452 w=480
+L'un des Quatre Symboles. Bête{n}sacrée qui protège le nord.
+@ 161580 w=480
+Dieu maya du soleil qui devient{n}jaguar et rôde dans l'inframonde.
+@ 161720 w=480
+Dieu perse de la pluie, ennemi du démon{n}Apaosha.
+@ 161812 w=480
+Dragon qui accompagna Sanzang Fashi{n}sous forme de cheval vers l'ouest.
+@ 161952 w=480
+Fille du dieu des eaux Owatatsumi.{n}Sa vraie forme est un requin géant.
+@ 162100 w=480
+Dragon ailé des lacs espagnols qui suce{n}le sang des jeunes animaux.
+@ 162232 w=480
+Rusé roi des serpents (légendes indiennes).
+@ 162312 w=480
+Dragon né des flammes quand le sage{n}Kashyapa pria pour vaincre Indra.
+@ 162460 w=480
+L'un des 5 dragons de la nature, le dragon{n}jaune qui représente le centre du monde.
+@ 162644 w=480
+Monstre grec mi-taureau, mi-homme.{n}Enfermé dans le labyrinthe de Crète.{n}
+@ 162792 w=480
+Impitoyable dieu celte du tonnerre,{n}symbole des tempêtes destructrices.
+@ 162920 w=480
+Autre nom de Sun Wukong, compagnon de{n}Sanzang Fashi dans le Voyage vers l'Ouest.
+@ 163080 w=480
+Dieu violent né quand Izanagi lava son nez.{n}Frère d'Amaterasu et de Tsukuyomi.
+@ 163248 w=480
+Dieu grec de la guerre, haï des autres{n}dieux pour sa sauvagerie.
+@ 163368 w=480
+Une incarnation de Shiva. Appelé{n}Daikokuten dans le bouddhisme.
+@ 163484 w=480
+L'un des trois dieux de la trinité hindoue,{n}qui préside à la mort et à la renaissance.
+@ 163624 w=480
+Fée anglaise espiègle qui{n}danse la nuit dans les forêts.
+@ 163744 w=480
+Demi-fée anglaise espiègle qui{n}aide aux tâches ménagères la nuit.{n}
+@ 163888 w=480
+Gentille fée du givre au corps{n}de glace et de neige.
+@ 164000 w=480
+Feu follet des légendes anglaises,{n}qui aurait été un homme nommé Jack.
+@ 164148 w=480
+Fée du lac et protectrice de Lancelot{n}dans la légende arthurienne.
+@ 164260 w=480
+Une fille mystérieuse.
+@ 164300 w=480
+Auteur important et moine célèbre{n}sous le nom de Sanzang Fashi.
+@ 164428 w=480
+Roi à trois yeux qui change les passions{n}mauvaises en compréhension.
+@ 164548 w=480
+Autre nom du prince Shotoku, auteur{n}de la Constitution en 17 articles.{n}
+@ 164696 w=480
+Fondateur du bouddhisme, Siddhartha Gautama.{n}
+@ 164780 w=480
+Ancêtre hindou de l'humanité.{n}Appelé Yanluowang dans le bouddhisme.
+@ 164900 w=480
+Dieu zoroastrien de la guerre, aussi{n}dieu de la justice et de la lumière.
+@ 165016 w=480
+Dieu hindou des eaux qui règne sur{n}l'ordre et la morale.
+@ 165116 w=480
+Le majordome de Nanjo. Même mort,{n}il veille encore sur lui.
+@ 165232 w=480
+Dieu hindou fondamental de l'espace{n}et créateur du monde.
+@ 165348 w=480
+Roi des Tuatha Dé Danann (légendes celtes).{n}Autre nom du brave dieu Nuada.
+@ 165508 w=480
+Dieu créateur babylonien qui fit le{n}ciel et la terre du corps de Tiamat.{n}
+@ 165652 w=480
+Divinité mésopotamienne dénoncée{n}comme faux dieu par le christianisme.
+@ 165776 w=480
+Dieu créateur maya qui préside{n}aux vents et aux tempêtes.
+@ 165884 w=480
+Dieu hindou de la guerre et de la foudre.{n}Appelé Sakra dans le bouddhisme.
+@ 166000 w=480
+Le Père de tout des Nordiques.{n}Fenrir l'avala au Ragnarok.{n}
+@ 166116 w=480
+Dieu celte de la lumière qui tua le seigneur démon Balor.{n}Père de Cu Chulainn.
+@ 166264 w=480
+L'un des trois dieux suprêmes hindous.{n}Bon, juste et bienveillant.{n}
+@ 166424 w=480
+Déesse galloise qui purgeait la terre{n}de la violence avec les arcs-en-ciel.
+@ 166556 w=480
+Déesse grecque du destin.{n}
+@ 166612 w=480
+Déesse taoïste vivant au sommet des monts{n}Kunlun, qui mène toutes les nymphes.
+@ 166752 w=480
+Déesse philippine de la guerre et de la{n}maternité, créée pour détruire les démons.
+@ 166884 w=480
+Déesse hindoue de la destruction{n}née de la colère de Durga.{n}
+@ 166996 w=480
+Déesse grecque de la Terre qui enfanta{n}de nombreux dieux avec Ouranos.
+@ 167136 w=480
+Déesse populaire vénérée au mont Tai.{n}Aussi appelée Tianxian Shengmu Bixia Yuanjun.
+@ 167304 w=480
+Épouse de Thor (légendes nordiques).{n}Déesse aux magnifiques cheveux d'or.
+@ 167436 w=480
+Déesse qui serait la réincarnation{n}de Sati, l'épouse de Shiva.{n}
+@ 167564 w=480
+Déesse qui enfanta le Japon{n}et tous ses dieux.
+@ 167664 w=480
+Déesse égyptienne de l'amour, épouse d'Horus.{n}Représentée en femme à tête de vache.{n}
+@ 167816 w=480
+Habitante du {0027}Pays des Ombres{0027}.{n}Elle achève la formation du jeune héros.
+@ 167940 w=480
+Déesse hindoue de la beauté,{n}de la fertilité et de la chance.
+@ 168072 w=480
+Yôkai au visage rouge et au long nez.{n}Son nez trahit son arrogance.{n}
+@ 168192 w=480
+Plus grand sorcier du Moyen Âge{n}et auteur influent.
+@ 168320 w=480
+Ancêtre de la famille Tsuchimikado, à la tête{n}des plus puissants onmyôji du Japon.
+@ 168476 w=480
+Dieu celte de l'océan à la cape{n}invisible et au bâton d'argent magique.
+@ 168608 w=480
+Déesse mère, épouse d'Osiris,{n}dieu égyptien de la renaissance.
+@ 168728 w=480
+Sorcière balinaise qui incarne le Mal.{n}Éternelle rivale de la bête sacrée Barong.
+@ 168872 w=480
+Vraie forme de l'inconscient stagnant.{n}L'opposé de Nyarlathotep.{n}
+@ 169024 w=480
+Membre du Cercle Masqué qui suit{n}encore le Cercle privé de chef.{n}
+@ 169164 w=480
+Amas de dieux aux 1000 noms{n}et visages au centre de l'espace.{n}
+@ 169296 w=480
+Le Chaos rampant, l'une des{n}incarnations de Nyarlathotep.{n}
+@ 169400 w=480
+Ombre de l'âme de Maya.{n}
+@ 169448 w=480
+Ombre de l'âme de Baofu.{n}
+@ 169500 w=480
+Ombre de l'âme d'Ulala.{n}
+@ 169552 w=480
+Ombre de l'âme de Katsuya.{n}
+@ 169608 w=480
+Objet de culte du Nouvel ordre mondial.{n}
+@ 169684 w=480
+Tatsuzou Sudou transformé par{n}le pouvoir de Nyarlathotep.{n}
+@ 169784 w=480
+Épave de Sugawara, qui rêvait{n}d'immortalité.{n}
+@ 169880 w=480
+Jun né de la culpabilité de {ff11}.{n}
+@ 169932 w=480
+Eikichi né de la culpabilité de {ff11}.{n}
+@ 169992 w=480
+Lisa née de la culpabilité de {ff11}.{n}
+@ 170048 w=480
+Adepte de la magie Wang Long, héritier{n}du sang de la sorcellerie Yin/Yang.{n}
+@ 170184 w=480
+Engin des Forces d'autodéfense.{n}Amphibie et pratique.{n}
+@ 170288 w=480
+L'origine de l'affaire SEBEC.{n}A un lien avec Nanjo.{n}
+@ 170424 w=480
+Arme amphibie du Nouvel ordre{n}mondial et de l'Agence de défense.{n}
+@ 170548 w=480
+Arme humanoïde du Nouvel ordre{n}mondial et de l'Agence de défense.{n}
+@ 170672 w=480
+Unité antiterroriste{n}du Nouvel ordre mondial.{n}
+@ 170764 w=480
+Meilleur chef d'unité du Nouvel ordre{n}mondial dans la police.{n}
+@ 170888 w=480
+Race servante des légendes de Cthulhu.{n}Excelle dans l'eau.{n}
+@ 171008 w=480
+Producteur talentueux, endoctriné{n}par le Nouvel ordre mondial.{n}
+@ 171136 w=480
+Démon au service de la sorcellerie Yin/Yang.{n}
+@ 171204 w=480
+Chat noir de la diseuse Wang Long.{n}
+@ 171292 w=480
+Quelqu'un qui harcelait Elly ?{n}
+@ 171360 w=480
+Police privée de l'immeuble.{n}
+@ 171412 w=480
+Élève du lycée Kasugayama.{n}
+@ 171480 w=480
+Membre du Tien Tao Lien.{n}
+@ 171532 w=480
+Noriko devenue manieuse du Joker.{n}
+@ 171608 w=480
+Ulala devenue manieuse du Joker.{n}
+@ 171684 w=480
+Fils du ministre des Affaires étrangères{n}Tatsuzou Sudou. Il entend des voix.{n}
+@ 171824 w=480
+Chien de garde de l'Enfer.{n}
+@ 171864 w=480
+Serpent géant qui vit dans le{n}Nil. Ennemi juré de Râ.{n}
+@ 171980 w=480
+Disciple d'Hécate (mythe grec).{n}A un sabot d'âne en airain.{n}
+@ 172116 w=480
+Fantôme qui dit {0027}Teke{001d}Teke ?{0027}{n}
+@ 172176 w=480
+Serpent sauvage et mystérieux.{n}Il a le ventre gonflé.{n}
+@ 172280 w=480
+Femme qui tue quiconque ne{n}connaît pas le bon mot de passe.{n}
+@ 172404 w=480
+Vieille dame qui court à 100 km/h,{n}selon la rumeur. Qui est-elle ?{n}
+@ 172500 w=480
+Monstre mystérieux. Un survivant{n}d'une espèce de dinosaure... ?{n}
+@ 172640 w=480
+Choisis rouge ou bleu. Si c'est{n}bleu, elle vide ton corps de son sang.{n}
+@ 172772 w=480
+Choisis rouge ou bleu.{n}Si c'est rouge, elle te tranche le cou.{n}
+@ 172892 w=480
+Vieil homme qui court à 200 km/h,{n}selon la rumeur. Qui est-il ?{n}
+@ 172984 w=480
+Le taxi fantôme des rumeurs. Son accent{n}du Kansai veut-il dire quelque chose... ?{n}
+@ 173112 w=480
+Monstre qui terrorisa le Japon. Il mourrait{n}après avoir prédit un malheur.{n}
+@ 173248 w=480
+Jeunes filles de l'arrière, au Japon,{n}devenues zombies.{n}
+@ 173356 w=480
+Vieux soldat japonais devenu{n}zombie. L'Empire n'est plus...{n}
+@ 173496 w=480
+Drogués devenus zombies.{n}
+@ 173564 w=480
+Jeunes des rues devenus zombies.{n}Évitons de rentrer tard.{n}
+@ 173700 w=480
+Membre de l'armée Tenchu.{n}
+@ 173748 w=480
+Serpent-coq né quand un crapaud{n}couve un œuf pondu par un coq.{n}
+@ 173884 w=480
+Monstre marin géant en forme de pieuvre{n}(légendes nordiques).{n}
+@ 173988 w=480
+Serpent océanique géant. Il ressemble à un{n}crocodile, selon le Livre de Job.{n}
+@ 174144 w=480
+Ange chargé de veiller sur la vie{n}humaine et de l'aider.{n}
+@ 174248 w=480
+Archange : malgré son rang modeste,{n}l'ange à la tâche la plus importante.{n}
+@ 174396 w=480
+Principauté : protège la foi et{n}gouverne les cités terrestres.{n}
+@ 174528 w=480
+Puissance : premier ange créé, chargé{n}de combattre les anges déchus.{n}
+@ 174656 w=480
+Vertu, symbole de pureté.{n}Gouverne les miracles sur terre.{n}
+@ 174776 w=480
+Domination, symbole du pouvoir.{n}Chargée de répandre la parole divine.{n}
+@ 174904 w=480
+Trône : ange de la volonté, de la dignité et{n}de la justice, qui veille sur le trône divin.{n}
+@ 175068 w=480
+Chérubin, ange de l'intelligence.{n}Il a quatre ailes et quatre bras.{n}
+@ 175220 w=480
+Connu comme un rêve funeste.{n}
+@ 175276 w=480
+L'une des 3 déesses de la vengeance, aux{n}cheveux de serpents, torches et fouets.{n}
+@ 175412 w=480
+Enfants de Lilith qui vident les hommes{n}de leur énergie par le sexe, en rêve.{n}
+@ 175544 w=480
+Magicienne zoroastrienne, dite{n}amante d'Angra Mainyu.{n}
+@ 175672 w=480
+Dieu gardien qui apparaît le jour.{n}Parfois scellé dans des jarres et des anneaux.{n}
+@ 175824 w=480
+Les anciens Prussiens lui offraient têtes{n}et graisse animale en signe de respect.{n}
+@ 175980 w=480
+Démon qui se nourrit de chair morte.{n}Le premier des {0027}Huit Clans{0027}.{n}
+@ 176108 w=480
+Forme de vie visqueuse aux{n}énormes capacités digestives.{n}
+@ 176224 w=480
+Forme de vie visqueuse qui se nourrit{n}d'humains et grandit sans fin.{n}

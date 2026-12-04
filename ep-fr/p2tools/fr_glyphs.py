@@ -129,7 +129,10 @@ def dotless_i(sheet):
     i = sheet.cell(G["i"])
     r = rows_used(i)
     # dot = rows from the top down to the first weak-only row (antialiasing gap)
+    # (some fonts start the dot with a faint row: skip it first)
     y = r[0]
+    while y < CELL and max(i[y]) <= 100:
+        y += 1
     while y < CELL and max(i[y]) > 100:
         y += 1
     return rows_of(i, range(y + 1, CELL))

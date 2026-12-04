@@ -1,0 +1,375 @@
+# ENG.BIN 38116–52804 : musiques, sources et cartes de Persona, options du créateur de quêtes, tours, couleurs.
+@ 38136 w=215
+Persona maîtresse{n}
+@ 38168 w=215
+Véhicule{n}
+@ 38188 w=215
+Fontaine de Trish{n}
+@ 38224 w=215
+Palais lunaire de Kounan{n}
+@ 38316 w=215
+Un grand mal{n}
+@ 38344 w=215
+Château de Sumaru
+@ 38372 w=215
+Map II{n}
+@ 38416 w=215
+Illusions{n}
+@ 38472 w=215
+Continent de Mu{n}
+@ 38500 w=215
+Tristesse{n}
+@ 38520 w=215
+Lycée Kasugayama{n}
+@ 38556 w=215
+Thérapie Hiiragi{n}
+@ 38620 w=215
+Cabinet Tominaga{n}
+@ 38672 w=215
+Labo scientifique
+@ 38748 w=215
+Parc Aoba{n}
+@ 38772 w=215
+Club Zodiac{n}
+@ 38800 w=215
+Génie de Sumaru{n}
+@ 38828 w=215
+Boss (Eternal Punishment){n}
+@ 38896 w=215
+Lycée Seven Sisters{n}
+@ 38952 w=215
+Maya (thème {0495}){n}
+@ 38984 w=300
+Augmente de 5 toutes les{n}stats d'une Persona.
+@ 49280 w=300
+Carte de tarot vierge. À apporter{n}en un certain lieu, et... ?{n}
+@ 51828
+Aucun effet
+@ 51848
+Attaque, défense et PV max augmentent
+@ 51932
+Stats d'origine du démon
+@ 52000
+Attaque, défense et PV max baissent
+@ 52084
+Difficile
+@ 52104
+Facile
+@ 52116
+Groupe
+@ 52128
+Démon seul
+@ 52152
+Long
+@ 52164
+Court
+@ 52176
+Lent
+@ 52188
+Vite
+@ 52200
+Noir
+@ 52212
+Jaune
+@ 52228
+Bleu clair
+@ 52252 w=121
+Rouge
+@ 52260
+Blanc
+@ 52272
+Vert
+@ 52284
+Bleu
+@ 52296 w=200
+Tour de la Raison
+@ 52328 w=200
+Tour de la Réflexion
+@ 52368 w=200
+Tour de l'Éthique
+@ 52400 w=200
+Tour de la Sagesse
+@ 52432 w=200
+Tour de la Volonté
+@ 52460 w=200
+Tour de l'Émotion
+@ 52496 w=200
+Tour de la Persévérance
+@ 52540 w=200
+Tour de l'Élan
+@ 52572 w=200
+Tour de la Perception
+@ 52612 w=200
+Tour du Savoir
+@ 52652 w=200
+Tour de la Mémoire
+@ 52684
+Laboratoire
+@ 52708
+Cellule
+@ 52732 w=121
+Salle des profs
+@ 52784
+Bouton {005b}
+@ 39068 w=300
+Augmente de 10 la{n}Chance d'une Persona.
+@ 39152 w=300
+Augmente de 10 la{n}Agilité d'une Persona.
+@ 39240 w=300
+Augmente de 10 la{n}Dextérité d'une Persona.
+@ 39332 w=300
+Augmente de 10 la{n}Vitalité d'une Persona.
+@ 39424 w=300
+Augmente de 10 la{n}Force d'une Persona.
+@ 39516 w=300
+Ajoute {ff60}Trafuri aux{n}compétences d'une Persona.
+@ 39592 w=300
+Ajoute {ff60}Estoma aux{n}compétences d'une Persona.
+@ 39664 w=300
+Ajoute {ff5d}Makarakarn aux{n}compétences d'une Persona.
+@ 39744 w=300
+Ajoute {ff5d}Tetrakarn aux{n}compétences d'une Persona.
+@ 39824 w=300
+Ajoute {ff5d}Tetraja aux{n}compétences d'une Persona.
+@ 39900 w=300
+Ajoute {ff5d}Dekaja aux{n}compétences d'une Persona.
+@ 39972 w=300
+Ajoute {ff5d}Sukukaja aux{n}compétences d'une Persona.
+@ 40048 w=300
+Ajoute {ff5d}Samakaja aux{n}compétences d'une Persona.
+@ 40124 w=300
+Ajoute {ff5d}Makakaja aux{n}compétences d'une Persona.
+@ 40200 w=300
+Ajoute {ff5d}Rakukaja aux{n}compétences d'une Persona.
+@ 40276 w=300
+Ajoute {ff5d}Tarukaja aux{n}compétences d'une Persona.
+@ 40352 w=300
+Ajoute {ff57}Illuzone aux{n}compétences d'une Persona.
+@ 40428 w=300
+Ajoute {ff57}Balzac aux{n}compétences d'une Persona.
+@ 40500 w=300
+Ajoute {ff57}Mafui aux{n}compétences d'une Persona.
+@ 40572 w=300
+Ajoute {ff5b}Pulinpa aux{n}compétences d'une Persona.
+@ 40648 w=300
+Ajoute {ff5b}Marin Karin aux{n}compétences d'une Persona.
+@ 40732 w=300
+Ajoute {ff57}Poisma aux{n}compétences d'une Persona.
+@ 40804 w=300
+Ajoute {ff5a}Dormina aux{n}compétences d'une Persona.
+@ 40880 w=300
+Ajoute {ff5c}Recarmdra aux{n}compétences d'une Persona.
+@ 40960 w=300
+Ajoute {ff5c}Samarecarm aux{n}compétences d'une Persona.
+@ 41040 w=300
+Ajoute {ff5c}Recarm aux{n}compétences d'une Persona.
+@ 41112 w=300
+Ajoute {ff5c}Me Patra aux{n}compétences d'une Persona.
+@ 41188 w=300
+Ajoute {ff5c}Patra aux{n}compétences d'une Persona.
+@ 41260 w=300
+Ajoute {ff5c}Kotoludi aux{n}compétences d'une Persona.
+@ 41336 w=300
+Ajoute {ff5c}Posumudi aux{n}compétences d'une Persona.
+@ 41412 w=300
+Ajoute {ff5c}Mediarahan aux{n}compétences d'une Persona.
+@ 41492 w=300
+Ajoute {ff5c}Mediarama aux{n}compétences d'une Persona.
+@ 41572 w=300
+Ajoute {ff5c}Media aux{n}compétences d'une Persona.
+@ 41644 w=300
+Ajoute {ff5c}Diarahan aux{n}compétences d'une Persona.
+@ 41720 w=300
+Ajoute {ff5c}Diarama aux{n}compétences d'une Persona.
+@ 41796 w=300
+Ajoute {ff5c}Dia aux{n}compétences d'une Persona.
+@ 41864 w=300
+Ajoute {ff57}Megidolaon aux{n}compétences d'une Persona.
+@ 41944 w=300
+Ajoute {ff57}Megidola aux{n}compétences d'une Persona.
+@ 42020 w=300
+Ajoute {ff57}Megido aux{n}compétences d'une Persona.
+@ 42092 w=300
+Ajoute {ff57}Grydyne aux{n}compétences d'une Persona.
+@ 42168 w=300
+Ajoute {ff57}Gryva aux{n}compétences d'une Persona.
+@ 42240 w=300
+Ajoute {ff57}Gry aux{n}compétences d'une Persona.
+@ 42308 w=300
+Ajoute {ff57}Zandyne aux{n}compétences d'une Persona.
+@ 42384 w=300
+Ajoute {ff57}Zanma aux{n}compétences d'une Persona.
+@ 42456 w=300
+Ajoute {ff57}Zan aux{n}compétences d'une Persona.
+@ 42524 w=300
+Ajoute {ff56}Freidyne aux{n}compétences d'une Persona.
+@ 42600 w=300
+Ajoute {ff56}Freila aux{n}compétences d'une Persona.
+@ 42672 w=300
+Ajoute {ff56}Frei aux{n}compétences d'une Persona.
+@ 42740 w=300
+Ajoute {ff55}Ziodyne aux{n}compétences d'une Persona.
+@ 42816 w=300
+Ajoute {ff55}Zionga aux{n}compétences d'une Persona.
+@ 42888 w=300
+Ajoute {ff55}Zio aux{n}compétences d'une Persona.
+@ 42956 w=300
+Ajoute {ff54}Bufudyne aux{n}compétences d'une Persona.
+@ 43032 w=300
+Ajoute {ff54}Bufula aux{n}compétences d'une Persona.
+@ 43104 w=300
+Ajoute {ff54}Bufu aux{n}compétences d'une Persona.
+@ 43172 w=300
+Ajoute {ff53}Mamagnadyne aux{n}compétences d'une Persona.
+@ 43256 w=300
+Ajoute {ff53}Mamagnara aux{n}compétences d'une Persona.
+@ 43336 w=300
+Ajoute {ff53}Mamagna aux{n}compétences d'une Persona.
+@ 43412 w=300
+Ajoute {ff53}Magnadyne aux{n}compétences d'une Persona.
+@ 43492 w=300
+Ajoute {ff53}Magnara aux{n}compétences d'une Persona.
+@ 43568 w=300
+Ajoute {ff53}Magna aux{n}compétences d'une Persona.
+@ 43640 w=300
+Ajoute {ff52}Magarudyne aux{n}compétences d'une Persona.
+@ 43720 w=300
+Ajoute {ff52}Magarula aux{n}compétences d'une Persona.
+@ 43796 w=300
+Ajoute {ff52}Magaru aux{n}compétences d'une Persona.
+@ 43868 w=300
+Ajoute {ff52}Garudyne aux{n}compétences d'une Persona.
+@ 43944 w=300
+Ajoute {ff52}Garula aux{n}compétences d'une Persona.
+@ 44016 w=300
+Ajoute {ff52}Garu aux{n}compétences d'une Persona.
+@ 44084 w=300
+Ajoute {ff51}Malaquadyne aux{n}compétences d'une Persona.
+@ 44168 w=300
+Ajoute {ff51}Malaques aux{n}compétences d'une Persona.
+@ 44244 w=300
+Ajoute {ff51}Malaqua aux{n}compétences d'une Persona.
+@ 44320 w=300
+Ajoute {ff51}Aquadyne aux{n}compétences d'une Persona.
+@ 44396 w=300
+Ajoute {ff51}Aques aux{n}compétences d'une Persona.
+@ 44468 w=300
+Ajoute {ff51}Aqua aux{n}compétences d'une Persona.
+@ 44536 w=300
+Ajoute {ff50}Maragidyne aux{n}compétences d'une Persona.
+@ 44616 w=300
+Ajoute {ff50}Maragion aux{n}compétences d'une Persona.
+@ 44692 w=300
+Ajoute {ff50}Maragi aux{n}compétences d'une Persona.
+@ 44764 w=300
+Ajoute {ff50}Agidyne aux{n}compétences d'une Persona.
+@ 44840 w=300
+Ajoute {ff50}Agilao aux{n}compétences d'une Persona.
+@ 44912 w=300
+Ajoute {ff50}Agi aux{n}compétences d'une Persona.
+@ 44980 w=300
+Requis pour invoquer la Persona{n}Fuuma Kotarou, arcane Mat.{n}
+@ 45120 w=300
+Requis pour invoquer la Persona{n}Njord, arcane Monde.{n}
+@ 45248 w=300
+Requis pour invoquer la Persona{n}Gabriel, arcane Jugement.{n}
+@ 45388 w=300
+Requis pour invoquer la Persona{n}Satan, arcane Jugement.{n}
+@ 45524 w=300
+Requis pour invoquer la Persona{n}Ildanach, arcane Soleil.{n}
+@ 45652 w=300
+Requis pour invoquer la Persona{n}Virochana, arcane Soleil.{n}
+@ 45784 w=300
+Requis pour invoquer la Persona{n}Artemis, arcane Lune.{n}
+@ 45916 w=300
+Requis pour invoquer la Persona{n}Nanna, arcane Lune.{n}
+@ 46040 w=300
+Requis pour invoquer la Persona{n}Iris, arcane Étoile.{n}
+@ 46164 w=300
+Requis pour invoquer la Persona{n}Asteria, arcane Étoile.{n}
+@ 46296 w=300
+Requis pour invoquer la Persona{n}Hastur, arcane Tour.{n}
+@ 46428 w=300
+Requis pour invoquer la Persona{n}Lucifer, arcane Diable.{n}
+@ 46560 w=300
+Requis pour invoquer la Persona{n}Suzaku, arcane Tempérance.{n}
+@ 46700 w=300
+Requis pour invoquer la Persona{n}Charon, arcane Mort.{n}
+@ 46828 w=300
+Requis pour invoquer la Persona{n}Prometheus, arcane Pendu.{n}
+@ 46976 w=300
+Requis pour invoquer la Persona{n}Azazel, arcane Pendu.{n}
+@ 47116 w=300
+Requis pour invoquer la Persona{n}Nezha, arcane Justice.{n}
+@ 47248 w=300
+Requis pour invoquer la Persona{n}Bishamonten, arcane Justice.{n}
+@ 47392 w=300
+Requis pour invoquer la Persona{n}Hyperion, arcane Justice.{n}
+@ 47532 w=300
+Requis pour invoquer la Persona{n}Skuld, arcane Fortune.{n}
+@ 47664 w=300
+Requis pour invoquer la Persona{n}Shiva, arcane Chariot.{n}
+@ 47796 w=300
+Requis pour invoquer la Persona{n}Alice, arcane Amants.{n}
+@ 47928 w=300
+Requis pour invoquer la Persona{n}Sakya, arcane Pape.{n}
+@ 48064 w=300
+Requis pour invoquer la Persona{n}Yamaoka, arcane Pape.{n}
+@ 48208 w=300
+Requis pour invoquer la Persona{n}Brahma, arcane Pape.{n}
+@ 48348 w=300
+Requis pour invoquer la Persona{n}Odin, arcane Empereur.{n}
+@ 48476 w=300
+Requis pour invoquer la Persona{n}Vishnu, arcane Empereur.{n}
+@ 48608 w=300
+Requis pour invoquer la Persona{n}Kali, arcane Impératrice.{n}
+@ 48736 w=300
+Requis pour invoquer la Persona{n}Gaia, arcane Impératrice.{n}
+@ 48864 w=300
+Requis pour invoquer la Persona{n}Izanami, arcane Papesse.{n}
+@ 49004 w=300
+Requis pour invoquer la Persona{n}Lakshmi, arcane Papesse.{n}
+@ 49144 w=300
+Requis pour invoquer la Persona{n}Rangda, arcane Bateleur.{n}
+@ 49400 w=300
+Requis pour invoquer les Personae{n}de l'arcane Mat.
+@ 49504 w=300
+Requis pour invoquer les Personae{n}de l'arcane Monde.
+@ 49612 w=300
+Requis pour invoquer les Personae{n}de l'arcane Jugement.
+@ 49728 w=300
+Requis pour invoquer les Personae{n}de l'arcane Soleil.
+@ 49832 w=300
+Requis pour invoquer les Personae{n}de l'arcane Lune.
+@ 49936 w=300
+Requis pour invoquer les Personae{n}de l'arcane Étoile.
+@ 50040 w=300
+Requis pour invoquer les Personae{n}de l'arcane Tour.
+@ 50148 w=300
+Requis pour invoquer les Personae{n}de l'arcane Diable.
+@ 50256 w=300
+Requis pour invoquer les Personae{n}de l'arcane Tempérance.
+@ 50372 w=300
+Requis pour invoquer les Personae{n}de l'arcane Mort.
+@ 50480 w=300
+Requis pour invoquer les Personae{n}de l'arcane Pendu.
+@ 50596 w=300
+Requis pour invoquer les Personae{n}de l'arcane Justice.
+@ 50708 w=300
+Requis pour invoquer les Personae{n}de l'arcane Fortune.
+@ 50820 w=300
+Requis pour invoquer les Personae{n}de l'arcane Ermite.
+@ 50928 w=300
+Requis pour invoquer les Personae{n}de l'arcane Force.
+@ 51040 w=300
+Requis pour invoquer les Personae{n}de l'arcane Chariot.
+@ 51152 w=300
+Requis pour invoquer les Personae{n}de l'arcane Amants.
+@ 51260 w=300
+Requis pour invoquer les Personae{n}de l'arcane Pape.
+@ 51488 w=300
+Requis pour invoquer les Personae{n}de l'arcane Impératrice.
+@ 51600 w=300
+Requis pour invoquer les Personae{n}de l'arcane Papesse.
+@ 51716 w=300
+Requis pour invoquer les Personae{n}de l'arcane Bateleur.

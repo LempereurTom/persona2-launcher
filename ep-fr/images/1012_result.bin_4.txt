@@ -1,0 +1,3 @@
+# Résultats : hausse des PV / PS max.
+box 1 3 39 11 caps | PV max
+box 42 3 78 11 caps | PS max

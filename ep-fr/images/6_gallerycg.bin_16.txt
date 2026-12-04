@@ -1,0 +1,7 @@
+# En-têtes de la galerie (films, musiques).
+0.0 | N°
+0.1 | Titre
+0.2 | Durée
+0.3-4 | Mode lecture
+0.5-6 | Style musical
+0.7-8 | Taille film

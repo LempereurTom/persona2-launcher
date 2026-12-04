@@ -1,0 +1,757 @@
+# ENG.BIN 195396–238932 : casino, lieux (créateur de quêtes), boutiques, rumeurs.
+@ 195396 w=480
+Aux machines à sous, arrêtez les rouleaux{n}pour aligner les mêmes images.{n}
+@ 195580 w=480
+{0061}123456{n}Un 21 avec six cartes de l'As au 6,{n}dans n'importe quel ordre.{n}
+@ 195764 w=480
+{0061}{0206}A&J{n}Un Blackjack avec un As et un Valet,{n}tous deux de pique.{n}
+@ 195920 w=480
+{0061}777{n}Deux 7 servis, puis un autre 7{n}en tirant une carte.{n}
+@ 196048 w=480
+{0061}{0204}{0205}{0207}A&J{n}Un Blackjack avec un As et un Valet,{n}tous deux de cœur, trèfle ou carreau.{n}
+@ 196248 w=480
+{0061}7 cartes{n}Tirer 7 cartes d'un total inférieur{n}à 21. (Vous restez automatiquement.){n}
+@ 196424 w=480
+{0061}6 cartes{n}Rester après avoir tiré 6 cartes{n}d'un total inférieur à 21.{n}
+@ 196564 w=480
+{0061}B.JACK (Blackjack){n}Un As avec une carte de 10 à R.{n}(Vous restez automatiquement.){n}Après un partage, cela ne compte pas{n}comme Blackjack mais comme 21.{n}
+@ 196892 w=480
+{0061}GAGNÉ{n}Votre total dépasse celui du croupier{n}sans dépasser 21, ou le croupier saute.{n}
+@ 197080 w=480
+Il y a huit mains au blackjack :{n}
+@ 197156 w=480
+Guide des mains{n}
+@ 197188 w=480
+Vous restez automatiquement si :{n}{0005}vos deux premières cartes font Blackjack{n}{0005}le total de vos cartes est 21{n}{0005}vous avez 7 cartes en main{n}{0005}le total de vos cartes dépasse{n} 21 (vous sautez){n}
+@ 197560 w=480
+Rester indique au croupier que vous{n}jouez avec votre main actuelle.{n}
+@ 197724 w=480
+Rester{n}
+@ 197744 w=480
+Si, après un partage, une main a un As et{n}une carte de 10 à R, ce n'est pas un{n}Blackjack. Cela compte juste comme 21.{n}
+@ 198000 w=480
+Impossible si vous ne pouvez pas couvrir{n}la mise doublée. Vous pouvez doubler{n}sur chaque main après un partage.{n}
+@ 198236 w=480
+Possible si vos deux premières cartes{n}ont la même valeur. Vous séparez{n}la main et jouez les deux cartes{n}sur deux emplacements.{n}
+@ 198532 w=480
+Partager{n}
+@ 198560 w=480
+Si vous doublez et battez le croupier,{n}vos gains sont doublés.{n}
+@ 198724 w=480
+D.DOWN n'est possible qu'avec deux cartes{n}en main. Vous doublez votre mise à{n}condition de ne tirer qu'une seule carte.{n}Impossible si vous ne pouvez pas{n}couvrir la mise doublée.{n}
+@ 199136 w=480
+Doubler{n}
+@ 199168 w=480
+Si le croupier et le joueur ont le même total,{n}ou ont tous deux Blackjack, c'est une égalité{n}et votre mise vous est rendue.{n} {n}En plus de tirer ou rester, vous pouvez{n}aussi doubler ou partager.{n}
+@ 199576 w=480
+Si le joueur reste, la carte cachée du{n}croupier est retournée et c'est à lui.{n}Le joueur gagne si son total dépasse{n}celui du croupier sans dépasser 21,{n}ou si le croupier saute.{n}
+@ 200004 w=480
+Vous restez automatiquement si :{n}{0005}vos deux premières cartes sont un As{n}et une carte de 10 à R (Blackjack){n}{0005}le total de vos cartes est 21{n}{0005}vous avez 7 cartes en main{n}{0005}le total de vos cartes dépasse 21{n}
+@ 200440 w=480
+Les cartes de 2 à 10 valent leur chiffre.{n}Valet, Dame et Roi valent 10, et l'As{n}vaut 1 ou 11.{n}
+@ 200676 w=480
+En mode MANUEL, comparez la carte du croupier{n}aux vôtres pour décider de tirer ou non.{n}Pour tirer, touche {003e}.{n}Pour rester, touche {005b}.{n}Vous pouvez tirer jusqu'à cinq cartes tant{n}que leur total ne dépasse pas 21.{n}
+@ 201164 w=480
+La touche R lance la partie.{n}Chaque participant reçoit deux cartes.{n}Une carte du croupier est face cachée.{n}
+@ 201420 w=480
+{0061}MANUEL{n}Le joueur prend toutes les décisions,{n}comme les cartes à défausser.{n} {n}{0061}AUTO{n}L'ordinateur prend toutes les décisions.{n}
+@ 201696 w=480
+En début de partie, touche {003e} pour ajouter{n}un jeton, touche {0062} pour en ajouter dix{n}d'un coup à la mise du joueur choisi.{n}Puis choisissez MANUEL ou AUTO pour{n}diriger les joueurs.{n}
+@ 202080 w=480
+Le blackjack se joue contre le croupier{n}avec la valeur des cartes.{n}Votre équipe peut participer.{n}
+@ 202288 w=480
+Une Quinte flush royale avec une mise de{n}dix jetons rapporte le jackpot.{n}Le jackpot augmente peu à peu à mesure{n}que l'on mise. Il peut même augmenter{n}quand vous n'êtes pas au casino.{n}
+@ 202692 w=480
+{0061}Quinte royale sauvage{n}Quinte flush royale avec un Joker.{n} {n}{0061}Quinte flush royale{n}10, Valet, Dame, Roi et As{n}de la même couleur.{n}
+@ 202940 w=480
+{0061}Quinte flush{n}Cinq cartes qui se suivent, même couleur.{n}L'As ne se lie pas au 2.{n} {n}{0061}Quinte{n}Quatre cartes de même valeur et un Joker.{n}
+@ 203244 w=480
+{0061}Full{n}Trois cartes d'une valeur et deux d'une autre.{n} {n}{0061}Carré{n}Quatre cartes de même valeur.{n}
+@ 203456 w=480
+{0061}Suite{n}Cinq valeurs qui se suivent, toute couleur.{n}L'As ne se lie pas au 2.{n} {n}{0061}Couleur{n}Cinq cartes de la même couleur.{n}
+@ 203704 w=480
+{0061}Double paire{n}Deux paires de cartes de même valeur.{n} {n}{0061}Brelan{n}Trois cartes de même valeur.{n}
+@ 203904 w=480
+Une paire seule ne compte pas ici.{n}Le Joker remplace n'importe quelle carte{n}pour former une main. Il y a dix mains{n}possibles :{n}
+@ 204180 w=480
+Après l'échange, si vous avez une main,{n}vous gagnez des jetons selon la cote{n}et votre mise.{n}Avec une main, la touche {0062} rejoue{n}vos gains dans une autre partie.{n}La touche {0060} permet de s'arrêter.{n}
+@ 204620 w=480
+Vous recevez cinq cartes. Choisissez celles{n}à garder avec les flèches.{n}Touche {005b}, {003e}, {0062} ou {0060} pour garder{n}une carte, puis touche R pour échanger{n}les cartes non choisies.{n}
+@ 205008 w=480
+Au poker, vous échangez des cartes parmi{n}vos cinq pour former une main précise.{n}Pour miser, touche {003e} pour un jeton{n}ou touche {0062} pour 10 jetons.{n}La touche R ou une mise de 10 jetons{n}lance la partie.{n}
+@ 205480 w=480
+Bingo{n}
+@ 205504 w=480
+Machine à sous{n}
+@ 205532 w=480
+Black Jack{n}
+@ 205556 w=480
+Poker{n}
+@ 205908 w=480
+Debug rumeurs, conversation Belladonna
+@ 206192 w=480
+Salle de la Mémoire
+@ 207760 w=480
+Mandala Kadath, tour du Reflet
+@ 207832 w=480
+Mandala Kadath, tour de la Volonté
+@ 207892 w=480
+Mandala Kadath, tour de la Perception
+@ 207964 w=480
+Mandala Kadath, tour de la Sagesse
+@ 208028 w=480
+Mandala Kadath, tour de la Mémoire
+@ 208092 w=480
+Mandala Kadath, tour de l'Éthique
+@ 208156 w=480
+Mandala Kadath, tour de l'Émotion
+@ 208220 w=480
+Mandala Kadath, tour de l'Élan
+@ 208280 w=480
+Mandala Kadath, tour de la Persévérance
+@ 208356 w=480
+Mandala Kadath, tour de la Raison
+@ 208420 w=480
+Mandala Kadath, tour du Savoir
+@ 208604 w=480
+Labo ét. 2, devant l'ascenseur
+@ 209092 w=480
+Zodiac, devant la salle du personnel
+@ 209196 w=480
+Zodiac ét. 1, devant l'escalier
+@ 209284 w=480
+Devant le Torifune
+@ 209608 w=480
+Mandala Monade, salle de la Conviction
+@ 209676 w=480
+Mandala Monade, salle de l'Émotion
+@ 209736 w=480
+Mandala Monade, salle du Savoir
+@ 209800 w=480
+Mandala Monade, salle du Jugement
+@ 209864 w=480
+Mandala Monade, salle de l'Instinct
+@ 209928 w=480
+Mandala Monade, salle de la Raison
+@ 210108 w=480
+Château Sumaru, salle d'Utena
+@ 210172 w=480
+Château Sumaru, salle de la Princesse
+@ 210240 w=480
+Château Sumaru, salle du Guerrier
+@ 210476 w=480
+Ameno Torifune, salle de la Faute
+@ 210536 w=480
+Ameno Torifune, salle du Transport
+@ 210604 w=480
+Ameno Torifune, salle de la Damnation
+@ 210672 w=480
+Ameno Torifune, salle de l'Insulte
+@ 210952 w=480
+Mont Iwato, source des Miroirs
+@ 211008 w=480
+Caracol, salle de la Roue du Temps
+@ 211068 w=480
+Dirigeable, intérieur
+@ 211116 w=480
+Mont Iwato, entrée de la grotte
+@ 211240 w=480
+Ruines sous-marines, salle du Sceau
+@ 211296 w=480
+En mer
+@ 214868 w=480
+Lycée Karukozaka, devant le gymnase
+@ 215580 w=480
+St. Hermelin, couloir
+@ 215624 w=480
+St. Hermelin, salle vide 3
+@ 215676 w=480
+St. Hermelin, salle vide 2
+@ 215728 w=480
+St. Hermelin, salle vide 1
+@ 215780 w=480
+St. Hermelin, club de gym
+@ 215840 w=480
+St. Hermelin, club de danse
+@ 215892 w=480
+St. Hermelin, club d'escrime
+@ 215944 w=480
+St. Hermelin, club de tir à l'arc
+@ 215996 w=480
+St. Hermelin, club de boxe
+@ 216048 w=480
+St. Hermelin, club de théâtre
+@ 216096 w=480
+St. Hermelin, 3-19
+@ 216132 w=480
+St. Hermelin, 3-18
+@ 216168 w=480
+St. Hermelin, 3-17
+@ 216204 w=480
+St. Hermelin, 3-16
+@ 216240 w=480
+St. Hermelin, 3-15
+@ 216276 w=480
+St. Hermelin, 3-14
+@ 216312 w=480
+St. Hermelin, 3-13
+@ 216348 w=480
+St. Hermelin, 3-12
+@ 216384 w=480
+St. Hermelin, 3-11
+@ 216420 w=480
+St. Hermelin, 3-10
+@ 216456 w=480
+St. Hermelin, 3-9
+@ 216492 w=480
+St. Hermelin, 3-8
+@ 216528 w=480
+St. Hermelin, 3-7
+@ 216564 w=480
+St. Hermelin, 3-6
+@ 216600 w=480
+St. Hermelin, 3-5
+@ 216636 w=480
+St. Hermelin, 3-4
+@ 216672 w=480
+St. Hermelin, 3-3
+@ 216708 w=480
+St. Hermelin, 3-2
+@ 216744 w=480
+St. Hermelin, 3-1
+@ 216780 w=480
+St. Hermelin, 2-16
+@ 216816 w=480
+St. Hermelin, 2-15
+@ 216852 w=480
+St. Hermelin, 2-14
+@ 216888 w=480
+St. Hermelin, 2-13
+@ 216924 w=480
+St. Hermelin, 2-12
+@ 216960 w=480
+St. Hermelin, 2-11
+@ 216996 w=480
+St. Hermelin, 2-10
+@ 217032 w=480
+St. Hermelin, 2-9
+@ 217068 w=480
+St. Hermelin, 2-8
+@ 217104 w=480
+St. Hermelin, 2-7
+@ 217140 w=480
+St. Hermelin, 2-6
+@ 217176 w=480
+St. Hermelin, 2-5
+@ 217212 w=480
+St. Hermelin, 2-4
+@ 217248 w=480
+St. Hermelin, 2-3
+@ 217284 w=480
+St. Hermelin, 2-2
+@ 217320 w=480
+St. Hermelin, 2-1
+@ 217356 w=480
+St. Hermelin, 1-8
+@ 217392 w=480
+St. Hermelin, 1-7
+@ 217428 w=480
+St. Hermelin, 1-6
+@ 217464 w=480
+St. Hermelin, 1-5
+@ 217500 w=480
+St. Hermelin, 1-4
+@ 217536 w=480
+St. Hermelin, 1-3
+@ 217572 w=480
+St. Hermelin, 1-2
+@ 217608 w=480
+St. Hermelin, 1-1
+@ 217644 w=480
+St. Hermelin, portail
+@ 217696 w=480
+St. Hermelin, remise
+@ 217744 w=480
+St. Hermelin, gymnase
+@ 217780 w=480
+St. Hermelin, salle d'arts
+@ 217824 w=480
+St. Hermelin, salle vide
+@ 217872 w=480
+St. Hermelin, conseil des élèves
+@ 217940 w=480
+St. Hermelin, bibliothèque
+@ 217984 w=480
+St. Hermelin, classe vide
+@ 218044 w=480
+St. Hermelin, salle d'économie
+@ 218112 w=480
+St. Hermelin, cafétéria
+@ 218160 w=480
+St. Hermelin, cour
+@ 218208 w=480
+St. Hermelin, infirmerie
+@ 218264 w=480
+St. Hermelin, bureau du proviseur
+@ 218328 w=480
+St. Hermelin, salle des profs
+@ 219092 w=480
+St. Hermelin ét. 1 zone 1
+@ 219140 w=480
+St. Hermelin ét. 1 zone 2
+@ 219188 w=480
+St. Hermelin ét. 1 zone 3
+@ 219236 w=480
+St. Hermelin ét. 1 zone 4
+@ 219284 w=480
+St. Hermelin ét. 1 zone 5
+@ 219332 w=480
+St. Hermelin ét. 2 zone 1
+@ 219380 w=480
+St. Hermelin ét. 2 zone 2
+@ 219428 w=480
+St. Hermelin ét. 2 zone 3
+@ 219476 w=480
+St. Hermelin ét. 2 zone 4
+@ 219524 w=480
+St. Hermelin ét. 3
+@ 219556 w=480
+St. Hermelin, gymnase zone 1
+@ 219604 w=480
+St. Hermelin, gymnase zone 2
+@ 219652 w=480
+St. Hermelin, gymnase zone 3
+@ 219700 w=480
+St. Hermelin ét. 1
+@ 219732 w=480
+St. Hermelin ét. 2
+@ 219764 w=480
+Unification du Moi
+@ 219812 w=480
+Connaissance du monde intérieur
+@ 219872 w=480
+Perception du monde extérieur
+@ 219932 w=480
+Mont Katatsumuri, sentier 1
+@ 219992 w=480
+Mont Katatsumuri, sentier 2
+@ 220052 w=480
+Mont Katatsumuri, sentier 3
+@ 220112 w=480
+Mont Katatsumuri, sentier 4
+@ 220172 w=480
+Mont Katatsumuri, sentier 5
+@ 220232 w=480
+Mont Katatsumuri, sentier 6
+@ 220292 w=480
+Mont Katatsumuri, sentier 7
+@ 221204 w=480
+Monde du Savoir
+@ 221244 w=480
+Monde de l'Émotion
+@ 221280 w=480
+Monde de la Conviction
+@ 223184 w=480
+Monde de la Raison
+@ 223216 w=480
+Monde de l'Instinct
+@ 223252 w=480
+Monde du Jugement
+@ 224044 w=480
+Mont Iwato SS4F
+@ 224072 w=480
+Mont Iwato SS3F
+@ 224100 w=480
+Mont Iwato SS2F
+@ 224128 w=480
+Mont Iwato SS1F
+@ 226336 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes à l'étage 6.{n} {ff22}Choisissez un étage.
+@ 226432 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes à l'étage 5.{n} {ff22}Choisissez un étage.
+@ 226528 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes à l'étage 4.{n} {ff22}Choisissez un étage.
+@ 226624 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes à l'étage 3.{n} {ff22}Choisissez un étage.
+@ 226720 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes au SS8.{n} {ff22}Choisissez un étage.
+@ 226816 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes au SS7.{n} {ff22}Choisissez un étage.
+@ 226912 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes au SS6.{n} {ff22}Choisissez un étage.
+@ 227008 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes au SS5.{n} {ff22}Choisissez un étage.
+@ 227104 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes à l'étage 2.{n} {ff22}Choisissez un étage.
+@ 227200 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes à l'étage 1.{n} {ff22}Choisissez un étage.
+@ 227296 w=480
+{ff23}Ascenseur{n} {ff22}Vous êtes au SS1.{n} {ff22}Choisissez un étage.
+@ 227392 w=480
+Aller à l'étage 1
+@ 227412 w=480
+Aller à l'étage 6
+@ 227432 w=480
+Aller au SS4
+@ 227452 w=480
+Aller à l'étage 5
+@ 227472 w=480
+Aller à l'étage 3
+@ 227492 w=480
+Aller au SS5
+@ 227512 w=480
+Aller au SS6
+@ 227532 w=480
+Aller au SS7
+@ 227552 w=480
+Aller au SS8
+@ 227572 w=480
+Aller à l'étage 4
+@ 227592 w=480
+Aller à l'étage 2
+@ 227612 w=480
+Aller au SS1
+@ 227876 w=480
+Salle de repos
+@ 227936 w=480
+Aucune rumeur chez les démons.
+@ 228008 w=480
+Aucune rumeur ne circule.
+@ 228104 w=480
+Rumeurs en circulation.
+@ 228164 w=480
+Quel type de rumeur vérifier ?
+@ 228232 w=480
+Quelle rumeur vérifier ?
+@ 228360 w=480
+Quel type de rumeur répandre ?
+@ 228428 w=480
+Confirmez la demande.
+@ 228472 w=480
+Quelle rumeur répandre ?
+@ 228532 w=480
+Choix du genre
+@ 228576 w=480
+Quel type d'objet acheter ?
+@ 228644 w=480
+Quel type d'objet vendre ?
+@ 228712 w=480
+Quelle question ?
+@ 228752 w=480
+Choisissez un sujet.
+@ 228812 w=480
+Quel est le but de votre visite ?
+@ 228880 w=480
+Quel scénario ?
+@ 228920 w=480
+Réduit un temps les rencontres Monde.
+@ 228996 w=480
+Augmente un temps les rencontres Monde.
+@ 229072 w=480
+Réduit un temps les rencontres Jugement.
+@ 229156 w=480
+Augmente un temps les rencontres Jugement.
+@ 229240 w=480
+Réduit un temps les rencontres Lune.
+@ 229312 w=480
+Augmente un temps les rencontres Lune.
+@ 229384 w=480
+Réduit un temps les rencontres Étoile.
+@ 229456 w=480
+Augmente un temps les rencontres Étoile.
+@ 229528 w=480
+Réduit un temps les rencontres Tour.
+@ 229604 w=480
+Augmente un temps les rencontres Tour.
+@ 229680 w=480
+Réduit un temps les rencontres Diable.
+@ 229756 w=480
+Augmente un temps les rencontres Diable.
+@ 229832 w=480
+Réduit un temps les rencontres Tempérance.
+@ 229916 w=480
+Augmente un temps les rencontres Tempérance.
+@ 230000 w=480
+Réduit un temps les rencontres Mort.
+@ 230076 w=480
+Augmente un temps les rencontres Mort.
+@ 230152 w=480
+Réduit un temps les rencontres Pendu.
+@ 230236 w=480
+Augmente un temps les rencontres Pendu.
+@ 230320 w=480
+Réduit un temps les rencontres Fortune.
+@ 230400 w=480
+Augmente un temps les rencontres Fortune.
+@ 230480 w=480
+Réduit un temps les rencontres Ermite.
+@ 230556 w=480
+Augmente un temps les rencontres Ermite.
+@ 230636 w=480
+Réduit un temps les rencontres Force.
+@ 230716 w=480
+Augmente un temps les rencontres Force.
+@ 230796 w=480
+Réduit un temps les rencontres Chariot.
+@ 230876 w=480
+Augmente un temps les rencontres Chariot.
+@ 230956 w=480
+Réduit un temps les rencontres Amants.
+@ 231032 w=480
+Augmente un temps les rencontres Amants.
+@ 231108 w=480
+Réduit un temps les rencontres Bateleur.
+@ 231188 w=480
+Augmente un temps les rencontres Bateleur.
+@ 231268 w=480
+Charme un temps les démons lunatiques.
+@ 231340 w=480
+Charme un temps les démons visqueux.
+@ 231408 w=480
+Charme un temps les démons hee-ho.
+@ 231476 w=480
+Charme un temps les démons dignes.
+@ 231552 w=480
+Charme un temps les démons sauvages.
+@ 231620 w=480
+Charme un temps les démons âgés.
+@ 231684 w=480
+Charme un temps les démons sages.
+@ 231748 w=480
+Charme un temps les démons polis.
+@ 231832 w=480
+Charme un temps les démons jeunes.
+@ 231900 w=480
+Charme un temps les démons puérils.
+@ 231972 w=480
+Augmente un temps Ch de 6.
+@ 232036 w=480
+Augmente un temps Ch de 3.
+@ 232100 w=480
+Augmente un temps Ch de 15.
+@ 232164 w=480
+Augmente un temps Ch de 8.
+@ 232228 w=480
+Augmente un temps Fo de 15.
+@ 232292 w=480
+Charme{n}UP
+@ 232372 w=480
+Choisissez une huile.
+@ 232432 w=480
+Qui reçoit le soin ?
+@ 232508 w=480
+Qui va manger ceci ?
+@ 232560 w=480
+Choisissez une formule.
+@ 232624 w=480
+Choisissez quoi manger.
+@ 232676 w=480
+Objet à acheter ?
+@ 232724 w=480
+Carte à acheter ?
+@ 232768 w=480
+Vendre des objets.
+@ 232792 w=480
+Vendre des accessoires.
+@ 232856 w=480
+Vendre des armures.
+@ 232936 w=480
+Objet à vendre ?
+@ 233008 w=480
+Échanger contre des cartes
+@ 233044 w=480
+Échanger contre des accessoires
+@ 233092 w=480
+Échanger contre des armures
+@ 233128 w=480
+Échanger contre des armes
+@ 233168 w=480
+Échanger contre des objets
+@ 233204 w=480
+Échanger contre des lots
+@ 233260 w=480
+Quel lot ?
+@ 233292 w=480
+Combien de jetons acheter ?
+@ 233436 w=480
+Choisissez une carte d'encens.
+@ 233484 w=480
+Choisissez une carte de compétence.
+@ 233528 w=480
+Quelle Persona invoquer ?
+@ 233636 w=480
+Quelle Persona rendre ?
+@ 233692 w=480
+Quelle Persona échanger ?
+@ 233752 w=480
+Combien de cartes demander ?
+@ 233820 w=480
+Statut de la Persona mutée.
+@ 233868 w=480
+Statut avant mutation.
+@ 233928 w=480
+Quelle Persona muter ?
+@ 234056 w=480
+Choisissez un single.
+@ 234092 w=480
+Choisissez un genre.
+@ 234292 w=480
+Choisir un CD
+@ 234436 w=480
+Choisir une création
+@ 234472 w=480
+Choisir un menu
+@ 234500 w=480
+Acceptez-vous de jouer la quête ?
+@ 234584 w=480
+Abandonner
+@ 234612 w=480
+Pour quitter tout de suite, Système dans le menu
+@ 234776 w=480
+Selon le contenu de la quête,
+@ 234856 w=480
+peut être longue à terminer.
+@ 234916 w=480
+Notez que la quête
+@ 234964 w=480
+Sauvegarde impossible en quête
+@ 235032 w=480
+seront repris dans l'histoire.
+@ 235112 w=480
+De plus, l'expérience et les analyses
+@ 235196 w=480
+de l'équipe seront ceux du moment.
+@ 235288 w=480
+Dans la quête, statut, Personae et objets
+@ 235404 w=480
+Acceptez-vous les règles de la quête ?
+@ 235552 w=480
+Carte à inscrire ?
+@ 235608 w=480
+Que développer ?
+@ 235656 w=480
+Tout effacer sur cette page ?{n}
+@ 235724 w=480
+ {n}Pas assez de place,{n}réduisez le texte.{n}
+@ 235832 w=480
+Annuler ?{n}
+@ 235864 w=480
+SE{n}
+@ 235872 w=480
+E{n}
+@ 235880 w=480
+NE{n}
+@ 235888 w=480
+N{n}
+@ 235896 w=480
+NO{n}
+@ 235904 w=480
+O{n}
+@ 235912 w=480
+SO{n}
+@ 235920 w=480
+S{n}
+@ 235928 w=480
+Zone 1{n}
+@ 235944 w=480
+Zone 2{n}
+@ 235960 w=480
+Zone 3{n}
+@ 235976 w=480
+Zone 4{n}
+@ 235992 w=480
+Zone 5{n}
+@ 236008 w=480
+Zone 6{n}
+@ 236024 w=480
+Zone 7{n}
+@ 236040 w=480
+SS1{n}
+@ 236048 w=480
+Ét. 4{n}
+@ 236056 w=480
+Toit{n}
+@ 236076 w=480
+Ét. 1{n}
+@ 236084 w=480
+Ét. 2{n}
+@ 236092 w=480
+Ét. 3{n}
+@ 236100 w=480
+Gym{n}
+@ 236112 w=480
+L'inconscient collectif où demeurent{n}les archétypes des Personae et démons{n}
+@ 236268 w=480
+Perception du monde extérieur{n}
+@ 236332 w=480
+Le sanatorium Morimoto est{n}dans les monts au nord-est{n}
+@ 236460 w=480
+Le NWO étudie le Joker{n}dans le bâtiment de Narumi{n}
+@ 236588 w=480
+Un club racheté par la mafia taïwanaise{n}
+@ 236672 w=480
+Zodiac{n}
+@ 236688 w=480
+Lycée Karukozaka (Autre monde 2){n}
+@ 236752 w=480
+St. Hermelin (Autre monde 2){n}
+@ 236808 w=480
+Lycée Karukozaka{n}sa structure interne a changé{n}
+@ 236912 w=480
+Lycée Karukozaka (Autre monde 1){n}
+@ 236976 w=480
+Un lycée privé de Tokyo{n}où eut lieu un mystérieux incident{n}
+@ 237104 w=480
+Lycée Karukozaka (normal){n}
+@ 237156 w=480
+St. Hermelin{n}sa structure interne a changé{n}
+@ 237256 w=480
+St. Hermelin (Autre monde 1){n}
+@ 237312 w=480
+Un lycée catholique de Mikage-cho{n}impliqué dans le scandale SEBEC.{n}
+@ 237452 w=480
+St. Hermelin (normal){n}
+@ 237496 w=480
+Écran noir, pas de carte{n}
+@ 237540 w=480
+Aucun affichage{n}
+@ 237624 w=480
+Fondu
+@ 237652 w=480
+Fin de quête
+@ 237752 w=480
+Eldrith 1{n}
+@ 237776 w=480
+Eldrith 2{n}
+@ 237844 w=480
+Tour de la Raison Satomi Tadashi{n}
+@ 237908 w=480
+Tours de l'Éthique et du Reflet Velvet Room{n}
+@ 238008 w=480
+Tours de l'Élan, de la Persévérance, de l'Émotion,{n}de la Volonté et de la Sagesse{n}Velvet Room, fontaine de Trish{n}
+@ 238248 w=480
+Tours du Savoir et de la Perception Satomi Tadashi{n}
+@ 238360 w=480
+Tour de la Mémoire Fontaine de Trish{n}
+@ 238428 w=480
+Laboratoire{n}
+@ 238452 w=480
+Velvet Room, fontaine de Trish{n}
+@ 238516 w=480
+Cellule{n}
+@ 238544 w=480
+Salle du personnel x2{n}
+@ 238576 w=480
+Club{n}
+@ 238588 w=480
+Salle de classe x2{n}
+@ 238616 w=480
+Unification du Moi{n}
+@ 238664 w=480
+Connaissance du monde intérieur{n}
+@ 238828 w=480
+Une piste en boucle
+@ 238888 w=480
+Quoi écouter ?
+@ 238932 w=480
+Choisissez un film.

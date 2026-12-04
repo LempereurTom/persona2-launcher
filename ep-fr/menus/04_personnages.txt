@@ -1,0 +1,269 @@
+# ENG.BIN 31632–38084 : personnages du créateur de quêtes, bruitages, musiques.
+@ 31632 w=240
+Lycéenne
+@ 31664 w=240
+Lycéen
+@ 31692 w=240
+Guide du théâtre Mitsugi
+@ 32048 w=240
+Führer
+@ 32064 w=240
+Prêtre
+@ 32080 w=240
+Père de Lisa
+@ 32108 w=240
+Père de Maya
+@ 32136 w=240
+Tailleur de Londres
+@ 32168 w=240
+Vendeuse
+@ 32216 w=240
+Garçon Soejima
+@ 32248 w=240
+Créateur de bijoux
+@ 32312 w=240
+Barman fan de rumeurs
+@ 32360 w=240
+Génie de Sumaru
+@ 32388 w=240
+Dr Reiko
+@ 32408 w=240
+Barmaid des rumeurs
+@ 32448 w=240
+Esthéticienne
+@ 32472 w=240
+Barmaid
+@ 32492 w=240
+Serveur blasé
+@ 32512 w=240
+Chef Todoroki
+@ 32544 w=240
+Vendeur
+@ 32568 w=240
+Gérant
+@ 32584 w=240
+Intérimaire
+@ 32608 w=240
+Frérot
+@ 32628 w=240
+M. Tomi
+@ 32648 w=240
+Siffleur
+@ 32668 w=240
+Colporteur Toku-san
+@ 32712 w=240
+Dame
+@ 32724 w=240
+Mlle Kaori
+@ 32748 w=240
+Sœur
+@ 32764 w=240
+Comte
+@ 32800 w=240
+Chef
+@ 32812 w=240
+Peintre démoniaque
+@ 32956 w=240
+Harceleur
+@ 32992 w=240
+Prince Taureau
+@ 33020 w=240
+Ginji le Joker
+@ 33056 w=240
+Roi Lion
+@ 33076 w=240
+Fou furieux
+@ 33124 w=240
+Joker
+@ 33156 w=240
+Commissaire Shimazu
+@ 33188 w=240
+Général Sugawara
+@ 33308 w=240
+Fouineur
+@ 33320 w=240
+Chef Togashi
+@ 33348 w=240
+Maman Metal
+@ 33368 w=240
+Reine Verseau
+@ 33400 w=240
+Junko le Joker
+@ 33452 w=240
+Rédactrice en chef Mizuno
+@ 33564 w=240
+Élève à l'étrange maladie
+@ 33624 w=240
+Colporteuse Chikarin
+@ 33748 w=240
+M. Kashihara
+@ 33776 w=240
+Proviseur Hanya
+@ 33808 w=240
+Mme Saeko
+@ 33828 w=240
+Noriko le Joker
+@ 33872 w=240
+Dame Scorpion
+@ 33912 w=240
+Garçon à la boucle
+@ 33980 w=240
+Colporteur Toro
+@ 34052 w=240
+Ombre de Yukino
+@ 34124 w=240
+Ombre de Lisa
+@ 34184 w=240
+Ombre d'Eikichi
+@ 34286 w=240
+(bras)
+@ 34300 w=240
+Ombre de _
+@ 34320 w=240
+Ombre de Baofu
+@ 34372 w=240
+Ombre de Katsuya
+@ 34404 w=240
+Katsuya jeune
+@ 34448 w=240
+Ombre d'Ulala
+@ 34476 w=240
+Ulala le Joker
+@ 34512 w=240
+Ombre de Maya
+@ 34536 w=240
+Fille en marinière
+@ 34592 w=240
+Inconnu
+@ 34620 w=240
+Crâne de cristal
+@ 34648 w=240
+Fleur
+@ 34696 w=240
+Silhouette / femme
+@ 34736 w=240
+Silhouette / homme
+@ 34772 w=240
+Lycéenne de Karukozaka
+@ 34828 w=240
+Lycéen de Karukozaka
+@ 34880 w=240
+Élève de St. Hermelin (F)
+@ 34928 w=240
+Élève de St. Hermelin (G)
+@ 35096 w=240
+Employé d'Anima Mundi
+@ 35132 w=240
+Patron de Padparacha
+@ 35176 w=240
+Barman de l'Ebony
+@ 35208 w=240
+Génie de Sumaru{fbe8}
+@ 35236 w=240
+Barman du Jolly Roger
+@ 35276 w=240
+Vendeuse de Rosa Candida
+@ 35324 w=240
+Barmaid du Parabellum
+@ 35368 w=240
+Vendeur de Double Coupe
+@ 35408 w=240
+Vendeur de Giga Macho
+@ 35444 w=240
+Gérant du Continent de Mu
+@ 35488 w=240
+Intérimaire du Peace Diner
+@ 35536 w=240
+Vendeur du Bikini Line
+@ 35572 w=240
+Patron de Toua Defense
+@ 35620 w=240
+Dame de Shiraishi
+@ 35660 w=240
+Vendeuse de Satomi Tadashi
+@ 35712 w=240
+Patron du Château du Temps
+@ 36720 w=215
+Sans portrait
+@ 36776 w=215
+Chat porte-bonheur{n}
+@ 36800 w=215
+Miaou (chat 2){n}
+@ 36824 w=215
+Miaou (chat 1){n}
+@ 36848 w=215
+Ouaf (chien){n}
+@ 36868 w=215
+Bruit (long){n}
+@ 36896 w=215
+Bruit (normal){n}
+@ 36928 w=215
+Sonnerie{n}
+@ 36948 w=215
+Explosion{n}
+@ 36972 w=215
+Mitrailleuse{n}
+@ 37000 w=215
+Coup de feu 2{n}
+@ 37024 w=215
+Coup de feu 1{n}
+@ 37048 w=215
+Vent{n}
+@ 37060 w=215
+Coup{n}
+@ 37076 w=215
+Apparition de démon{n}
+@ 37108 w=215
+Invocation de Persona{n}
+@ 37148 w=215
+Résonance (Persona){n}
+@ 37188 w=215
+Résonance (détection){n}
+@ 37228 w=215
+Système mystérieux{n}
+@ 37268 w=215
+Magie{n}
+@ 37284 w=215
+Flash{n}
+@ 37300 w=215
+Porte auto (lourde){n}
+@ 37348 w=215
+Porte auto (légère){n}
+@ 37396 w=215
+Porte coulissante (bois){n}
+@ 37440 w=215
+Porte coulissante (école){n}
+@ 37484 w=215
+Porte en métal (fermée){n}
+@ 37524 w=215
+Porte en métal (ouverte){n}
+@ 37560 w=215
+Porte (fermée){n}
+@ 37588 w=215
+Porte (ouverte){n}
+@ 37612 w=215
+Porte{n}
+@ 37624 w=215
+Combat de boss de quête{n}
+@ 37664 w=215
+Combat de quête{n}
+@ 37692 w=215
+Lycée Karukozaka{n}
+@ 37728 w=215
+Lycée St. Hermelin{n}
+@ 37784 w=215
+Ordre de la Lance sacrée{n}
+@ 37836 w=215
+Combat final{n}
+@ 37876 w=215
+Thème de Maya (triste 2){n}
+@ 37924 w=215
+Thème de Maya (triste 1){n}
+@ 37972 w=215
+Ombre{n}
+@ 37988 w=215
+Souvenir (nostalgie 2){n}
+@ 38048 w=215
+Thème de Philémon{n}
+@ 38084 w=215
+Scène B{n}

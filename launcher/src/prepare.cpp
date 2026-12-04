@@ -242,6 +242,7 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
         argv.push_back(pathstr(text));
       }
       bool wrong = false;
+      std::string missing;  // "e_nopillow" / "e_nofonts": the French text images cannot be drawn
       std::regex prog(R"(^progress ([0-9.]+) )");
       ProcOptions po = base;
       po.env["PYTHONIOENCODING"] = "utf-8";
@@ -250,11 +251,14 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
         std::smatch m;
         if (std::regex_search(l, m, prog)) job.step_progress = .2 + .8 * std::stod(m[1].str());
         if (l.rfind("wrong-input", 0) == 0) wrong = true;
+        if (l.rfind("missing-pillow", 0) == 0) missing = "e_nopillow";
+        if (l.rfind("missing-fonts", 0) == 0) missing = "e_nofonts";
       });
       fs::remove_all(work / "epbuild", ec);
       if (source_iso != req.image) fs::remove(source_iso, ec);
       if (!ok) {
         if (wrong) { job.error.clear(); return fail("e_wronggame", 10); }
+        if (!missing.empty()) { job.error.clear(); return fail(missing); }
         return fail("");
       }
     } else {

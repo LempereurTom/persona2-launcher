@@ -1,0 +1,5 @@
+# Casino : planche en anglais aussi dans le JP (mots de jeu gardés) ; seule la question
+# « エクストラゲームに挑戦しますか? » est traduite.
+erase 17 113 152 152 clear
+text 17 113 152 132 17 c D0CDCE 827B7C | Tenter la
+text 17 133 152 152 17 c D0CDCE 827B7C | partie bonus ?

@@ -1,0 +1,14 @@
+# Poème In Lak'ech (même texte que E0013, traduit du JP). Titre gardé.
+font segoeui.ttf
+erase 44 28 374 84 000000CC
+erase 44 85 318 216 000000CC
+text 46 29 374 43 15 l FFFFFF | Aux Pléiades du ciel, le temps figé s'éveille
+text 46 48 374 62 15 l FFFFFF | Fête des ombres dansantes, chant d'un pays lointain
+text 46 67 374 81 15 l FFFFFF | Le feu de l'expiation illumine les cieux
+text 46 86 318 100 15 l FFFFFF | Le rugissement du lion résonne partout
+text 46 105 318 119 15 l FFFFFF | Aux enfers brillent cinq crânes
+text 46 124 318 138 15 l FFFFFF | Aux cieux brille la sainte croix
+text 46 143 318 157 15 l FFFFFF | Quand l'étoile montée au ciel s'arrêtera
+text 46 162 318 176 15 l FFFFFF | Le cœur de la vierge de Maia s'arrêtera
+text 46 181 318 195 15 l FFFFFF | Ne restera que le paradis sur terre
+text 46 200 318 214 15 l FFFFFF | Et le temps recommencera

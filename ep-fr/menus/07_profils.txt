@@ -1,0 +1,145 @@
+# ENG.BIN 60024–63864 : éléments, saisie de nom, arcanes, profils des personnages, sorts mutés.
+@ 60024
+Nuclé.
+@ 60040
+Élec
+@ 60052
+Gl.
+@ 60060
+Lancé
+@ 60076
+Frappe
+@ 60092
+Tir
+@ 60108
+Épée
+@ 60120
+> C'est bon ?
+@ 60160
+Écrire le message{n}
+@ 60192
+Écrire le résumé{n}
+@ 60236
+Écrire l'auteur{n}
+@ 60276
+Écrire texte
+@ 60300
+Écrire le nom
+@ 60348
+Saisissez{n}
+@ 60376
+Nom entier{n}
+@ 60400
+Alias{n}
+@ 60416 w=92
+Prénom{n}
+@ 60428
+Nom{n}
+@ 60448
+Saisie du nom
+@ 60472
+Rien d'équipé 
+@ 60500
+Vu
+@ 60508
+Ré
+@ 60516
+Ab
+@ 60524
+Rv
+@ 60616
+Rumeur
+@ 60644
+Humain
+@ 60656 w=92
+Denier
+@ 60672 w=92
+Coupe
+@ 60680
+Bâton
+@ 60692
+Mat
+@ 60704
+Monde
+@ 60716
+Jugement
+@ 60736 w=92
+Soleil
+@ 60744
+Lune
+@ 60756 w=92
+Étoile
+@ 60768
+Tour
+@ 60780
+Diable
+@ 60792
+Démon
+@ 60804
+Tempérance
+@ 60828
+Mort
+@ 60840
+Pendu
+@ 60864
+Justice
+@ 60880
+Fortune
+@ 60896
+Ermite
+@ 60912
+Force
+@ 60932
+Chariot
+@ 60948
+Amants
+@ 60964
+Pape
+@ 60988
+Empereur
+@ 61004 w=92
+Impératrice
+@ 61020
+Papesse
+@ 61040
+Bateleur
+@ 61060
+Jeune homme au cœur rongé{n}par un profond chagrin.{n}L'esprit de {ff11} de l'Autre{n}Côté habite son corps.
+@ 61252
+Le frère de Katsuya, que{n}Maya appelle le garçon du{n}déjà-vu. Il semble traquer{n}le Joker.
+@ 61432
+Mannequin et étudiante.{n}Elle est devenue Manieuse{n}de Persona lors de{n}l'affaire SEBEC.
+@ 61616
+Futur chef du groupe Nanjo.{n}Il est devenu Manieur{n}de Persona lors de{n}l'affaire SEBEC.
+@ 61800
+Kaoru Saga, ancien procureur{n}de Sumaru. On le croyait{n}mort, victime d'un complot{n}de Tatsuzou.
+@ 62016
+Insolent pirate des ondes{n}qui récolte des infos{n}pour une raison inconnue.
+@ 62156
+Il a renoncé à son rêve{n}pour trouver qui a piégé{n}son père. Sa famille passe{n}avant tout.
+@ 62332
+Inspecteur de la brigade{n}criminelle au sens de la{n}justice aigu.
+@ 62464
+Femme qui cherche encore{n}le but de sa vie.{n}Attentionnée envers{n}ses amis.
+@ 62624
+La meilleure amie de Maya,{n}fan de divination.{n}S'emballe facilement.
+@ 62776
+La femme du destin, qui porte{n}deux mémoires : celle de ce{n}monde et celle de l'Autre{n}Côté.
+@ 62972
+Journaliste chez Coolest.{n}Joyeuse de nature, elle est{n}troublée depuis peu par{n}des impressions de déjà-vu.
+@ 63160
+Semble un peu différent d'un {ff57}Megido normal...
+@ 63260
+Semble un peu différent d'un {ff56}Freila normal...
+@ 63360
+Semble un peu différent d'un {ff55}Zionga normal...
+@ 63460
+Semble un peu différent d'un {ff54}Bufula normal...
+@ 63560
+Semble un peu différent d'un {ff53}Magnara normal...
+@ 63664
+Semble un peu différent d'un {ff52}Garula normal...
+@ 63764
+Semble un peu différent d'un {ff51}Aques normal...
+@ 63864
+Semble un peu différent d'un {ff50}Agilao normal...

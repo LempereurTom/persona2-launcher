@@ -1,0 +1,6 @@
+# Créateur de quêtes / casino : en-têtes.
+box 2 3 31 15 | Total
+box 35 3 60 15 | Jetons
+box 64 3 113 15 | Dévelop.
+box 116 3 149 15 | Valeur
+box 153 3 172 15 | Coût

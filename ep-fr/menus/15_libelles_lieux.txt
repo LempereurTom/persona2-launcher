@@ -1,0 +1,867 @@
+# ENG.BIN 182400–371792 : libellés de menus, lieux (créateur de quêtes), titres de films. Titres de musiques et noms propres gardés en EN.
+@ 183208 w=480
+Recèle un vrai pouvoir
+@ 183248 w=480
+Recèle un pouvoir obscur
+@ 183484 w=480
+On dirait des gants ordinaires
+@ 183848 w=480
+Semble faible
+@ 183872 w=480
+Semble fort
+@ 184340 w=480
+Rumeur du Shiraishi Ramen
+@ 184384 w=480
+Rumeur du Clair de Lune
+@ 184556 w=480
+Rapière légendaire selon la rumeur
+@ 184608 w=480
+Poing légendaire selon la rumeur
+@ 184656 w=480
+Pièce légendaire selon la rumeur
+@ 184704 w=480
+Pistolet légendaire selon la rumeur
+@ 184748 w=480
+Katana légendaire selon la rumeur
+@ 184800 w=480
+Succubus peut utiliser Super Megido
+@ 184928 w=480
+Demeter peut utiliser Ultra Freila
+@ 185056 w=480
+Kanaloa peut utiliser Wondrous Aques
+@ 185188 w=480
+Ankou peut utiliser Hyper Zionga
+@ 185308 w=480
+Barbatos peut utiliser Great Magnara
+@ 185440 w=480
+Stymphalides peut utiliser Dynamic Garula
+@ 185588 w=480
+Jack Frost peut utiliser Atomic Bufula
+@ 185728 w=480
+Pyro Jack peut utiliser Dynamic Agilao
+@ 186152 w=480
+Résolution d'affichage des films
+@ 186584 w=480
+Quitter
+@ 186596 w=480
+Titre
+@ 186608 w=480
+Charger
+@ 186684 w=480
+Ordre de combat
+@ 186728 w=480
+Détails Persona
+@ 186760 w=480
+Démon sous pacte
+@ 186872 w=480
+Détails démon
+@ 187280 w=480
+{ff13}+détails Persona
+@ 187784 w=480
+Encens
+@ 187800 w=480
+Compétences
+@ 187816 w=480
+Matière
+@ 187836 w=480
+Tarot
+@ 187848 w=480
+Cartes
+@ 187860 w=480
+Objets clés
+@ 187956 w=480
+Quitter le scénario bonus
+@ 188008 w=480
+Quitter la quête
+@ 188088 w=480
+Charger
+@ 188108 w=480
+Sauvegarder
+@ 188576 w=480
+Système
+@ 188656 w=480
+Réglages combat
+@ 188912 w=480
+Équiper
+@ 189036 w=480
+Région sauvegarde IS
+@ 189068 w=480
+Difficile
+@ 189080 w=480
+Difficulté
+@ 189104 w=480
+Normal
+@ 189120 w=480
+Taille des films
+@ 189144 w=480
+Large
+@ 189156 w=480
+Originale
+@ 189176 w=480
+Caméra inversée
+@ 189220 w=480
+Volume voix
+@ 189248 w=480
+Volume SE
+@ 189268 w=480
+Volume BGM
+@ 189292 w=480
+Mus.
+@ 189304 w=480
+Vitesse texte
+@ 189528 w=480
+Vierge
+@ 189540 w=480
+Balance
+@ 189552 w=480
+Gémeaux
+@ 189568 w=480
+Capricorne
+@ 189588 w=480
+Sagittaire
+@ 189756 w=480
+Plan de Narumi
+@ 189788 w=480
+Plan de Kounan
+@ 189820 w=480
+Plan d'Aoba
+@ 189848 w=480
+Plan de Yumezaki
+@ 189884 w=480
+Plan de Hirasaka
+@ 189920 w=480
+Plan de Rengedai
+@ 189956 w=480
+Théâtre
+@ 189972 w=480
+Plan Torifune
+@ 190012 w=480
+Sumaru City
+@ 190036 w=480
+Salle de concert en plein air
+@ 190080 w=480
+Centre Yumezaki
+@ 190156 w=480
+O : la quête
+@ 205796 w=480
+Satomi Tadashi - Mandala Kadath
+@ 205860 w=480
+Scénario bonus PSP
+@ 205996 w=480
+Événements de la télé
+@ 206032 w=480
+Réinit. divination
+@ 206076 w=480
+Continent de Mu, salle de jeux vidéo
+@ 206136 w=480
+Continent de Mu, événement temps écoulé
+@ 206224 w=480
+EX, salle de Philémon
+@ 206268 w=480
+EX, Velvet Room
+@ 206300 w=480
+Lycée Kasugayama, toit
+@ 206348 w=480
+Lycée Kasugayama, sous-sol
+@ 206400 w=480
+GOLD, salle du matériel
+@ 206440 w=480
+Sanatorium, chambre 206
+@ 206480 w=480
+Lycée Seven Sisters, loge du concierge
+@ 206548 w=480
+Lycée Seven Sisters, parking à vélos
+@ 206608 w=480
+Lycée Seven Sisters 3-B
+@ 206656 w=480
+Lycée Seven Sisters 2-A
+@ 206704 w=480
+Lycée Seven Sisters 2-C
+@ 206752 w=480
+Lycée Seven Sisters 1-D
+@ 206800 w=480
+Kismet Publishing, hall
+@ 206848 w=480
+Planque de Baofu
+@ 206880 w=480
+Kismet Publishing, bureau du rédac' chef
+@ 206944 w=480
+Hôtel Pleiades, penthouse
+@ 207032 w=480
+Lunar Palace Kounan, chez Maya
+@ 207096 w=480
+Satomi Tadashi Kounan
+@ 207140 w=480
+Psychothérapie Hiiragi
+@ 207208 w=480
+Kismet Publishing, rédaction
+@ 207264 w=480
+Satomi Tadashi Aoba
+@ 207400 w=480
+Continent de Mu, salle du casino
+@ 207452 w=480
+Satomi Tadashi Yumezaki
+@ 207524 w=480
+Boutique de Tony
+@ 207548 w=480
+Prison de Sumaru
+@ 207576 w=480
+Satomi Tadashi Hirasaka
+@ 207624 w=480
+Chiropraxie Tominaga
+@ 207700 w=480
+Satomi Tadashi Rengedai
+@ 208488 w=480
+Labo, laboratoire
+@ 208536 w=480
+Labo, JSM
+@ 208568 w=480
+Labo, entrée
+@ 208684 w=480
+Labo, ascenseur
+@ 208728 w=480
+Labo, couloir ét. 2
+@ 208776 w=480
+Labo, couloir SS1
+@ 208828 w=480
+Labo, parking
+@ 208876 w=480
+Labo, cellule
+@ 208924 w=480
+Lunar Palace Kounan, chez Shiori Miyashiro
+@ 209012 w=480
+Parc d'Aoba, entrée
+@ 209052 w=480
+Zodiac, club secret
+@ 209160 w=480
+Zodiac, salle du personnel
+@ 209264 w=480
+Épilogue
+@ 209320 w=480
+Game Over
+@ 209340 w=480
+Sumaru TV, studio 2
+@ 209380 w=480
+Lycée Seven Sisters, bureau du proviseur
+@ 209456 w=480
+Plage d'Ebisu
+@ 209480 w=480
+Cimetière
+@ 209500 w=480
+Mandala Monade, salle de Nyarlathotep
+@ 209568 w=480
+Salle de Nyarlathotep
+@ 209988 w=480
+Lycée Seven Sisters, salle des profs
+@ 210060 w=480
+Mandala Monade, entrée
+@ 210308 w=480
+Château Sumaru, salle Kegare
+@ 210368 w=480
+Château Sumaru, Grande Ourse
+@ 210420 w=480
+Ameno Torifune, salle de contrôle
+@ 210732 w=480
+Ameno Torifune, piège
+@ 210772 w=480
+Ameno Torifune, entrée
+@ 210820 w=480
+Chantier du métro, métro
+@ 210884 w=480
+Chantier du métro, dans la rame
+@ 211164 w=480
+Port de plaisance
+@ 211192 w=480
+Ruines sous-marines, entrée
+@ 211320 w=480
+Nichirinmaru, quai
+@ 211356 w=480
+Nichirinmaru, héliport
+@ 211400 w=480
+Nichirinmaru, salle de réunion
+@ 211460 w=480
+Nichirinmaru, pont
+@ 211496 w=480
+Usine abandonnée, atelier 2
+@ 211552 w=480
+Usine abandonnée, entrée
+@ 211600 w=480
+Salle de réunion inconnue
+@ 211652 w=480
+Salle de concert, scène
+@ 211692 w=480
+Salle de concert, entrée arrière
+@ 211748 w=480
+Smile Hirasaka, salle de séminaire
+@ 211804 w=480
+Smile Hirasaka, toilettes des femmes
+@ 211860 w=480
+Sumaru TV, studio 1
+@ 211900 w=480
+Sumaru TV, studio 8
+@ 211940 w=480
+Sumaru TV, studio 4
+@ 211980 w=480
+Sumaru TV, studio 6
+@ 212020 w=480
+Sumaru TV, studio 7
+@ 212060 w=480
+Sumaru TV, studio 3
+@ 212100 w=480
+Sumaru TV, studio 5
+@ 212140 w=480
+Sumaru TV, loge 4
+@ 212192 w=480
+Sumaru TV, loge 3
+@ 212244 w=480
+Sumaru TV, loge 2
+@ 212296 w=480
+Sumaru TV, loge 1
+@ 212348 w=480
+Sumaru TV, hall
+@ 212380 w=480
+Labo, salle JSM
+@ 212424 w=480
+Égouts, relais 2
+@ 212464 w=480
+Égouts, relais 1
+@ 212504 w=480
+Égouts, relais
+@ 212540 w=480
+Égouts, entrée
+@ 212572 w=480
+Allée d'Aoba
+@ 212592 w=480
+Parc d'Aoba, aire de repos
+@ 212632 w=480
+Zodiac, casino secret
+@ 212676 w=480
+Zodiac, club
+@ 212700 w=480
+GOLD, salle de boxe
+@ 212732 w=480
+GOLD, vestiaire des femmes
+@ 212784 w=480
+GOLD, hall
+@ 212808 w=480
+Police de Kounan, bureau du chef
+@ 212888 w=480
+Plage
+@ 212900 w=480
+Dirigeable, cabine
+@ 212924 w=480
+Dirigeable, salon
+@ 212952 w=480
+Dirigeable, passerelle
+@ 212980 w=480
+Musée aérospatial, toit
+@ 213024 w=480
+Musée aérospatial, salle d'expo
+@ 213084 w=480
+Musée aérospatial, hall ét. 2
+@ 213152 w=480
+Musée aérospatial, hall ét. 1
+@ 213220 w=480
+Sanatorium, entrée principale
+@ 213272 w=480
+Sanatorium, bureau du directeur
+@ 213332 w=480
+Sanatorium, chambre 303
+@ 213372 w=480
+Sanatorium, entrée arrière
+@ 213424 w=480
+Lycée Seven Sisters, devant le bureau du proviseur
+@ 213516 w=480
+Lycée Seven Sisters, tour de l'horloge
+@ 213580 w=480
+Lycée Seven Sisters, cour
+@ 213640 w=480
+Lycée Karukozaka, toit
+@ 213688 w=480
+Lycée Karukozaka, classe
+@ 213740 w=480
+Lycée Karukozaka, classe 2
+@ 213796 w=480
+Lycée Karukozaka, classe 1
+@ 213852 w=480
+Lycée Karukozaka, remise
+@ 213904 w=480
+Lycée Karukozaka, salle vide
+@ 213960 w=480
+Lycée Karukozaka, classe vide
+@ 214024 w=480
+Lycée Karukozaka, bibliothèque
+@ 214072 w=480
+Lycée Karukozaka 2-H
+@ 214112 w=480
+Lycée Karukozaka 2-G
+@ 214152 w=480
+Lycée Karukozaka 2-F
+@ 214192 w=480
+Lycée Karukozaka 2-E
+@ 214232 w=480
+Lycée Karukozaka, conseil des élèves
+@ 214308 w=480
+Lycée Karukozaka, salle Hee-ho
+@ 214364 w=480
+Lycée Karukozaka, salle d'arts
+@ 214416 w=480
+Lycée Karukozaka, club de théâtre
+@ 214472 w=480
+Lycée Karukozaka, classe vide 2
+@ 214540 w=480
+Lycée Karukozaka 2-D
+@ 214580 w=480
+Lycée Karukozaka 2-C
+@ 214620 w=480
+Lycée Karukozaka 2-B
+@ 214660 w=480
+Lycée Karukozaka 2-A
+@ 214700 w=480
+Lycée Karukozaka, classe vide 1
+@ 214768 w=480
+Lycée Karukozaka, salle des profs
+@ 214828 w=480
+Lycée Karukozaka, gymnase
+@ 214940 w=480
+Lycée Karukozaka, club de sumo
+@ 214992 w=480
+Lycée Karukozaka, club de hockey
+@ 215048 w=480
+Lycée Karukozaka, club de foot
+@ 215104 w=480
+Lycée Karukozaka, club de base-ball
+@ 215164 w=480
+Lycée Karukozaka, salle de sciences
+@ 215224 w=480
+Lycée Karukozaka, salle info
+@ 215284 w=480
+Lycée Karukozaka, portail
+@ 215340 w=480
+Lycée Karukozaka, club de boxe
+@ 215396 w=480
+Lycée Karukozaka, classe 4
+@ 215452 w=480
+Lycée Karukozaka, classe 3
+@ 215508 w=480
+Lycée Karukozaka, bureau du proviseur
+@ 218380 w=480
+Test portraits
+@ 218404 w=480
+Test placement sprites
+@ 218464 w=480
+Lycée Karukozaka ét. 1 zone 1
+@ 218516 w=480
+Lycée Karukozaka ét. 1 zone 2
+@ 218568 w=480
+Lycée Karukozaka ét. 1 zone 3
+@ 218620 w=480
+Lycée Karukozaka ét. 2 zone 1
+@ 218672 w=480
+Lycée Karukozaka ét. 2 zone 2
+@ 218724 w=480
+Lycée Karukozaka ét. 3 zone 1
+@ 218776 w=480
+Lycée Karukozaka ét. 3 zone 2
+@ 218828 w=480
+Lycée Karukozaka ét. 4 zone 1
+@ 218880 w=480
+Lycée Karukozaka ét. 4 zone 2
+@ 218932 w=480
+Lycée Karukozaka ét. 1
+@ 218972 w=480
+Lycée Karukozaka ét. 2
+@ 219012 w=480
+Lycée Karukozaka ét. 3
+@ 219052 w=480
+Lycée Karukozaka ét. 4
+@ 220352 w=480
+Labo SS1
+@ 220384 w=480
+Labo ét. 1
+@ 220416 w=480
+Labo ét. 2
+@ 220448 w=480
+Labo ét. 3
+@ 220480 w=480
+Zodiac ét. 1
+@ 220500 w=480
+Zodiac ét. 2
+@ 220520 w=480
+Zodiac ét. 3
+@ 220540 w=480
+Château Sumaru ét. 5
+@ 220576 w=480
+Château Sumaru ét. 6
+@ 220612 w=480
+Château Sumaru ét. 7
+@ 220648 w=480
+Château Sumaru ét. 8
+@ 220684 w=480
+Lycée Seven Sisters ét. 1
+@ 220728 w=480
+Lycée Seven Sisters ét. 2
+@ 220772 w=480
+Lycée Seven Sisters ét. 3
+@ 220816 w=480
+Lycée Seven Sisters ét. 4
+@ 220860 w=480
+Ameno Torifune SS8
+@ 220900 w=480
+Ameno Torifune SS7
+@ 220940 w=480
+Ameno Torifune SS6
+@ 220980 w=480
+Ameno Torifune SS5
+@ 221020 w=480
+Abri antiaérien zone 6
+@ 221068 w=480
+Abri antiaérien zone 7
+@ 221116 w=480
+Abri antiaérien zone 8
+@ 221164 w=480
+Smile Hirasaka SS1
+@ 221320 w=480
+Passé Sevens ét. 3
+@ 221352 w=480
+Passé 3-A zone 1
+@ 221384 w=480
+Passé 3-A zone 2
+@ 221416 w=480
+Passé 3-A zone 3
+@ 221776 w=480
+EX 1-C zone 1
+@ 221804 w=480
+ EX 1-C zone 2
+@ 221836 w=480
+EX 1-C zone 2
+@ 221864 w=480
+EX 1-C zone 3
+@ 222000 w=480
+EX Lycée Seven Sisters ét. 1
+@ 222052 w=480
+EX Lycée Seven Sisters ét. 2
+@ 222104 w=480
+Giga Macho ét. 4
+@ 222132 w=480
+Giga Macho ét. 5
+@ 222160 w=480
+Égouts, voie SS1
+@ 222192 w=480
+Égouts, voie SS2
+@ 222224 w=480
+Égouts, voie SS3
+@ 222256 w=480
+Nichirinmaru SS3
+@ 222292 w=480
+Nichirinmaru SS2
+@ 222328 w=480
+Nichirinmaru SS1
+@ 222364 w=480
+Nichirinmaru ét. 1
+@ 222396 w=480
+Nichirinmaru ét. 2
+@ 222428 w=480
+EX Lycée Seven Sisters ét. 3
+@ 222480 w=480
+EX Lycée Seven Sisters ét. 4
+@ 222532 w=480
+Continent de Mu ét. 1
+@ 222564 w=480
+Continent de Mu ét. 2
+@ 222596 w=480
+Continent de Mu ét. 3
+@ 222628 w=480
+Continent de Mu ét. 4
+@ 222660 w=480
+Giga Macho ét. 1
+@ 222688 w=480
+Giga Macho ét. 2
+@ 222716 w=480
+Giga Macho ét. 3
+@ 222744 w=480
+Abri antiaérien zone 1
+@ 222792 w=480
+Abri antiaérien zone 2
+@ 222840 w=480
+Abri antiaérien zone 3
+@ 222888 w=480
+Abri antiaérien zone 4
+@ 222936 w=480
+Abri antiaérien zone 5
+@ 222984 w=480
+Lycée Kasugayama SS1
+@ 223024 w=480
+Lycée Kasugayama ét. 1
+@ 223064 w=480
+Lycée Kasugayama ét. 2
+@ 223104 w=480
+Lycée Kasugayama ét. 3
+@ 223144 w=480
+Lycée Kasugayama ét. 4
+@ 223292 w=480
+Château Sumaru ét. 1
+@ 223328 w=480
+Château Sumaru ét. 2
+@ 223364 w=480
+Château Sumaru ét. 3
+@ 223400 w=480
+Château Sumaru ét. 4
+@ 223436 w=480
+Ameno Torifune SS4
+@ 223476 w=480
+Ameno Torifune SS3
+@ 223516 w=480
+Ameno Torifune SS2
+@ 223556 w=480
+Ameno Torifune SS1
+@ 223596 w=480
+Chantier du métro zone 1
+@ 223660 w=480
+Chantier du métro zone 2
+@ 223724 w=480
+Chantier du métro zone 3
+@ 223788 w=480
+Chantier du métro zone 4
+@ 223852 w=480
+Chantier du métro zone 5
+@ 223916 w=480
+Chantier du métro zone 6
+@ 223980 w=480
+Chantier du métro zone 7
+@ 224156 w=480
+Ruines sous-marines SS3
+@ 224196 w=480
+Ruines sous-marines SS2
+@ 224236 w=480
+Ruines sous-marines SS1
+@ 224276 w=480
+Ruines sous-marines ét. 1
+@ 224312 w=480
+Usine abandonnée SS2
+@ 224356 w=480
+Usine abandonnée SS1
+@ 224400 w=480
+Usine abandonnée, SS1, salle de contrôle
+@ 224472 w=480
+Usine abandonnée ét. 1
+@ 224516 w=480
+Smile Hirasaka ét. 1
+@ 224552 w=480
+Smile Hirasaka ét. 2
+@ 224588 w=480
+Smile Hirasaka ét. 3
+@ 224624 w=480
+Smile Hirasaka ét. 4
+@ 224660 w=480
+Sumaru TV ét. 1
+@ 224688 w=480
+Sumaru TV ét. 2
+@ 224716 w=480
+Sumaru TV ét. 3
+@ 224744 w=480
+Sumaru TV ét. 4
+@ 224772 w=480
+Sumaru TV ét. 5
+@ 224800 w=480
+Sumaru TV ét. 6
+@ 224828 w=480
+Égouts, voie voie A1
+@ 224860 w=480
+Égouts, voie voie A2
+@ 224892 w=480
+Égouts, voie voie A3
+@ 224924 w=480
+Parc d'Aoba, côté sud
+@ 224968 w=480
+Parc d'Aoba, centre
+@ 225016 w=480
+Parc d'Aoba, côté nord
+@ 225108 w=480
+Musée aérospatial ét. 1
+@ 225148 w=480
+Musée aérospatial ét. 2
+@ 225188 w=480
+Musée aérospatial ét. 3
+@ 225228 w=480
+Musée aérospatial ét. 4
+@ 225268 w=480
+Musée aérospatial ét. 5
+@ 225308 w=480
+Sanatorium ét. 1
+@ 225336 w=480
+Sanatorium ét. 2
+@ 225364 w=480
+Sanatorium ét. 3
+@ 225392 w=480
+Sanatorium ét. 4
+@ 225420 w=480
+Lycée Kasugayama, abri zone 6
+@ 225500 w=480
+Lycée Kasugayama, abri zone 7
+@ 225580 w=480
+Lycée Kasugayama, abri zone 8
+@ 225660 w=480
+Continent de Mu Yumezaki ét. 1
+@ 225712 w=480
+Continent de Mu Yumezaki ét. 2
+@ 225764 w=480
+Continent de Mu Yumezaki ét. 3
+@ 225816 w=480
+Continent de Mu Yumezaki ét. 4
+@ 225868 w=480
+Lycée Kasugayama, abri
+@ 225936 w=480
+Lycée Kasugayama, abri zone 1
+@ 226016 w=480
+Lycée Kasugayama, abri zone 2
+@ 226096 w=480
+Lycée Kasugayama, abri zone 3
+@ 226176 w=480
+Lycée Kasugayama, abri zone 4
+@ 226256 w=480
+Lycée Kasugayama, abri zone 5
+@ 227632 w=480
+Zone actuelle
+@ 227660 w=480
+Téléporteur
+@ 227684 w=480
+Sol empoisonné
+@ 227712 w=480
+Zone sombre
+@ 227732 w=480
+Ascenseur
+@ 227752 w=480
+Tapis roulant
+@ 227772 w=480
+Dégâts PS
+@ 227792 w=480
+Escalier bas
+@ 227816 w=480
+Porte
+@ 227828 w=480
+Événement
+@ 227840 w=480
+Trappe
+@ 227856 w=480
+Dégâts PV
+@ 227904 w=480
+Escalier haut
+@ 227924 w=480
+Issue
+@ 228064 w=480
+Détails
+@ 228080 w=480
+Type rumeur
+@ 228304 w=480
+Rumeurs démons
+@ 228332 w=480
+Rumeurs agence
+@ 228564 w=480
+Total
+@ 232312 w=480
+Affamé
+@ 232828 w=480
+Vendre jambières
+@ 232880 w=480
+Vendre casques
+@ 232908 w=480
+Vendre armes
+@ 232984 w=480
+Jetons
+@ 233240 w=480
+Acheter jetons
+@ 233352 w=480
+Statut Persona invoquée
+@ 233400 w=480
+Statut de la Persona
+@ 233584 w=480
+Statut Persona rendue
+@ 233984 w=480
+{0005}{0005}{0005}{0005}{0005}{0005}{0005}{0005}{006b}Stock Velvet Room{006b}{0005}{0005}{0005}{0005}{0005}{0005}{0005}{0005}
+@ 234320 w=480
+Lecture : {0027}
+@ 234348 w=480
+Memory Stick{04b1} retiré
+@ 234412 w=480
+Règles de la quête
+@ 234712 w=480
+langage grossier possible
+@ 235376 w=480
+Voleur Pers.
+@ 235484 w=480
+Accepter
+@ 235516 w=480
+Dupliquer
+@ 237580 w=480
+Séisme
+@ 237592 w=480
+Flash
+@ 237604 w=480
+Fondu sortant
+@ 237640 w=480
+Attente
+@ 237680 w=480
+Scène:{ff13}
+@ 237696 w=480
+Musique :{ff13}
+@ 237724 w=480
+Régl. :
+@ 237740 w=480
+Léger
+@ 237800 w=480
+Début
+@ 237812 w=480
+Mandala Kadath
+@ 238724 w=480
+Gauche
+@ 238736 w=480
+Milieu
+@ 238752 w=480
+Droite
+@ 238764 w=480
+Résumé :
+@ 238784 w=480
+Titre :
+@ 238800 w=480
+Auteur :
+@ 238860 w=480
+Ouverture
+@ 238876 w=480
+Film
+@ 371208 w=480
+Bien
+@ 371220 w=480
+Nul
+@ 371260 w=480
+Intro (remake)
+@ 371292 w=480
+Intro (originale)
+@ 371328 w=480
+Prologue
+@ 371348 w=480
+L'inconscient collectif
+@ 371404 w=480
+La décision de Maya
+@ 371436 w=480
+Le dirigeable décolle
+@ 371488 w=480
+Crash du dirigeable
+@ 371516 w=480
+Machine de séparation du Joker
+@ 371568 w=480
+Fuite en sous-marin
+@ 371604 w=480
+L'Ameno Torifune s'élève
+@ 371652 w=480
+Le Dragon de la Terre s'éveille
+@ 371704 w=480
+Le Mandala Monade s'élève
+@ 371748 w=480
+Transfert de ligne temporelle
+@ 371792 w=480
+Fin
+@ 371916 w=480
+Lycée Seven Sisters
+@ 374952 w=480
+Aléatoire

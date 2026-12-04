@@ -1,0 +1,50 @@
+# Invites des boutons (mots détourés, cases fixes).
+outline
+0.0 | Raccourci ON
+box 68 2 130 15 | Effacer page
+box 133 2 188 15 | Test audio
+0.2 | Page suiv.
+0.3 | =
+1.0 | Répartir
+1.1 | Transformer
+1.2 | État
+1.3 | Valider
+1.4 | Afficher
+2.0 | =
+2.1 | Prendre
+2.2 | Exécuter
+2.3 | =
+2.4 | Détails
+2.5 | Effet
+3.0 | Annuler
+3.1 | Effacer
+3.2 | Changer
+3.3 | Retirer
+3.4 | Statut
+3.5 | Espace
+3.6 | Pacte
+4.0 | =
+4.1 | =
+4.2 | =
+4.3 | Bouger
+4.4 | Voir
+4.5 | Réinit.
+4.6 | Saisie
+5.0 | =
+5.1 | =
+5.2 | =
+5.3 | =
+5.4 | Voir
+5.5 | Retour
+5.6 | Aide
+5.7 | Suiv.
+6.0 | =
+6.1 | Passer
+6.2 | Jouer
+6.3 | Taille
+6.4 | Rapide
+6.5 | Fuir
+6.6 | Comp.
+6.7 | Fin
+6.8 | =
+6.9 | =

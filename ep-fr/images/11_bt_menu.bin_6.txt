@@ -1,0 +1,8 @@
+# Combat : modes (NORMAL et SIMPLE gardés).
+font tahomabd.ttf
+erase 34 3 61 9 000000FF
+text 33 2 62 10 9 c D11010 | SEUL
+erase 67 3 98 10 000000FF
+text 66 2 99 11 10 c D11010 | Pacte
+erase 104 3 131 9 000000FF
+text 103 2 132 10 9 c 10C3C5 | RÉEL

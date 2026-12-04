@@ -1,0 +1,12 @@
+# Statuts des rumeurs (JP 依頼済 登録済 解決 捜索中 依頼).
+font tahomabd.ttf
+erase 3 3 43 13 010101FF
+text 3 2 42 13 11 c FFFFFF | Diffusée
+erase 49 3 89 13 010101FF
+text 49 2 88 13 11 c FFFFFF | Notée
+erase 95 3 135 13 010101FF
+text 95 2 134 13 11 c FFFFFF | Résolue
+erase 141 3 181 13 010101FF
+text 141 2 180 13 11 c FFFFFF | Enquête
+erase 187 3 227 13 010101FF
+text 187 2 226 13 11 c FFFFFF | Demande

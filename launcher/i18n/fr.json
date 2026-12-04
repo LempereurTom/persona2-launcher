@@ -244,6 +244,8 @@
  "e_patchhash": "Le patch téléchargé est corrompu (empreinte différente).",
  "e_noxdelta": "xdelta3 est introuvable.",
  "e_nopython": "Python 3 (MSYS2) est introuvable : il sert à reconstruire Eternal Punishment. Dans le terminal MSYS2 UCRT64 : pacman -S mingw-w64-ucrt-x86_64-python",
+ "e_nopillow": "Pillow (MSYS2) est introuvable : il dessine les images à texte d'EP en français. Dans le terminal MSYS2 UCRT64 : pacman -S mingw-w64-ucrt-x86_64-python-pillow",
+ "e_nofonts": "Polices Windows introuvables (Tahoma, Segoe UI, Georgia) : elles servent aux images à texte d'EP en français. Voir le journal pour la liste.",
  "e_patchtool": "L'application du patch a échoué.",
  "e_encrypted": "L'EBOOT est chiffré et n'a pas pu être déchiffré.",
  "e_nomsys": "MSYS2 est introuvable : il faut sa chaîne de compilation.",

@@ -1,0 +1,1706 @@
+# M006C - Persona 2: Eternal Punishment, texte francais (format : ep-fr/README.md)
+# Ecrit sur les balises du script JP : controle contre le JP.
+#! struct jp
+
+@0
+{name:11}???{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !
+{ind}C'est votre première visite chez nous ?{clr}{wait}{name:11}???{name:1}
+{ind}Je suis votre guide dans ce cinéma.
+{ind}Je m'appelle Mitsugi !{ind} Enchantée.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Nous projetons ici des films réalisés
+{ind}avec la technologie d'image la plus pointue.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}On dit que ces images sont si réalistes
+{ind}qu'on croirait{name:5}les vivre pour de vrai{name:1},
+{ind}à ce qu'il paraît.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}De plus, chaque film vu jusqu'au bout
+{ind}vous rapporte des points, selon
+{ind}le système que nous avons adopté.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Votre rang commence à « Storefront »,
+{ind}et le nom de la salle devient de plus en plus chic.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Plus votre rang monte, plus Mitsugi
+{ind}vous accueille différemment : un système exquis.
+{ind}Visez donc les rangs les plus élevés !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Une réduction, vu le bon accueil ?
+{ind}Que dites-vous là, chère cliente.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Grâce à une technologie de pointe, nous offrons
+{ind}une expérience unique au monde,
+{ind}que l'on ne vit qu'ici.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Brader nos prix ne ferait que ternir notre image.
+{ind}Ce n'est vraiment pas cher.
+{ind}Résignez-vous et réglez la somme indiquée.{clr}{wait}{end}
+
+@1
+{name:11}Guide Mitsugi{name:1}
+{ind}Sur ce, vivez une expérience Climax
+{ind}dans notre cinéma.
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@2
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Oh, vous êtes venue l'autre jour...
+{ind}Maya-san, c'est bien cela ?{clr}{wait}{end}
+
+@3
+{name:11}Guide Mitsugi{name:1}
+{ind}Que souhaitez-vous faire aujourd'hui ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@4
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Membre {name:5}{120e}{0000}{name:1} depuis peu,
+{ind}Maya-san, n'est-ce pas ?{clr}{wait}{end}
+
+@5
+{name:11}Guide Mitsugi{name:1}
+{ind}Alors, que faisons-nous aujourd'hui ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@6
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-san, n'est-ce pas ?
+{ind}Merci de votre fidélité.{clr}{wait}{end}
+
+@7
+{name:11}Guide Mitsugi{name:1}
+{ind}Bien, que désirez-vous aujourd'hui ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@8
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !{ind} Merci d'être encore là.
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-sama, si je ne m'abuse.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Puis-je vous débarrasser de vos affaires ?{clr}{wait}{end}
+
+@9
+{name:11}Guide Mitsugi{name:1}
+{ind}Que désirez-vous aujourd'hui ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@10
+{name:11}Guide Mitsugi{name:1}
+{ind}Ah !{ind} Pardon...{ind} Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-sama, n'est-ce pas ?{clr}{wait}{end}
+
+@11
+{name:11}Guide Mitsugi{name:1}
+{ind}Soyez la bienvenue.
+{ind}Quel film désirez-vous voir aujourd'hui ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@12
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-sama, n'est-ce pas ?{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Merci de nous honorer
+{ind}encore aujourd'hui de votre visite.{clr}{wait}{end}
+
+@13
+{name:11}Guide Mitsugi{name:1}
+{ind}Avez-vous un film en tête ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@14
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Nous vous attendions,
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-sama.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Quel film désirez-vous voir aujourd'hui ?{clr}{wait}{end}
+
+@15
+{name:11}Guide Mitsugi{name:1}
+{ind}Notre cinéma mettra tout en œuvre
+{ind}pour vous le projeter.
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@16
+{name:11}Guide Mitsugi{name:1}
+{ind}Action !
+{ind}Bienvenue au Sumaru Climax Theater !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Nous vous attendions,
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-sama.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Quel film désirez-vous voir aujourd'hui ?{clr}{wait}{end}
+
+@17
+{name:11}Guide Mitsugi{name:1}
+{ind}Notre cinéma mettra tout en œuvre
+{ind}pour vous le projeter.
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@18
+{name:11}Guide Mitsugi{name:1}
+{ind}Quel genre de film
+{ind}souhaitez-vous voir ?
+{1208}{0005}{1226}Films à l'affiche
+Films amateurs
+Films d'art et d'essai
+Films importés
+{1226}Option cachée
+{1109}{wait}{end}
+
+@19
+{name:11}Guide Mitsugi{name:1}
+{ind}Pas de scénario prévu dans les documents :
+{ind}cette option va peut-être disparaître.
+{ind}{name:5}Saut vers « Autre chose ? »{name:1}.{clr}{wait}{end}
+
+@20
+{name:11}Guide Mitsugi{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0004}Bavarder
+Le cinéma
+Les rangs de membre
+{1226}Option cachée
+{1109}{wait}{end}
+
+@21
+{name:11}Guide Mitsugi{name:1}
+{ind}Et... coupez !{ind} Le film vous a plu ?
+{ind}J'ajoute donc vos points.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Au plaisir de vous revoir.{clr}{wait}{end}
+
+@22
+{name:11}Guide Mitsugi{name:1}
+{ind}... Coupez !{ind} Ce film vous a déçue, peut-être...
+{ind}Au plaisir de vous revoir.{clr}{wait}{end}
+
+@23
+{name:11}Guide Mitsugi{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{1208}{0004}Choisir un film
+{1226}Climax Theater
+Discuter
+Sortir du cinéma
+{1109}{wait}{end}
+
+@24
+{name:11}Guide Mitsugi{name:1}
+{ind}Quel genre de film
+{ind}souhaitez-vous voir ?
+{1208}{0005}{1226}Films à l'affiche
+Films amateurs
+Films d'art et d'essai
+Films importés
+{1226}Option cachée
+{1109}{wait}{end}
+
+@25
+{name:11}Guide Mitsugi{name:1}
+{ind}Pas de scénario prévu dans les documents :
+{ind}cette option va peut-être disparaître.
+{name:10}Autre chose ?{name:10} : saut.{clr}{wait}{end}
+
+@26
+{name:11}Guide Mitsugi{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0004}Bavarder
+Le cinéma
+Les rangs de membre
+{1226}Option cachée
+{1109}{wait}{end}
+
+@27
+{name:11}Guide Mitsugi{name:1}
+{ind}Si vous regardez un film jusqu'au bout,
+{ind}vous gagnez des points de membre.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}N'hésitez pas à essayer.{clr}{wait}{end}
+
+@28
+{name:11}Guide Mitsugi{name:1}
+{ind}Si vous regardez un film jusqu'au bout,
+{ind}vous gagnez des points de membre.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}N'hésitez pas à essayer.{clr}{wait}{end}
+
+@29
+{name:11}Guide Mitsugi{name:1}
+{ind}Un projecteur au milieu d'une petite salle.
+{ind}Tout autour, des chaises pliantes alignées.
+{ind}Dans la pièce aux rideaux tirés entre...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : votre nouveau rang de membre,
+{ind}Maya-san, n'est-ce pas ?{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Merci de votre fidélité.
+{ind}Mitsugi a une excellente mémoire.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Votre rang de membre devient plus chic
+{ind}avec les points.{ind} Soyez des nôtres souvent !{clr}{wait}{end}
+
+@30
+{name:11}Guide Mitsugi{name:1}
+{ind}Scène 2.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Dans un cinéma sombre, une femme joue du piano
+{ind}sur un film muet.{ind} Le film fini, elle se lève ;
+{ind}vous allez la féliciter, vous qui êtes...
+{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : votre rang de membre,
+{ind}Maya-san, n'est-ce pas ?
+{ind}Merci d'être encore là.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Votre rang de membre est monté,
+{ind}toutes mes félicitations.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}... Pourquoi ce long préambule ?
+{ind}Mitsugi ne voit pas du tout de quoi vous parlez.{clr}{wait}{end}
+
+@31
+{name:11}Guide Mitsugi{name:1}
+{ind}Scène 3.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Nuit d'été torride, sur une place close de murs.
+{ind}En sueur, elle prépare le projecteur. Levant
+{ind}les yeux, elle voit une femme tenant une serviette...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}{120e}{0000}{name:1} : vous voilà membre,
+{ind}Maya-san, quelle surprise !{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Merci de votre visite aujourd'hui encore.
+{ind}Vous voilà une habituée, j'en suis ravie.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}À part vous, Maya-san, personne ne me parle
+{ind}en dehors du service : vous m'avez marquée.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Je compte sur votre fidélité.
+{ind}Une serviette ?{ind} De quoi parlez-vous ?{clr}{wait}{end}
+
+@32
+{name:11}Guide Mitsugi{name:1}
+{ind}Scène 4.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Un cinéma pas bien grand, mais au décor soigné.
+{ind}L'écran projette des images avant-gardistes.
+{ind}L'hôtesse s'adresse à une femme qui approche...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Hem, soyez la bienvenue.
+{ind}{name:5}{120e}{0000}{name:1} : vous voilà membre.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Je pensais bien que vous viendriez bientôt.
+{ind}Non, enfin, je ne vous attendais pas.
+{ind}C'était une intuition.{ind} Une simple intuition.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Mitsugi a beaucoup d'intuition, voyez-vous.{clr}{wait}{end}
+
+@33
+{name:11}Guide Mitsugi{name:1}
+{ind}Scène 5.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Un bâtiment somptueux, tel un palais.{ind} Un portier.
+{ind}On entre, une ouvreuse vous mène à votre place.
+{ind}Au moment de s'asseoir, le programme tombe...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}La voisine, très aimable, le ramasse.{ind}
+{ind}On prend le programme qu'elle tend, mais
+{ind}avant le merci, l'orchestre attaque l'ouverture...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Soyez la bienvenue,
+{ind}Maya-san.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Vous voilà enfin membre {name:5}{120e}{0000}{name:1}.
+{ind}Bravo, toutes mes félicitations.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Tout le personnel ne parlait
+{ind}que de vous.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Mais Mitsugi, elle, savait depuis
+{ind}le début que ça finirait ainsi.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Les autres n'ont aucun flair...{ind} Hi hi !{clr}{wait}{end}
+
+@34
+{name:11}Guide Mitsugi{name:1}
+{ind}Scène 6.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Une femme entre dans un immeuble du centre. Elle
+{ind}prend l'ascenseur bondé et sort au 4e : c'est
+{ind}un grand cinéma qui projette de nombreux films.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Elle parcourt du regard le hall bondé et trouve
+{ind}enfin la personne du jour, qui attend devant
+{ind}le guichet. Elle court lui tendre un billet...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Maya-san,
+{ind}première membre {name:5}{120e}{0000}{name:1} de notre histoire :
+{ind} toutes mes félicitations.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Depuis votre entrée dans le champ de Mitsugi,
+{ind}le temps a filé.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Aujourd'hui, toute l'équipe du cinéma
+{ind}vous suit en panoramique.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Mais comme vous parlez toujours
+{ind}à Mitsugi,
+{ind}elle aussi est un peu célèbre, maintenant.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Restez fidèle à notre cinéma.
+{ind}Mitsugi vous suit toujours de l'objectif.{clr}{wait}{end}
+
+@35
+{name:11}Guide Mitsugi{name:1}
+{ind}Scène...{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Ce message ne devrait pas s'afficher...{clr}{wait}{end}
+
+@36
+{name:11}Guide Mitsugi{name:1}
+{ind}Le {name:5}cinéma{name:1}, très bien.
+{ind}Ici, en choisissant {name:5}Choisir un film{name:1},
+{ind}vous pouvez regarder un film.
+{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}Films amateurs{name:1} : nous projetons les films
+{ind}que vous avez réalisés.
+{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}Films d'art et d'essai{name:1} : les films reçus d'amis,
+{ind}à consulter et à regarder.
+{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}{name:5}Films importés{name:1} :
+{ind}les autres films, {name:5}importés{name:1} par nos soins,
+{ind}à consulter.
+{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Vous pouvez partir en pleine séance,
+{ind}mais dans ce cas, vos points de visite
+{ind}ne sont pas ajoutés : attention.
+{clr}{wait}{end}
+
+@37
+{name:11}Guide Mitsugi{name:1}
+{ind}Nos rangs de membre ? Très bien.
+{ind}Mitsugi va vous répondre.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Du plus bas : membre Storefront,
+{ind}membre Nickelodeon, membre Air Dome.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Membre Arthouse, membre Picture Palace,
+{ind}et tout en haut, membre Cineplex :
+{ind}voilà nos rangs.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Pour monter en rang,
+{ind}il faut regarder nos films
+{ind}jusqu'au bout.{clr}{wait}{name:11}Guide Mitsugi{name:1}
+{ind}Visez donc les rangs les plus élevés.
+{ind}Il n'y a rien à gagner, cela dit...{clr}{wait}{end}
+
+@38
+{name:11}Guide Mitsugi{name:1}
+{ind}Au plaisir
+{ind}de vous revoir.
+{ind}Fondu au noir !{clr}{wait}{end}
+
+@39
+{name:11}Guide Mitsugi{name:1}
+{ind}Le billet coûte {120e}{0000} yens,
+{ind}cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@40
+{name:11}Guide Mitsugi{name:1}
+{ind}Hélas, ce billet n'est
+{ind}pas disponible pour vous.
+{ind}Choisissez-en un autre.
+{clr}{wait}{end}
+
+@41
+{name:11}Guide Mitsugi{name:1}
+{ind}Sur ce, bonne séance.{clr}{wait}{end}
+
+@42
+{name:11}Guide Mitsugi{name:1}
+{ind}Nous n'avons pas encore reçu de films
+{ind}importés du réseau.
+{ind}Nous vous préviendrons dès leur arrivée.{clr}{wait}{end}
+
+@43
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Vous laissez-vous facilement abattre ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@44
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Respectez-vous le feu même sans voitures ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@45
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Train vide et lent plutôt que bondé et rapide ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@46
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Vous asseyez-vous même pour une station ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@47
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Avez-vous un souci que vous taisez ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@48
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Avez-vous un rêve pour votre avenir ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@49
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Votre avenir vous inquiète-t-il ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@50
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Croyez-vous aux OVNI ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@51
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Croyez-vous aux fantômes ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@52
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Rêvez-vous souvent ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@53
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Oubliez-vous vite vos rêves ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@54
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Les rumeurs sur les gens vous intéressent ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@55
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Préférez-vous complimenter qu'être complimenté ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@56
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Avez-vous déjà été dégoûté de vivre ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@57
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Renaître du même sexe vous plairait ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@58
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Plaire au même sexe vous fait plus plaisir ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@59
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Suivez-vous les recettes à la lettre ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@60
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Changeriez-vous de prénom si possible ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@61
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Préférez-vous jouer dedans que dehors ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@62
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Vous endetteriez-vous pour un désir ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@63
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Renoncez-vous devant une file d'attente ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@64
+{name:9}Q{120e}{0003}{name:1}
+{ind}{name:9}Suivez-vous volontiers les modes ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@65
+{name:11}Boule de cristal{name:1}
+{ind}Bien... Voici ma réponse.
+{ind}La personne qui vous correspond parfaitement...
+{ind}c'est elle !!
+{clr}{wait}{end}
+
+@66
+{name:11}{1121}{name:1}
+{ind}Je n'ai pas le droit
+{ind}qu'on pense ça de moi.
+{ind}J'ai trahi mes amis... rompu ma promesse...
+{clr}{wait}{name:11}{1121}{name:1}
+{ind}C'est un péché que je dois expier...
+{ind}Une punition que je dois subir...
+{ind}Je ne veux plus... créer de tristesse...
+{clr}{wait}{end}
+
+@67
+{name:11}Comte{name:1}
+{ind}Hmhmhm... Une affinité avec moi...
+{ind}Tu es donc toi aussi un pantin incapable
+{ind}d'échapper aux chaînes du temps.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}L'homme refuse son destin...
+{ind}Il s'obstine à suivre son karma, défiant même
+{ind}la providence absolue... N'est-ce pas sot ?
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Notre rencontre aussi est le destin.
+{ind}Je prierai au moins pour que tu ne
+{ind}te salisses pas les mains par une telle folie.
+{clr}{wait}{end}
+
+@68
+{name:11}Ulala{name:1}
+{ind}Hein !? T'as une affinité avec moi ?
+{ind}Allons, allons, faut pas se moquer des adultes !
+{ind}Je suis plutôt innocente, tu sais.
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}Mais bon... ça fait pas de mal d'entendre ça.
+{ind}On peut pas vivre seul, et si quelqu'un
+{ind}comme ça existe quelque part en ce monde...
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}Voilà, pense-le, toi aussi.
+{ind}Quelque part, y a une drôle de fille comme moi.
+{ind}Comme ça, le paysage change, non ?
+{clr}{wait}{end}
+
+@69
+{name:11}Mr. Tomi{name:1}
+{ind}Goldfinger~
+{ind}Ohoh, une affinité avec moi...
+{ind}Tu as l'œil, toi !!
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Bien, je me charge de toute ta fatigue.
+{ind}Allez, confie-moi ton dos en toute sérénité.
+{ind}Il n'est mal que Goldfinger ne guérisse !!
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Goldfinger~
+{ind}Allez, tous ensemble !!
+{ind}Goldfinger~ !!!
+{clr}{wait}{end}
+
+@70
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Bonne année, et bonjour !
+{ind}C'est moi, Chikarin.
+{ind}Qu'est-ce qui vous amène aujourd'hui ?
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Quoiiii !? Une affinité parfaite avec Chikarin ?
+{ind}Gloups, mon cœur fait boum-boum.
+{ind}Dit comme ça, je rougis jour et nuit...
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Mais, n'empêche, c'est trop chouette !
+{ind}Chikarin adore tout le monde.
+{ind}Alors vous aussi, elle vous adore !
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}C'est le grand scoop du jour !
+{ind}Mais Chikarin va le garder pour elle seule.
+{ind}Comme ça, ça réchauffe le cœur.
+{clr}{wait}{end}
+
+@71
+{name:11}Wang Long Chizuru{name:1}
+{ind}Ainsi... une affinité avec moi...
+{ind}Serait-ce la volonté des dragons du destin ?
+{ind}Alors... je ne peux que l'accepter.
+{clr}{wait}{name:11}Wang Long Chizuru{name:1}
+{ind}Crois-moi. Tes soucis et tes souffrances,
+{ind}tout est le destin que tracent les dragons.
+{ind}Nul ne peut s'opposer au destin...
+{clr}{wait}{end}
+
+@72
+{name:11}Génie de Sumaru{name:1}
+{ind}U-une affinité avec moi !?
+{ind}Mais je suis juste devant toi !
+{ind}Quel détour...
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}B-bon... si c'est le verdict du cristal,
+{ind}ce doit être vrai...
+{ind}Je vois... nous sommes compatibles...
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}E-et si nous dînions ensemble, un de ces jours ?
+{ind}C'est que... je connais un bon restaurant.
+{ind}U-un peu... original, certes...
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}Non, non, si nous sommes compatibles,
+{ind}il te plaira forcément.
+{ind}Je te le promets. Tout vient du cristal.
+{clr}{wait}{end}
+
+@73
+{name:11}Miyabi Hanakouji{name:1}
+{ind}Oh... une affinité avec moi ?
+{ind}C'est... un grand honneur.
+{ind}Les liens humains sont bien étranges.
+{clr}{wait}{name:11}Miyabi Hanakouji{name:1}
+{ind}Si j'ai rencontré Eikichi-kun, c'est
+{ind}sûrement grâce à un lien aussi étrange.
+{ind}Miyabi a beaucoup de chance.
+{clr}{wait}{end}
+
+@74
+{name:11}Kankichi{name:1}
+{ind}Sacrebleu de sapristi !!
+{ind}L'affinité, tu dis ? Et comment !
+{ind}Le sushi, c'est de l'amour !! T'as compris !!
+{clr}{wait}{name:11}Kankichi{name:1}
+{ind}Parfait !! Un de ces jours, je te servirai
+{ind}des fruits de mer frétillants !!
+{ind}Viens donc au Gatten Sushi, et en forme !
+{clr}{wait}{end}
+
+@75
+{name:11}Dr Reiko{name:1}
+{ind}L'affinité... oui.
+{ind}Il existe bien une affinité entre les gens.
+{ind}On distingue inconsciemment amis et ennemis.
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Mais, comme toi, chacun porte en son cœur
+{ind}de nombreux visages. Ce qu'on montre
+{ind}n'en est... qu'une petite partie.
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}C'est pourquoi on ne devrait pas juger
+{ind}les gens sur une simple affinité.
+{ind}Chacun a ses qualités.
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Dans ce sens-là,
+{ind}toi et moi, sommes-nous compatibles ?
+{ind}Apprenons à nous connaître, peu à peu.
+{clr}{wait}{end}
+
+@76
+{name:11}Ginji{name:1}
+{ind}Hmhm... Une affinité avec moi, quelle chance.
+{ind}Entre mes mains, même un quidam devient
+{ind}une star qui fait rêver les foules.
+{clr}{wait}{name:11}Ginji{name:1}
+{ind}Choisissons tout de suite ton titre de début.
+{ind}Rassure-toi. Je t'offrirai un chef-d'œuvre,
+{ind}succès garanti.
+{clr}{wait}{name:11}Ginji{name:1}
+{ind}Et l'on m'appellera alors...
+{ind}le faiseur de millions de ventes !!
+{ind}Le super producteur, Ginji Sasaki !!
+{clr}{wait}{end}
+
+@77
+{name:11}Serveur blasé{name:1}
+{ind}Hein ? Quoi ? On a une affinité ?
+{ind}...Genre, t'as pas de chance, non ?
+{ind}Ça fait plaisir, d'avoir une affinité avec moi ?
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}Bah, faire ça en pleine journée, c'est qu'on
+{ind}a du temps à perdre, alors ça te plaît, peut-être.
+{ind}Hein ? Moi, ça me plaît, en gros.
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}Mais au fond, l'affinité, ça sert à rien.
+{ind}Parce qu'on finit tous par mourir, non ?
+{ind}Et du coup... je me dis, quoi...
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}Que vivre, ça sert à rien...
+{ind}Hein ? C'est constructif, comme avis, non ?
+{ind}Toi aussi, au fond, tu le penses, hein ?
+{clr}{wait}{end}
+
+@78
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyahahahaha !!
+{ind}Ondes ondes ondes ondes ondes ondes ondes !!!
+{ind}J'entends... j'entends de nouvelles ondes !
+{clr}{wait}{name:11}Tatsuya Sudô{name:1}
+{ind}Quoi ? Une affinité avec moi ?
+{ind}Hyaha ! Hyahahahaha !
+{ind}Ça, c'est drôle, c'est à mourir de rire !!!
+{clr}{wait}{name:11}Tatsuya Sudô{name:1}
+{ind}Je ne crois personne !!
+{ind}Je ne crois qu'à la révélation qui résonne en moi !!
+{ind}Brûle ! Tue ! Détruis tout !!
+{clr}{wait}{name:11}Tatsuya Sudô{name:1}
+{ind}Hyahahahahaha !!
+{ind}Les ondes !! Cette voix me fait agir !
+{ind}Cette voix, c'est mon existence même !!
+{clr}{wait}{name:11}Tatsuya Sudô{name:1}
+{ind}Hyahahahaha !! Toi aussi, tu les entends !
+{ind}Alors hurle ! Montre les crocs au monde entier !!
+{ind}Ondes ondes ondes ondes ondes ondes !!!!
+{clr}{wait}{end}
+
+@79
+{name:11}Frérot{name:1}
+{ind}Yeah~
+{ind}Je savais que ce serait moi.
+{ind}Notre affinité est au top.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Si t'es un mec, t'es mon meilleur pote.
+{ind}Si t'es une minette, t'es ma best honey~
+{ind}À la prochaine~
+{clr}{wait}{end}
+
+@80
+{name:11}Sugimoto{name:1}
+{ind}T'es qui, toi ? Hein ? L'affinité ?
+{ind}Hahaaan,
+{ind}tu veux devenir mon sbire, c'est ça ?
+{clr}{wait}{name:11}Sugimoto{name:1}
+{ind}Je comprends. Je comprends.
+{ind}T'en as marre de cet abruti d'Eikichi, toi aussi ?
+{ind}Le cœur, la loyauté, c'est ringard, non ?
+{clr}{wait}{name:11}Sugimoto{name:1}
+{ind}Bon. À partir d'aujourd'hui, t'es mon sbire !
+{ind}Et ! M'appelle pas « le caïd » !
+{ind}Appelle-moi... « le boss ».
+{clr}{wait}{end}
+
+@81
+{name:11}Baofu{name:1}
+{ind}Hmph... l'affinité, hein... Désolé, mais
+{ind}ce genre de truc m'intéresse pas. Ce qui fait
+{ind}la valeur d'un type, c'est ses capacités.
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}Ce monde, c'est que du business.
+{ind}Ceux qui brandissent affinité et sentiments
+{ind}montrent juste qu'ils sont faibles.
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}Si t'as une affinité avec moi,
+{ind}commence par montrer ce que tu vaux.
+{clr}{wait}{end}
+
+@82
+{name:11}Patron{name:1}
+{ind}...Oh, nous avons une affinité, vous et moi ?
+{ind}Je m'en doutais un peu,
+{ind}alors c'était vrai. J'en suis ravi.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}...Au fait, aimez-vous collectionner des choses ?
+{ind}Oh, des cartes ? C'est très bien.
+{ind}Nous nous entendons vraiment, on dirait.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}...En fait, moi aussi, je collectionne quelque chose.
+{ind}Vous, vous devriez me comprendre.
+{ind}Ce que je collectionne... ?
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Je collectionne les armes à feu.
+{ind}Oui, les guns... Des vraies, bien sûr.
+{ind}...Vous n'aimez pas les armes ?
+{clr}{wait}{end}
+
+@83
+{name:11}Maki{name:1}
+{ind}Euh... je suis Maki Sonomura.
+{ind}On a une affinité, on dirait.
+{ind}Haha, qu'est-ce que je pourrais dire ?
+{clr}{wait}{name:11}Maki{name:1}
+{ind}Je... je ne me suis jamais souciée de l'affinité.
+{ind}Tout le monde a ses bons et mauvais côtés,
+{ind}et on ne devrait pas choisir les gens comme ça...
+{clr}{wait}{name:11}Maki{name:1}
+{ind}Et surtout, je veux m'entendre avec tout le monde.
+{ind}Une vieille amie m'a appris qu'on le pouvait.
+{ind}Alors, affinité ou pas, soyons amis.
+{clr}{wait}{name:11}Maki{name:1}
+{ind}Je travaille à Hiiragi Psychothérapie.
+{ind}J'y suis tout le temps,
+{ind}alors passez me voir un jour. À bientôt.
+{clr}{wait}{end}
+
+@84
+{name:11}Chef Todoroki{name:1}
+{ind}L'affinité ? On a une affinité ?
+{ind}...Ça, c'est amusant...
+{ind}Avec quel moi as-tu une affinité ?
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Ce corps... ou ce qu'il y a dedans...
+{ind}Bah, peu importe.
+{ind}Je ne compte pas connaître les gens ainsi.
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Dans ce monde où réel et délire se confondent...
+{ind}on ne peut se fier qu'à soi-même.
+{ind}Avant de parler d'affinité, aiguise ton regard.
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Allez... salut.
+{clr}{wait}{end}
+
+@85
+{name:11}Nanjo{name:1}
+{ind}Une lecture d'affinités ?
+{ind}Hmph, quelle absurdité.
+{ind}Que peut-on apprendre avec ça ?
+{clr}{wait}{name:11}Nanjo{name:1}
+{ind}Une relation entre deux personnes
+{ind}se construit d'elle-même, au fil des échanges.
+{ind}Il n'existe aucun raccourci pour conclure.
+{clr}{wait}{name:11}Nanjo{name:1}
+{ind}Si tu as une affinité avec moi,
+{ind}viens me voir en personne.
+{ind}Ton intention... je l'accepte.
+{clr}{wait}{end}
+
+@86
+{name:11}Ken{name:1}
+{ind}B-bonjour. Moi, c'est Ken.
+{ind}Euh... je suis le sbire d'Eikichi...
+{ind}enfin, de M. Michel.
+{clr}{wait}{name:11}Ken{name:1}
+{ind}Euh... on a une affinité, vous et moi ?
+{ind}H-haha, c'est un honneur.
+{ind}Je vais continuer à me donner... euh... à plus.
+{clr}{wait}{end}
+
+@87
+{name:11}Trish{name:1}
+{ind}Hi ! Moi, c'est Trish ! Dans la vie, c'est
+{ind}give and take ! Avec de l'argent,
+{ind}je recover tout...
+{clr}{wait}{name:11}Trish{name:1}
+{ind}...Mais t'es qui, toi ? Who are you ?
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Hein ? T'as une affinité avec moi ?
+{ind}Alors, alors, ça veut dire...
+{ind}que t'es riche, hein ?
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Forcément.
+{ind}L'affinité, ça réchauffe le cœur,
+{ind}mais pas le porte-monnaie, non ?
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Même en hell, l'argent arrange tout.
+{ind}Le monde tourne grâce à l'argent. Logique, non ?
+{ind}Hihi~ En attendant, je veux de l'argent de poche~
+{clr}{wait}{end}
+
+@88
+{name:11}Tony{name:1}
+{ind}Oh ? On a une affinité au top ?
+{ind}T'as du flair, toi.
+{ind}T'as du goût, toi.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Hmm... pour fêter notre rencontre,
+{ind}je vais te faire un pendentif original.
+{ind}Avec une colombe en forme de cœur. Hihi~
+{clr}{wait}{end}
+
+@89
+{name:11}Brown{name:1}
+{ind}Déhahaha !!
+{ind}Une affinité de folie avec ma pomme ?
+{ind}Ça, c'est le pompon~ !!
+{clr}{wait}{name:11}Brown{name:1}
+{ind}Bah, comment dire ?
+{ind}Avoir une affinité avec moi,
+{ind}franchement, c'est un sacré coup de bol.
+{clr}{wait}{name:11}Brown{name:1}
+{ind}Vu que ma cote explose en ce moment~
+{ind}Allez, je t'invite à mon prochain live !
+{ind}Un live plein d'amour ! Déhahaha !
+{clr}{wait}{end}
+
+@90
+{name:11}Tamaki{name:1}
+{ind}Quoi !? On a une affinité ?
+{ind}Je croyais qu'il n'y avait que Tadashi !
+{ind}C'est plutôt émouvant, non ?
+{clr}{wait}{name:11}Tamaki{name:1}
+{ind}Je suis détective à l'agence Kuzunoha.
+{ind}Bon... je suis surtout Tadashi partout...
+{ind}Si t'as un souci, viens m'en parler.
+{clr}{wait}{end}
+
+@91
+{name:11}Gérant{name:1}
+{ind}Dis donc, la divination, c'est à la mode~
+{ind}J'y crois pas, mais une bonne affinité,
+{ind}ça fait plutôt plaisir.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Mais toi, t'es content que ce soit moi ?
+{ind}Réjouis-toi, au moins. La solitude, c'est dur...
+{ind}Non ? Haa~ me voilà reparti à bouder.
+{clr}{wait}{end}
+
+@92
+{name:11}Lisa{name:1}
+{ind}Hoi sam lo !
+{ind}Une bonne affinité, ça me fait plaisir~
+{ind}Mais t'es quel genre de personne ?
+{clr}{wait}{name:11}Lisa{name:1}
+{ind}Je te préviens, mon chingyan doit être
+{ind}canon, sportif, un loup solitaire,
+{ind}et un peu timide... sinon, c'est non !
+{clr}{wait}{name:11}Lisa{name:1}
+{ind}Par exemple...
+{ind}Hein ?
+{ind}Pourquoi je pense à lui...
+{clr}{wait}{end}
+
+@93
+{name:11}Vendeuse{name:1}
+{ind}Ohohohohoho !!!
+{ind}Une affinité avec moi ?
+{ind}Tu as un million d'années d'avance !!
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Pourquoi ? Une rose seule est déjà assez belle.
+{ind}Mais toi qui m'as choisie...
+{ind}tu as un certain potentiel.
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Le gypsophile qui sublime la beauté de la rose...
+{ind}Si tu veux le devenir,
+{ind}je veux bien y réfléchir.
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Mais avant ça...
+{ind}il faut que tu développes ton goût.
+{ind}Je te donnerai des leçons un de ces jours.
+{clr}{wait}{end}
+
+@94
+{name:11}Vendeuse{name:1}
+{ind}Ohohohohoho !!!
+{ind}Une affinité avec moi ?
+{ind}Tu as un million d'années d'avance !!
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Pourquoi ? Une rose seule est déjà assez belle.
+{ind}Mais toi qui m'as choisie...
+{ind}tu as un certain potentiel.
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Le gypsophile qui sublime la beauté de la rose...
+{ind}Si tu veux le devenir,
+{ind}je veux bien y réfléchir.
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Mais avant ça...
+{ind}il faut que tu développes ton goût.
+{ind}Je te donnerai des leçons un de ces jours.
+{clr}{wait}{end}
+
+@95
+{name:11}Dame{name:1}
+{ind}Hein ? On a une affinité, toi et moi ?
+{ind}Tu dis ça parce que t'as su que j'étais
+{ind}la 3e épouse d'un roi du pétrole, hein ?
+{clr}{wait}{name:11}Dame{name:1}
+{ind}Pas la peine, je tiens plus qu'un stand, moi.
+{ind}Hein ? C'est pas ça ? ...Alors c'est que j'ai
+{ind}été espionne pour la Russie ?
+{clr}{wait}{name:11}Dame{name:1}
+{ind}Ah... c'est pas ça non plus ?
+{ind}Alors que j'ai été mannequin à Paris ?
+{ind}Ou que j'ai fait la Révolution française ?
+{clr}{wait}{end}
+
+@96
+{name:11}Esthéticienne{name:1}
+{ind}Kyaaaaaah !!!
+{ind}Ah !? Je suis navrée,
+{ind}je me suis emportée... Kyaaaaaah !!
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Une affinité avec moi...
+{ind}C'est sûrement le pouvoir de la Matéria.
+{ind}L'éther-esthétique ne m'a pas trompée !!
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Essayez donc, vous aussi !!
+{ind}Les bienfaits de l'éther et de la Matéria
+{ind}vous rendront heureux, c'est certain.
+{clr}{wait}{end}
+
+@97
+{name:11}Nameless{name:1}
+{ind}Tu dis avoir une affinité avec moi...
+{ind}Tu es le cent quinzième à le dire...
+{ind}Tous étaient des braves poursuivant leur rêve.
+{clr}{wait}{name:11}Nameless{name:1}
+{ind}J'écoute les sons qui flottent dans l'inconscient,
+{ind}et joue les mélodies qui ouvrent les cœurs...
+{ind}C'est ma seule raison d'être...
+{clr}{wait}{name:11}Nameless{name:1}
+{ind}Si tu pouvais m'apprendre
+{ind}autre chose que cela...
+{ind}Non... ce n'est qu'un vain rêve... oublie.
+{clr}{wait}{end}
+
+@98
+{name:11}Yukino{name:1}
+{ind}On a une affinité, toi et moi ?
+{ind}Haha... ben, euh...
+{ind}ça chatouille un peu.
+{clr}{wait}{name:11}Yukino{name:1}
+{ind}J-je suis pas douée pour parler de ces trucs.
+{ind}Moi, je m'exprime plutôt avec les poings.
+{ind}Bref, si ça te va comme ça, enchantée.
+{clr}{wait}{end}
+
+@99
+{name:11}Créateur de bijoux{name:1}
+{ind}Tiens, une affinité avec moi... hein ?
+{ind}Je sais pas sur quoi c'est basé,
+{ind}mais ça me déplaît pas.
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}Belle occasion, je vais te créer quelque chose.
+{ind}Alors ? Tu voudrais quoi ?
+{ind}...Mais pas une commande banale, hein ?
+{clr}{wait}{end}
+
+@100
+{name:11}Reiji{name:1}
+{ind}C-c'est exact... euh, tout à fait.
+{ind}Pour cuisiner de bons plats... il convient
+{ind}d'abord d'accorder ingrédients et ustensiles...
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}...Tch... je peux pas parler aussi mielleux !!
+{ind}Alors ? T'es qui, toi ?
+{ind}Tu me veux quoi ?
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}Quoi ? On a une affinité ?
+{ind}Ho, tu veux me chercher des noises ?
+{ind}T'as envie de mourir, on dirait.
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}Quoi, c'est pas ça ? Une lecture d'affinités ?
+{ind}Et on serait compatibles ?
+{ind}Tch... fallait le dire tout de suite.
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}Étudiant, je me souciais pas de ces trucs...
+{ind}Mais si mes ventes baissent encore,
+{ind}Toro va encore me faire la leçon...
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}Hé, toi. Si on a une affinité,
+{ind}tu m'achèterais pas ce couteau ?
+{ind}...Ça ressemble à de la vente forcée, là...
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}Haa... le commerce, c'est vraiment pas pour moi...
+{ind}Dis, toi... désolé, hein.
+{ind}J'apprécie l'intention, en tout cas.
+{clr}{wait}{end}
+
+@101
+{name:11}Elly{name:1}
+{ind}Oh ! Fantastic !
+{ind}Nous avons une affinité ?
+{ind}C'est un grand honneur.
+{clr}{wait}{name:11}Elly{name:1}
+{ind}Je fais souvent des lectures d'affinités, moi aussi.
+{ind}Mais toujours avec cette personne...
+{ind}Le résultat... je vous laisse l'imaginer.
+{clr}{wait}{end}
+
+@102
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Tiens, tiens...
+{ind}Vous n'êtes pas un client, semble-t-il.
+{ind}Vous scrutez l'inconscient collectif au cristal ?
+{clr}{wait}{name:11}Igor{name:1}
+{ind}...Oh... Voici donc le résultat de cette lecture...
+{ind}Alors peut-être avez-vous le droit
+{ind}de visiter ce lieu.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Rencontrez donc un jour notre maître.
+{ind}Si vous défiez ce grand ennemi qu'est vous-même,
+{ind}le pouvoir de la Persona s'éveillera peut-être.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mon nom est Igor.
+{ind}Sur l'ordre de mon maître, je garde cette pièce...
+{ind}Au plaisir de vous revoir...
+{clr}{wait}{end}
+
+@103
+{name:11}Siffleur{name:1}
+{ind}Quoi... ?
+{clr}{wait}{name:11}Siffleur{name:1}
+{ind}L'affinité ?
+{ind}...Rentre chez toi.
+{clr}{wait}{end}
+
+@104
+{name:11}Commissaire Shimazu{name:1}
+{ind}Une lecture d'affinités ?
+{ind}Et c'est sur moi que c'est tombé ?
+{ind}Hmph... ridicule.
+{clr}{wait}{end}
+
+@105
+{name:11}Kandori{name:1}
+{ind}Une lecture d'affinités ? Voilà une visite
+{ind}bien singulière. Enfin... se prêter au jeu
+{ind}d'une race inférieure peut être amusant.
+{clr}{wait}{name:11}Kandori{name:1}
+{ind}...Puisque l'occasion se présente... dis-moi.
+{ind}Pour quoi vis-tu, en ce moment ?
+{ind}Que poursuis-tu ?
+{clr}{wait}{name:11}Kandori{name:1}
+{ind}Vivant sans but, as-tu jamais songé
+{ind}au sens de la vie ? Sinon, je doute
+{ind}que nous soyons compatibles.
+{clr}{wait}{name:11}Kandori{name:1}
+{ind}Je ne traîne pas ma honte de survivant...
+{ind}pour rencontrer de tels êtres.
+{clr}{wait}{name:11}Kandori{name:1}
+{ind}...Il est temps que je prenne congé.
+{ind}Je n'ai pas de temps à perdre. Heh...
+{clr}{wait}{end}
+
+@106
+{name:11}Colporteur Toro{name:1}
+{ind}C'est Toro~ !
+{ind}Aujourd'hui encore, je mange de l'engawa~ !
+{clr}{wait}{name:11}Colporteur Toro{name:1}
+{ind}Le sushi, c'est l'engawa, y a pas photo.
+{ind}Muhaa... rien que ça, et je nage dans le bonheur.
+{ind}Et sans me sentir lourd, évidemment.
+{clr}{wait}{end}
+
+@107
+{name:11}Yung Pao{name:1}
+{ind}Toi comprendre ce que veut dire
+{ind}avoir une affinité avec moi ?
+{ind}Hmhmhmhm...
+{clr}{wait}{end}
+
+@108
+{name:11}Miho{name:1}
+{ind}Hein ? Quoi quoi quoi ?
+{ind}Mipo et toi, on a une affinité ?
+{ind}Waah~ ça me fait trop plaisir~
+{clr}{wait}{name:11}Miho{name:1}
+{ind}C'est comme avoir un ami de plus, trop bien~
+{ind}Ah, oui !
+{ind}Faut vite le dire à Asacchi et à Lisa.
+{clr}{wait}{end}
+
+@109
+{name:11}Eikichi{name:1}
+{ind}Hooooooooow !!!!!!
+{ind}Enfin mon tour, hein !!
+{ind}C'est mon tour, hein !!
+{clr}{wait}{name:11}Eikichi{name:1}
+{ind}Boys and girls, fans de Michel
+{ind}du pays entier !
+{ind}Je vous ai fait drôlement attendre~
+{clr}{wait}{name:11}Eikichi{name:1}
+{ind}Enfin !! Le groupe visual-kei super beautiful,
+{ind}le plus grand de tous les temps, inouï...
+{ind}Gas Chamber est à deux doigts d'être complet !!
+{clr}{wait}{name:11}Eikichi{name:1}
+{ind}Ohoh... toi, tu serais...
+{ind}super compatible avec moi ?
+{ind}Ça, c'est great~
+{clr}{wait}{name:11}Eikichi{name:1}
+{ind}Cupidon qui répand l'amour sur tous...
+{ind}Jette-toi donc dans les bras
+{ind}de Michel Eikichi !!
+{clr}{wait}{name:11}Eikichi{name:1}
+{ind}Et bien sûr, ce jour-là,
+{ind}soutiens Gas Chamber !!
+{ind}Le mot de passe, c'est lovely~ !
+{clr}{wait}{end}
+
+@110
+{name:11}Colporteur Toku-san{name:1}
+{ind}Hohoho... Je pensais que tu venais
+{ind}pour une rumeur, et c'est une
+{ind}lecture d'affinités ?
+{clr}{wait}{name:11}Colporteur Toku-san{name:1}
+{ind}Merci de l'intention, mais fréquenter
+{ind}un homme comme moi ne t'apportera rien
+{ind}de bon. Laisse tomber.
+{clr}{wait}{name:11}Colporteur Toku-san{name:1}
+{ind}Et puis, la solitude me convient mieux.
+{ind}Les relations humaines m'ont un peu lassé.
+{clr}{wait}{end}
+
+@111
+{name:11}Kaori{name:1}
+{ind}Bonjour...
+{clr}{wait}{name:11}Kaori{name:1}
+{ind}Une affinité... avec moi...
+{ind}Depuis combien d'années ne m'a-t-on pas dit ça...
+{ind}C'est un peu gênant...
+{clr}{wait}{name:11}Kaori{name:1}
+{ind}Je fais un travail un peu particulier :
+{ind}je fais découvrir des parfums aux gens.
+{ind}L'aromathérapie... vous connaissez ?
+{clr}{wait}{name:11}Kaori{name:1}
+{ind}Les parfums sont invisibles, mais ils
+{ind}apaisent le cœur et égaient
+{ind}naturellement la vie de tous les jours.
+{clr}{wait}{name:11}Kaori{name:1}
+{ind}C'est pourquoi, partager un parfum,
+{ind}c'est aussi partager du bonheur,
+{ind}je pense.
+{clr}{wait}{name:11}Kaori{name:1}
+{ind}D'ici, je ne peux pas vous envoyer de parfum...
+{ind}Mais je prie pour que le bonheur vienne à vous.
+{ind}Que votre journée... soit belle.
+{clr}{wait}{end}
+
+@112
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour.
+{ind}Je suis le garçon du Clair de Lune...
+{ind}Soejima, pour vous servir.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Offrir aux clients un moment sublime, avec
+{ind}une cuisine d'exception et un service sincère,
+{ind}voilà ma joie de garçon.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Avoir une affinité avec vous, cher client...
+{ind}quel honneur suprême pour ce garçon...
+{ind}Me voilà plus enflammé que jamais.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Revenez donc un jour chez nous.
+{ind}Les plats du chef vous attendront.
+{clr}{wait}{end}
+
+@113
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}On a une affinité, vous et moi ?
+{ind}Hihi, dit comme ça, d'un coup, je rougis.
+{clr}{wait}{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Mais l'affinité, c'est important, hein ?
+{ind}...Vous ne trouvez pas ?
+{clr}{wait}{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Métier oblige, je compare avec l'alcool, mais
+{ind}un cocktail, c'est « tout est affaire d'accord » !
+{ind}...Ah, le talent du barman compte aussi.
+{clr}{wait}{end}
+
+@114
+{name:11}Mme Saeko{name:1}
+{ind}Hein ? L'affinité ?
+{ind}On aurait une affinité, toi et moi ?
+{ind}Enfin... dit comme ça, d'un coup...
+{clr}{wait}{name:11}Mme Saeko{name:1}
+{ind}Et puis, décider ça par la divination,
+{ind}c'est un peu unilatéral, non ?
+{ind}J'aimerais qu'on me demande mon avis aussi.
+{clr}{wait}{name:11}Mme Saeko{name:1}
+{ind}Voyons... as-tu une idée
+{ind}de ton avenir ?
+{ind}Un but... un espoir... ou même un rêve ?
+{clr}{wait}{name:11}Mme Saeko{name:1}
+{ind}Je ne vais pas juger ce que c'est.
+{ind}Mais vivre, en bien ou en mal, c'est
+{ind}foncer vers ce genre de but, je crois.
+{clr}{wait}{name:11}Mme Saeko{name:1}
+{ind}Si tu vis aujourd'hui avec ça au cœur...
+{ind}alors on est compatibles, sans discussion.
+{ind}Courage. Encourager, c'est mon fort.
+{clr}{wait}{end}
+
+@115
+{name:11}Ixquic{name:1}
+{ind}Temps chomé-chomé !!!
+{clr}{wait}{name:11}Ixquic{name:1}
+{ind}Je suis la guerrière de lumière venue
+{ind}sur cette terre, par-delà l'éternité~
+{ind}Ixquic ! Les vilains seront punis~
+{clr}{wait}{name:11}Ixquic{name:1}
+{ind}...Hein ? Ah, mais t'es qui, toi ?
+{ind}Hmm... t'as une affinité avec Akari~
+{ind}...Mais ça fait quoi, d'avoir une affinité ?
+{clr}{wait}{name:11}Ixquic{name:1}
+{ind}Hahaan...
+{ind}Tu veux faire partie de la bande, hein~
+{ind}Fallait le dire tout de suite~
+{clr}{wait}{name:11}Ixquic{name:1}
+{ind}Alors à partir d'aujourd'hui,
+{ind}tu es Ix Green~
+{clr}{wait}{end}
+
+@116
+{name:11}Patron colporteur{name:1}
+{ind}Yosoro...
+{ind}C'est donc toi qui as une affinité avec moi...
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Tu es toi aussi, semble-t-il,
+{ind}de ceux dont le cœur vogue vers le large.
+{ind}Heh... c'est bien triste.
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}En quête d'un havre... j'ai mis pied à terre...
+{ind}mais je ne me sens pas tout à fait chez moi.
+{ind}Nous sommes peut-être d'éternels voyageurs.
+{clr}{wait}{end}
+
+@117
+{name:11}Serveuse{name:1}
+{ind}Ciel ! Vous auriez une affinité avec ma personne !?
+{ind}Q-quel... honneur insigne... ou que sais-je...
+{ind}Euh... est-ce là la vérité ?
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}N-non...
+{ind}Depuis que je parle ainsi,
+{ind}nul ne m'a jamais dit chose pareille.
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}...Je ne sais comment réagir... point du tout...
+{ind}A-ah, oui, que diriez-vous d'un menu Value ?
+{ind}En lot, je puis vous le faire à bon prix...
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}...Haha... pardonnez-moi...
+{ind}Ce genre de chose n'est point mon fort.
+{ind}J'accepte avec gratitude l'intention seule.
+{clr}{wait}{end}
+
+@118
+{name:11}Jun{name:1}
+{ind}Nous avons une affinité ?
+{ind}Alors nous ferons sûrement de bons amis.
+{ind}Enchanté.
+{clr}{wait}{name:11}Jun{name:1}
+{ind}Les rencontres sont vraiment étranges.
+{ind}Parmi des milliers... des dizaines de milliers,
+{ind}quelle chance avaient deux personnes de se croiser...
+{clr}{wait}{name:11}Jun{name:1}
+{ind}C'est sans doute... le miracle le plus proche.
+{ind}Et le lien né de ce miracle
+{ind}peut parfois changer jusqu'au destin.
+{clr}{wait}{name:11}Jun{name:1}
+{ind}Un lien... hein...
+{ind}Pourquoi...
+{ind}Chaque fois que j'y pense, j'ai le cœur serré...
+{clr}{wait}{end}
+
+@119
+{name:11}Asacchi{name:1}
+{ind}Hihi, c'est vrai ?
+{ind}On a une affinité.
+{ind}C'est gênant, dit aussi franchement.
+{clr}{wait}{name:11}Asacchi{name:1}
+{ind}Mais j'aime bien les lectures d'affinités.
+{ind}Je m'en fais faire, parfois.
+{ind}Et si l'âme sœur était quelque part...
+{clr}{wait}{name:11}Asacchi{name:1}
+{ind}Parce que... j'ai plein d'amis, mais
+{ind}on me croit souvent plus âgée,
+{ind}alors je suis toujours la confidente.
+{clr}{wait}{name:11}Asacchi{name:1}
+{ind}Ça ne me dérange pas, mais comment dire...
+{ind}moi aussi, j'ai parfois besoin de me confier...
+{ind}mais c'est dur de trouver quelqu'un.
+{clr}{wait}{name:11}Asacchi{name:1}
+{ind}Hihi... si c'était toi, ce serait parfait, non ?
+{ind}Après tout, on a une affinité, non ?
+{ind}Je vais peut-être y croire...
+{clr}{wait}{end}
+
+@120
+{name:11}Katsuya{name:1}
+{ind}Nous aurions une affinité ?
+{ind}Sur quoi te fondes-tu ?
+{ind}As-tu une preuve concrète ?
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}La divination ? Une lecture d'affinités ?
+{ind}Et ça dirait que nous sommes compatibles... ?
+{ind}...Quelle légèreté !
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Désolé, mais je ne crois pas à ce genre d'histoire.
+{ind}Mesurer les relations humaines par la divination,
+{ind}c'est le comble de l'absurde.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Si tu tiens à cette affinité,
+{ind}apporte une preuve suffisante.
+{ind}À défaut de pièce à conviction, une thèse ira.
+{clr}{wait}{end}
+
+@121
+{name:11}Belladonna{name:1}
+{ind}Je suis Belladonna~
+{ind}Je chante la gloire des guerriers~
+{ind}Qui défient le démon qu'est le soi~
+{clr}{wait}{name:11}Belladonna{name:1}
+{ind}Nous avons une affinité~
+{ind}C'est qu'en votre cœur
+{ind}coule une belle mélodie~
+{clr}{wait}{name:11}Belladonna{name:1}
+{ind}Je l'aime, et j'aime le cœur qui la porte~
+{ind}Puissiez-vous à jamais~
+{ind}Ne pas oublier cette mélodie~
+{clr}{wait}{end}
+
+@122
+{name:11}Sœur Satomi ?{name:1}
+{ind}On a une affinité, vous et moi ?
+{ind}Alors devinez donc...
+{ind}Je suis la combientième sœur ?
+{clr}{wait}{end}
+
+@123
+{ind}Je suis la combientième sœur ?
+{1208}{0006}L'aînée
+La 2e
+La 5e
+La 6e
+La 7e
+Je ne sais pas
+{1109}{wait}{end}
+
+@124
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ouhyohyohyo !!
+{ind}Bonne réponse !! Je suis l'aînée !
+{ind}Nous distinguer, c'est épatant !
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}En récompense, je vous donne {name:9}{120e}{0000}.{name:1}
+{ind}Faites-en bon usage !
+{clr}{wait}{end}
+
+@125
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@126
+{name:11}Sœur Satomi 1{name:1}
+{ind}Snif !!
+{ind}Perdu !!
+{ind}J'étais l'aînée !!
+{clr}{wait}{end}
+
+@127
+{name:11}Sœur Satomi ?{name:1}
+{ind}On a une affinité, vous et moi ?
+{ind}Alors devinez donc...
+{ind}Je suis la combientième sœur ?
+{clr}{wait}{end}
+
+@128
+{ind}Je suis la combientième sœur ?
+{1208}{0006}L'aînée
+La 2e
+La 5e
+La 6e
+La 7e
+Je ne sais pas
+{1109}{wait}{end}
+
+@129
+{name:11}Sœur Satomi 2{name:1}
+{ind}Bonne réponse ! Je suis la 2e sœur !
+{ind}La 2e sœur, eh oui !
+{ind}Vous voilà prêt à affronter le monde !
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}En récompense, je vous donne {name:9}{120e}{0000}.{name:1}
+{ind}Pensez à moi et prenez-en soin !
+{clr}{wait}{end}
+
+@130
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@131
+{name:11}Sœur Satomi 2{name:1}
+{ind}Bzzz !!
+{ind}J'étais la 2e sœur !
+{ind}Malgré l'affinité, vous n'avez pas trouvé !
+{clr}{wait}{end}
+
+@132
+{name:11}Sœur Satomi ?{name:1}
+{ind}On a une affinité, vous et moi ?
+{ind}Alors devinez donc...
+{ind}Je suis la combientième sœur ?
+{clr}{wait}{end}
+
+@133
+{ind}Je suis la combientième sœur ?
+{1208}{0006}L'aînée
+La 2e
+La 5e
+La 6e
+La 7e
+Je ne sais pas
+{1109}{wait}{end}
+
+@134
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo !!
+{ind}Bonne réponse ! Je suis la 5e sœur !
+{ind}Dans le mille ! Vous êtes génial !
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Même notre mère ne nous distingue pas...
+{ind}Alors je vous donne {name:9}{120e}{0000}.{name:1}
+{clr}{wait}{end}
+
+@135
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@136
+{name:11}Sœur Satomi 5{name:1}
+{ind}Snif !! Perdu !
+{ind}J'étais la 5e sœur !
+{ind}Malgré l'affinité, dommage !
+{clr}{wait}{end}
+
+@137
+{name:11}Sœur Satomi ?{name:1}
+{ind}On a une affinité, vous et moi ?
+{ind}Alors devinez donc...
+{ind}Je suis la combientième sœur ?
+{clr}{wait}{end}
+
+@138
+{ind}Je suis la combientième sœur ?
+{1208}{0006}L'aînée
+La 2e
+La 5e
+La 6e
+La 7e
+Je ne sais pas
+{1109}{wait}{end}
+
+@139
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo !! Bonne réponse !!
+{ind}Je suis la 6e sœur !
+{ind}Je viens d'arriver à Sumaru !
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Même notre famille nous confond,
+{ind}et vous nous distinguez, c'est épatant !
+{ind}Alors je vous donne {name:9}{120e}{0000}.{name:1}
+{clr}{wait}{end}
+
+@140
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@141
+{name:11}Sœur Satomi 6{name:1}
+{ind}Snif !! Raté !
+{ind}Regardez bien ! Je suis la 6e sœur !
+{ind}Malgré l'affinité, ça, vous l'avez raté !
+{clr}{wait}{end}
+
+@142
+{name:11}Sœur Satomi ?{name:1}
+{ind}On a une affinité, vous et moi ?
+{ind}Alors devinez donc...
+{ind}Je suis la combientième sœur ?
+{clr}{wait}{end}
+
+@143
+{ind}Je suis la combientième sœur ?
+{1208}{0006}L'aînée
+La 2e
+La 5e
+La 6e
+La 7e
+Je ne sais pas
+{1109}{wait}{end}
+
+@144
+{name:11}Sœur Satomi 7{name:1}
+{ind}Quelle surprise !
+{ind}Ouhyohyohyo !! Bonne réponse !!
+{ind}Je suis la 7e sœur !
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Ça me fait plaisir, voici un cadeau !
+{ind}Pensez à moi en recevant{name:9}{120e}{0000}{name:1}
+{ind}et faites-en bon usage !
+{clr}{wait}{end}
+
+@145
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@146
+{name:11}Sœur Satomi 7{name:1}
+{ind}Snif !!
+{ind}Raté, complètement raté !
+{ind}J'étais la 7e sœur !
+{clr}{wait}{end}
+
+@147
+{name:11}Génie de Sumaru{name:1}
+{ind}Le résultat te satisfait-il ?
+{ind}Sinon, je peux refaire une lecture...
+{1107}{clr}{wait}{end}
+
+@148
+{ind}Alors ?
+{1208}{0002}Refaire une lecture
+Arrêter
+{1109}{wait}{end}
+
+@149
+{name:11}Génie de Sumaru{name:1}
+{ind}Fort bien.
+{ind}Il m'en coûtera \5000...
+{1107}{clr}{wait}{end}
+
+@150
+{ind}Cela te convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@151
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm... mais il te manque de l'argent.
+{ind}La lumière d'Amida a un prix, l'enfer aussi.
+{ind}Reviens plus tard.
+{1107}{clr}{wait}{end}

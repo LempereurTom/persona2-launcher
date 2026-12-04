@@ -1,0 +1,5 @@
+# Humeurs du contact.
+box 3 5 26 17 | Fâché
+box 38 5 60 17 | Joyeux
+box 69 17 89 29 | Avide
+box 99 16 125 26 caps | Effrayé

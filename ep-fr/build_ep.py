@@ -16,7 +16,8 @@ Steps: decrypt the EBOOT, apply the English patch (Python, same result as its pa
 for French: compose the missing accented glyphs into the user's font, patch the EBOOT glyph
 table and the ENG.BIN metrics, re-encode the translated messages; finally rebuild the CPK and
 the ISO. Progress lines on stdout: "progress <0..1> <text>". Exit code 0 on success.
-Only the Python standard library is used.
+Standard library only, plus Pillow (MSYS2: mingw-w64-ucrt-x86_64-python-pillow) and the Windows
+fonts for the French text images: missing, the build prints "missing-pillow" / "missing-fonts".
 """
 import argparse
 import gzip
@@ -30,8 +31,10 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "p2tools"))
 import cpkwrite  # noqa: E402
+import engfr  # noqa: E402
 import eventarc  # noqa: E402
 import fr_glyphs  # noqa: E402
+import fr_images  # noqa: E402
 import frtext  # noqa: E402
 import gim  # noqa: E402
 import isobuild  # noqa: E402
@@ -44,6 +47,7 @@ SUPPORTED = {"ULJM06081", "NPJH50581"}
 LINE_LIMIT = 450  # glyph-box units; EN dialogue lines are <= 412 for 99 %, <= 454 for 99.9 %
 
 T0 = time.time()
+STRUCT_JP = set()  # scripts whose messages follow the JP control tags ('#! struct jp' line, e.g. M006C)
 
 
 def progress(p, msg):
@@ -73,6 +77,8 @@ def load_text(text_dir):
         with open(os.path.join(text_dir, fn), encoding="utf-8-sig") as f:
             for n, raw in enumerate(f, 1):
                 line = raw.rstrip("\r\n")
+                if cur is None and re.match(r"#!\s*struct\s+jp\s*$", line):
+                    STRUCT_JP.add(script)
                 if line.startswith("#") and cur is None or line.startswith("##"):
                     continue
                 m = re.fullmatch(r"@(\d+)\s*", line)
@@ -170,15 +176,16 @@ def encode_script(raw, msgs, name):
             rep[i] = [0] * lead + frtext.encode(txt)
         except ValueError as e:
             raise SystemExit(f"{name} @{i}: {e}")
-    new = s.rebuild(rep)
+    # struct jp (M006C): the EN file holds another script's messages past those its code reaches
+    new = s.rebuild(rep, allow_moving_unreferenced=name in STRUCT_JP)
     s2 = Script(new)
     for i, toks in rep.items():
         assert s2.messages[i] == toks, (name, i)
     return new, s
 
 
-def check_text(text, en_events, elf, eng):
-    """Same control tags as the English line, and no line wider than LINE_LIMIT."""
+def check_text(text, en_events, elf, eng, jp_events=None):
+    """Same control tags as the English line (the JP one for struct jp scripts), no line wider than LINE_LIMIT."""
     import struct
 
     def width(tokens):
@@ -197,7 +204,7 @@ def check_text(text, en_events, elf, eng):
             if t in (0x122E, 0x1208):
                 k += 2
                 continue
-            if t == 0x1101:
+            if t in (0x1101, 0x1106):   # {br}, and {clr} starts a new page
                 out.append(cur)
                 cur = []
             elif t < 0x1100:
@@ -212,8 +219,9 @@ def check_text(text, en_events, elf, eng):
     bad = 0
     for name, msgs in text.items():
         s = Script(en_events[name])
+        jp = Script(jp_events[name]) if jp_events and name in STRUCT_JP else None
         for i, txt in msgs.items():
-            en = s.messages[i]
+            en = jp.messages[i] if jp is not None and i < len(jp.messages) else s.messages[i]
             lead = 0
             while lead < len(en) and en[lead] == 0:
                 lead += 1
@@ -272,6 +280,7 @@ def main():
             n_cpk += 1
         files[fid], names[fid] = data, name
     members = eventarc.read(files[6000])
+    jp_events = {mem[0]: bytes(mem[2]) for mem in members}
     n_ev = 0
     for mem in members:
         p = en.dist(f"event_dist/{mem[0]}.patch")
@@ -282,18 +291,38 @@ def main():
 
     if text:
         progress(.30, "French layer")
+        if fr_images.Image is None:
+            print("missing-pillow Pillow is needed for the French text images")
+            return 3
+        miss = fr_images.fonts_missing()
+        if miss:
+            print("missing-fonts " + " ".join(miss))
+            return 3
         syscg_id = next(k for k, v in names.items() if v == "syscg.bin")
+        en_files = {f"{k}_{v}": files[k] for k, v in names.items()}
+        by_name = {f"{k}_{v}": k for k, v in names.items()}
         files[syscg_id] = install_glyphs(files[syscg_id])
+        progress(.31, "French text images")
+        imgs = fr_images.build_files(en_files.__getitem__, lambda f: files[by_name[f]])
+        for f, d in imgs.items():
+            files[by_name[f]] = d
+        en_files = None
         elf = frtext.patch_glyph_table(elf)
         eng = frtext.patch_eng_bin(eng, files[syscg_id])
+        menus = engfr.load_text()
+        mprobs = engfr.check(eng, elf, menus)
+        for p in mprobs:
+            print("ENG.BIN " + p)
         events = {mem[0]: mem[2] for mem in members}
         unknown = [n for n in text if n not in events]
         if unknown:
             raise SystemExit("unknown event scripts: " + ", ".join(unknown))
-        bad = check_text(text, events, elf, eng)
+        bad = check_text(text, events, elf, eng, jp_events) + len(mprobs)
         if a.check:
             print(f"problems: {bad}")
             return 1 if bad else 0
+        eng, elf, mrep = engfr.build(eng, elf, menus)
+        log(f"French menus: {len(menus)} ENG.BIN strings {mrep}; {len(imgs)} image files")
         for mem in members:
             if mem[0] in text:
                 mem[2], _ = encode_script(mem[2], text[mem[0]], mem[0])

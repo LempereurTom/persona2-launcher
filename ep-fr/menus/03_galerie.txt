@@ -1,0 +1,405 @@
+# ENG.BIN 21396–31604 : tirages, Sumaru Magazine, galerie (musiques, films, lieux), créateur de quêtes, objets clés.
+@ 22840
+{ff2d}Sumaru Magazine, la source des rumeurs #1{ff21}{n} On nous dit que {ff2e}Giga Macho{ff21}, à Yumezaki, a aussi{n} le {ff2e}CD secret 2{ff21}. Est-ce vrai ?{n}
+@ 23124
+{ff2d}Sumaru Magazine, la source des rumeurs #1{ff21}{n} Suite du numéro précédent...{n}
+@ 23304
+{ff2d}Sumaru Magazine, la source des rumeurs #0{ff21}{n} Serait-ce vrai... ?{n}
+@ 23456
+{ff2d}Sumaru Magazine, la source des rumeurs #0{ff21}{n} On dit que {ff2e}Giga Macho{ff21}, disquaire de Yumezaki,{n} a un {ff2e}CD secret{ff21} en stock.{n}
+@ 23748
+Glam et Club
+@ 23776
+Organismes bizarres
+@ 23816
+Maison hantée
+@ 23844
+Courage, ma fille ! 2
+@ 23892
+Courage, ma fille ! 1
+@ 24028
+Délégation japonaise ?
+@ 24072
+Victime de la guerre ?
+@ 24112
+Cryptide ?
+@ 24132
+Fantôme d'école
+@ 24172
+Musiciens
+@ 24204
+Bouddha
+@ 24220
+Déesse en colère et apeurée
+@ 24272
+Yôkai japonais
+@ 24304
+Mythes aztèques
+@ 24336
+Celtes
+@ 24360
+Mythes mayas 2
+@ 24396
+Mythes mayas 1
+@ 24432
+Mythes grecs 2
+@ 24468
+Les 12 travaux d'Héraclès
+@ 24508
+12 dieux de l'Olympe
+@ 24548
+Mythes grecs 1
+@ 24612
+Tout endurer
+@ 24648
+Résistance magique 2
+@ 24692
+Résistance magique 1
+@ 24736
+Résistance physique 2
+@ 24780
+Résistance physique 1
+@ 24824
+Cercle Masqué / Taureau & Verseau
+@ 24892
+Cercle Masqué / Lion & Scorpion
+@ 26464
+Voir la liste
+@ 26492
+Couleur du flash
+@ 26532
+Durée du séisme
+@ 26588
+Vitesse du fondu entrant
+@ 26632
+Lieu de création
+@ 26684
+Condition de départ
+@ 26744
+Confirmation finale.
+@ 26784
+Charger une quête créée
+@ 26824
+Liste des accessoires
+@ 26872
+Liste objets
+@ 26904
+Choisissez un morceau.
+@ 26960
+Vitesse et couleur du fondu sortant
+@ 27024
+Supprimer la scène
+@ 27068
+Créer et modifier les événements
+@ 27116
+Position d'affichage
+@ 27164
+Position de départ
+@ 27220
+Choisir la cible
+@ 27256
+Modifier texte
+@ 27284
+Copier le PNJ
+@ 27320
+Départ de la phase
+@ 27388
+Choisir carte
+@ 27416
+Suppr. phase
+@ 27444
+Dupliquer phase
+@ 27476
+Modif. phase
+@ 27500
+Créer / ajouter des phases
+@ 27564
+Changer carte
+@ 27588
+Changer le résumé
+@ 27632
+Changer le nom
+@ 27668
+Changer l'auteur
+@ 27708
+Sauver la quête
+@ 27748
+Réglages de la quête
+@ 28232 w=260
+Paradoxe
+@ 28340 w=260
+Vue de Sumaru
+@ 28400 w=260
+Mt Katatsumuri / Temple{001d}{099f}
+@ 28456 w=260
+Sanatorium
+@ 28496 w=260
+Kounan / château {099f}
+@ 28556 w=260
+Le Musée Aérospatial disparaît
+@ 28628 w=260
+Aoba / château {099f}
+@ 28684 w=260
+Attentat salle de concert {099f}
+@ 28752 w=260
+Yumezaki / château {099f}
+@ 28820 w=260
+Yumezaki / attentat du GOLD {099f}
+@ 28892 w=260
+Hirasaka / château {099f}
+@ 28960 w=260
+Hirasaka / attentat du Smile {099f}
+@ 29052 w=260
+Rengedai / château de Sumaru
+@ 29152 w=260
+Hôpital Nanjo, chambre
+@ 29228 w=260
+Chambre de Shiori
+@ 29256 w=260
+Commissariat de Kounan
+@ 29308 w=260
+Usine désaffectée
+@ 29344 w=260
+Musée Aérospatial
+@ 29408 w=260
+Agence Kuzunoha{001d}{099f}
+@ 29464 w=260
+Agence Kuzunoha
+@ 29516 w=260
+Ramen Shiraishi {099f}
+@ 29552 w=260
+Izakaya Shiraishi
+@ 29696 w=260
+Château du Temps
+@ 29720 w=260
+Continent de Mu
+@ 29748 w=260
+Chambre de Philémon
+@ 29808 w=260
+Mont Katatsumuri
+@ 29840 w=260
+Abri anti-aérien
+@ 29876 w=260
+Labo JSM 2
+@ 29912 w=260
+Labo JSM 1
+@ 29948 w=260
+Labo, sécurité
+@ 30000 w=260
+Labo, parking 2
+@ 30052 w=260
+Labo, parking 1
+@ 30104 w=260
+Casino secret du Zodiac 2
+@ 30160 w=260
+Casino secret du Zodiac 1
+@ 30216 w=260
+Club Zodiac
+@ 30240 w=260
+Sanctuaire Alaya
+@ 30268 w=260
+Portail
+@ 30292 w=260
+Lycée Karukozaka
+@ 30340 w=260
+Lycée Kasugayama
+@ 30388 w=260
+Lycée Seven Sisters
+@ 30440 w=260
+Fond noir
+@ 30492 w=190
+Appareil photo
+@ 30508 w=190
+Préavis
+@ 30540 w=190
+Incinérateur
+@ 30564 w=190
+Détonateur
+@ 30608 w=190
+Crâne de cristal (Vent)
+@ 30648 w=190
+Crâne de cristal (Eau)
+@ 30688 w=190
+Crâne de cristal (Feu)
+@ 30728 w=190
+Crâne de cristal (Terre)
+@ 30768 w=190
+Crâne de cristal (Ciel)
+@ 30816 w=190
+Pois de senteur
+@ 30836 w=190
+Primevère
+@ 30868 w=190
+Framboise
+@ 30908 w=190
+Sauge
+@ 30924 w=190
+Eupatoire
+@ 30972 w=190
+Iris
+@ 30984 w=190
+Sabre de bois
+@ 31024 w=190
+Amulette
+@ 31036 w=190
+Disque dur
+@ 31056 w=190
+Site de Baofu
+@ 31076 w=190
+Talkie-walkie
+@ 31104 w=190
+Montre
+@ 31128 w=190
+Briquet
+@ 31144 w=190
+Portable
+@ 31176 w=190
+Photo d'un couple
+@ 31220 w=190
+Insigne des Seven
+@ 31248 w=190
+M. Bunbun
+@ 31272 w=190
+Général chat Zula
+@ 31328 w=190
+Maître Chandraputra
+@ 31368 w=190
+Trentenaire (F)
+@ 31404 w=190
+Vingtenaire (F)
+@ 31440 w=190
+Trentenaire (H)
+@ 31472 w=190
+Présentateur
+@ 31514 w=190
+ (père)
+@ 31572 w=190
+Professeure
+@ 31604 w=190
+Professeur
+@ 21396
+{ff2d}Lots du mois :{ff21}{n}{ff4d}Achilles` Greaves{n}
+@ 21488
+{ff2d}Lots du mois :{ff21}{n}{ff4d}Goddess Leg{n}{ff4d}Angel Leg{n}
+@ 21588
+{ff2d}Lots du mois :{ff21}{n}{ff4c}Nature`s Cloak{n}{ff4c}Aurora Armor{n}
+@ 21700
+{ff2d}Lots du mois :{ff21}{n}{ff4b}Glistening Mane{n}{ff4c}Hide Cloak{n}
+@ 21812
+{ff2d}Lots du mois :{ff21}{n}{ff4b}Training Helmet{n}{ff4b}Kazeyomi Kabuto{n}
+@ 21932
+{ff2d}Lots du mois :{ff21}{n}{ff4c}Nature`s Cloak{n}{ff4d}Wizard`s Sandals{n}
+@ 22052
+{ff2d}Lots du mois :{ff21}{n}{ff4b}Mystique Helmet{n}{ff4c}Hide Cloak{n}
+@ 22164
+{ff2d}Lots du mois :{ff21}{n}{ff46}Gambler{n}{ff45}Myohou Muramasa{n}
+@ 22268
+{ff2d}Lots du mois :{ff21}{n}{ff48}Vampire{n}{ff49}Spiral Nemesis{n}
+@ 22372
+{ff2d}Lots du mois :{ff21}{n}{ff48}Give and Break{n}{ff49}Viper{n}
+@ 22472
+{ff2d}Lots du mois :{ff21}{n}{ff48}Future War{n}{ff49}Life Force{n}
+@ 22572
+{ff2d}Lots du mois :{ff21}{n}{ff46}Greedy{n}
+@ 22640
+{ff2d}Lots du mois :{ff21}{n}{ff49}Life Force{n}{ff49}Viper{n}
+@ 22732
+{ff2d}Lots du mois :{ff21}{n}{ff48}Future War{n}{ff48}Give and Break{n}
+@ 24952
+Arcane / Zombie 2
+@ 24988
+Arcane / Zombie 1
+@ 25024
+Arcane / Humain 3
+@ 25060
+Arcane / Humain 2
+@ 25096
+Arcane / Humain 1
+@ 25132
+Arcane / Monde 3
+@ 25168
+Arcane / Monde 2
+@ 25204
+Arcane / Monde 1
+@ 25240
+Arcane / Jugement 3
+@ 25284
+Arcane / Jugement 2
+@ 25328
+Arcane / Jugement 1
+@ 25372
+Arcane / Lune 2
+@ 25404
+Arcane / Lune 1
+@ 25436
+Arcane / Étoile 1
+@ 25468
+Arcane / Tour 3
+@ 25504
+Arcane / Tour 2
+@ 25540
+Arcane / Tour 1
+@ 25576
+Arcane / Diable 3
+@ 25612
+Arcane / Diable 2
+@ 25648
+Arcane / Diable 1
+@ 25684
+Arcane / Tempérance 3
+@ 25728
+Arcane / Tempérance 2
+@ 25772
+Arcane / Tempérance 1
+@ 25816
+Arcane / Mort 2
+@ 25852
+Arcane / Mort 1
+@ 25888
+Arcane / Pendu 3
+@ 25940
+Arcane / Pendu 2
+@ 25992
+Arcane / Pendu 1
+@ 26044
+Arcane / Fortune
+@ 26080
+Arcane / Ermite 2
+@ 26116
+Arcane / Ermite 1
+@ 26152
+Arcane / Chariot 3
+@ 26192
+Arcane / Chariot 2
+@ 26232
+Arcane / Chariot 1
+@ 26272
+Arcane / Amants 2
+@ 26308
+Arcane / Amants 1
+@ 26344
+Arcane / Bateleur 3
+@ 26384
+Arcane / Bateleur 2
+@ 26424
+Arcane / Bateleur 1
+@ 27804
+Film : Tatsuya 3
+@ 27848
+Film : Inconscient collectif
+@ 27916
+Film : Ulala
+@ 27952
+Film : Baofu
+@ 27988
+Film : Katsuya
+@ 28028
+Film : Maya 2
+@ 28064
+Film : Tatsuya 2
+@ 28108
+Film : Tatsuya 1
+@ 28152
+Film : Maya 1
+@ 28188
+Film : Rencontre

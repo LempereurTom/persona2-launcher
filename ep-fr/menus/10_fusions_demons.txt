@@ -1,0 +1,261 @@
+# ENG.BIN 140000–158440 : sorts Fusion, encyclopédie des Personae et démons (1).
+@ 140080 w=480
+Hachiman : dégâts (Divin) sur tous les ennemis.{n}Dégâts selon le NV du lanceur.{n}
+@ 140244 w=480
+Kagutsuchi : dégâts (Nucléaire) sur tous les ennemis.{n}Dégâts selon le NV du lanceur.{n}
+@ 140412 w=480
+Take{001d}Mikazuchi : dégâts (Élec) sur tous les ennemis.{n}Dégâts selon le NV du lanceur. Peut choquer.{n}
+@ 140604 w=480
+King Frost : dégâts (Glace) sur tous les ennemis.{n}Dégâts selon le NV du lanceur. Peut geler.{n}
+@ 140788 w=480
+Gnome : dégâts (Terre) sur tous les ennemis.{n}Dégâts selon le NV du lanceur.{n}
+@ 140944 w=480
+Sylph : dégâts (Vent) sur tous les ennemis.{n}Dégâts selon le NV du lanceur.{n}
+@ 141096 w=480
+Undine : dégâts (Eau) sur tous les ennemis.{n}Dégâts selon le NV du lanceur.{n}
+@ 141252 w=480
+Salamander : dégâts (Feu) sur tous les ennemis.{n}Dégâts selon le NV du lanceur.{n}
+@ 142400 w=480
+Dégâts élevés (Nucléaire) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 142824 w=480
+Dégâts élevés (Nucléaire) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 143264 w=480
+Dégâts élevés (Élec) sur tous les ennemis,{n}selon la Dx moyenne des participants. Peut choquer.{n}
+@ 143468 w=480
+Dégâts moyens (Élec) sur tous les ennemis,{n}selon la Dx moyenne des participants. Peut choquer.{n}
+@ 143676 w=480
+Dégâts énormes (Glace) sur tous les ennemis,{n}selon la Dx moyenne des participants. Peut geler.{n}
+@ 143880 w=480
+Dégâts élevés (Glace) sur tous les ennemis,{n}selon la Dx moyenne des participants. Peut geler.{n}
+@ 144076 w=480
+Dégâts moyens (Glace) sur tous les ennemis,{n}selon la Dx moyenne des participants. Peut geler.{n}
+@ 144528 w=480
+Dégâts élevés (Terre) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 144960 w=480
+Dégâts élevés (Terre) sur un ennemi,{n}selon la Dx moyenne des participants.{n}
+@ 145268 w=480
+Dégâts énormes (Vent) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 145448 w=480
+Dégâts élevés (Vent) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 145908 w=480
+Dégâts élevés (Vent) sur un ennemi,{n}selon la Dx moyenne des participants.{n}
+@ 146216 w=480
+Dégâts énormes (Eau) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 146400 w=480
+Dégâts élevés (Eau) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 146868 w=480
+Dégâts élevés (Eau) sur un ennemi,{n}selon la Dx moyenne des participants.{n}
+@ 147184 w=480
+Dégâts énormes (Feu) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 147364 w=480
+Dégâts élevés (Feu) sur tous les ennemis,{n}selon la Dx moyenne des participants.{n}
+@ 147868 w=480
+Dégâts élevés (Feu) sur un ennemi,{n}selon la Dx moyenne des participants.{n}
+@ 141416 w=480
+999 points de dégâts (Divin){n}sur tous les ennemis.{n}
+@ 141520 w=480
+Quatre piliers de feu bleu : jusqu'à 16 coups{n}(Divin) au hasard sur tout le monde.{n}
+@ 141680 w=480
+Dégâts élevés (Divin+Ténèbres){n}sur tous les ennemis.{n}
+@ 141780 w=480
+Dégâts élevés (Divin+Lumière){n}sur tous les ennemis.{n}
+@ 141880 w=480
+Des météores pleuvent du ciel : dégâts{n}élevés (Divin) sur tous les ennemis.{n}
+@ 142036 w=480
+La lumière du dragon : dégâts (Divin) sur tous les ennemis{n}selon la Dx moyenne des participants.{n}
+@ 142264 w=480
+Un poing géant s'abat sur les ennemis :{n}dégâts élevés (Divin).{n}
+@ 142588 w=480
+Un feu céleste frappe les ennemis : dégâts élevés (Nucléaire){n}selon la Dx moyenne des participants.{n}
+@ 143008 w=480
+Une épée de foudre : dégâts élevés (Élec) sur tous les ennemis{n}selon la Dx moyenne des participants. Peut choquer.{n}
+@ 144276 w=480
+Une fourmilière géante engloutit les ennemis :{n}mort instantanée (Terre).{n}
+@ 144408 w=480
+Un grand séisme : dégâts{n}énormes (Terre) sur tous les ennemis.{n}
+@ 144712 w=480
+Le séisme piège les ennemis dans ses failles :{n}dégâts élevés (Terre).{n}
+@ 144848 w=480
+Pluie de rochers sur un ennemi :{n}dégâts énormes (Terre).{n}
+@ 145140 w=480
+Une tornade violente engloutit les ennemis :{n}mort instantanée (Vent).{n}
+@ 145628 w=480
+Une immense lame de vide frappe les ennemis :{n}dégâts élevés (Vent).{n}
+@ 145768 w=480
+Une lame de vide en anneau frappe un ennemi :{n}dégâts énormes (Vent).{n}
+@ 146084 w=480
+Un immense tourbillon engloutit les ennemis :{n}mort instantanée (Eau).{n}
+@ 146584 w=480
+Une tempête à trois griffes tournoie :{n}dégâts élevés (Eau) sur tous les ennemis.{n}
+@ 146752 w=480
+Un tourbillon engloutit un ennemi :{n}dégâts énormes (Eau).{n}
+@ 147048 w=480
+Des jets de feu brûlants :{n}mort instantanée (Feu) sur tous les ennemis.{n}
+@ 147544 w=480
+L'aile du phénix répand les flammes :{n}dégâts élevés (Feu) sur tous les ennemis.{n}
+@ 147708 w=480
+Un pilier de feu en tornade :{n}dégâts énormes (Feu) sur un ennemi.{n}
+@ 148488 w=480
+L'un des sept dieux du Bonheur, dieu{n}de la longévité. Aussi appelé Jurojin.
+@ 148616 w=480
+L'un des sept dieux du Bonheur, qui{n}porte chance aux pêcheurs.
+@ 148744 w=480
+Fée perse aux ailes blanches{n}qui vit dans le jardin de Peri.
+@ 148868 w=480
+Déesse hindoue du savoir et des arts.{n}Aussi appelée Benzaiten.
+@ 148988 w=480
+Les forgerons chinois Gan Jiang et Mo Ye{n}forgèrent les épées jumelles Kanshou et Bakuya.
+@ 149168 w=480
+Héros des légendes celtes dont la fureur{n}au combat lui donne une force monstrueuse.
+@ 149300 w=480
+Héros légendaire anglais qui repoussa{n}les Saxons.
+@ 149396 w=480
+Dieu des épées qui soumit Nakatsukuni{n}avec Take{001d}Mikazuchi.{n}
+@ 149524 w=480
+Déesse du saké vénérée au{n}sanctuaire Matsuo.
+@ 149616 w=480
+Chevalier vertueux qui trouva le Saint-Graal.{n}Fils de Lancelot.{n}
+@ 149736 w=480
+Dieu du vin des légendes romaines.
+@ 149792 w=480
+Dieu des Danann qui préside à{n}la terre, au savoir et à la fertilité.
+@ 149920 w=480
+L'un des sept dieux du Bonheur.{n}Il enseigne la patience et la paix.
+@ 150040 w=480
+Dieu de la longévité appelé Fukurokuju,{n}l'un des sept dieux du Bonheur.
+@ 150180 w=480
+Un {0027}Dieu extérieur{0027} du mythe de Cthulhu,{n}surnommé le {0027}Seigneur de l'Abîme{0027}.
+@ 150328 w=480
+Dieu maya de l'eau et de la fertilité{n}dont le nom signifie serpent à plumes.{n}
+@ 150460 w=480
+Ninja du style Kouga, l'un{n}des Dix Braves de Sanada.{n}
+@ 150580 w=480
+Ninja du kabuki dont le père{n}lui apprit la magie des crapauds.
+@ 150700 w=480
+Autre nom de Katou Danzou, connu{n}comme illusionniste pour son agilité.
+@ 150844 w=480
+Vassal de Tatsunoshin {ff10}. À la mort de son{n}maître, il se cacha au mont Katatsumuri.
+@ 150996 w=480
+Chef ninja du clan Fuuma{n}qui vivait dans la vallée de Fuuma.
+@ 151112 w=480
+L'un des douze dieux de l'Olympe.{n}Déesse de la fertilité.
+@ 151228 w=480
+Dieu nordique de la fertilité,{n}lié au vent et à la mer.
+@ 151356 w=480
+Dieu suprême des légendes mayas{n}et père d'Itzamna.
+@ 151456 w=480
+Dieu serpent qui protégea Bouddha{n}d'un orage pendant qu'il méditait.
+@ 151584 w=480
+L'un des Quatre Symboles. Bête{n}sacrée qui protège l'est.
+@ 151708 w=480
+Serpent qui se mord la queue, symbole{n}d'éternité. Un ver des légendes grecques.
+@ 151852 w=480
+Dieu serpent chinois. Ses yeux ouverts,{n}c'est le jour. Ses yeux fermés, la nuit.
+@ 152012 w=480
+L'un des anges olympiques.{n}Sa planète est Mars.
+@ 152112 w=480
+Déesse grecque de la victoire.
+@ 152164 w=480
+Ange qui préside à la paix{n}et à la justice dans le gnosticisme.
+@ 152280 w=480
+Fille du dieu perse Ahura Mazda,{n}ange gardien qui protège la terre.{n}
+@ 152440 w=480
+L'un des sept piliers de Zoroastre,{n}dont le nom signifie immortel.{n}
+@ 152564 w=480
+Ange qui veille sur le jardin d'Éden.{n}Il rendit visite à la Vierge Marie.
+@ 152688 w=480
+Chef des anges,{n}il juge les âmes des morts.{n}
+@ 152796 w=480
+Roi de tous les démons du christianisme.{n}Aussi appelé Lucifer.
+@ 152916 w=480
+Dieu hindou du soleil qui parcourt{n}le ciel sur un char.
+@ 153020 w=480
+Dieu maya du soleil qui prend{n}la forme d'un ara.
+@ 153128 w=480
+Dieu nordique sentinelle qui{n}sonne du cor au Ragnarok.
+@ 153244 w=480
+Autre nom de Lugh, dieu celte de la{n}lumière qui porte l'épée Fragarach.
+@ 153396 w=480
+Seigneur de guerre de la famille Kiyotada.{n}Ancêtre des frères {ff10}... ?{n}
+@ 153520 w=480
+Dieu du soleil gréco-romain.
+@ 153580 w=480
+Dieu hindou du soleil, roi des Asuras.
+@ 153656 w=480
+Aînée des sept Pléiades dans les légendes{n}grecques et mère d'Hermès.
+@ 153804 w=480
+Belle démone zoroastrienne{n}liée aux étoiles filantes.
+@ 153932 w=480
+Démone qui vide les hommes de leur{n}énergie par le sexe.
+@ 154044 w=480
+Dieu né quand Izanagi lava son œil{n}droit, dans les légendes japonaises.
+@ 154176 w=480
+Princesse de la famille Kiyotada.{n}Ancêtre de Maya... ?{n}
+@ 154288 w=480
+L'un des douze dieux de l'Olympe.{n}Déesse de la chasse et de la lune.
+@ 154424 w=480
+Dieu sumérien de la lune.
+@ 154464 w=480
+Nymphe de la mythologie grecque,{n}servante de la déesse lunaire Artémis.
+@ 154596 w=480
+Dieu indien de la musique,{n}mi-homme, mi-cheval.{n}
+@ 154704 w=480
+Déesse grecque de l'arc-en-ciel,{n}aussi messagère des dieux.{n}
+@ 154832 w=480
+Musicien mi-homme, mi-oiseau{n}au service d'Indra (légendes hindoues).{n}
+@ 154960 w=480
+Autre nom de Sha Wujing, compagnon{n}de Sanzang Fashi dans son voyage vers l'ouest.
+@ 155112 w=480
+Serviteur d'Odin aux longues jambes (légendes{n}nordiques). Connu pour son indécision.{n}
+@ 155264 w=480
+Vierges des légendes nordiques{n}qui menaient les guerriers au Valhalla.{n}
+@ 155388 w=480
+Déesse grecque{n}dont le nom signifie {0027}constellation{0027}.
+@ 155484 w=480
+Guerrier singe qui apparaît dans{n}le Ramayana pour aider Rama.
+@ 155604 w=480
+Héros de la mythologie perse. Il vainquit{n}le roi serpent Zahhak et devint roi.
+@ 155760 w=480
+Dieu créateur polynésien obsessionnel{n}à forme de calmar.
+@ 155876 w=480
+Farceur des légendes nordiques, ennemi{n}des dieux, il déclenche le Ragnarok.{n}
+@ 156008 w=480
+Démon zoroastrien de la colère qui pousse{n}les hommes à la violence par l'ivresse.
+@ 156156 w=480
+Dieu égyptien des funérailles, des ténèbres{n}et du déclin.
+@ 156252 w=480
+Un Grand Ancien du mythe de Cthulhu,{n}seigneur des Byakhees.
+@ 156376 w=480
+L'un des neuf dieux égyptiens,{n}dieu du désert et des étrangers.
+@ 156496 w=480
+Fantôme qui fait léviter les meubles.{n}{0027}Esprit bruyant{0027} en allemand.{n}
+@ 156612 w=480
+Géant nordique qui embrase{n}le monde entier au Ragnarok.
+@ 156764 w=480
+Prince des démons souvent appelé{n}le Seigneur des Mouches.
+@ 156872 w=480
+L'un des sept seigneurs de l'Enfer,{n}qui préside au péché d'orgueil.
+@ 157028 w=480
+Monstre des légendes grecques,{n}mi-femme, mi-oiseau.{n}
+@ 157124 w=480
+Coq nordique qui chante pour{n}prévenir de l'approche du Ragnarok.
+@ 157268 w=480
+Monstre-grue au bec de bronze.{n}L'un des 12 travaux d'Héraclès.{n}
+@ 157408 w=480
+Oiseau immortel qui s'immole{n}tous les 500 ans pour renaître.
+@ 157540 w=480
+L'un des Quatre Symboles. Bête{n}sacrée qui protège le sud.
+@ 157668 w=480
+Fille de Loki, reine de Hel,{n}le royaume nordique des morts.
+@ 157788 w=480
+Dieu français de la mort à la grande faux,{n}qui tire une charrette pour les défunts.
+@ 157940 w=480
+Passeur des Enfers grecs. Il fait{n}traverser le Styx aux morts.
+@ 158088 w=480
+Dieu babylonien de la mort. Il tua Baal{n}pour mettre fin à leur lutte.
+@ 158208 w=480
+Héros de la guerre de Troie et héros{n}de l'Odyssée d'Homère.
+@ 158316 w=480
+Grand marquis de l'Enfer qui apparaît{n}sous la forme d'un oiseau.
+@ 158440 w=480
+Ancien esprit hindou qui irrita{n}Indra et fut jeté parmi les Asuras.

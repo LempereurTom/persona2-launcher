@@ -1,0 +1,6 @@
+# Emplacements d'équipement.
+0.0 | Arme
+0.1 | Tête
+0.2 | Corps
+0.3 | Jamb.
+0.4 | Accessoire

@@ -1,0 +1,49 @@
+# Planche des libellés de statut / Persona / équipement. Mots séparés par une espace = un seul libellé.
+caps 2 4 7
+0.0 | Signe
+0.1 | Sang
+0.2-4 | Bonus de niveau
+0.5-6 | Coût PS
+1.0 | =
+1.1 | Arcane
+1.2 | Niv.
+1.3 | Suiv.
+1.4 | Rang
+1.5 | Type
+2.0-1 | EXP suiv.
+2.2 | Comp.
+2.3 | Nv
+2.4 | Nom Porteur
+2.5 | Pacte
+3.0 | =
+3.1-2 | Sort Fusion
+3.3 | Réglage
+3.4 | Comp.
+4.0 | =
+4.1 | Util.
+4.2 | Objet
+4.3 | Poss.
+4.4 | Arcane
+box 0 83 34 94 | Armure
+box 36 83 69 94 | Attaque
+5.1 | Cible
+5.2 | Jamb.
+5.3 | Accessoire
+6.0 | Tête
+6.1 | Corps
+6.2 | Sexe
+6.3 | Fo
+6.4 | =
+6.5 | =
+6.6 | =
+6.7 | Ch
+7.0 | Nv
+7.1 | =
+7.2 | =
+7.3 | Démon directeur
+7.4 | Titre
+7.5 | muet
+8.0 | Entrée
+8.1 | Affinité
+8.2 | Arme
+8.3 | Défense

@@ -1,0 +1,7 @@
+# Écran-titre : avertissement « œuvre de fiction » (texte sur le ciel : fond reconstitué ligne par ligne).
+font segoeuib.ttf
+erase 70 86 410 161
+text 60 86 420 103 15 c 141414 | Les personnages, les illustrations et l'histoire
+text 60 105 420 122 15 c 141414 | de ce jeu sont une pure œuvre de fiction.
+text 60 124 420 141 15 c 141414 | Toute ressemblance avec des personnes réelles,
+text 60 143 420 160 15 c 141414 | vivantes ou mortes, serait pure coïncidence.

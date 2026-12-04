@@ -1,0 +1,7 @@
+# Velvet Room : types de cartes (police à empattements).
+font georgiab.ttf
+caps 0 1 2 3
+0.0-1 | Carte Tarot
+1.0-1 | Carte Matière
+2.0-1 | Carte Comp.
+3.0-1 | Carte Encens

@@ -1,0 +1,373 @@
+# ENG.BIN 67568–100000 : descriptions des compétences (générées par motifs + à la main). Noms de compétences, d'armes et d'objets gardés en EN pour l'instant.
+@ 75556 w=420
+Fuite assurée.{n}
+@ 75620 w=420
+Dégâts faibles à tous, alliés compris.{n}Le lanceur meurt et possède l'ennemi.{n}
+@ 75784 w=420
+Se sacrifie : dégâts faibles{n}à tous, alliés compris.{n}
+@ 75908 w=420
+Se sacrifie : toutes les Personae{n}ennemies passent au rang 1.
+@ 76020 w=420
+Empêche les soins de tous les ennemis.{n}
+@ 76092 w=420
+Altérations d'état sur tous les ennemis.
+@ 76168 w=420
+Divise l'argent par 2.{n}
+@ 76220 w=420
+Dégâts à tous les ennemis selon le NV.{n}
+@ 76316 w=420
+Se sacrifie : dégâts élevés{n}sur tous les ennemis.{n}
+@ 76420 w=420
+Rend tous ses SP à un ennemi.{n}
+@ 76488 w=420
+Dégâts élevés sur un ennemi,{n}puis fuite.{n}
+@ 76600 w=420
+Absorbe les PV d'un ennemi.{n}
+@ 76656 w=420
+Se sacrifie : tue net{n}un ennemi.
+@ 76748 w=420
+Mort instantanée sur tous les ennemis.
+@ 76816 w=420
+Mort instantanée sur un ennemi.
+@ 76880 w=420
+Réduit les PV d'un ennemi à 1.{n}
+@ 80324 w=420
+Enveloppe les ennemis de brume noire,{n}divise leurs PV par 2.{n}
+@ 80428 w=420
+Soigne l'état d'un personnage,{n}sauf mourant et fui.{n}
+@ 80552 w=420
+Ranime tous les alliés avec tous leurs PV.
+@ 80640 w=420
+Soigne les altérations et rend{n}tous les PV à un allié.
+@ 80752 w=420
+Rend des PV à tous les alliés. Peut{n}aussi soigner toutes les altérations.{n}
+@ 81280 w=420
+Divise par 2 les dégâts physiques et magiques reçus par un allié.{n}
+@ 81396 w=420
+Double les dégâts physiques et{n}magiques infligés par un allié.{n}
+@ 81516 w=420
+Dégâts (Ténèbres) à tous les ennemis selon le NV du lanceur.{n}
+@ 81632 w=420
+Mort instantanée (Ténèbres) sur les ennemis,{n}1 par tour, en commençant par le plus faible.{n}
+@ 81800 w=420
+Dégâts (Lumière) selon la force{n}de la Persona sur tous les ennemis.{n}
+@ 81944 w=420
+Dégâts (Lumière) continus sur tous les ennemis.
+@ 82036 w=420
+Dégâts (Glace) à tous les ennemis selon le NV.{n}Peut geler.{n}
+@ 82172 w=420
+Dégâts (Feu) à tous les ennemis selon le NV.
+@ 85832 w=420
+Évite les combats contre les faibles.{n}
+@ 85908 w=420
+Fuite assurée.{n}(Impossible contre certains ennemis.){n}
+@ 86036 w=420
+Se sacrifie : ranime tous les alliés{n}avec tous leurs PV.
+@ 86156 w=420
+Ranime un allié avec tous ses PV.
+@ 86240 w=420
+Ranime un allié avec peu de PV.
+@ 86320 w=420
+Soigne sommeil et illusion de tous.{n}
+@ 86416 w=420
+Soigne le sommeil et l'illusion d'un allié.{n}
+@ 86908 w=420
+Renvoie une attaque magique visant un allié.{n}
+@ 86992 w=420
+Renvoie une attaque physique visant un allié.{n}
+@ 87080 w=420
+Annule une attaque Lum. ou Tén. pour tous.{n}
+@ 87180 w=420
+Annule les bonus d'état d'un ennemi.{n}
+@ 92080 w=420
+Je suis un protecteur.
+@ 93852 w=420
+C'est vraiment une arme.
+@ 97784 w=420
+C'est un accessoire.
+@ 76940 w=420
+Mort instantanée (Épée) sur 1 à 3 ennemis.{n}
+@ 77024 w=420
+Dégâts élevés (Ravage) sur tous les ennemis.{n}
+@ 77104 w=420
+Dégâts moyens (Ravage+Élec){n}sur tous les ennemis. Peut choquer.{n}
+@ 77224 w=420
+Dégâts moyens (Ravage) sur tous les ennemis.
+@ 77308 w=420
+Dégâts élevés (Ravage){n}sur un ennemi. Peut tuer net.{n}
+@ 77416 w=420
+Dégâts moyens (Ravage) sur un ennemi.{n}
+@ 77496 w=420
+Dégâts faibles (Ravage+Nerfs){n}sur un ennemi. Peut endormir.
+@ 77596 w=420
+Dégâts faibles (Ravage+Divin){n}sur un ennemi. Peut empoisonner.
+@ 77712 w=420
+Dégâts faibles (Ravage) sur un ennemi.{n}
+@ 77788 w=420
+Dégâts moyens (Lancé) sur tous les ennemis.{n}
+@ 77876 w=420
+Mort instantanée (Lancé) sur un ennemi.{n}
+@ 77960 w=420
+Dégâts élevés (Lancé) sur un ennemi.{n}
+@ 78040 w=420
+Dégâts faibles (Lancé+Divin){n}sur un ennemi. Peut rendre muet.{n}
+@ 78156 w=420
+Dégâts faibles (Lancé+Nerfs){n}sur un ennemi. Peut endormir.{n}
+@ 78268 w=420
+Dégâts faibles (Lancé+Divin){n}sur un ennemi. Peut empoisonner.{n}
+@ 78388 w=420
+Dégâts faibles (Lancé) sur un ennemi.{n}
+@ 78464 w=420
+Mort instantanée (Frappe) sur un ennemi.{n}
+@ 78544 w=420
+Dégâts élevés (Frappe) sur un ennemi.{n}
+@ 78624 w=420
+Dégâts élevés (Frappe+Esprit){n}sur un ennemi. Peut effrayer.{n}
+@ 78736 w=420
+Dégâts moyens (Frappe) sur un ennemi.{n}
+@ 78820 w=420
+Dégâts faibles (Frappe+Nerfs){n}sur un ennemi. Peut endormir.{n}
+@ 78932 w=420
+Dégâts faibles (Frappe+Divin){n}sur un ennemi. Peut empoisonner.{n}
+@ 79052 w=420
+Dégâts faibles (Frappe) sur un ennemi.{n}
+@ 79128 w=420
+Dégâts élevés (Tir) sur tous les ennemis.{n}
+@ 79212 w=420
+Dégâts moyens (Tir) sur tous les ennemis.{n}
+@ 79300 w=420
+Mort instantanée (Tir) sur un ennemi.{n}
+@ 79380 w=420
+Dégâts élevés (Tir) sur un ennemi.{n}
+@ 79460 w=420
+Dégâts faibles (Tir+Divin){n}sur un ennemi. Peut causer une illusion.{n}
+@ 79600 w=420
+Dégâts faibles (Tir+Nerfs){n}sur un ennemi. Peut endormir.{n}
+@ 79712 w=420
+Dégâts moyens (Tir) sur un ennemi.{n}
+@ 79796 w=420
+Dégâts élevés (Épée){n}sur tous les ennemis. Peut tuer net.{n}
+@ 79908 w=420
+Dégâts moyens (Épée) sur tous les ennemis.{n}
+@ 79992 w=420
+Dégâts moyens (Épée) sur un groupe.{n}
+@ 80084 w=420
+Dégâts faibles (Épée) sur un groupe.{n}
+@ 80168 w=420
+Dégâts élevés (Épée) sur un ennemi.{n}
+@ 80244 w=420
+Dégâts moyens (Épée) sur un ennemi.{n}
+@ 80908 w=420
+Annule les attaques Terre contre tous les alliés.{n}
+@ 81004 w=420
+Annule les attaques Vent contre tous les alliés.{n}
+@ 81096 w=420
+Annule les attaques Eau contre tous les alliés.{n}
+@ 81188 w=420
+Annule les attaques Feu contre tous les alliés.{n}
+@ 82284 w=420
+Rend beaucoup de PV à tous les alliés.
+@ 82348 w=420
+Rend un peu de PV à tous les alliés.
+@ 82412 w=420
+Illusion (Divin) sur tous les ennemis.{n}
+@ 82508 w=420
+Illusion (Divin) sur un groupe.{n}
+@ 82612 w=420
+Fureur (Divin) sur tous les ennemis.{n}
+@ 82700 w=420
+Fureur (Divin) sur un groupe.{n}
+@ 82796 w=420
+Mutisme (Divin) sur tous les ennemis.{n}
+@ 82884 w=420
+Mutisme (Divin) sur un ennemi.
+@ 82968 w=420
+Poison (Divin) sur tous les ennemis.{n}
+@ 83060 w=420
+Poison (Divin) sur un groupe.{n}
+@ 83160 w=420
+Charme (Esprit) sur tous les ennemis.{n}
+@ 83244 w=420
+Charme (Esprit) sur un ennemi.
+@ 83320 w=420
+Peur (Esprit) sur tous les ennemis.{n}
+@ 83404 w=420
+Peur (Esprit) sur un groupe.{n}
+@ 83492 w=420
+Sommeil (Nerfs) sur tous les ennemis.{n}
+@ 83576 w=420
+Sommeil (Nerfs) sur un groupe.{n}
+@ 83668 w=420
+Dégâts élevés (Ténèbres){n}sur tous les ennemis. Peut tuer net.{n}
+@ 83776 w=420
+Dégâts moyens (Ténèbres) sur tous les ennemis.{n}
+@ 83860 w=420
+Dégâts faibles (Ténèbres) sur tous les ennemis.{n}
+@ 83936 w=420
+Dégâts élevés (Lumière){n}sur tous les ennemis. Peut tuer net.{n}
+@ 84048 w=420
+Dégâts moyens (Lumière) sur tous les ennemis.{n}
+@ 84132 w=420
+Dégâts faibles (Lumière) sur tous les ennemis.{n}
+@ 84212 w=420
+Dégâts énormes (Divin) sur tous les ennemis.{n}
+@ 84300 w=420
+Dégâts élevés (Divin) sur tous les ennemis.{n}
+@ 84388 w=420
+Dégâts moyens (Divin) sur tous les ennemis.{n}
+@ 84480 w=420
+Dégâts énormes (Nucléaire) sur tous les ennemis.{n}
+@ 84564 w=420
+Dégâts élevés (Nucléaire) sur un groupe.{n}
+@ 84656 w=420
+Dégâts énormes (Nucléaire) sur un ennemi.{n}
+@ 84740 w=420
+Dégâts élevés (Élec){n}sur un groupe. Peut choquer.{n}
+@ 84848 w=420
+Dégâts moyens (Élec){n}sur un groupe. Peut choquer.{n}
+@ 84960 w=420
+Dégâts élevés (Glace){n}sur un groupe. Peut geler.{n}
+@ 85068 w=420
+Dégâts moyens (Glace){n}sur un groupe. Peut geler.{n}
+@ 85180 w=420
+Dégâts élevés (Terre) sur tous les ennemis.{n}
+@ 85260 w=420
+Dégâts moyens (Terre) sur tous les ennemis.{n}
+@ 85344 w=420
+Dégâts élevés (Vent) sur tous les ennemis.{n}
+@ 85424 w=420
+Dégâts moyens (Vent) sur tous les ennemis.{n}
+@ 85508 w=420
+Dégâts élevés (Eau) sur tous les ennemis.{n}
+@ 85588 w=420
+Dégâts moyens (Eau) sur tous les ennemis.{n}
+@ 85672 w=420
+Dégâts élevés (Feu) sur tous les ennemis.{n}
+@ 85752 w=420
+Dégâts moyens (Feu) sur tous les ennemis.{n}
+@ 86508 w=420
+Soigne la possession d'un allié.{n}
+@ 86584 w=420
+Soigne le poison d'un allié.{n}
+@ 86652 w=420
+Rend tous les PV à tous les alliés.{n}
+@ 86720 w=420
+Rend tous les PV à un allié.{n}
+@ 86784 w=420
+Rend beaucoup de PV à un allié.{n}
+@ 86848 w=420
+Rend un peu de PV à un allié.{n}
+@ 87272 w=420
+Augmente l'agilité d'un allié.{n}
+@ 87332 w=420
+Augmente la défense magique d'un allié.{n}
+@ 87408 w=420
+Augmente l'attaque magique d'un allié.{n}
+@ 87484 w=420
+Augmente la défense physique d'un allié.{n}
+@ 87564 w=420
+Augmente l'attaque physique d'un allié.{n}
+@ 87640 w=420
+Illusion (Divin) sur un ennemi.{n}
+@ 87732 w=420
+Fureur (Divin) sur un ennemi.{n}
+@ 87816 w=420
+Mutisme (Divin) sur un ennemi.{n}
+@ 87900 w=420
+Poison (Divin) sur un ennemi.{n}
+@ 87988 w=420
+Charme (Esprit) sur un ennemi.{n}
+@ 88068 w=420
+Peur (Esprit) sur un ennemi.{n}
+@ 88148 w=420
+Sommeil (Nerfs) sur un ennemi.{n}
+@ 88228 w=420
+Mort instantanée (Ténèbres) sur tous les ennemis.{n}
+@ 88308 w=420
+Mort instantanée (Ténèbres) sur un groupe.{n}
+@ 88396 w=420
+Mort instantanée (Ténèbres) sur un ennemi.{n}
+@ 88472 w=420
+Mort instantanée (Lumière) sur tous les ennemis.{n}
+@ 88556 w=420
+Mort instantanée (Lumière) sur un groupe.{n}
+@ 88644 w=420
+Mort instantanée (Lumière) sur un ennemi.{n}
+@ 88724 w=420
+Dégâts faibles (Divin) sur tous les ennemis.{n}
+@ 88808 w=420
+Dégâts élevés (Divin) sur un groupe.{n}
+@ 88900 w=420
+Dégâts moyens (Divin) sur un groupe.{n}
+@ 88996 w=420
+Dégâts faibles (Divin) sur un groupe.{n}
+@ 89088 w=420
+Dégâts élevés (Divin) sur un ennemi.{n}
+@ 89172 w=420
+Dégâts moyens (Divin) sur un ennemi.{n}
+@ 89260 w=420
+Dégâts faibles (Divin) sur un ennemi.{n}
+@ 89340 w=420
+Dégâts moyens (Nucléaire) sur un groupe.{n}
+@ 89436 w=420
+Dégâts faibles (Nucléaire) sur un groupe.{n}
+@ 89524 w=420
+Dégâts élevés (Élec){n}sur un ennemi. Peut choquer.{n}
+@ 89620 w=420
+Dégâts moyens (Élec){n}sur un ennemi. Peut choquer.{n}
+@ 89720 w=420
+Dégâts faibles (Élec){n}sur un ennemi. Peut choquer.{n}
+@ 89816 w=420
+Dégâts élevés (Glace){n}sur un ennemi. Peut geler.{n}
+@ 89912 w=420
+Dégâts moyens (Glace){n}sur un ennemi. Peut geler.{n}
+@ 90012 w=420
+Dégâts faibles (Glace){n}sur un ennemi. Peut geler.{n}
+@ 90108 w=420
+Dégâts élevés (Terre) sur un groupe.{n}
+@ 90196 w=420
+Dégâts moyens (Terre) sur un groupe.{n}
+@ 90288 w=420
+Dégâts faibles (Terre) sur un groupe.{n}
+@ 90372 w=420
+Dégâts élevés (Terre) sur un ennemi.{n}
+@ 90448 w=420
+Dégâts moyens (Terre) sur un ennemi.{n}
+@ 90528 w=420
+Dégâts faibles (Terre) sur un ennemi.{n}
+@ 90604 w=420
+Dégâts élevés (Vent) sur un groupe.{n}
+@ 90688 w=420
+Dégâts moyens (Vent) sur un groupe.{n}
+@ 90776 w=420
+Dégâts faibles (Vent) sur un groupe.{n}
+@ 90860 w=420
+Dégâts élevés (Vent) sur un ennemi.{n}
+@ 90936 w=420
+Dégâts moyens (Vent) sur un ennemi.{n}
+@ 91016 w=420
+Dégâts faibles (Vent) sur un ennemi.{n}
+@ 91088 w=420
+Dégâts élevés (Eau) sur un groupe.{n}
+@ 91176 w=420
+Dégâts moyens (Eau) sur un groupe.{n}
+@ 91268 w=420
+Dégâts faibles (Eau) sur un groupe.{n}
+@ 91352 w=420
+Dégâts élevés (Eau) sur un ennemi.{n}
+@ 91428 w=420
+Dégâts moyens (Eau) sur un ennemi.{n}
+@ 91508 w=420
+Dégâts faibles (Eau) sur un ennemi.{n}
+@ 91584 w=420
+Dégâts élevés (Feu) sur un groupe.{n}
+@ 91668 w=420
+Dégâts moyens (Feu) sur un groupe.{n}
+@ 91756 w=420
+Dégâts faibles (Feu) sur un groupe.{n}
+@ 91840 w=420
+Dégâts élevés (Feu) sur un ennemi.{n}
+@ 91916 w=420
+Dégâts moyens (Feu) sur un ennemi.{n}
+@ 91996 w=420
+Dégâts faibles (Feu) sur un ennemi.{n}

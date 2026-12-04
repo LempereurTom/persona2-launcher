@@ -1,0 +1,29 @@
+# ENG.BIN 348124–376212 : répliques de fin, invites du créateur de quêtes. Titres de musiques gardés en EN (titres officiels).
+@ 348124 w=480
+C'est promis. D'homme à homme... Ne l'oublie pas !
+@ 348220 w=480
+Chingyan. Ne m'oublie pas... Je t'aime...
+@ 348316 w=480
+Je ne dirai pas adieu... Juste... merci...
+@ 348404 w=480
+C'est impossible. Comment pourrais-je oublier ?
+@ 348476 w=480
+Vous tous, ne partez pas. Ne me laissez pas.
+@ 348576 w=480
+Non... Non... ! NON !!!
+@ 348700 w=480
+Vous tous... dépêchez-vous de m'oublier.
+@ 375948 w=480
+Choisissez un épisode.
+@ 375984 w=480
+Choisissez une réponse.
+@ 376020 w=480
+Développer.
+@ 376040 w=480
+Choisissez un dossier.
+@ 376076 w=480
+Qui remplacer ?
+@ 376140 w=480
+Quel type d'objet échanger ?
+@ 376212 w=480
+Qui appeler ?

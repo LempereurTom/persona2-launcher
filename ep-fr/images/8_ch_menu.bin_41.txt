@@ -1,0 +1,18 @@
+# Altérations d'état (abréviations, mêmes termes que ENG.BIN). Cases JP de 32 px.
+font tahomabd.ttf
+erase 35 4 60 20 clear
+text 35 4 60 20 12 s 000000 | Fou
+erase 131 4 156 20 clear
+text 131 4 156 20 12 s 000000 | Peur
+erase 163 4 188 20 clear
+text 163 4 188 20 12 s 000000 | Muet
+erase 195 4 220 20 clear
+text 195 4 220 20 12 s 000000 | Épée
+erase 35 28 60 44 clear
+text 35 28 60 44 12 s 000000 | Som
+erase 67 28 92 44 clear
+text 67 28 92 44 12 s 000000 | Furie
+erase 131 28 156 44 clear
+text 131 28 156 44 12 s 000000 | Choc
+erase 163 28 188 44 clear
+text 163 28 188 44 12 s 000000 | Gel

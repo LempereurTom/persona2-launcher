@@ -1,0 +1,9 @@
+# Écran-titre : avertissement sur le piratage (fond noir).
+font segoeuiz.ttf
+erase 20 64 460 200 black
+text 20 64 460 80 14 c FF3737 | Avertissement :
+text 20 84 460 102 15 c FC7979 | La diffusion de ce logiciel sur Internet sans
+text 20 103 460 121 15 c F98E8E | l'autorisation du détenteur des droits, ainsi que
+text 20 122 460 140 15 c F9A0A0 | le téléchargement délibéré d'une copie illégale,
+text 20 142 460 160 15 c F9AEAE | sont strictement interdits par la loi.
+text 20 180 460 199 15 c F9B8B8 | Merci de votre compréhension.

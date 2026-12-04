@@ -244,6 +244,8 @@
  "e_patchhash": "La patch scaricata è corrotta (impronta diversa).",
  "e_noxdelta": "xdelta3 non trovato.",
  "e_nopython": "Python 3 (MSYS2) non trovato: serve a ricostruire Eternal Punishment. Nel terminale MSYS2 UCRT64: pacman -S mingw-w64-ucrt-x86_64-python",
+ "e_nopillow": "Pillow (MSYS2) non trovato: disegna le immagini con testo di EP in francese. Nel terminale MSYS2 UCRT64: pacman -S mingw-w64-ucrt-x86_64-python-pillow",
+ "e_nofonts": "Font di Windows non trovati (Tahoma, Segoe UI, Georgia): servono alle immagini con testo di EP in francese. Elenco nel registro.",
  "e_patchtool": "L'applicazione della patch non è riuscita.",
  "e_encrypted": "L'EBOOT è cifrato e non è stato possibile decifrarlo.",
  "e_nomsys": "MSYS2 non trovato: serve la sua toolchain.",

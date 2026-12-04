@@ -93,11 +93,17 @@ def patch_glyph_table(elf):
 ADVANCE_MAIN = 0x5BDFC
 ADVANCE_SMALL = 0x5BF7C
 GLYPH_BOX = 0x5BE7C
+GLYPH_BOX_ALT = 0x5BFFC   # same for the menu font (syscg image 43), found by fitting its cells
 
 
-def _bbox(cell):
-    xs = [x for row in cell for x, a in enumerate(row) if a > 0]
+def _bbox(cell, floor=0):
+    xs = [x for row in cell for x, a in enumerate(row) if a > floor]
     return min(xs), max(xs)
+
+
+# i-based letters: their accent is wider than the stem; boxing every faint
+# pixel made "maî tre" look spaced, so box only the solid pixels (like 'i').
+NARROW = {0x97, 0x98, 0xC4, 0xC5}   # î ï Î Ï
 
 
 def patch_eng_bin(eng, syscg):
@@ -110,10 +116,12 @@ def patch_eng_bin(eng, syscg):
     out = bytearray(eng)
     offs = [m.start() for m in re.finditer(re.escape(gim.MAGIC), syscg)]
     sheet = F.Sheet(syscg, offs[5])
+    alt = F.Sheet(syscg, offs[43])
     for glyph in sorted(set(NEW_CODES.values())):
-        l, r = _bbox(sheet.cell(glyph))
-        left, width = max(l - 1, 0), min(r - l + 2, 15)
-        out[GLYPH_BOX + glyph] = (left << 4) | width
+        for sh, table in ((sheet, GLYPH_BOX), (alt, GLYPH_BOX_ALT)):
+            l, r = _bbox(sh.cell(glyph), 150 if glyph in NARROW else 0)
+            left, width = max(l - 1, 0), min(r - l + 2, 15)
+            out[table + glyph] = (left << 4) | width
     # ASCII codes reused for new glyphs: advance = drawn width (as for 'A', 'I', 'e'...)
     for code in (0x5B, 0x5D, 0x5E):
         out[ADVANCE_MAIN + code] = out[GLYPH_BOX + NEW_CODES[code]] & 15

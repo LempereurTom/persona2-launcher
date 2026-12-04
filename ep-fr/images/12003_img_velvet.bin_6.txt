@@ -1,0 +1,18 @@
+# Velvet Room : en-têtes des listes.
+caps 3
+0.0 | Arcane
+0.1 | Poss.
+0.2 | Nv
+box 122 4 151 15 | Nom
+box 154 4 179 15 | Type
+0.4 | Requis
+1.0 | Composants
+1.1 | Carte
+1.2 | Portée
+1.3-4 | Stock Velvet
+2.0 | Stock équipe
+2.1-2 | Stock total
+2.3 | Rang
+2.4 | Résultat
+3.0 | Résultat
+3.1 | Quantité

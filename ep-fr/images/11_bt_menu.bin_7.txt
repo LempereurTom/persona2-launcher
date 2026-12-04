@@ -1,0 +1,6 @@
+# Combat : NORMAL / SEUL / Pacte.
+font tahomabd.ttf
+erase 42 3 73 9 000000FF
+text 41 2 74 10 9 c D11010 | SEUL
+erase 83 3 114 10 000000FF
+text 82 2 115 11 10 c D11010 | Pacte

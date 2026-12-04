@@ -1,0 +1,7 @@
+# Résultats de combat.
+caps 0 1
+0.0-1 | GAIN EXP
+0.2 | ARGENT
+0.3 | OBJET
+1.0 | Nv
+1.1-2 | EXP suiv. :

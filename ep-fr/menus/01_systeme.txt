@@ -1,0 +1,285 @@
+# ENG.BIN 0–7312 : messages système, états, menus de combat.
+@ 24
+Vous n'avez pas d'objet
+@ 72
+Nv
+@ 80
+avant d'avoir fini. Prêts ?
+@ 152
+Si vous entrez, vous ne pourrez plus sortir
+@ 248 w=31
+Non
+@ 256 w=31
+Oui
+@ 304
+Création...
+@ 332
+Carte créée
+@ 376
+Top
+@ 432
+Autre
+@ 444
+>Maya et les autres ont obtenu {0027}{ff23}{ff13}{ff21}{0027}{n}{fffd}{fffe}
+@ 524
+Pas de données.{n}
+@ 572
+Carte mémoire illisible.{n}
+@ 628
+Données installées corrompues.{n}
+@ 692
+Oui{n}Non
+@ 708
+{ff04}Annuler ?{n}
+@ 764
+ {n}La veille a été activée pendant l'installation.{n}L'installation est annulée.{n}
+@ 968
+ {n}{n}L'installation a été interrompue.{n}
+@ 1044
+ {n}{n}Installation terminée.{n}
+@ 1100
+{ff04}Réinstaller ?{n}
+@ 1144
+Suppression des données. Ne retirez pas{n}le Memory Stick{04b1}.
+@ 1276
+Sauvegarde système. Ne retirez pas{n}le Memory Stick{04b1}.
+@ 1396
+Persona scellée.{n}
+@ 1444
+atteint rang MAX{n}
+@ 1488
+ : rang atteint {n}
+@ 1524
+Ça va ?{n}
+@ 1552
+Lancer le combat.{n}
+@ 1592
+Répartir..{n}___  points restants{n}
+@ 1680
+Répartir..{n}_  points restants{n}
+@ 1764
+Vous avez obtenu :{n}
+@ 1816
+Choisir la cible{n}
+@ 1852
+Dans certains cas, une Persona prend une autre forme{n}via la Mutation de la Velvet Room. Certaines Personae ne{n}s'obtiennent que de cette façon.{n}
+@ 2156
+L'effet dépend de votre rang. Plus il est élevé,{n}plus les mutations rares sont probables.{n}
+@ 2356
+Les mutations sont des changements spéciaux qui{n}surviennent avec les sorts Fusion. Plus l'affinité{n}est forte, plus elles sont fréquentes.{n}
+@ 2648
+Persona scellée.{n}Comp. inutilisables.{n}
+@ 2732
+Épée{n}
+@ 2748
+Gelé, inactif.{n}
+@ 2792
+Gel{n}
+@ 2808
+Choqué, inactif.{n}
+@ 2852
+Choc{n}
+@ 2872
+Trompé par une illusion.{n}Précision très réduite.{n}
+@ 2984
+Illusion{n}
+@ 3004
+Hors de lui.{n}Attaques normales seulement{n}
+@ 3100
+Hors de lui.{n}Attaques à l'arme seulement{n}
+@ 3196
+Fou{n}
+@ 3208
+Endormi, ne peut pas agir.{n}Ne peut pas esquiver.{n}
+@ 3296
+Som.{n}
+@ 3312
+Empoisonné. Les PV baissent{n}peu à peu.{n}
+@ 3388
+Poison
+@ 3404
+Comp. scellées.{n}
+@ 3444
+Muet{n}
+@ 3456
+Paniqué.{n}Comportement imprévisible.{n}
+@ 3528
+Peur{n}
+@ 3544
+Charmé par l'ennemi.{n}Attaque ses alliés.{n}
+@ 3632
+Charm{n}
+@ 3648
+Possédé par un démon.{n}Utilise ses comp. au hasard.{n}
+@ 3764
+Possession{n}
+@ 3788
+Le démon est incontrôlable.{n}
+@ 3848
+La Persona est incontrôlable.{n}N'obéit plus aux ordres.{n}
+@ 3964
+Furieux{n}
+@ 3984
+Inconscient, ne peut pas agir.{n}
+@ 4036
+Mort{n}
+@ 4052
+Rien d'anormal.
+@ 4088
+Normal
+@ 4104
+État de l'ennemi{n}
+@ 4140
+État équipe{n}
+@ 4176
+Fichier des démons{n}
+@ 4224
+Attaque norm.
+@ 4252
+Un inconscient ne peut pas mener.{n}
+@ 4328
+Ne parle pas{n}
+@ 4360
+Choisir/former l'équipe{n}
+@ 4412
+Qui va parler ?{n}
+@ 4464
+Réinit.{n}
+@ 4492
+Annuler{n}
+@ 4520
+Choisir une place.{n}
+@ 4580
+Qui voulez-vous changer ?{n}
+@ 4644
+Sort réglé sur « Jamais ».{n}
+@ 4716
+Régler tous les sorts Fusion{n}
+@ 4788
+Tout{n}
+@ 4812
+Lancer la Fusion ?{n}
+@ 4860
+Aucune Persona.
+@ 4904
+Quelle combinaison ?{n}
+@ 4952
+Quelle comp.?{n}
+@ 4984
+Compétence à utiliser{n}
+@ 5036
+Attaque arme{n}
+@ 5068
+Garde
+@ 5084
+Statut
+@ 5100
+Persona
+@ 5116
+Obj.
+@ 5128
+Sort
+@ 5140
+Attaq.
+@ 5156
+Réglage : Jamais{n} Ne se lance pas même si la combinaison a lieu.{n}
+@ 5292
+Réglage : Attente{n} Demande confirmation si la combinaison a lieu.{n}
+@ 5428
+Réglage : Auto{n} Se lance seul si la combinaison a lieu.{n}
+@ 5564
+Rien{n}
+@ 5576
+Valider
+@ 5592
+Combat auto en cours
+@ 5640
+Confirmer avant le combat
+@ 5696
+Couleur des fenêtres
+@ 5736
+Volume des voix
+@ 5776
+Volume des SE
+@ 5812
+Volume de la BGM
+@ 5848
+Changer le style musical
+@ 5888
+Vitesse des messages
+@ 5948
+Portraits en combat oui/non
+@ 6012
+Mémoriser le dernier choix
+@ 6064
+Animations de combat oui/non{n}
+@ 6132
+Régler les actions du tour
+@ 6176
+Répéter les actions réglées
+@ 6236
+Se défendre
+@ 6284
+Voir statut
+@ 6308
+Changer Persona
+@ 6340
+Objets
+@ 6360
+Utiliser les sorts de la Persona
+@ 6400
+Attaquer avec l'arme équipée
+@ 6456
+Sauver strat.
+@ 6484
+Changer de mode de combat
+@ 6524
+Régler Fusions
+@ 6560
+Régler l'ordre des tours
+@ 6616
+Attitude équipe
+@ 6656
+Fuite impossible en Difficile
+@ 6712
+Tenter de fuir le combat
+@ 6768
+Réglages
+@ 6800
+Infos sur l'ennemi
+@ 6848
+Contacter l'ennemi
+@ 6904
+Changer strat.
+@ 6936
+Lancer combat
+@ 6972
+Confirmation avant combat
+@ 7024
+Couleur fen.
+@ 7052
+Remix
+@ 7068
+: Contact
+@ 7088
+: combat
+@ 7112
+Mém. curseur
+@ 7140
+Simple
+@ 7156
+Réel
+@ 7168
+Combat
+@ 7192
+Tous Garde
+@ 7216
+Tous Attaq.
+@ 7240
+Fin
+@ 7256
+Seul
+@ 7272
+Sorts Fusion
+@ 7300
+Ordre

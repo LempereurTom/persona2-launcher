@@ -1,0 +1,6 @@
+# Velvet Room : en-tête de la liste des Personae (sur barre en dégradé).
+erase 95 4 390 17 light
+text 99 4 130 17 10 l D1D1D1 | Nv
+text 138 4 230 17 10 l D1D1D1 | Arcane
+text 258 4 340 17 10 l D1D1D1 | Nom
+text 356 4 420 17 10 l D1D1D1 | Type

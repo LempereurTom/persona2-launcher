@@ -1,0 +1,621 @@
+# ENG.BIN 100000–140000 : effets d'équipement, descriptions d'objets, cartes, sorts Fusion.
+@ 106644 w=420
+Plus de chances d'obtenir des objets après un combat.
+@ 106748 w=420
+Donne des cartes de tarot vierges hors contrat.
+@ 106840 w=420
+Analyse les comp. de fusion inconnues.
+@ 106904 w=420
+Réduit le coût en SP.
+@ 106948 w=420
+Plus de chances de mutation pour la Persona.
+@ 107036 w=420
+La Persona gagne des rangs plus vite.
+@ 107440 w=420
+Un CD du genre musical {0027}Zweite{0027}.{n}Il faut une chaîne hi-fi pour l'écouter.
+@ 107584 w=420
+Un CD du genre musical {0027}Erste{0027}.{n}Il faut une chaîne hi-fi pour l'écouter.
+@ 107724 w=420
+Un CD du genre musical {0027}Vierte{0027}.{n}Il faut une chaîne hi-fi pour l'écouter.
+@ 107868 w=420
+Un CD du genre musical {0027}Dritte{0027}.{n}Il faut une chaîne hi-fi pour l'écouter.
+@ 108012 w=420
+Réserve.
+@ 108032 w=420
+Premier grand écu d'or frappé au{n}Japon. Vendez-le, et vous ferez fortune...
+@ 108208 w=420
+Acier de qualité remarquable,{n}de fabrication inconnue.
+@ 108332 w=420
+Argent au pouvoir extraordinaire.
+@ 108400 w=420
+Métal légendaire de l'Atlantide.
+@ 108484 w=420
+Métal légendaire du Japon antique.
+@ 108580 w=420
+Pierre aux pouvoirs merveilleux.
+@ 108648 w=420
+Pierre qui brille comme le soleil.
+@ 108736 w=420
+Pierre à l'éclat mystérieux.
+@ 108800 w=420
+Belle pierre aux reflets d'arc-en-ciel.
+@ 108888 w=420
+Substance unique venue d'une météorite.
+@ 108968 w=420
+Substance antique, de fabrication inconnue.
+@ 109084 w=420
+Étrange objet en forme d'anneau.
+@ 109144 w=420
+Pierre brillante connue des seules légendes.
+@ 109244 w=420
+Magazine sur la ville de Sumaru.
+@ 109320 w=420
+Magazine sur les objets curieux.
+@ 109392 w=420
+Magazine sur les sorts.
+@ 109444 w=420
+Magazine sur l'équipement.
+@ 109500 w=420
+Plus aucun démon pendant un temps.{n}Utilisable à l'infini.
+@ 109648 w=420
+Augmente d'un rang une Persona.
+@ 109724 w=420
+Duplique un objet, s'il est utilisable.
+@ 109828 w=420
+Plus de rencontres pendant un temps.
+@ 109916 w=420
+Moins de rencontres pendant un temps.
+@ 110004 w=420
+Évite les combats contre les faibles.
+@ 110080 w=420
+Fuite assurée.{n}(Pas contre certains ennemis.) Utilisable à l'infini.
+@ 110236 w=420
+Fuite assurée.{n}(Pas contre certains ennemis.)
+@ 113020 w=420
+Se sacrifie pour ranimer tous les alliés.{n}Utilisable à l'infini. En combat seulement.
+@ 113184 w=420
+PV max +20 % et tous les PV rendus à{n}un allié en combat. Utilisable à l'infini.
+@ 113356 w=420
+PV max +20 % et tous les PV rendus à{n}un allié en combat.
+@ 113496 w=420
+Rend tous les PV et SP et soigne tout{n}à tous les alliés.{n}
+@ 113620 w=420
+Soigne poison, fureur, illusion et sommeil{n}d'un allié.
+@ 113728 w=420
+Soigne possession et mutisme d'un allié.
+@ 113808 w=420
+Soigne sommeil, charme et illusion d'un allié.{n}En combat seulement.
+@ 113956 w=420
+Soigne fureur et folie d'un allié.{n}En combat seulement.
+@ 114084 w=420
+Ranime un allié avec peu de PV. À l'infini.{n}En combat seulement.
+@ 114252 w=420
+Se sacrifie pour ranimer tous les alliés.{n}En combat seulement.
+@ 114384 w=420
+Ranime un allié avec tous ses PV.{n}En combat seulement.
+@ 114524 w=420
+Ranime un allié avec peu de PV.{n}En combat seulement.
+@ 114660 w=420
+Rend 25 % des PV et SP à un allié. À l'infini.{n}En combat seulement.
+@ 119340 w=420
+Carte du mont Iwato
+@ 119900 w=420
+Carte vierge du mont Iwato
+@ 120988 w=420
+Carte Nv 2
+@ 121012 w=420
+Carte Nv 1
+@ 121128 w=420
+Carte du château de Sumaru.
+@ 121172 w=420
+Carte de l'Ameno Torifune.
+@ 121220 w=420
+Carte du Smile Hirasaka.
+@ 121268 w=420
+Carte du Monad Mandala.
+@ 121312 w=420
+Carte du Nichirinmaru.
+@ 121364 w=420
+Carte du mont Iwato.
+@ 121400 w=420
+Carte de l'usine désaffectée.
+@ 121460 w=420
+Carte de Sumaru TV.
+@ 121496 w=420
+Carte du labo scientifique.
+@ 121560 w=420
+Carte vierge pour relever{n}le plan du château de Sumaru.
+@ 121668 w=420
+Carte vierge pour relever{n}le plan de l'Ameno Torifune.
+@ 121780 w=420
+Carte vierge pour relever{n}le plan du Smile Hirasaka.
+@ 121892 w=420
+Carte vierge pour relever{n}le plan du Monad Mandala.
+@ 122000 w=420
+Carte vierge pour relever{n}le plan du Nichirinmaru.
+@ 122116 w=420
+Carte vierge pour relever{n}le plan du mont Iwato.
+@ 122216 w=420
+Carte vierge pour relever{n}le plan de l'usine désaffectée.
+@ 122340 w=420
+Carte vierge pour relever{n}le plan de Sumaru TV.
+@ 122440 w=420
+Carte vierge pour relever{n}le plan du labo scientifique.
+@ 122568 w=420
+Dernier talkie-walkie de marque Nanjo,{n}qui marche même sous terre.
+@ 122700 w=420
+Emblème montrant que les humains{n}peuvent prendre toutes les couleurs.
+@ 122836 w=420
+Emblème de Nyarlathotep, symbole du{n}potentiel destructeur de l'inconscient{n}collectif.
+@ 123036 w=420
+Emblème de Philémon, symbole du{n}potentiel créateur de l'inconscient{n}collectif.
+@ 123220 w=420
+Couteau taché de sang.
+@ 123260 w=420
+Briquet noir gravé des{n}initiales T.S.
+@ 123376 w=420
+Livre affirmant que Sumaru est le{n}berceau de la civilisation maya.{n}Il parle aussi d'un jeune médium...
+@ 123620 w=420
+Document contenant les informations{n}pour forger les armes légendaires.
+@ 123780 w=420
+Plan de la zone 8 de l'abri anti-aérien.
+@ 123860 w=420
+Plan de la zone 7 de l'abri anti-aérien.
+@ 123940 w=420
+Plan de la zone 6 de l'abri anti-aérien.
+@ 124020 w=420
+Plan de la zone 5 de l'abri anti-aérien.
+@ 124100 w=420
+Plan de la zone 4 de l'abri anti-aérien.
+@ 124180 w=420
+Plan de la zone 3 de l'abri anti-aérien.
+@ 124260 w=420
+Plan de la zone 2 de l'abri anti-aérien.
+@ 124340 w=420
+Plan de la zone 1 de l'abri anti-aérien.
+@ 124420 w=420
+Tête du démon des rumeurs Kudan.
+@ 124476 w=420
+Casquette du démon des rumeurs{n}Taxi maudit.
+@ 124564 w=420
+Permis du démon des rumeurs{n}Pépé 200 km/h. On y lit{n}{0027}Autorisé à foncer !{0027}...
+@ 124776 w=420
+Cape bleue du démon des rumeurs{n}Cape bleue. Elle sent fort la mer...
+@ 124940 w=420
+Cape rouge du démon des rumeurs{n}Cape rouge. Elle sent la mer...
+@ 125088 w=420
+Croc du démon des rumeurs Mussie.{n}On dirait du plastique...
+@ 125224 w=420
+Permis du démon des rumeurs{n}Mémé 100 km/h. On y lit{n}{0027}Autorisée à courir !{0027}...
+@ 125428 w=420
+Parapluie du démon des rumeurs Reiko{n}Kashima. Un démon avec un objet de marque... ?
+@ 125596 w=420
+Cadavre du démon des rumeurs Tsuchinoko.{n}On dirait un simple serpent au ventre{n}gonflé...
+@ 125784 w=420
+Badge du démon des rumeurs Teke Teke.
+@ 125856 w=420
+Nouveau briquet tempête de {ff11}.{n}On dirait qu'il l'a acheté lui-même...
+@ 125988 w=420
+Carte d'accès pour la porte de sécurité{n}de niveau 2 du labo scientifique.
+@ 126156 w=420
+Carte d'accès pour la porte de sécurité{n}de niveau 1 du labo scientifique.
+@ 126324 w=420
+Clé du boîtier électrique qui{n}alimente l'ascenseur du{n}labo scientifique.
+@ 126504 w=420
+Photo d'un homme et d'une femme donnée{n}par Sneak. Ils semblent enquêter sur{n}le Nouvel ordre mondial.
+@ 126692 w=420
+Clé du gymnase où Ulala{n}s'est enfermée.
+@ 126784 w=420
+Clé de la tour de l'horloge{n}du lycée Seven Sisters.
+@ 126892 w=420
+Insigne du lycée Seven Sisters donné{n}par le garçon du déjà-vu. Protège-t-il{n}vraiment du Joker... ?
+@ 127120 w=420
+c'eSt tOn tOuR.{n}                                     JOKER
+@ 127232 w=420
+Objet indispensable de nos jours.{n}Avec l'horoscope Wang Long du jour.
+@ 127380 w=420
+Jouet fait main que Maya garde toujours{n}sur elle. Elle l'avait offert à son père{n}disparu quand elle était petite.
+@ 129844 w=420
+Mois d'Ur
+@ 129908 w=420
+Le Roi en jaune
+@ 130352 w=420
+Berceau de la Création
+@ 132932 w=420
+Dégâts (Ravage) sur tous les ennemis,{n}plus forts si les PV des lanceurs sont bas.{n}
+@ 133092 w=420
+Trois Personae chargent ensemble : dégâts{n}élevés (Ravage) sur un ennemi.{n}
+@ 133240 w=420
+Des crocs acérés : dégâts moyens (Ravage) sur un ennemi.{n}Peut endormir.{n}
+@ 133368 w=420
+Des crocs acérés : dégâts moyens (Ravage) sur un ennemi.{n}Peut empoisonner.{n}
+@ 133496 w=420
+Lance des aiguilles : dégâts moyens (Lancé){n}sur un ennemi. Peut endormir.{n}
+@ 133636 w=420
+Lance des aiguilles : dégâts moyens (Lancé){n}sur un ennemi. Peut empoisonner.{n}
+@ 133780 w=420
+Dégâts élevés (Frappe) sur un ennemi avec une pieuvre.{n}
+@ 133892 w=420
+Un coup rapide comme une étoile filante :{n}dégâts élevés (Frappe) sur un ennemi.{n}
+@ 134056 w=420
+Griffes acérées : dégâts moyens (Ravage) sur un ennemi.{n}Peut endormir.{n}
+@ 134184 w=420
+Griffes acérées : dégâts moyens (Ravage) sur un ennemi.{n}Peut empoisonner.{n}
+@ 134312 w=420
+Dégâts élevés (Tir) sur un ennemi.{n}Peut rendre muet.{n}
+@ 134412 w=420
+Quatre Personae frappent en tous sens :{n}dégâts élevés (Épée) sur tous les ennemis.{n}
+@ 134580 w=420
+Dégâts élevés (Épée) contre{n}un certain ennemi ?{n}
+@ 134688 w=420
+Une lame imprégnée de ténèbres : dégâts{n}(Épée) + mort instantanée (Ténèbres).{n}
+@ 134836 w=420
+Une lame imprégnée de sainteté : dégâts{n}(Épée) + mort instantanée (Lumière).{n}
+@ 134984 w=420
+Une lame électrisée : dégâts (Épée+Élec){n}sur tous les ennemis. Peut choquer.{n}
+@ 135160 w=420
+Une lame électrisée : dégâts (Épée+Élec){n}sur un ennemi. Peut choquer.{n}
+@ 135332 w=420
+Une lame glacée : dégâts (Épée+Glace){n}sur tous les ennemis. Peut geler.{n}
+@ 135492 w=420
+Une lame glacée : dégâts (Épée+Glace){n}sur un ennemi. Peut geler.{n}
+@ 135648 w=420
+Une lame de vent : dégâts (Épée+Vent){n}deux fois sur tous les ennemis.{n}
+@ 135800 w=420
+Une lame de vent : dégâts (Épée+Vent){n}deux fois sur un ennemi.{n}
+@ 135948 w=420
+Une lame de feu : dégâts (Épée+Feu){n}deux fois sur tous les ennemis.{n}
+@ 136100 w=420
+Une lame de feu : dégâts (Épée+Feu){n}deux fois sur un ennemi.{n}
+@ 136248 w=420
+Ranime une fois automatiquement{n}les membres mourants.{n}
+@ 136348 w=420
+Soigne toutes les altérations sauf mourant pour tous.{n}
+@ 136468 w=420
+Rend un peu de PV à chaque tour à tous les alliés.{n}
+@ 136604 w=420
+Rend un peu de PV à chaque tour à un allié.{n}
+@ 136736 w=420
+Annule les attaques Feu/Eau/Vent/Terre{n}visant toute l'équipe.{n}
+@ 136896 w=420
+Ne peut plus agir, mais ne subit{n}aucun dégât pendant 3 tours.{n}
+@ 137060 w=420
+Augmente l'agilité de tous jusqu'à la fin du combat.{n}
+@ 137180 w=420
+Augmente la déf. mag. de tous jusqu'à la fin du combat.{n}
+@ 137312 w=420
+Augmente l'att. mag. de tous jusqu'à la fin du combat.{n}
+@ 137440 w=420
+Augmente la défense de tous jusqu'à la fin du combat.{n}
+@ 137560 w=420
+Augmente l'attaque de tous jusqu'à la fin du combat.{n}
+@ 137676 w=420
+Une musique tapageuse (Divin) qui rend{n}souvent furieux tous les ennemis.{n}
+@ 137828 w=420
+Une musique envoûtante (Esprit) qui{n}charme souvent tous les ennemis.{n}
+@ 137976 w=420
+Une musique apaisante (Nerfs) qui{n}endort souvent tous les ennemis.{n}
+@ 138124 w=420
+Force tous les ennemis à battre en retraite.{n}
+@ 138188 w=420
+Malice des trois sœurs du destin{n}(on ne sait pas ce qui va arriver).{n}
+@ 138340 w=420
+Une bombe bleue clignotante réduit à 1 PV{n}l'ennemi ou l'allié de plus haut niveau.{n}
+@ 138504 w=420
+Une bombe rouge clignotante tue net{n}l'ennemi ou l'allié de plus bas niveau.{n}
+@ 138680 w=420
+Réduit les PV de tous à 1.{n}
+@ 138764 w=420
+Tue au hasard un ennemi ou un allié{n}du camp à la chance moyenne la plus basse.{n}
+@ 138912 w=420
+Dégâts à tous les ennemis ou à tous les alliés.{n}
+@ 139000 w=420
+Anéantit tous les ennemis par la lumière{n}qui détruit tout.{n}
+@ 139132 w=420
+Sacrifie tous les SP des lanceurs pour{n}rendre tous les PV et assommer tous les ennemis.{n}
+@ 139340 w=420
+Dégâts élevés à tous les ennemis, et tue{n}au hasard certains des lanceurs.{n}
+@ 139488 w=420
+Assomme tout le monde{n}(sauf les lanceurs).{n}
+@ 139600 w=420
+Un trou noir engloutit les ennemis :{n}fortes chances de mort instantanée pour tous.{n}
+@ 139764 w=420
+Désintégration subatomique : fortes chances{n}de mort instantanée sur un ennemi.{n}
+@ 139924 w=420
+Augmente la déf. mag. de tous et inflige{n}des dégâts élémentaires aléatoires.{n}
+@ 102724 w=420
+Lu +10/Esquive un peu accrue.
+@ 102796 w=420
+Déf. mag. +30/Esquive un peu accrue.
+@ 102880 w=420
+Déf. mag. +40.
+@ 102908 w=420
+Déf. mag. +15.
+@ 102936 w=420
+Déf. mag. +12.
+@ 102964 w=420
+Déf. mag. +5.
+@ 102992 w=420
+Esquive accrue.
+@ 103052 w=420
+Aucun effet.
+@ 103088 w=420
+Annule les critiques.
+@ 103140 w=420
+Déf. mag. +40/Annule les critiques.
+@ 103216 w=420
+Toutes stats +9.
+@ 103244 w=420
+Esquive très accrue.
+@ 103368 w=420
+Déf. mag. +50/Esquive accrue.
+@ 103456 w=420
+Déf. mag. +40/Esquive un peu accrue.
+@ 103540 w=420
+Déf. mag. +20.
+@ 103568 w=420
+Déf. mag. +10.
+@ 103596 w=420
+Lu +1.
+@ 103612 w=420
+Esquive un peu accrue.
+@ 103668 w=420
+Déf. mag. +120.
+@ 103700 w=420
+Att. mag. +40/Précision accrue.
+@ 103776 w=420
+Précision un peu accrue/Critiques accrus.
+@ 103880 w=420
+Absorbe les PV (faible).
+@ 103928 w=420
+Gel (fort).
+@ 103976 w=420
+Défense +20.
+@ 104004 w=420
+Att. mag. +60.
+@ 104032 w=420
+Précision un peu accrue.
+@ 104080 w=420
+Absorbe les PV (moyen).
+@ 104132 w=420
+Att. mag. +30/Choc (faible)/Précision accrue.
+@ 104252 w=420
+Permet de riposter.
+@ 104300 w=420
+Choc (faible).
+@ 104348 w=420
+Précision très accrue.
+@ 104396 w=420
+Absorbe les PV (fort)/Critiques un peu accrus.
+@ 104496 w=420
+Mutisme (moyen).
+@ 104544 w=420
+Att. mag. +40/Choc (faible)/Précision accrue.
+@ 104664 w=420
+Att. mag. +30/Précision un peu accrue.
+@ 104736 w=420
+Critiques accrus.
+@ 104796 w=420
+Sommeil (fort).
+@ 104840 w=420
+Absorbe les PV (moyen)/Précision accrue.
+@ 104944 w=420
+Choc (moyen).
+@ 105048 w=420
+Peur (moyen)/Critiques accrus.
+@ 105156 w=420
+Gel (moyen)/Critiques accrus.
+@ 105264 w=420
+Att. mag. +20/Précision un peu accrue.
+@ 105336 w=420
+Peur (faible).
+@ 105384 w=420
+Charme (fort).
+@ 105428 w=420
+Permet de riposter/Précision accrue.
+@ 105524 w=420
+Poison (moyen)/Précision accrue.
+@ 105628 w=420
+Absorbe les PV (fort).
+@ 105676 w=420
+Mort instantanée (fort).
+@ 105736 w=420
+Poison (moyen)/Critiques accrus.
+@ 105844 w=420
+Att. mag. +20/Gel (faible)/Précision accrue.
+@ 105968 w=420
+Att. mag. +10/Illusion (faible).
+@ 106044 w=420
+Mutisme (fort).
+@ 106088 w=420
+Critiques très accrus.
+@ 106140 w=420
+Absorbe les PV (moyen)/Critiques accrus.
+@ 106248 w=420
+Charme (moyen)/Critiques accrus.
+@ 106356 w=420
+Permet de riposter/Critiques accrus.
+@ 106460 w=420
+Mort instantanée (moyen).
+@ 106524 w=420
+Att. mag. +40/Gel (faible)/Précision un peu accrue.
+@ 107088 w=420
+SP max +5 par niveau.
+@ 107136 w=420
+PV max +5 par niveau.
+@ 107184 w=420
+Lu +1 par niveau.
+@ 107224 w=420
+Ag +1 par niveau.
+@ 107264 w=420
+Dx +1 par niveau.
+@ 107304 w=420
+Vi +1 par niveau.
+@ 107344 w=420
+St +1 par niveau.
+@ 110364 w=420
+Effet de Makarakarn.
+@ 110424 w=420
+Effet de Tetrakarn.
+@ 110484 w=420
+Effet de Sukukaja.
+@ 110540 w=420
+Effet de Samakaja.
+@ 110596 w=420
+Effet de Makakaja.
+@ 110652 w=420
+Effet de Rakukaja.
+@ 110708 w=420
+Effet de Tarukaja.
+@ 110764 w=420
+Effet de Mudoon.
+@ 110816 w=420
+Effet de Hamaon.
+@ 110868 w=420
+Effet de Megidolaon.
+@ 110928 w=420
+Effet de Megidola.
+@ 110984 w=420
+Effet de Megido.
+@ 111036 w=420
+Effet de Grydyne.
+@ 111092 w=420
+Effet de Zandyne.
+@ 111148 w=420
+Effet de Freidyne.
+@ 111204 w=420
+Effet de Freila.
+@ 111256 w=420
+Effet de Frei.
+@ 111304 w=420
+Effet de Ziodyne.
+@ 111360 w=420
+Effet de Bufudyne.
+@ 111416 w=420
+Effet de Mamagnadyne.
+@ 111480 w=420
+Effet de Magnadyne.
+@ 111540 w=420
+Effet de Magarudyne.
+@ 111600 w=420
+Effet de Garudyne.
+@ 111656 w=420
+Effet de Malaquadyne.
+@ 111720 w=420
+Effet de Aquadyne.
+@ 111776 w=420
+Effet de Maragidyne.
+@ 111836 w=420
+Effet de Agidyne.
+@ 111892 w=420
+Toutes les stats +4 pour un allié.{n}Pas en combat.
+@ 112024 w=420
+Toutes les stats +2 pour un allié.{n}Pas en combat.
+@ 112156 w=420
+SP max +10 pour un allié.{n}Pas en combat.
+@ 112284 w=420
+PV max +10 pour un allié.{n}Pas en combat.
+@ 112412 w=420
+Chance +2 pour un allié.{n}Pas en combat.
+@ 112528 w=420
+Agilité +2 pour un allié.{n}Pas en combat.
+@ 112648 w=420
+Dextérité +2 pour un allié.{n}Pas en combat.
+@ 112772 w=420
+Vitalité +2 pour un allié.{n}Pas en combat.
+@ 112896 w=420
+Force +2 pour un allié.{n}Pas en combat.
+@ 114824 w=420
+Rend 400 SP à un allié.
+@ 114884 w=420
+Rend 100 SP à un allié. Utilisable à l'infini.{n}En combat seulement.
+@ 115028 w=420
+Rend 100 SP à un allié.
+@ 115088 w=420
+Rend 30 SP à un allié. Utilisable à l'infini.{n}En combat seulement.
+@ 115232 w=420
+Rend 30 SP à un allié.
+@ 115288 w=420
+Rend 200 PV à un allié. Utilisable à l'infini.{n}En combat seulement.
+@ 115432 w=420
+Rend 200 PV à tous les alliés.
+@ 115496 w=420
+Rend 200 PV à un allié.
+@ 115556 w=420
+Rend 30 PV à un allié. Utilisable à l'infini.{n}En combat seulement.
+@ 115700 w=420
+Rend 30 PV à tous les alliés.
+@ 115760 w=420
+Rend 30 PV à un allié.
+@ 117048 w=420
+Ag +4 pour un temps.
+@ 117112 w=420
+St +3 pour un temps.
+@ 117176 w=420
+Vi +5 pour un temps.
+@ 117240 w=420
+Ag +2 pour un temps.
+@ 117304 w=420
+St +8 pour un temps.
+@ 117368 w=420
+Dx +2 pour un temps.
+@ 117432 w=420
+Vi +1 pour un temps.
+@ 117496 w=420
+Dx +3 pour un temps.
+@ 117560 w=420
+Dx +6 pour un temps.
+@ 117624 w=420
+Ag +3 pour un temps.
+@ 117688 w=420
+St +1 pour un temps.
+@ 117752 w=420
+St +7 pour un temps.
+@ 117816 w=420
+St +2 pour un temps.
+@ 117880 w=420
+Ag +1 pour un temps.
+@ 117944 w=420
+Vi +7 pour un temps.
+@ 118008 w=420
+Vi +3 pour un temps.
+@ 118072 w=420
+Dx +8 pour un temps.
+@ 118136 w=420
+St +4 pour un temps.
+@ 118200 w=420
+Dx +4 pour un temps.
+@ 118264 w=420
+Vi +2 pour un temps.
+@ 118328 w=420
+Ag +6 pour un temps.
+@ 118392 w=420
+Dx +7 pour un temps.
+@ 118456 w=420
+Dx +1 pour un temps.
+@ 118520 w=420
+St +6 pour un temps.
+@ 118584 w=420
+Dx +5 pour un temps.
+@ 118648 w=420
+Ag +8 pour un temps.
+@ 118712 w=420
+St +5 pour un temps.
+@ 118776 w=420
+Vi +4 pour un temps.
+@ 118840 w=420
+Vi +8 pour un temps.
+@ 118904 w=420
+Ag +7 pour un temps.
+@ 118968 w=420
+Ag +5 pour un temps.
+@ 130512 w=420
+Augmente de 10 la{n}Chance d'une Persona.
+@ 130592 w=420
+Augmente de 10 la{n}Agilité d'une Persona.
+@ 130680 w=420
+Augmente de 10 la{n}Dextérité d'une Persona.
+@ 130772 w=420
+Augmente de 10 la{n}Vitalité d'une Persona.
+@ 130860 w=420
+Augmente de 10 la{n}Force d'une Persona.

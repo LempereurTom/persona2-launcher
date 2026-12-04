@@ -1,0 +1,315 @@
+# ENG.BIN 176352–194980 : encyclopédie (3), indices d'armes, aides de menus, règles du casino.
+@ 176352 w=480
+Dieu aztèque de la création, symbole{n}du conflit et du changement.{n}
+@ 176472 w=480
+{0027}Dieu extérieur{0027} des légendes de Cthulhu.{n}La chèvre noire aux mille chevreaux.{n}
+@ 176604 w=480
+Pendant du dieu perse Ahura Mazda.{n}Un chef des démons.{n}
+@ 176736 w=480
+L'esprit de ceux morts avec des regrets.{n}
+@ 176824 w=480
+L'esprit de ceux morts en gardant rancune.{n}
+@ 176928 w=480
+Esprit d'un mort rancunier.{n}Vu comme un squelette encapuchonné.{n}
+@ 177052 w=480
+Grand sorcier qui a rejoint{n}les rangs des morts-vivants.{n}
+@ 177168 w=480
+Surnom de Nobunaga Oda, seigneur de l'ère{n}Sengoku qui adopta le premier les armes à feu.{n}
+@ 177320 w=480
+Petit serviteur de Hastur à{n}l'allure de chauve-souris insecte.{n}
+@ 177444 w=480
+Démon de haut rang qui connaît{n}toutes les richesses du monde.{n}
+@ 177596 w=480
+Divinité aztèque maléfique des ténèbres,{n}l'étoile qui combat le soleil.{n}
+@ 177716 w=480
+Dieu de la guerre qui créa 5 armées.{n}Vaincu par l'empereur.{n}
+@ 177828 w=480
+Esprit d'une fille morte sans{n}amour, changée en oiseau.{n}
+@ 177956 w=480
+Dieu chauve-souris maya tué{n}par Hunahpu et Xbalanque.{n}
+@ 178052 w=480
+Démon maya de l'inframonde.{n}Tué par Hunahpu et Xbalanque.{n}
+@ 178184 w=480
+Dans la légende chinoise, oiseau à trois{n}pattes qui vit dans le soleil.{n}
+@ 178308 w=480
+Dieu maya de la mort qui semble{n}pendu à une corde dans le ciel.{n}
+@ 178440 w=480
+Dieu maya de la mort, vu comme un{n}éclair en forme de chien.{n}
+@ 178572 w=480
+Dieu maya dont le nom{n}signifie le vaniteux.{n}
+@ 178664 w=480
+Dieu maya de la mort qui règne sur le{n}niveau le plus bas de l'inframonde Xibalba.{n}
+@ 178820 w=480
+Seigneur démon de second rang{n}de l'Enfer, qui en attise les fourneaux.{n}
+@ 178936 w=480
+Cuisinier de Belzébuth et seigneur{n}démon de second rang de l'Enfer.{n}
+@ 179048 w=480
+Grand comte de l'Enfer, d'allure douce. Il apparaît{n}en soldat chevauchant un crocodile.{n}
+@ 179220 w=480
+Duc de l'Enfer, ange noir qui enseigne{n}toutes sortes de choses à ses invocateurs.{n}
+@ 179384 w=480
+Roue de char à bœufs enflammée qui{n}arrache l'âme de qui la voit.{n}
+@ 179520 w=480
+Chien grec à deux têtes.{n}Il gardait le troupeau de Géryon.{n}
+@ 179660 w=480
+Dieu extérieur des légendes de Cthulhu.{n}Porte et clé dans l'abîme du temps.{n}
+@ 179792 w=480
+Écureuil nordique qui calomniait{n}Hraesvelgr et Nidhoggr.{n}
+@ 179916 w=480
+Chien de l'Enfer celte.{n}Une bête gris-roux tachetée.{n}
+@ 180036 w=480
+Bête légendaire de l'ouest de l'Éthiopie.{n}Son regard donnerait la mort.{n}
+@ 180188 w=480
+Démon perse de la sécheresse,{n}tué au combat par Tishtrya.{n}
+@ 180320 w=480
+Trahie par le prêtre Anjin, elle devint femme{n}serpent et brûla le temple où il se cachait.{n}
+@ 180496 w=480
+Serpent géant grec envoyé par Héra{n}pour empêcher Léto d'accoucher.{n}
+@ 180648 w=480
+Dragon venimeux et rusé de la mythologie{n}nordique. Tué par le brave Sigurd.{n}
+@ 180796 w=480
+Serpent géant de la mythologie hindoue.{n}Il servit à baratter l'océan de lait.{n}
+@ 180920 w=480
+Dragon maléfique perse, enfant{n}d'Angra Mainyu. Il connaît 1000 sorts.{n}
+@ 181064 w=480
+Horrible mangeur d'hommes créé{n}par l'auteur français Perrault.{n}
+@ 181188 w=480
+Êtres maléfiques de l'hindouisme.{n}Appelés Rasetsuten dans le bouddhisme.{n}
+@ 181316 w=480
+Démon maléfique du Sri Lanka, éléphant{n}noir géant chevauché par Mara.{n}
+@ 181476 w=480
+Guerrier nordique fou,{n}plus connu sous le nom de berserker.{n}
+@ 181580 w=480
+Statue vivante chargée par Zeus{n}de protéger l'île de Crète.{n}
+@ 181708 w=480
+Fée du {0027}Songe d'une nuit{n}d'été{0027}. À l'origine un esprit malin.{n}
+@ 181844 w=480
+Dieu des montagnes aux pattes et cornes{n}de chèvre. Suivant de Dionysos.{n}
+@ 181968 w=480
+Mystérieuse fille punk.{n}
+@ 182020 w=480
+Chef surnommé Glamrocker.{n}Il a conquis les années 70.{n}
+@ 182128 w=480
+Invocateur de Méphistophélès,{n}rendu célèbre par Goethe.{n}
+@ 182252 w=480
+Le moine mystérieux qui manipula{n}l'impératrice et ébranla la Russie.{n}
+@ 182552 w=480
+Sorcier qui écrivit le Livre de la Loi et{n}terrifia l'Europe au XXe siècle.{n}
+@ 182724 w=480
+Magicien sans égal de la mythologie chinoise.{n}Insensible à la torture.{n}
+@ 182856 w=480
+Il y aurait une arme légendaire là-bas
+@ 182932 w=480
+La porte de la salle de contrôle mène à l'usine
+@ 183028 w=480
+L'interrupteur du bureau mène à une salle secrète
+@ 183108 w=480
+On dirait un bâton
+@ 183148 w=480
+On dirait une rapière ordinaire
+@ 183288 w=480
+Recèle le pouvoir du vent
+@ 183340 w=480
+Recèle le pouvoir de l'eau
+@ 183396 w=480
+Recèle le pouvoir du feu
+@ 183448 w=480
+Semble faible
+@ 183540 w=480
+Semble nul
+@ 183576 w=480
+On dirait une pièce ordinaire
+@ 183632 w=480
+On dirait un jouet
+@ 183668 w=480
+On dirait un pistolet ordinaire
+@ 183724 w=480
+Semble pourri
+@ 183760 w=480
+On dirait un katana ordinaire
+@ 183820 w=480
+Semble fusionner
+@ 183900 w=480
+Utiliserait Super Megido
+@ 183952 w=480
+Utiliserait Ultra Freila
+@ 184004 w=480
+Utiliserait Wondrous Aques
+@ 184060 w=480
+Utiliserait Hyper Zionga
+@ 184112 w=480
+Utiliserait Great Magnara
+@ 184168 w=480
+Utiliserait Dangerous Garula
+@ 184228 w=480
+Utiliserait Atomic Bufula
+@ 184284 w=480
+Utiliserait Dynamic Agilao
+@ 184424 w=480
+Station d'épuration de l'usine
+@ 184500 w=480
+Salle cachée de l'usine
+@ 184860 w=480
+Succubus connaît une compétence incroyable
+@ 184988 w=480
+Demeter connaît une compétence incroyable
+@ 185120 w=480
+Kanaloa connaît une compétence incroyable
+@ 185244 w=480
+Ankou connaît une compétence incroyable
+@ 185372 w=480
+Barbatos connaît une compétence incroyable
+@ 185512 w=480
+Stymphalides connaît une compétence incroyable
+@ 185656 w=480
+Jack Frost connaît une compétence incroyable
+@ 185796 w=480
+Pyro Jack connaît une compétence incroyable
+@ 185924 w=480
+Effets de la divination et de l'aromathérapie
+@ 186020 w=480
+Région de la sauvegarde d'Innocent Sin
+@ 186100 w=480
+Changer la difficulté des combats
+@ 186216 w=480
+Sens de rotation de la caméra
+@ 186284 w=480
+Voulez-vous vraiment quitter le scénario bonus ?
+@ 186388 w=480
+Quitter vraiment la quête ?
+@ 186464 w=480
+Revenir à l'écran-titre ?{n}Progrès non sauvegardé perdu.
+@ 186620 w=480
+Changer les réglages de départ
+@ 186816 w=480
+Choisir un démon avec pacte
+@ 186900 w=480
+Choix de l'arcane
+@ 186936 w=480
+Persona à consulter
+@ 186988 w=480
+Démon à consulter
+@ 187036 w=480
+Persona impossible à prendre
+@ 187100 w=480
+Cette Persona peut être prise
+@ 187160 w=480
+Qui change de Persona ?
+@ 187224 w=480
+{ff13} a pris cette Persona
+@ 187316 w=480
+Qui consulter ?
+@ 187360 w=480
+Choisissez un équipement
+@ 187416 w=480
+Type d'équipement ?
+@ 187472 w=480
+Qui change d'équipement ?
+@ 187540 w=480
+Voir les cartes d'encens
+@ 187580 w=480
+Voir les cartes de compétence
+@ 187616 w=480
+Voir les cartes matière
+@ 187656 w=480
+Voir les cartes de tarot
+@ 187692 w=480
+Carte à consulter
+@ 187736 w=480
+Objet à consulter
+@ 187880 w=480
+Comp. à utiliser
+@ 187920 w=480
+Choisir un perso
+@ 188032 w=480
+Retourner à l'écran-titre
+@ 188128 w=480
+Changer les réglages du jeu
+@ 188188 w=480
+Voir et régler les sorts Fusion
+@ 188244 w=480
+Régler l'ordre de combat
+@ 188280 w=480
+Infos sur les Personae
+@ 188332 w=480
+Infos sur les démons
+@ 188380 w=480
+Voir les cartes en main
+@ 188420 w=480
+Voir les objets de l'histoire
+@ 188468 w=480
+Utiliser des consommables
+@ 188512 w=480
+Voir et changer les réglages système
+@ 188592 w=480
+Changer les réglages de combat
+@ 188688 w=480
+Infos sur les démons et Personae
+@ 188760 w=480
+Infos sur l'équipe
+@ 188808 w=480
+Voir et prendre des Personae
+@ 188860 w=480
+Voir et changer l'équipement
+@ 188924 w=480
+Voir et utiliser les objets
+@ 188964 w=480
+Voir et utiliser les compétences
+@ 189332 w=480
+Aucune carte.
+@ 189372 w=480
+Rien à équiper.
+@ 189416 w=480
+{ff04}Rompre le pacte avec 
+@ 189464 w=480
+Aucun pacte avec un démon.
+@ 189664 w=480
+Choisissez une destination.
+@ 189724 w=480
+Mont Katatsumuri
+@ 190112 w=480
+{003e}: retour en ville
+@ 190184 w=480
+Vous gagnez le jackpot si la quatrième boule{n}vous donne une ligne verticale, horizontale{n}ou diagonale. Le jackpot augmente peu à peu{n}à mesure que l'on met des jetons dans les{n}machines de bingo.{n}
+@ 190548 w=480
+Gagner le jackpot{n}
+@ 190592 w=480
+Si la boule est de la couleur choisie, vous{n}pouvez rejouer le Quitte ou double, autant{n}que vous voulez jusqu'à perdre. Si vous vous{n}trompez, vous perdez tous vos gains.{n}
+@ 190928 w=480
+Touche {005b} pour une boule bleue, touche{n}{003e} pour la rouge, touche {0062} pour la verte.{n}Le tambour tourne de nouveau.{n}Touche {0060} pour garder vos gains.{n}
+@ 191260 w=480
+Le Quitte ou double est un jeu bonus : vous{n}misez tous vos gains, le tambour tourne et{n}vous devinez la couleur de la boule suivante.{n}
+@ 191516 w=480
+Quitte ou double{n}
+@ 191544 w=480
+Après un pari gagnant, vous pouvez jouer{n}à quitte ou double pour augmenter vos gains.{n}
+@ 191684 w=480
+Une fois la partie lancée, le tambour tire{n}dix numéros. Si cinq d'entre eux forment une{n}ligne verticale, horizontale ou diagonale sur{n}votre carte, vous gagnez. Plus le bingo est{n}rapide, plus le gain est élevé.{n}
+@ 192132 w=480
+Les jetons sont répartis sur les quatre cartes.{n}Impossible de miser sur une seule carte.{n}La partie commence avec la touche R ou{n}quand vous misez 100 jetons.{n}
+@ 192432 w=480
+Touche {003e} : 4 mises de 10 jetons{n}(40 jetons). Touche {0062} : 4 mises de{n}100 jetons. Touche {0060} : mélanger{n}les numéros des cartes.{n}
+@ 192748 w=480
+Au bingo, vérifiez les numéros tirés par le{n}tambour sur les quatre cartes et devinez{n}s'ils formeront une ligne verticale,{n}horizontale ou diagonale.{n}
+@ 193040 w=480
+Règles du jeu{n}
+@ 193068 w=480
+{0061}100000 jetons{n}Vous gagnez 100 000 jetons en étendant le{n}cadre au maximum (sept fois) avec Cadre +{n}pour obtenir cinq étoiles.{n}
+@ 193320 w=480
+{0061}2 pas ({0059}x6){n}La jauge au-dessus des rouleaux recule de 2.{n} {n}{0061}50000 jetons ({0059}x9){n}Vous gagnez 50 000 jetons.{n}
+@ 193540 w=480
+{0061}Cadre normal ({0059}x4){n}Le cadre étendu de la jauge est remis à zéro.{n} {n}{0061}Cadre + ({0059}x5){n}Le cadre s'étend d'une case.{n}
+@ 193772 w=480
+{0061}Effacer ({0059}x2, {0059}x7){n}L'image au-dessus des rouleaux disparaît.{n} {n}{0061}3 pas ({0059}x3){n}La jauge au-dessus des rouleaux recule de 3.{n}
+@ 194028 w=480
+{0061}500 jetons ({0059}x0){n}Vous gagnez 500 jetons.{n} {n}{0061}?Apparition ({0059}x1, {0059}x8){n}Une image apparaît au-dessus des rouleaux.{n}
+@ 194228 w=480
+Il y a neuf combinaisons gagnantes :{n}
+@ 194304 w=480
+Les étoiles{n}
+@ 194332 w=480
+De plus, si le cadre de la jauge au-dessus des{n}rouleaux montre des images, vous gagnez des{n}jetons selon l'image. Le nombre d'étoiles à la{n}fin décide de votre gain.{n}
+@ 194688 w=480
+La partie lancée, les rouleaux tournent et{n}s'arrêtent seuls. Si les images s'alignent{n}sur l'un des axes couverts par votre mise,{n}vous gagnez.{n}
+@ 194980 w=480
+Plus vous misez, plus il y a de lignes{n}gagnantes. Touche {003e} : un jeton à la fois,{n}touche {0062} : 8 jetons d'un coup. La partie{n}commence avec la touche R ou à 8 jetons.{n}

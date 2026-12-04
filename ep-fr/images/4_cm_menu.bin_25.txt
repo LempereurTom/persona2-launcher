@@ -1,0 +1,8 @@
+# Statistiques (statut).
+caps 1
+0.0 | Fo
+0.4 | Ch
+0.5 | Défense
+1.0 | Att. mag.
+1.1 | Déf. mag.
+1.2 | Attaque

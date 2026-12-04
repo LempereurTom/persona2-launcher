@@ -1,0 +1,463 @@
+# ENG.BIN 52824–60004 : lieux du créateur de quêtes, messages et réglages de combat, caractères des démons.
+@ 52824 w=190
+Bibliothèque
+@ 52840 w=190
+Salle vide
+@ 52864 w=190
+Classe 4
+@ 52888 w=190
+Classe 3
+@ 52912 w=190
+Classe 2
+@ 52936 w=190
+Classe 1
+@ 52960 w=190
+Classe vide 2
+@ 52996 w=190
+Classe vide 1
+@ 53032 w=190
+Retirer figurants
+@ 53056 w=190
+Modifier figurants
+@ 53100 w=190
+Placer figurant
+@ 53136 w=190
+Suppr. scène
+@ 53164 w=190
+Dupliquer scène
+@ 53196 w=190
+Modif. scène
+@ 53220 w=190
+Créer scène
+@ 53248 w=190
+Suppr. placement
+@ 53308 w=190
+Dupliquer PNJ
+@ 53336 w=190
+Modif. PNJ
+@ 53356 w=190
+Créer phase
+@ 53384 w=190
+Toit
+@ 53400 w=190
+Classe
+@ 53420 w=190
+Salle Hee-Ho
+@ 53444 w=190
+Devant le gymnase
+@ 53484 w=190
+Club de sumo
+@ 53504 w=190
+Club de hockey
+@ 53528 w=190
+Club de foot
+@ 53552 w=190
+Club de baseball
+@ 53580 w=190
+Salle de sciences
+@ 53608 w=190
+Salle info
+@ 53636 w=190
+Salle vide 3
+@ 53664 w=190
+Salle vide 2
+@ 53692 w=190
+Salle vide 1
+@ 53720 w=190
+Fontaine de Trish
+@ 53756 w=190
+Club de gym
+@ 53788 w=190
+Club de danse
+@ 53812 w=190
+Club d'escrime
+@ 53840 w=190
+Club de tir à l'arc
+@ 53868 w=190
+Club de boxe
+@ 53892 w=190
+Club de théâtre
+@ 53916 w=190
+Réserve
+@ 53936 w=190
+Gymnase
+@ 53944 w=190
+Salle d'arts
+@ 53964 w=190
+Salle du Conseil
+@ 54008 w=190
+Classe vide
+@ 54096 w=190
+Salle d'éco. familiale
+@ 54136 w=190
+Cantine
+@ 54156 w=190
+Couloir
+@ 54172 w=190
+Cour
+@ 54192 w=190
+Infirmerie
+@ 54224 w=190
+Bureau du proviseur
+@ 54264 w=190
+Salle des profs
+@ 54292
+Lieu d'affichage
+@ 54328
+Accessoire
+@ 54348
+Armure
+@ 54360
+Arme
+@ 54376
+Consommables
+@ 54412
+Sauv
+@ 54424
+Début de phase
+@ 54448
+Événement
+@ 54480
+Figurants
+@ 54504
+Message
+@ 54520
+Système
+@ 54544
+Démon
+@ 54576
+Placement
+@ 54596
+Suppr. phase
+@ 54628
+Dupliquer phase
+@ 54664
+Résumé
+@ 54696
+Nom
+@ 54720
+Auteur
+@ 54748
+Phase
+@ 54776
+Réglages de base
+@ 54816
+Charger
+@ 54844
+Sauver et envoyer
+@ 54876 w=300
+Cet allié ne peut pas agir.
+@ 54920 w=300
+Déjà pris en charge.
+@ 54956 w=300
+Persona incompatible
+@ 55000 w=300
+Cet allié ne peut pas fuir.
+@ 55044 w=300
+Il n'est pas en état de répondre.
+@ 55112 w=300
+Un allié s'en est chargé.
+@ 55168 w=300
+Aucun objet.
+@ 55216 w=300
+Pas assez de SP.
+@ 55248 w=300
+La Persona est scellée.
+@ 55300 w=300
+ est inconscient. 
+@ 55336 w=300
+Sous l'effet
+@ 55360 w=300
+Statut : Persona
+@ 55392 w=300
+Statut : humain
+@ 55420 w=300
+Statut : humain + Persona
+@ 55468 w=300
+Valider et revenir.
+@ 55528 w=300
+Pause après le prochain tour.
+@ 55588 w=300
+Combattre jusqu'à annulation.
+@ 55656 w=300
+Ordre selon l'agilité
+@ 55724 w=300
+Valider cet ordre.
+@ 55776 w=300
+Tous les alliés attaquent.
+@ 55824 w=300
+Fin du réglage des actions.
+@ 55868 w=300
+Se concentrer sur la défense.
+@ 55920 w=300
+Statut de 
+@ 55956 w=300
+Changer de Persona.
+@ 55992 w=300
+Utiliser un objet.
+@ 56020 w=300
+Pouvoir de la Persona
+@ 56060 w=300
+Attaquer avec l'arme équipée.
+@ 56128 w=300
+Alterner normal et seul
+@ 56196 w=300
+Voir les sorts Fusion et leurs conditions
+@ 56296 w=300
+Changer l'ordre.
+@ 56340 w=300
+Actions individuelles.
+@ 56388 w=300
+Fuir le combat.
+@ 56428 w=300
+Réglages de combat.
+@ 56476 w=300
+Données des démons ennemis.
+@ 56524 w=300
+Contacter les démons ennemis.
+@ 56576 w=300
+Comportement en combat et informations
+@ 56664 w=300
+Lancer le combat.
+@ 56692 w=400
+Ne se lance pas même si la combinaison a lieu
+@ 56792 w=300
+Attente.
+@ 56812 w=300
+Lancement auto.
+@ 56860 w=300
+Conditions de lancement.
+@ 56920 w=300
+Détails tactiques.
+@ 56972 w=300
+Mode de combat.
+@ 57012 w=300
+Conditions des sorts Fusion.
+@ 57088 w=300
+Qui change de place ?
+@ 57160 w=300
+Répartissez 3 points.
+@ 57204 w=300
+Démon à analyser.
+@ 57260 w=300
+Persona à changer.
+@ 57316 w=300
+Objet à utiliser
+@ 57360 w=300
+Compétence à utiliser.
+@ 57408 w=300
+Action de 
+@ 57452 w=300
+Qui règle ses actions ?
+@ 57524 w=300
+Choisissez une action.
+@ 57560
+ est épuisé.
+@ 57592
+Riposte
+@ 57608
+ est à terre.
+@ 57632
+ a fui.
+@ 57652
+Pouvoir inconnu éveillé
+@ 57704
+Maya {0027}Le feu... J'ai peur du feu !{0027}
+@ 57776
+ et cie sont vaincus. 
+@ 57824
+ et cie
+@ 57844
+Pouvoir caché activé ! 
+@ 57900
+Continuer ? 
+@ 57920
+La Persona peut changer.
+@ 57972
+Stats en hausse.
+@ 58008
++2 rangs. 
+@ 58044
+ appris. 
+@ 58084
+Attaque surprise ! 
+@ 58124
+L'ennemi vous a pris par surprise ! 
+@ 58188
+Démon à contacter
+@ 58236
+Réglages
+@ 58256
+Vibrations
+@ 58276
+Combat
+@ 58296
+Voyou
+@ 58312
+Nouvel ordre
+@ 58368
+Garce
+@ 58380
+OVNI
+@ 58388 w=170
+{0027}ROUGE OU BLEU ?{0027}
+@ 58420
+Pressé
+@ 58432
+Très pressé
+@ 58456
+Posé
+@ 58472
+Éleveur
+@ 58488
+Têtu
+@ 58512
+Patriote
+@ 58532
+Néophile
+@ 58552
+Incohérent
+@ 58576 w=170
+Masquiste
+@ 58592
+Tous attaq.
+@ 58616
+Sauv. réglages
+@ 58644 w=45
+Comp
+@ 58656
+FIN
+@ 58668
+Réglages combat
+@ 58696
+Aucun
+@ 58780
+Rien d'équipé
+@ 58808
+Alerte sort Fusion
+@ 58852
+. . . est à terre ! 
+@ 58888
+. . . a fui !
+@ 58928
+Groupe A
+@ 58944
+Bélier
+@ 58956
+Groupe AB
+@ 58972
+Verseau
+@ 58992
+Taureau
+@ 59008
+Groupe O
+@ 59024
+Scorpion
+@ 59040
+Cancer
+@ 59056
+Groupe B
+@ 59072
+Lion
+@ 59080
+Sage
+@ 59092
+Sot
+@ 59108
+Joyeux
+@ 59124
+Morose
+@ 59140
+Fougueux
+@ 59160
+Timide
+@ 59172
+Irritable
+@ 59192
+Hautain
+@ 59208
+Pacte
+@ 59220
+Objet rare
+@ 59240
+Objet normal
+@ 59264
+En main
+@ 59280
+Qualités
+@ 59300
+Caractère
+@ 59324
+État
+@ 59336 w=170
+Capacité
+@ 59352
+Jamais
+@ 59372
+Attente
+@ 59388
+Auto
+@ 59400
+ : Jamais
+@ 59424
+ : Attente
+@ 59444
+ : Auto
+@ 59460
+Coût
+@ 59472
+Déf. mag.
+@ 59492
+Att. mag.
+@ 59508
+Garde
+@ 59520
+Réinit. ordre
+@ 59544
+Sort Fusion
+@ 59572
+Ordre
+@ 59592
+Gel
+@ 59608
+Choc
+@ 59620
+Illusion
+@ 59640
+Fou
+@ 59652
+Som.
+@ 59664
+Muet
+@ 59676
+Peur
+@ 59688
+Possession
+@ 59712
+Furieux
+@ 59728
+Mort
+@ 59740
+Obj.
+@ 59752
+Arg.
+@ 59764
+EXP
+@ 59772
+Changer Persona
+@ 59840
+Repli
+@ 59856
+Lancer combat
+@ 59888
+Nom de la quête
+@ 59924
+Description comp.
+@ 59968
+Esprit
+@ 59980
+Tén.
+@ 59992
+Lum.
+@ 60004
+Divin

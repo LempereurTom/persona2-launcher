@@ -1,0 +1,7 @@
+# Couleurs des fenêtres.
+0.0 | Clair
+0.1 | Noir
+0.2 | Arg.
+0.3 | Bleu
+0.4 | Rouge
+0.5 | Jaune
