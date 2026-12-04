@@ -5,6 +5,7 @@
 > [!NOTE]
 > **Toujours en développement : le projet évolue selon les retours de la communauté.**
 > Un bug, une faute de traduction, une idée ? [Ouvrez une issue](../../issues/new/choose) ou passez par les [Discussions](../../discussions).
+> Prochaine version : traduction du menu d'*Eternal Punishment*, voir la [feuille de route](ROADMAP.md).
 
 Un launcher PC pour les deux recompilations PSP de *Persona 2* réalisées par **Saumayd**,
 *Innocent Sin* et *Eternal Punishment*, réunies dans une seule application jouable à la manette.
@@ -82,7 +83,7 @@ En jeu, *Innocent Sin* (patch du Grimoire du Cœur) et *Eternal Punishment* (tra
 ## Installation pas à pas
 
 1. Téléchargez la recompilation de Saumayd et décompressez-la dans un dossier fixe, par exemple `C:\Jeux\Persona2-Recompiler-v1.1`. Installez MSYS2 comme l'explique son README.
-2. Téléchargez `P2Launcher-vX.Y.Z-win64.zip` depuis les [releases](../../releases) et, si vous le souhaitez, vérifiez son empreinte (`.sha256`).
+2. Téléchargez `P2Launcher-vX.Y.Z-Windows-x64.zip` depuis les [releases](../../releases) et, si vous le souhaitez, vérifiez son empreinte (`.sha256`).
 3. Décompressez-le **à côté** de la recompilation, par exemple dans `C:\Jeux\P2Launcher\`. Le launcher trouve seul un dossier `Persona2-Recompiler-v1.1` placé jusqu'à quatre niveaux au-dessus de lui ; sinon, indiquez son dossier dans *Paramètres › Recompilateur*.
 4. Lancez `P2Launcher.exe`. L'assistant s'ouvre :
    - choisissez votre image d'*Innocent Sin* et/ou d'*Eternal Punishment* ;
@@ -221,6 +222,7 @@ Licence du launcher et du code : [MIT](LICENSE). Texte français d'*Eternal Puni
 > [!NOTE]
 > **Still in development: the project evolves with community feedback.**
 > Found a bug, a translation mistake, have an idea? [Open an issue](../../issues/new/choose) or use the [Discussions](../../discussions).
+> Next version: translation of the *Eternal Punishment* menu, see the [roadmap](ROADMAP.md#english).
 
 A PC launcher for **Saumayd**'s two *Persona 2* PSP recompilations, *Innocent Sin* and
 *Eternal Punishment*, in a single controller-friendly app. You provide your own game image; the
@@ -259,7 +261,7 @@ Screenshots: see the [French section](#captures) above (the launcher is shown in
 ### Step-by-step installation
 
 1. Download Saumayd's recompilation and unzip it into a permanent folder, e.g. `C:\Games\Persona2-Recompiler-v1.1`. Install MSYS2 as its README explains.
-2. Download `P2Launcher-vX.Y.Z-win64.zip` from the [releases](../../releases) and check its hash (`.sha256`) if you like.
+2. Download `P2Launcher-vX.Y.Z-Windows-x64.zip` from the [releases](../../releases) and check its hash (`.sha256`) if you like.
 3. Unzip it **next to** the recompilation, e.g. into `C:\Games\P2Launcher\`. The launcher finds a `Persona2-Recompiler-v1.1` folder up to four levels above itself; otherwise set it in *Settings › Recompiler*.
 4. Start `P2Launcher.exe`. The wizard opens:
    - pick your *Innocent Sin* and/or *Eternal Punishment* image;

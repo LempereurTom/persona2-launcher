@@ -12,7 +12,7 @@ set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 BUILD="$ROOT/build-release"
 VERSION="$(sed -n 's/^project(Persona2Launcher VERSION \([0-9.]*\).*/\1/p' "$ROOT/CMakeLists.txt")"
-NAME="P2Launcher-v$VERSION-win64"
+NAME="P2Launcher-v$VERSION-Windows-x64"  # system + CPU in the name: RecompLauncher picks the asset from it
 STAGE="$ROOT/dist/$NAME"
 LIC=/ucrt64/share/licenses
 
@@ -51,7 +51,7 @@ with zipfile.ZipFile(name + ".zip", "w", zipfile.ZIP_DEFLATED, compresslevel=9) 
     for d, _, fs in os.walk(name):
         for f in sorted(fs):
             p = os.path.join(d, f)
-            z.write(p, p.replace(os.sep, "/"))
+            z.write(p, os.path.relpath(p, name).replace(os.sep, "/"))  # flat: recomplauncher.json at the top of the zip
 h = hashlib.sha256(open(name + ".zip", "rb").read()).hexdigest()
 open(name + ".zip.sha256", "w").write(f"{h}  {name}.zip\n")
 print(f"{name}.zip  {os.path.getsize(name + '.zip')} bytes  sha256 {h}")

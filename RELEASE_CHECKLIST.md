@@ -23,7 +23,7 @@ decides to publish. `tools/make_release.sh` only builds a local zip: it tags, pu
 - [ ] The optimisation level chosen in Advanced is the one built (`--check` prints `opt=O…`).
 
 ## 3. Package
-- [ ] `bash tools/make_release.sh` in an MSYS2 UCRT64 shell (build in `build-release/`) → `dist/P2Launcher-vX.Y.Z-win64.zip` + `.sha256`.
+- [ ] `bash tools/make_release.sh` in an MSYS2 UCRT64 shell (build in `build-release/`) → `dist/P2Launcher-vX.Y.Z-Windows-x64.zip` + `.sha256`.
 - [ ] The zip holds `P2Launcher.exe`, `recomplauncher.json` (at the root), `README.md`, `CHANGELOG.md`, `LICENSE`, `licenses/` (THIRD-PARTY.md, OFL texts, SDL3/FreeType/HarfBuzz/…/libchdr licences, ep-fr README).
 - [ ] Unzipped into an empty folder, the exe starts and `--version` prints the release version.
 
