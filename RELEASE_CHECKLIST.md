@@ -33,7 +33,7 @@ decides to publish. `tools/make_release.sh` only builds a local zip: it tags, pu
 - [ ] Statement in the README: no game included, Persona is a trademark of Atlus / SEGA.
 
 ## 5. Publication (owner's decision only)
-- [ ] Remove the "en développement / ne pas distribuer" banner from the README.
+- [x] README banner changed to "Toujours en développement : le projet évolue selon les retours de la communauté" (kept on purpose).
 - [ ] Decide on the repository's visibility (it stays private until then).
 - [ ] Tag `vX.Y.Z`, create the GitHub release, attach the zip and its `.sha256`.
 - [ ] Check that the launcher's update check sees the new release.
@@ -67,4 +67,5 @@ Still open:
   Shiraishi): prepare it again (Advanced › Update the translation) once the game is closed.
 - Not tested by hand: messages for a missing Python / Pillow / fonts, controller play of each
   variant with a save written and read back.
-- Owner's steps: tell the translation teams, remove the README banner, choose the visibility, tag and release.
+- Owner's steps: tell the translation teams, choose the visibility, publish the draft release v1.0.0
+  (tag, zip and SHA-256 already attached).

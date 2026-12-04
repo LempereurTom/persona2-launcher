@@ -1,0 +1,53 @@
+name: Bug
+description: Le launcher ou un jeu ne fonctionne pas comme prévu / The launcher or a game misbehaves
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci ! Le projet est **toujours en développement** et vos retours le font avancer.
+        Thanks! The project is **still in development** and your feedback shapes it.
+        Ne joignez **aucun fichier du jeu** (ISO, EBOOT…). / Do **not** attach any game file.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Jeu / Game
+      options: [Innocent Sin, Eternal Punishment, Les deux / Both, Launcher seulement / Launcher only]
+    validations:
+      required: true
+  - type: dropdown
+    id: version
+    attributes:
+      label: Version du jeu / Game version
+      options: [Français (Grimoire du Cœur), Français EP (bêta), English (sayucchin), Original (EN/JP), Autre / Other]
+  - type: input
+    id: launcher
+    attributes:
+      label: Version du launcher / Launcher version
+      placeholder: "P2Launcher.exe --version → 1.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: Que se passe-t-il ? / What happens?
+      description: Ce que vous avez fait, ce que vous attendiez, ce qui s'est passé. / Steps, expected, actual.
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: Sortie de --check / Output of --check
+      description: "`P2Launcher.exe --check` dans un terminal. Masquez votre nom d'utilisateur si vous le souhaitez. / Hide your user name if you like."
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Journal / Log
+      description: Avancé › Ouvrir le dernier journal (glissez le fichier ici). / Advanced › Open the last log (drop the file here).
+  - type: input
+    id: system
+    attributes:
+      label: Système / System
+      placeholder: "Windows 11, Ryzen 5 5600, manette Xbox"

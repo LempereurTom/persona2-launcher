@@ -2,33 +2,169 @@
 
 **Français** · [English](#english)
 
-> **Statut : en développement.** Rien n'est encore publié ; ne pas distribuer.
+> [!NOTE]
+> **Toujours en développement : le projet évolue selon les retours de la communauté.**
+> Un bug, une faute de traduction, une idée ? [Ouvrez une issue](../../issues/new/choose) ou passez par les [Discussions](../../discussions).
 
-Un launcher PC pour les deux recompilations PSP de Persona 2 réalisées par Saumayd,
-*Innocent Sin* et *Eternal Punishment*, dans une seule application.
+Un launcher PC pour les deux recompilations PSP de *Persona 2* réalisées par **Saumayd**,
+*Innocent Sin* et *Eternal Punishment*, réunies dans une seule application jouable à la manette.
+Vous donnez votre propre image du jeu ; le launcher applique la traduction choisie sur une copie,
+compile le jeu pour Windows et le lance.
 
-- Un écran d'accueil avec les deux jeux, chacun avec son thème. On passe de l'un à l'autre avec une transition animée.
-- Une configuration **indépendante par jeu** : version et patch, graphismes, audio, contrôles, sauvegardes.
-- Un assistant de premier lancement. Vous donnez votre image (ISO, CSO ou CHD) ; il détecte le jeu et l'édition, choisit le patch et compile le jeu en affichant la progression.
-- Un catalogue de patchs de traduction (`patches/catalogue.json`). Chaque patch est téléchargé depuis sa release officielle, vérifié par empreinte SHA-256, puis appliqué à une **copie** de votre image. Quand un patch change de version, le launcher le signale et prépare à nouveau le jeu.
-  - *Innocent Sin* en français : Grimoire du Cœur.
-  - *Eternal Punishment* en anglais (patch de sayucchin) et en français (bêta, `ep-fr/`), reconstruits depuis l'image japonaise. Il faut Python 3 et Pillow de MSYS2 : `pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow`.
-- Vérification des fichiers du jeu, recherche de mises à jour, niveau d'optimisation du code recompilé (-Og à -O2) par jeu.
-- Entièrement utilisable **à la manette** (SDL3 + SDL_GameControllerDB), au clavier et à la souris.
-- Interface traduite en 6 langues (FR, EN, IT, ES, DE, PT-BR) : `launcher/i18n/*.json`.
-- Compatible RecompLauncher :
-  - un seul exe ;
-  - `--prepare` sans fenêtre ;
-  - `--play=is|ep` ;
-  - aucune mise à jour automatique si `RECOMPLAUNCHER=1` ;
-  - écriture uniquement dans `RECOMPLAUNCHER_DATA`.
-  - manifeste `recomplauncher.json` (à la racine du zip de release), validé contre le schéma officiel : une case par traduction, réglages par jeu dans `p2_config.ini` (`[is]` / `[ep]`).
+![Accueil d'Innocent Sin](docs/screenshots/launcher-accueil-is.png)
 
-- Les visuels officiels (illustration `PIC1.PNG`, icône `ICON0.PNG`) sont lus **dans votre propre image** au premier lancement, puis mis en cache dans le dossier de données. À défaut, le launcher affiche un titre typographique.
+## Sommaire
 
-**Aucun jeu n'est fourni.** Le dépôt ne contient ni ISO, ni EBOOT, ni asset Atlus (logo, jaquette, police du jeu). Il vous faut votre propre copie des jeux PSP.
+- [Captures](#captures)
+- [Fonctionnalités](#fonctionnalités)
+- [Prérequis](#prérequis)
+- [Installation pas à pas](#installation-pas-à-pas)
+- [Utilisation : manette et clavier](#utilisation--manette-et-clavier)
+- [Patchs disponibles](#patchs-disponibles)
+- [Textures HD (facultatif)](#textures-hd-facultatif)
+- [FAQ et dépannage](#faq-et-dépannage)
+- [Signaler un bug ou une faute de traduction](#signaler-un-bug-ou-une-faute-de-traduction)
+- [Compiler le launcher](#compiler-le-launcher)
+- [Ligne de commande](#ligne-de-commande)
+- [Crédits](#crédits)
+- [Mentions légales](#mentions-légales)
 
-### Compiler
+## Captures
+
+| | |
+|---|---|
+| ![Accueil d'Eternal Punishment](docs/screenshots/launcher-accueil-ep.png) | ![Transition entre les deux jeux](docs/screenshots/launcher-transition.png) |
+| Accueil d'*Eternal Punishment* | Passage d'un jeu à l'autre |
+| ![Réglages du jeu](docs/screenshots/launcher-hub.png) | ![Version et patch](docs/screenshots/launcher-traductions.png) |
+| Réglages du jeu | Version et patch |
+| ![Graphismes](docs/screenshots/launcher-graphismes.png) | ![Avancé](docs/screenshots/launcher-avance.png) |
+| Graphismes | Avancé : mise à jour de la traduction, optimisation, vérification |
+| ![Assistant de premier lancement](docs/screenshots/launcher-assistant.png) | ![Préparation en cours](docs/screenshots/launcher-preparation.png) |
+| Assistant de premier lancement | Préparation et compilation |
+
+En jeu, *Innocent Sin* (patch du Grimoire du Cœur) et *Eternal Punishment* (traduction française bêta du projet) :
+
+| | |
+|---|---|
+| ![Dialogue d'Innocent Sin en français](docs/screenshots/jeu-is-dialogue-1.png) | ![Dialogue d'Innocent Sin en français](docs/screenshots/jeu-is-dialogue-2.png) |
+| ![Menu d'Innocent Sin en français](docs/screenshots/jeu-is-menu.png) | ![Dialogue d'Eternal Punishment en français](docs/screenshots/jeu-ep-dialogue-1.png) |
+| ![Dialogue d'Eternal Punishment en français](docs/screenshots/jeu-ep-dialogue-2.png) | ![Dialogue d'Eternal Punishment en français](docs/screenshots/jeu-ep-dialogue-3.png) |
+| ![Menu d'Eternal Punishment en français](docs/screenshots/jeu-ep-menu.png) | ![Réglages d'Eternal Punishment en français](docs/screenshots/jeu-ep-reglages.png) |
+
+## Fonctionnalités
+
+- **Les deux jeux dans une seule application**, chacun avec son thème, et une transition animée pour passer de l'un à l'autre.
+- **Réglages indépendants par jeu** : version et patch, graphismes, audio, contrôles, sauvegardes.
+- **Assistant de premier lancement** : vous donnez votre image (ISO, CSO ou CHD), il reconnaît le jeu et l'édition, propose le patch adapté et compile le jeu en affichant la progression.
+- **Catalogue de traductions** : chaque patch est téléchargé depuis sa release officielle, vérifié par empreinte SHA-256, puis appliqué à une **copie** de votre image. L'original n'est jamais modifié.
+- **Mises à jour des traductions** : quand un patch sort en nouvelle version, le launcher le signale (« Mettre à jour la traduction ») et prépare le jeu à nouveau en gardant vos sauvegardes.
+- **Vérification des fichiers** du jeu préparé, avec réparation (recompiler ou préparer à nouveau).
+- **Niveau d'optimisation** du code recompilé, par jeu (-Og, -O1, -O2 ; -O2 par défaut, menus plus fluides).
+- **Manette, clavier et souris** partout (SDL3 et SDL_GameControllerDB), avec le choix des icônes de boutons.
+- **Interface en 6 langues** : français, anglais, italien, espagnol, allemand, portugais du Brésil.
+- **Un seul exe** autonome, sans DLL à installer.
+- Compatible **RecompLauncher** (manifeste `recomplauncher.json`, préparation sans fenêtre, aucune mise à jour automatique dans ce mode).
+
+## Prérequis
+
+- **Windows 10 ou 11**, 64 bits.
+- **Votre propre copie des jeux PSP**, sous forme d'image ISO, CSO ou CHD :
+  - *Innocent Sin* : ULES-01557 (Europe) pour le français ; ULUS-10584 (USA) ou les éditions japonaises en version originale ;
+  - *Eternal Punishment* : ULJM-06081 (Japon) ; les traductions anglaise et française sont construites à partir de cette image.
+- **La recompilation de Saumayd**, [Persona2-PSP-Recomp v1.1](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1), et la chaîne de compilation **MSYS2 UCRT64** qu'elle demande (voir son README). Le launcher cherche MSYS2 dans `C:\msys64` ou dans un dossier `msys64` placé à côté de la recompilation.
+- **Pour *Eternal Punishment* en français seulement** : Python 3 et Pillow de MSYS2. Dans le terminal *MSYS2 UCRT64* :
+  ```sh
+  pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow
+  ```
+- Une connexion internet au premier lancement, pour télécharger les patchs.
+- Environ 15 minutes par jeu pour la première compilation (selon le processeur).
+
+## Installation pas à pas
+
+1. Téléchargez la recompilation de Saumayd et décompressez-la dans un dossier fixe, par exemple `C:\Jeux\Persona2-Recompiler-v1.1`. Installez MSYS2 comme l'explique son README.
+2. Téléchargez `P2Launcher-vX.Y.Z-win64.zip` depuis les [releases](../../releases) et, si vous le souhaitez, vérifiez son empreinte (`.sha256`).
+3. Décompressez-le **à côté** de la recompilation, par exemple dans `C:\Jeux\P2Launcher\`. Le launcher trouve seul un dossier `Persona2-Recompiler-v1.1` placé jusqu'à quatre niveaux au-dessus de lui ; sinon, indiquez son dossier dans *Paramètres › Recompilateur*.
+4. Lancez `P2Launcher.exe`. L'assistant s'ouvre :
+   - choisissez votre image d'*Innocent Sin* et/ou d'*Eternal Punishment* ;
+   - choisissez la langue du jeu (le patch correspondant est proposé) ;
+   - validez : le launcher télécharge le patch, l'applique à une copie de l'image et compile le jeu.
+5. À la fin, choisissez **Jouer**. Les réglages de chaque jeu se trouvent dans *Réglages du jeu*.
+
+Vos données (configuration, cache, jeux préparés, sauvegardes) sont dans `%APPDATA%\Persona2Launcher\Launcher`. Pour une installation portable, placez un fichier `portable.txt` à côté de l'exe.
+
+## Utilisation : manette et clavier
+
+| Action | Manette | Clavier |
+|---|---|---|
+| Naviguer | croix directionnelle, stick gauche | flèches (ou W A S D), Tab |
+| Valider | A / Croix | Entrée, Espace |
+| Retour | B / Rond | Échap, Retour arrière |
+| Changer de jeu, de rubrique | LB / RB (L1 / R1) | touches Q / E |
+| Paramètres | Start / Options | P |
+| Plein écran | | F11, Alt+Entrée |
+
+La souris fonctionne aussi partout. Dans *Paramètres*, vous pouvez mettre Valider à droite (disposition Nintendo) et choisir les icônes de boutons.
+
+**En jeu**, les touches se règlent dans *Réglages du jeu › Contrôles*. La touche **F1** ouvre le menu de la recompilation (affichage, graphismes, audio).
+
+## Patchs disponibles
+
+| Jeu | Langue | Patch | Image demandée | État |
+|---|---|---|---|---|
+| *Innocent Sin* | Français | [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) v0.3.3-beta | ULES-01557 (Europe) | bêta de l'équipe |
+| *Innocent Sin* | Anglais / japonais | version originale | ULUS-10584, ULJM-05759, NPJH-50329 | |
+| *Eternal Punishment* | Anglais | [sayucchin](https://github.com/sayucchin/P2-EP-PSP) v1.0 | ULJM-06081 (Japon) | stable |
+| *Eternal Punishment* | Français | traduction du projet (`ep-fr/`) : dialogues, menus, polices accentuées, images à texte | ULJM-06081 (Japon) | **bêta** |
+| *Eternal Punishment* | Japonais | version originale | ULJM-06081, NPJH-50581 | |
+
+La traduction française d'*Eternal Punishment* est encore en relecture : toute remarque est bienvenue (voir [CONTRIBUTING.md](CONTRIBUTING.md)).
+
+## Textures HD (facultatif)
+
+Le launcher ne fournit ni ne télécharge aucun pack de textures. Pour *Innocent Sin*, vous pouvez installer vous-même :
+
+1. le pack **HD UI for Persona 2 - Innocent Sin** de **Karasu** ([GameBanana](https://gamebanana.com/mods/308752), licence CC BY-NC-ND : à télécharger depuis sa page, pas de redistribution) ;
+2. puis, pour le français, la surcouche HD du **Grimoire du Cœur** (release v0.3.0-beta de leur dépôt), qui remplace les images à texte.
+
+Copiez les fichiers dans `Documents\Persona2\textures\ULES01557\` (la base de Karasu d'abord, la surcouche ensuite), puis activez *Réglages du jeu › Graphismes › Textures HD*.
+
+## FAQ et dépannage
+
+**Le launcher dit « Recompilateur introuvable ».**
+Placez le dossier de la recompilation à côté du launcher, ou indiquez son dossier dans *Paramètres › Recompilateur*. Il doit contenir `source\profiles\p2_common`.
+
+**« MSYS2 est introuvable ».**
+Installez MSYS2 dans `C:\msys64` (ou dans un dossier `msys64` à côté de la recompilation) avec les paquets demandés par le README de Saumayd.
+
+**« Python 3 (MSYS2) » ou « Pillow (MSYS2) » est introuvable.**
+Ils ne servent qu'à *Eternal Punishment* en français. Lancez la commande `pacman` de la section [Prérequis](#prérequis) dans le terminal *MSYS2 UCRT64*.
+
+**Mon image n'est pas reconnue.**
+Vérifiez l'édition (tableau ci-dessus) et donnez l'image d'origine, non patchée.
+
+**La compilation est longue.**
+La première compilation prend 10 à 15 minutes par jeu en -O2. *Avancé › Optimisation du code* permet de choisir -Og, plus rapide à compiler mais moins fluide en jeu.
+
+**« Nouvelle version de la traduction ».**
+*Avancé › Mettre à jour la traduction* prépare le jeu à nouveau depuis votre image ; vos sauvegardes sont gardées.
+
+**Le jeu plante ou un fichier semble abîmé.**
+*Avancé › Vérifier les fichiers* contrôle le jeu préparé et propose la réparation. *Avancé › Ouvrir le dernier journal* donne le journal à joindre à un rapport de bug.
+
+**Où sont mes sauvegardes ?**
+Dans le dossier de chaque jeu préparé (`ms0\PSP\SAVEDATA`). *Réglages du jeu › Sauvegardes* permet d'ouvrir ce dossier, d'importer une sauvegarde PSP et de faire une sauvegarde de secours.
+
+## Signaler un bug ou une faute de traduction
+
+Le projet avance avec vos retours :
+
+- **Bug** du launcher ou du jeu : [modèle « Bug »](../../issues/new?template=bug.yml). Joignez le journal (*Avancé › Ouvrir le dernier journal*) et la sortie de `P2Launcher.exe --check`.
+- **Faute de traduction** (*Eternal Punishment* en français, ou interface du launcher) : [modèle « Erreur de traduction »](../../issues/new?template=traduction.yml), avec une capture si possible. Les fautes du patch d'*Innocent Sin* sont à signaler au [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues).
+- **Idée ou suggestion** : [modèle « Suggestion »](../../issues/new?template=suggestion.yml) ou les [Discussions](../../discussions).
+
+Pour participer (traduction de l'interface, relecture d'*Eternal Punishment*), voir [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Compiler le launcher
 
 Il faut MSYS2 dans l'environnement UCRT64 :
 
@@ -38,66 +174,151 @@ cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-Le résultat est `build/bin/P2Launcher.exe`, un exe autonome lié en statique (environ 12 Mo). Les polices, les traductions, les thèmes et le catalogue y sont embarqués. Un fichier placé à côté de l'exe (`i18n/<langue>.json`, `patches/catalogue.json`) remplace la version embarquée.
+Le résultat est `build/bin/P2Launcher.exe`, un exe autonome lié en statique (environ 12 Mo). Les polices, les traductions, les thèmes et le catalogue y sont embarqués. Un fichier placé à côté de l'exe (`i18n/<langue>.json`, `patches/catalogue.json`) remplace la version embarquée. `tools/make_release.sh` construit le zip de release.
 
-### Ligne de commande
+## Ligne de commande
 
 | Option | Effet |
 |---|---|
 | *(aucune)* | ouvre l'interface |
-| `--prepare --is=<image> [--patch-is=fr] --ep=<image> [--patch-ep=fr]` | prépare et compile, sans fenêtre (progression sur stdout) ; chaque jeu est facultatif |
-| `--play=is\|ep` | lance le jeu préparé, sans fenêtre |
-| `--prepare ... --patch-ep=en` | *Eternal Punishment* en anglais |
+| `--prepare --is=<image> [--patch-is=fr] --ep=<image> [--patch-ep=fr\|en]` | prépare et compile, sans fenêtre (progression sur stdout) ; chaque jeu est facultatif |
 | `--prepare ... --force` | recompile même si le code n'a pas changé |
 | `--prepare ... --stage-only` | prépare seulement le dossier du jeu, sans compiler (tests) |
+| `--play=is\|ep` | lance le jeu préparé, sans fenêtre |
 | `--verify=is\|ep` | vérifie les fichiers du jeu préparé |
 | `--check [--updates]` | affiche l'état : dossiers, recomp, variantes, niveau d'optimisation, patch périmé (et les mises à jour) |
 | `--data=<dossier>` | dossier de données (sinon `RECOMPLAUNCHER_DATA`, puis `portable.txt`, puis `%APPDATA%`) |
+| `--version` | affiche la version |
 
-### Crédits
+## Crédits
 
-- Recompilation PSP de Persona 2 : **Saumayd** (licence MIT).
-- Patch FR d'Innocent Sin : **Grimoire du Cœur** (CC BY-NC-SA 4.0). Il est téléchargé depuis leurs releases, jamais redistribué ici.
-- Patch anglais d'Eternal Punishment : **sayucchin** (eiowlta, Sayucchi, DarTisD). Il est téléchargé depuis son dépôt, jamais redistribué ici.
-- Traduction française d'Eternal Punishment (bêta) : contributeurs du projet (MIT, `ep-fr/`).
-- Travaux de traduction et de rétro-ingénierie de la communauté : **TeamGDB / Yakumo**.
-- Polices sous licence SIL OFL 1.1 : Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans (`launcher/assets/fonts/OFL-*.txt`).
-- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT), libchdr (BSD-3-Clause, images CHD).
+- **Saumayd** : recompilation PSP de *Persona 2* ([Persona2-PSP-Recomp](https://github.com/Saumayd/Persona2-PSP-Recomp), MIT), sans laquelle rien de tout cela n'existerait.
+- **TeamGDB / Yakumo** : travaux de rétro-ingénierie et de traduction sur lesquels s'appuie la recompilation.
+- **Grimoire du Cœur** : traduction française d'*Innocent Sin* (CC BY-NC-SA 4.0) et sa surcouche HD. Téléchargée depuis leurs releases, jamais redistribuée ici.
+- **sayucchin** (eiowlta, Sayucchi, DarTisD) : traduction anglaise d'*Eternal Punishment*. Téléchargée depuis leur dépôt, jamais redistribuée ici.
+- **Karasu** : pack *HD UI for Persona 2* (CC BY-NC-ND), à télécharger soi-même sur GameBanana ; non fourni par le launcher.
+- **Contributeurs du projet** : traduction française d'*Eternal Punishment* (bêta, MIT, `ep-fr/`) et traductions de l'interface.
+- **Polices** (SIL OFL 1.1) : Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
+- **Bibliothèques** : SDL3, SDL3_ttf et SDL_GameControllerDB (zlib), FreeType, HarfBuzz, libpng, zlib, Brotli, bzip2, Graphite2, zstd, nlohmann/json (MIT), libchdr (BSD-3-Clause). Détail et licences : [THIRD-PARTY.md](THIRD-PARTY.md).
+- **Sons** : les sons de l'interface sont synthétisés par le projet. Des sons de Pixabay n'ont servi qu'au prototype et ne sont pas inclus.
 
-Persona est une marque d'Atlus / SEGA. Ce projet n'est ni affilié à Atlus ni approuvé par Atlus.
+## Mentions légales
 
-Licence du launcher : [MIT](LICENSE).
+**Aucun fichier du jeu n'est fourni.** Le dépôt et les releases ne contiennent ni ISO, ni EBOOT, ni asset d'Atlus (logo, jaquette, police, musique). Il vous faut votre propre copie des jeux PSP. Les visuels officiels affichés par le launcher sont lus dans **votre** image et restent sur votre machine.
+
+*Persona*, *Shin Megami Tensei* et les noms associés sont des marques d'Atlus / SEGA. Ce projet est un travail de fans, non commercial, **non affilié à Atlus ni à SEGA** et non approuvé par eux. Les captures d'écran du jeu ne servent qu'à illustrer le projet.
+
+Licence du launcher : [MIT](LICENSE). Les patchs de traduction gardent leurs propres licences.
 
 ---
 
 ## English
 
-> **Status: in development.** Nothing is released yet; do not distribute.
+> [!NOTE]
+> **Still in development: the project evolves with community feedback.**
+> Found a bug, a translation mistake, have an idea? [Open an issue](../../issues/new/choose) or use the [Discussions](../../discussions).
 
-A PC launcher for Saumayd's two Persona 2 PSP recompilations, *Innocent Sin* and *Eternal Punishment*, in a single application.
+A PC launcher for **Saumayd**'s two *Persona 2* PSP recompilations, *Innocent Sin* and
+*Eternal Punishment*, in a single controller-friendly app. You provide your own game image; the
+launcher applies the chosen translation to a copy, builds the game for Windows and starts it.
 
-- A home screen with both games, each with its own theme, and an animated transition between them.
+Screenshots: see the [French section](#captures) above (the launcher is shown in French; it also runs in English and four other languages).
+
+### Features
+
+- **Both games in one app**, each with its own theme, and an animated switch between them.
 - **Separate settings per game**: version and patch, graphics, audio, controls, saves.
-- A first-run wizard. You provide your image (ISO, CSO or CHD); it detects the game and edition, picks the patch and builds the game with a progress screen.
-- A catalogue of translation patches (`patches/catalogue.json`). Each patch is downloaded from its official release, checked by SHA-256 and applied to a **copy** of your image. When a patch gets a new version, the launcher says so and prepares the game again.
-  - *Innocent Sin* in French: Grimoire du Cœur.
-  - *Eternal Punishment* in English (sayucchin's patch) and French (beta, `ep-fr/`), rebuilt from the Japanese image. Needs MSYS2's Python 3 and Pillow: `pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow`.
-- Game file verification, update check, optimisation level of the recompiled code (-Og to -O2) per game.
-- Fully usable with a **controller** (SDL3 + SDL_GameControllerDB), keyboard and mouse.
-- UI in 6 languages (FR, EN, IT, ES, DE, PT-BR): `launcher/i18n/*.json`.
-- RecompLauncher-compatible:
-  - a single exe;
-  - windowless `--prepare`;
-  - `--play=is|ep`;
-  - no auto-update when `RECOMPLAUNCHER=1`;
-  - writes only to `RECOMPLAUNCHER_DATA`.
-  - `recomplauncher.json` manifest (at the root of the release zip), validated against the official schema: one tick per translation, per-game settings in `p2_config.ini` (`[is]` / `[ep]`).
+- **First-run wizard**: give your image (ISO, CSO or CHD); it detects the game and edition, offers the matching patch and builds the game with a progress screen.
+- **Translation catalogue**: each patch is downloaded from its official release, checked by SHA-256 and applied to a **copy** of your image. The original is never modified.
+- **Translation updates**: when a patch gets a new version, the launcher says so ("Update the translation") and prepares the game again, keeping your saves.
+- **File verification** of the prepared game, with a fix (recompile or prepare again).
+- **Optimisation level** of the recompiled code, per game (-Og, -O1, -O2; -O2 by default, smoother menus).
+- **Controller, keyboard and mouse** everywhere (SDL3 and SDL_GameControllerDB), with a choice of button icons.
+- **UI in 6 languages**: French, English, Italian, Spanish, German, Brazilian Portuguese.
+- **A single standalone exe**, no DLL to install.
+- **RecompLauncher**-compatible (`recomplauncher.json` manifest, windowless prepare, no auto-update in that mode).
 
-- Official artwork (`PIC1.PNG` illustration, `ICON0.PNG` icon) is read **from your own image** on first run and cached in the data folder. Without it, the launcher shows a typographic title.
+### Requirements
 
-**No game is included.** The repository holds no ISO, EBOOT or Atlus asset (logo, cover art, game font). You need your own copy of the PSP games.
+- **Windows 10 or 11**, 64-bit.
+- **Your own copy of the PSP games**, as an ISO, CSO or CHD image:
+  - *Innocent Sin*: ULES-01557 (Europe) for French; ULUS-10584 (USA) or the Japanese editions untranslated;
+  - *Eternal Punishment*: ULJM-06081 (Japan); the English and French translations are built from that image.
+- **Saumayd's recompilation**, [Persona2-PSP-Recomp v1.1](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1), and the **MSYS2 UCRT64** toolchain it needs (see its README). The launcher looks for MSYS2 in `C:\msys64` or in an `msys64` folder next to the recompilation.
+- **For *Eternal Punishment* in French only**: MSYS2's Python 3 and Pillow. In the *MSYS2 UCRT64* terminal:
+  ```sh
+  pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow
+  ```
+- An internet connection on first run, to download the patches.
+- About 15 minutes per game for the first build (depends on the CPU).
 
-### Building
+### Step-by-step installation
+
+1. Download Saumayd's recompilation and unzip it into a permanent folder, e.g. `C:\Games\Persona2-Recompiler-v1.1`. Install MSYS2 as its README explains.
+2. Download `P2Launcher-vX.Y.Z-win64.zip` from the [releases](../../releases) and check its hash (`.sha256`) if you like.
+3. Unzip it **next to** the recompilation, e.g. into `C:\Games\P2Launcher\`. The launcher finds a `Persona2-Recompiler-v1.1` folder up to four levels above itself; otherwise set it in *Settings › Recompiler*.
+4. Start `P2Launcher.exe`. The wizard opens:
+   - pick your *Innocent Sin* and/or *Eternal Punishment* image;
+   - pick the game language (the matching patch is offered);
+   - confirm: the launcher downloads the patch, applies it to a copy of the image and builds the game.
+5. When it is done, choose **Play**. Each game's settings are under *Game settings*.
+
+Your data (settings, cache, prepared games, saves) lives in `%APPDATA%\Persona2Launcher\Launcher`. For a portable install, put a `portable.txt` file next to the exe.
+
+### Controls: controller and keyboard
+
+| Action | Controller | Keyboard |
+|---|---|---|
+| Navigate | D-pad, left stick | arrows (or WASD), Tab |
+| Confirm | A / Cross | Enter, Space |
+| Back | B / Circle | Esc, Backspace |
+| Switch game, switch tab | LB / RB (L1 / R1) | Q / E |
+| Settings | Start / Options | P |
+| Fullscreen | | F11, Alt+Enter |
+
+The mouse works everywhere too. In *Settings* you can put Confirm on the right (Nintendo layout) and choose the button icons.
+
+**In game**, keys are set in *Game settings › Controls*. **F1** opens the recompilation's menu (display, graphics, audio).
+
+### Available patches
+
+| Game | Language | Patch | Image needed | Status |
+|---|---|---|---|---|
+| *Innocent Sin* | French | [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) v0.3.3-beta | ULES-01557 (Europe) | team's beta |
+| *Innocent Sin* | English / Japanese | original game | ULUS-10584, ULJM-05759, NPJH-50329 | |
+| *Eternal Punishment* | English | [sayucchin](https://github.com/sayucchin/P2-EP-PSP) v1.0 | ULJM-06081 (Japan) | stable |
+| *Eternal Punishment* | French | this project's translation (`ep-fr/`): dialogue, menus, accented fonts, text images | ULJM-06081 (Japan) | **beta** |
+| *Eternal Punishment* | Japanese | original game | ULJM-06081, NPJH-50581 | |
+
+### HD textures (optional)
+
+The launcher neither ships nor downloads any texture pack. For *Innocent Sin* you can install yourself:
+
+1. **Karasu**'s **HD UI for Persona 2 - Innocent Sin** ([GameBanana](https://gamebanana.com/mods/308752), CC BY-NC-ND licence: download it from its page, no redistribution);
+2. then, for French, the **Grimoire du Cœur** HD overlay (v0.3.0-beta release of their repository), which replaces the text images.
+
+Copy the files into `Documents\Persona2\textures\ULES01557\` (Karasu's base first, then the overlay) and turn on *Game settings › Graphics › HD textures*.
+
+### FAQ and troubleshooting
+
+- **"Recompiler not found"**: put the recompilation folder next to the launcher or set it in *Settings › Recompiler*. It must contain `source\profiles\p2_common`.
+- **"MSYS2 not found"**: install MSYS2 in `C:\msys64` (or an `msys64` folder next to the recompilation) with the packages listed in Saumayd's README.
+- **"Python 3 (MSYS2)" or "Pillow (MSYS2)" not found**: only needed for *Eternal Punishment* in French; run the `pacman` command from [Requirements](#requirements).
+- **My image is not recognised**: check the edition (table above) and give the untouched original image.
+- **The build is long**: the first build takes 10 to 15 minutes per game at -O2. *Advanced › Code optimisation* offers -Og, faster to build but less smooth in game.
+- **"New translation version"**: *Advanced › Update the translation* prepares the game again from your image; saves are kept.
+- **The game crashes or a file looks broken**: *Advanced › Verify files* checks the prepared game and offers a fix; *Advanced › Open the last log* gives the log to attach to a bug report.
+- **Where are my saves?** In each prepared game's folder (`ms0\PSP\SAVEDATA`); *Game settings › Saves* opens that folder, imports a PSP save and makes a backup.
+
+### Reporting a bug or a translation mistake
+
+- **Bug**: [Bug template](../../issues/new?template=bug.yml), with the log and the output of `P2Launcher.exe --check`.
+- **Translation mistake** (*Eternal Punishment* French, or the launcher UI): [Translation template](../../issues/new?template=traduction.yml). Mistakes in the *Innocent Sin* patch go to [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues).
+- **Idea**: [Suggestion template](../../issues/new?template=suggestion.yml) or the [Discussions](../../discussions).
+
+To help (UI translation, *Eternal Punishment* proofreading), see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+### Building the launcher
 
 You need MSYS2 with the UCRT64 environment:
 
@@ -107,32 +328,38 @@ cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
 cmake --build build
 ```
 
-This produces `build/bin/P2Launcher.exe`, a standalone static exe (about 12 MB). Fonts, translations, themes and the catalogue are embedded in it. A file next to the exe (`i18n/<lang>.json`, `patches/catalogue.json`) overrides the embedded copy.
+This produces `build/bin/P2Launcher.exe`, a standalone static exe (about 12 MB) with fonts, translations, themes and the catalogue embedded. A file next to the exe (`i18n/<lang>.json`, `patches/catalogue.json`) overrides the embedded copy. `tools/make_release.sh` builds the release zip.
 
 ### Command line
 
 | Option | Effect |
 |---|---|
 | *(none)* | opens the UI |
-| `--prepare --is=<image> [--patch-is=fr] --ep=<image> [--patch-ep=fr]` | prepares and builds, no window (progress on stdout); each game is optional |
-| `--play=is\|ep` | starts the prepared game, no window |
-| `--prepare ... --patch-ep=en` | *Eternal Punishment* in English |
+| `--prepare --is=<image> [--patch-is=fr] --ep=<image> [--patch-ep=fr\|en]` | prepares and builds, no window (progress on stdout); each game is optional |
 | `--prepare ... --force` | recompiles even if the code did not change |
 | `--prepare ... --stage-only` | prepares the game folder only, no compilation (tests) |
+| `--play=is\|ep` | starts the prepared game, no window |
 | `--verify=is\|ep` | checks the files of the prepared game |
 | `--check [--updates]` | prints the state: folders, recomp, variants, optimisation level, outdated patch (and updates) |
 | `--data=<folder>` | data folder (otherwise `RECOMPLAUNCHER_DATA`, then `portable.txt`, then `%APPDATA%`) |
+| `--version` | prints the version |
 
 ### Credits
 
-- Persona 2 PSP recompilation: **Saumayd** (MIT).
-- Innocent Sin French patch: **Grimoire du Cœur** (CC BY-NC-SA 4.0). It is downloaded from their releases and never redistributed here.
-- Eternal Punishment English patch: **sayucchin** (eiowlta, Sayucchi, DarTisD). It is downloaded from its repository and never redistributed here.
-- Eternal Punishment French translation (beta): project contributors (MIT, `ep-fr/`).
-- Community translation and reverse-engineering work: **TeamGDB / Yakumo**.
-- Fonts under the SIL OFL 1.1: Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
-- SDL3, SDL3_ttf, SDL_GameControllerDB (zlib), nlohmann/json (MIT), libchdr (BSD-3-Clause, CHD images).
+- **Saumayd**: the *Persona 2* PSP recompilation ([Persona2-PSP-Recomp](https://github.com/Saumayd/Persona2-PSP-Recomp), MIT), without which none of this would exist.
+- **TeamGDB / Yakumo**: reverse-engineering and translation work the recompilation builds on.
+- **Grimoire du Cœur**: *Innocent Sin* French translation (CC BY-NC-SA 4.0) and its HD overlay. Downloaded from their releases, never redistributed here.
+- **sayucchin** (eiowlta, Sayucchi, DarTisD): *Eternal Punishment* English translation. Downloaded from their repository, never redistributed here.
+- **Karasu**: *HD UI for Persona 2* pack (CC BY-NC-ND), to download yourself from GameBanana; not provided by the launcher.
+- **Project contributors**: *Eternal Punishment* French translation (beta, MIT, `ep-fr/`) and UI translations.
+- **Fonts** (SIL OFL 1.1): Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
+- **Libraries**: SDL3, SDL3_ttf and SDL_GameControllerDB (zlib), FreeType, HarfBuzz, libpng, zlib, Brotli, bzip2, Graphite2, zstd, nlohmann/json (MIT), libchdr (BSD-3-Clause). Details and licences: [THIRD-PARTY.md](THIRD-PARTY.md).
+- **Sounds**: the UI sounds are synthesised by the project. Pixabay sounds were only used for the prototype and are not included.
 
-Persona is a trademark of Atlus / SEGA. This project is not affiliated with or endorsed by Atlus.
+### Legal
 
-Launcher licence: [MIT](LICENSE).
+**No game file is included.** The repository and releases hold no ISO, EBOOT or Atlus asset (logo, cover art, font, music). You need your own copy of the PSP games. The official artwork the launcher shows is read from **your** image and stays on your machine.
+
+*Persona*, *Shin Megami Tensei* and related names are trademarks of Atlus / SEGA. This is a non-commercial fan project, **not affiliated with or endorsed by Atlus or SEGA**. Game screenshots are only used to illustrate the project.
+
+Launcher licence: [MIT](LICENSE). Translation patches keep their own licences.

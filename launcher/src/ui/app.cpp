@@ -8,6 +8,7 @@
 
 #include "art.h"
 #include "catalogue.h"
+#include "cli.h"
 #include "i18n.h"
 #include "paths.h"
 #include "recomp.h"
@@ -800,6 +801,13 @@ void App::frame() {
     SDL_RenderFillRect(g.r, &t);
     SDL_RenderFillRect(g.r, &b);
   }
+  if (!shot_path.empty()) {
+    if (SDL_Surface* s = SDL_RenderReadPixels(g.r, nullptr)) {
+      SDL_SaveBMP(s, shot_path.c_str());
+      SDL_DestroySurface(s);
+    }
+    shot_path.clear();
+  }
   SDL_RenderPresent(g.r);
   live = widgets;
   // keep focus valid
@@ -1152,6 +1160,73 @@ void App::launch_game(GameId gid) {
 }
 
 // --- main loop --------------------------------------------------------------------------
+
+int App::shots(SDL_Window* w, SDL_Renderer* r, const std::string& dir) {
+  win = w;
+  g.r = r;
+  text::init(r);
+  in.init();
+  audio::init();
+  audio::set_enabled(false);
+  clock().reduced = false;
+  th[0] = load_theme("theme_is");
+  th[1] = load_theme("theme_ep");
+  SDL_SetWindowSize(win, 1280, 720);
+  g.begin(win);
+  refresh_art(GameId::IS);
+  refresh_art(GameId::EP);
+  game = GameId::IS;
+  seam.snap(0.f);
+  clock().now = 100000;
+  enter_t0 = clock().now;
+  auto settle = [&](int ms) {
+    for (int t = 0; t < ms; t += 16) {
+      clock().now += 16;
+      frame();
+    }
+  };
+  auto shot = [&](const char* name) {
+    clock().now += 16;
+    shot_path = dir + "/" + name + ".bmp";
+    frame();
+    cli_out(std::string("shot ") + name);
+  };
+  settle(2500);
+  shot("launcher-accueil-is");
+  switch_game(GameId::EP);
+  settle(330);
+  shot("launcher-transition");
+  settle(2500);
+  shot("launcher-accueil-ep");
+  open_hub(0);
+  settle(1500);
+  shot("launcher-hub");
+  open_hub(1);
+  settle(1500);
+  shot("launcher-traductions");
+  open_hub(2);
+  settle(1500);
+  shot("launcher-graphismes");
+  open_hub(6);
+  settle(1500);
+  shot("launcher-avance");
+  switch_game(GameId::IS);
+  settle(1500);
+  start_wizard(false);
+  settle(1500);
+  shot("launcher-assistant");
+  wiz.patch_id = "is-fr";
+  wiz.step = 3;
+  wiz.job = std::make_shared<PrepareJob>();
+  wiz.job->step = 3;
+  wiz.job->step_progress = .55;
+  wiz.job->funcs_done = 9412;
+  wiz.job->funcs_total = 15876;
+  wiz.job->started_ms = (long long)SDL_GetTicks() - 300000;
+  settle(1500);
+  shot("launcher-preparation");
+  return 0;
+}
 
 int App::run(SDL_Window* w, SDL_Renderer* r) {
   win = w;

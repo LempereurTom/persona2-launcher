@@ -2,7 +2,9 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](https://semver.org/).
 
-## [1.0.0] - unreleased
+## [1.0.0] - 2026-12-05
+
+> Still in development: the project evolves with community feedback.
 
 First public version of the launcher for Saumayd's PSP recompilations of Persona 2
 (*Innocent Sin* and *Eternal Punishment*).
@@ -41,3 +43,10 @@ First public version of the launcher for Saumayd's PSP recompilations of Persona
 - Command line: `--prepare` (no window, `--force`, `--stage-only`), `--play=is|ep`, `--verify=is|ep`,
   `--check [--updates]` (also shows the optimisation level and outdated patches); with
   `RECOMPLAUNCHER=1`, writes only to `RECOMPLAUNCHER_DATA` and never checks for updates.
+
+### Documentation and community
+- README rewritten in French and English: screenshots, requirements, step-by-step install,
+  controls, patches per game and language, optional HD textures, FAQ, credits and legal notice.
+- Issue templates (bug, translation mistake, suggestion), `CONTRIBUTING.md` (UI translation,
+  *Eternal Punishment* French proofreading), GitHub Discussions.
+- `--shots=<dir>` (development): renders the launcher screens used in the README.

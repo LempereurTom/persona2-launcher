@@ -1,0 +1,17 @@
+name: Suggestion
+description: Une idée pour améliorer le launcher / An idea to improve the launcher
+title: "[Suggestion] "
+labels: [suggestion]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Votre idée / Your idea
+      description: Ce que vous aimeriez voir, et pourquoi. / What you would like, and why.
+    validations:
+      required: true
+  - type: textarea
+    id: more
+    attributes:
+      label: Détails / Details
+      description: Exemples, captures, autres projets qui le font. / Examples, screenshots, projects doing it.

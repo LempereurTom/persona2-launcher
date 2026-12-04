@@ -1,0 +1,42 @@
+name: Erreur de traduction / Translation mistake
+description: Faute, contresens, texte coupé ou non traduit / Typo, mistranslation, cut or untranslated text
+title: "[Traduction] "
+labels: [traduction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pour **Innocent Sin en français**, le patch vient du Grimoire du Cœur : signalez-le plutôt [chez eux](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP/issues).
+        Ici : **Eternal Punishment en français** (bêta du projet) et **l'interface du launcher** (toutes langues).
+  - type: dropdown
+    id: where
+    attributes:
+      label: Où ? / Where?
+      options: [Eternal Punishment FR - dialogue, Eternal Punishment FR - menu ou objet, Eternal Punishment FR - image à texte, Interface du launcher / Launcher UI]
+    validations:
+      required: true
+  - type: input
+    id: lang
+    attributes:
+      label: Langue / Language
+      placeholder: "fr, en, it, es, de, pt-BR"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: Texte actuel / Current text
+      description: Recopiez le texte tel qu'il apparaît. / Copy the text as shown.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposition / Suggested text
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Contexte / Context
+      description: Lieu, personnage, moment de l'histoire, capture d'écran. / Place, character, story point, screenshot.

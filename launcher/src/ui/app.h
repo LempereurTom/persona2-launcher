@@ -90,6 +90,9 @@ struct Launching {
 class App {
  public:
   int run(SDL_Window* win, SDL_Renderer* r);
+  // Dev: renders a fixed tour of the screens into DIR/<name>.bmp (hidden window, simulated clock).
+  int shots(SDL_Window* win, SDL_Renderer* r, const std::string& dir);
+  std::string shot_path;  // set: the next frame is saved there before it is presented
 
   // --- shared state used by screens ---
   SDL_Window* win = nullptr;

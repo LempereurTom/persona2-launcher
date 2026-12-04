@@ -32,6 +32,15 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
   if (a.has("verify")) return cli_verify(a);
 
   SDL_SetHint(SDL_HINT_JOYSTICK_ALLOW_BACKGROUND_EVENTS, "0");
+  if (a.has("shots")) {  // dev: screenshots of the UI for the README
+    if (!SDL_Init(SDL_INIT_VIDEO)) return 1;
+    SDL_Window* w = SDL_CreateWindow("P2 shots", 1280, 720, SDL_WINDOW_HIDDEN);
+    SDL_Renderer* rr = w ? SDL_CreateRenderer(w, nullptr) : nullptr;
+    if (!rr) return 2;
+    int rc = ui::app().shots(w, rr, a.get("shots"));
+    SDL_Quit();
+    return rc;
+  }
   if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD | SDL_INIT_AUDIO)) return 1;
   SDL_Window* win = SDL_CreateWindow("Persona 2 Launcher", 1280, 720,
                                      SDL_WINDOW_RESIZABLE | SDL_WINDOW_HIDDEN | SDL_WINDOW_HIGH_PIXEL_DENSITY);
