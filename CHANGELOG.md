@@ -27,7 +27,8 @@ First public version of the launcher for Saumayd's PSP recompilations of Persona
   - *Eternal Punishment*, English: sayucchin's patch, rebuilt from the Japanese image by our pipeline.
   - *Eternal Punishment*, French (beta): dialogue (360 scripts), menus (2 905 ENG.BIN strings),
     accented glyphs in both fonts, and the 26 text images, redrawn from the player's own image.
-    Needs Python 3 and Pillow from MSYS2.
+    Needs Python 3 and Pillow from MSYS2. Translated with an AI (Claude) from the Japanese, following
+    Grimoire du Cœur's glossary; awaits community proofreading. Text under CC BY-NC-SA 4.0, code under MIT.
 - File verification (`.p2manifest`), with a fix: recompile or prepare again.
 - New patch versions are detected: a game prepared from an older patch (or older French layer)
   shows "Update the translation", which prepares it again and keeps the saves.

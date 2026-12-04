@@ -114,10 +114,13 @@ La souris fonctionne aussi partout. Dans *Paramètres*, vous pouvez mettre Valid
 | *Innocent Sin* | Français | [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) v0.3.3-beta | ULES-01557 (Europe) | bêta de l'équipe |
 | *Innocent Sin* | Anglais / japonais | version originale | ULUS-10584, ULJM-05759, NPJH-50329 | |
 | *Eternal Punishment* | Anglais | [sayucchin](https://github.com/sayucchin/P2-EP-PSP) v1.0 | ULJM-06081 (Japon) | stable |
-| *Eternal Punishment* | Français | traduction du projet (`ep-fr/`) : dialogues, menus, polices accentuées, images à texte | ULJM-06081 (Japon) | **bêta** |
+| *Eternal Punishment* | Français | traduction du projet (`ep-fr/`) : dialogues, menus, polices accentuées, images à texte | ULJM-06081 (Japon) | **bêta**, à relire |
 | *Eternal Punishment* | Japonais | version originale | ULJM-06081, NPJH-50581 | |
 
-La traduction française d'*Eternal Punishment* est encore en relecture : toute remarque est bienvenue (voir [CONTRIBUTING.md](CONTRIBUTING.md)).
+> [!IMPORTANT]
+> **La traduction française d'*Eternal Punishment* a été faite avec une IA (Claude)**, directement d'après le texte japonais, en suivant le glossaire de la traduction d'*Innocent Sin* du Grimoire du Cœur (noms, termes, sorts). Elle n'a pas encore été relue par des humains : elle **attend la relecture de la communauté**. Signalez toute faute ou maladresse (voir [CONTRIBUTING.md](CONTRIBUTING.md)).
+>
+> Ce texte (`ep-fr/text/`) est sous licence **CC BY-NC-SA 4.0**, comme le glossaire qu'il reprend ; le code du projet reste sous MIT.
 
 ## Textures HD (facultatif)
 
@@ -197,7 +200,8 @@ Le résultat est `build/bin/P2Launcher.exe`, un exe autonome lié en statique (e
 - **Grimoire du Cœur** : traduction française d'*Innocent Sin* (CC BY-NC-SA 4.0) et sa surcouche HD. Téléchargée depuis leurs releases, jamais redistribuée ici.
 - **sayucchin** (eiowlta, Sayucchi, DarTisD) : traduction anglaise d'*Eternal Punishment*. Téléchargée depuis leur dépôt, jamais redistribuée ici.
 - **Karasu** : pack *HD UI for Persona 2* (CC BY-NC-ND), à télécharger soi-même sur GameBanana ; non fourni par le launcher.
-- **Contributeurs du projet** : traduction française d'*Eternal Punishment* (bêta, MIT, `ep-fr/`) et traductions de l'interface.
+- **Traduction française d'*Eternal Punishment*** (bêta) : faite avec une IA (Claude) d'après le japonais, en suivant le glossaire du Grimoire du Cœur ; texte sous CC BY-NC-SA 4.0 (`ep-fr/text/LICENSE`), outils sous MIT. Relecture humaine attendue.
+- **Contributeurs du projet** : traductions de l'interface et relectures.
 - **Polices** (SIL OFL 1.1) : Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
 - **Bibliothèques** : SDL3, SDL3_ttf et SDL_GameControllerDB (zlib), FreeType, HarfBuzz, libpng, zlib, Brotli, bzip2, Graphite2, zstd, nlohmann/json (MIT), libchdr (BSD-3-Clause). Détail et licences : [THIRD-PARTY.md](THIRD-PARTY.md).
 - **Sons** : les sons de l'interface sont synthétisés par le projet. Des sons de Pixabay n'ont servi qu'au prototype et ne sont pas inclus.
@@ -208,7 +212,7 @@ Le résultat est `build/bin/P2Launcher.exe`, un exe autonome lié en statique (e
 
 *Persona*, *Shin Megami Tensei* et les noms associés sont des marques d'Atlus / SEGA. Ce projet est un travail de fans, non commercial, **non affilié à Atlus ni à SEGA** et non approuvé par eux. Les captures d'écran du jeu ne servent qu'à illustrer le projet.
 
-Licence du launcher : [MIT](LICENSE). Les patchs de traduction gardent leurs propres licences.
+Licence du launcher et du code : [MIT](LICENSE). Texte français d'*Eternal Punishment* : [CC BY-NC-SA 4.0](ep-fr/text/LICENSE). Les patchs de traduction téléchargés gardent leurs propres licences.
 
 ---
 
@@ -287,7 +291,12 @@ The mouse works everywhere too. In *Settings* you can put Confirm on the right (
 | *Innocent Sin* | French | [Grimoire du Cœur](https://github.com/Grimoire-du-Coeur/P2-IS-FR-PSP) v0.3.3-beta | ULES-01557 (Europe) | team's beta |
 | *Innocent Sin* | English / Japanese | original game | ULUS-10584, ULJM-05759, NPJH-50329 | |
 | *Eternal Punishment* | English | [sayucchin](https://github.com/sayucchin/P2-EP-PSP) v1.0 | ULJM-06081 (Japan) | stable |
-| *Eternal Punishment* | French | this project's translation (`ep-fr/`): dialogue, menus, accented fonts, text images | ULJM-06081 (Japan) | **beta** |
+| *Eternal Punishment* | French | this project's translation (`ep-fr/`): dialogue, menus, accented fonts, text images | ULJM-06081 (Japan) | **beta**, needs proofreading |
+
+> [!IMPORTANT]
+> **The *Eternal Punishment* French translation was made with an AI (Claude)**, straight from the Japanese script, following the glossary of Grimoire du Cœur's *Innocent Sin* translation (names, terms, spells). It has not been proofread by humans yet and **awaits community proofreading**. Please report any mistake (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+>
+> This text (`ep-fr/text/`) is under **CC BY-NC-SA 4.0**, like the glossary it follows; the project's code stays under MIT.
 | *Eternal Punishment* | Japanese | original game | ULJM-06081, NPJH-50581 | |
 
 ### HD textures (optional)
@@ -351,7 +360,8 @@ This produces `build/bin/P2Launcher.exe`, a standalone static exe (about 12 MB) 
 - **Grimoire du Cœur**: *Innocent Sin* French translation (CC BY-NC-SA 4.0) and its HD overlay. Downloaded from their releases, never redistributed here.
 - **sayucchin** (eiowlta, Sayucchi, DarTisD): *Eternal Punishment* English translation. Downloaded from their repository, never redistributed here.
 - **Karasu**: *HD UI for Persona 2* pack (CC BY-NC-ND), to download yourself from GameBanana; not provided by the launcher.
-- **Project contributors**: *Eternal Punishment* French translation (beta, MIT, `ep-fr/`) and UI translations.
+- ***Eternal Punishment* French translation** (beta): made with an AI (Claude) from the Japanese, following Grimoire du Cœur's glossary; text under CC BY-NC-SA 4.0 (`ep-fr/text/LICENSE`), tools under MIT. Human proofreading wanted.
+- **Project contributors**: UI translations and proofreading.
 - **Fonts** (SIL OFL 1.1): Anton, Barlow, Barlow Condensed, Dela Gothic One, Noto Sans.
 - **Libraries**: SDL3, SDL3_ttf and SDL_GameControllerDB (zlib), FreeType, HarfBuzz, libpng, zlib, Brotli, bzip2, Graphite2, zstd, nlohmann/json (MIT), libchdr (BSD-3-Clause). Details and licences: [THIRD-PARTY.md](THIRD-PARTY.md).
 - **Sounds**: the UI sounds are synthesised by the project. Pixabay sounds were only used for the prototype and are not included.
@@ -362,4 +372,4 @@ This produces `build/bin/P2Launcher.exe`, a standalone static exe (about 12 MB) 
 
 *Persona*, *Shin Megami Tensei* and related names are trademarks of Atlus / SEGA. This is a non-commercial fan project, **not affiliated with or endorsed by Atlus or SEGA**. Game screenshots are only used to illustrate the project.
 
-Launcher licence: [MIT](LICENSE). Translation patches keep their own licences.
+Launcher and code licence: [MIT](LICENSE). *Eternal Punishment* French text: [CC BY-NC-SA 4.0](ep-fr/text/LICENSE). Downloaded translation patches keep their own licences.

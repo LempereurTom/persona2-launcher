@@ -110,5 +110,8 @@ data is the same and only the compression and the edge pixels of the French word
 
 ## Licence
 
-Code and French text: MIT (see `LICENSE` at the repository root). The English patch keeps its authors'
-terms, and the game data stays the property of Atlus.
+Code (`*.py`, `p2tools/`): MIT (see `LICENSE` at the repository root). French text (`text/*.txt`):
+**CC BY-NC-SA 4.0** (`text/LICENSE`), because it follows the glossary of Grimoire du Cœur's
+*Innocent Sin* translation, under the same licence. The text was translated from the Japanese script
+with an AI (Claude) and awaits human proofreading by the community. The English patch keeps its
+authors' terms, and the game data stays the property of Atlus.

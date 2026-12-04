@@ -13,7 +13,8 @@ trademark of Atlus / SEGA; this project is neither affiliated with nor endorsed 
 | Persona2-PSP-Recomp | Saumayd (with TeamGDB / Yakumo's research) | MIT | Recompilation driven by the launcher, downloaded from its releases |
 | *Innocent Sin* French patch | Grimoire du Cœur | CC BY-NC-SA 4.0 | Downloaded from their releases, checked by SHA-256, never redistributed |
 | *Eternal Punishment* English patch | sayucchin (eiowlta, Sayucchi, DarTisD) | Their own terms | Downloaded from its official repository, checked by SHA-256, never redistributed |
-| *Eternal Punishment* French translation | persona2-launcher contributors | MIT | Text embedded in the exe (`ep-fr-README.md`); images redrawn from the player's copy |
+| *Eternal Punishment* French translation (text) | persona2-launcher contributors, translated from the Japanese with an AI (Claude), following Grimoire du Cœur's glossary | CC BY-NC-SA 4.0 (`ep-fr-text-LICENSE.txt`) | Text embedded in the exe; awaits community proofreading |
+| *Eternal Punishment* French build tools | persona2-launcher contributors | MIT | Python code embedded in the exe (`ep-fr-README.md`); text images redrawn from the player's copy |
 
 ## Fonts (embedded in the exe)
 

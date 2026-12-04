@@ -27,7 +27,7 @@ Une nouvelle langue doit aussi être ajoutée à la liste des langues du launche
 
 ## Relire la traduction française d'*Eternal Punishment*
 
-La traduction est en **bêta**. Le plus utile : jouer, noter les fautes, contresens, répliques coupées ou non traduites, et les signaler avec le modèle « Erreur de traduction » (lieu, personnage, capture).
+La traduction est en **bêta** : elle a été faite avec une IA (Claude) d'après le japonais, en suivant le glossaire du Grimoire du Cœur, et n'a pas encore été relue par des humains. Le texte est sous **CC BY-NC-SA 4.0** (`ep-fr/text/LICENSE`) : en proposant une correction, vous acceptez qu'elle soit publiée sous cette licence. Le plus utile : jouer, noter les fautes, contresens, répliques coupées ou non traduites, et les signaler avec le modèle « Erreur de traduction » (lieu, personnage, capture).
 
 Pour proposer directement une correction :
 
@@ -84,7 +84,7 @@ A new language also has to be added to the launcher's language list: mention it 
 
 ### Proofreading the *Eternal Punishment* French translation
 
-The translation is a **beta**. Most useful: play, note typos, mistranslations, cut or untranslated lines, and report them with the "Translation mistake" template (place, character, screenshot).
+The translation is a **beta**: it was made with an AI (Claude) from the Japanese, following Grimoire du Cœur's glossary, and has not been proofread by humans yet. The text is under **CC BY-NC-SA 4.0** (`ep-fr/text/LICENSE`): by suggesting a fix you agree to its publication under that licence. Most useful: play, note typos, mistranslations, cut or untranslated lines, and report them with the "Translation mistake" template (place, character, screenshot).
 
 To suggest a fix directly:
 
