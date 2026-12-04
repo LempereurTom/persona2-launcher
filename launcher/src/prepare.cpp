@@ -6,6 +6,8 @@
 #include <cstdio>
 #include <cstring>
 #include <fstream>
+#include <algorithm>
+#include <nlohmann/json.hpp>
 #include <regex>
 
 #include "epfr.h"
@@ -16,6 +18,51 @@
 #include "verify.h"
 
 namespace p2 {
+
+// --------------------------------------------------------------------------- optimisation level
+// Default compile times (s) per level, replaced by the last measured one (cache/compile_times.json).
+static const int kCompileEstimate[3] = {180, 300, 480};
+
+std::string opt_flag(int level) { return level == 1 ? "1" : level == 2 ? "2" : "g"; }
+
+// .p2launcher-code = "<code hash> O<level>"; a marker without level was written by launchers that
+// always built with -Og; "O?" marks an adopted exe of unknown level (never rebuilt for its level).
+static void read_marker(GameId g, std::string* code, std::string* flag) {
+  std::string m;
+  read_file(recomp().build_dir(g) / "bin" / ".p2launcher-code", m);
+  m = trim(m);
+  size_t sp = m.find(" O");
+  *code = trim(m.substr(0, sp));
+  *flag = code->empty() ? "" : sp == std::string::npos ? "g" : trim(m.substr(sp + 2));
+}
+
+std::string built_opt_flag(GameId g) {
+  if (!recomp().ok() || !recomp().built(g)) return "";
+  std::string code, flag;
+  read_marker(g, &code, &flag);
+  return flag.empty() ? "?" : flag;
+}
+
+static nlohmann::json compile_times() {
+  std::string t;
+  nlohmann::json j;
+  if (read_file(paths().cache() / "compile_times.json", t)) j = nlohmann::json::parse(t, nullptr, false);
+  return j.is_object() ? j : nlohmann::json::object();
+}
+
+int compile_estimate_s(GameId g, int level) {
+  level = std::clamp(level, 0, 2);
+  auto j = compile_times();
+  std::string k = std::string(gid_str(g)) + "_O" + opt_flag(level);
+  if (j.contains(k) && j[k].is_number_integer() && j[k].get<int>() > 0) return j[k].get<int>();
+  return kCompileEstimate[level];
+}
+
+static void record_compile_time(GameId g, const std::string& flag, int secs) {
+  auto j = compile_times();
+  j[std::string(gid_str(g)) + "_O" + flag] = secs;
+  write_file_atomic(paths().cache() / "compile_times.json", j.dump(1));
+}
 
 static long long now_ms() {
   return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch())
@@ -312,12 +359,13 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
   }
   // 3-5. recompile if the code changed ----------------------------------------------
   fs::path marker = rc.build_dir(g) / "bin" / ".p2launcher-code";
-  std::string built_code;
-  read_file(marker, built_code);
-  built_code = trim(built_code);
+  std::string built_code, built_flag;
+  read_marker(g, &built_code, &built_flag);
+  std::string flag = opt_flag(store().cfg(g).get("l_optlevel"));
   bool have_exe = rc.built(g);
-  bool need = req.force_rebuild || !have_exe || (!built_code.empty() && built_code != code_hash);
-  if (have_exe && built_code.empty() && !req.force_rebuild) write_file_atomic(marker, code_hash);  // adopt
+  bool need = req.force_rebuild || !have_exe ||
+              (!built_code.empty() && (built_code != code_hash || (built_flag != "?" && built_flag != flag)));
+  if (have_exe && built_code.empty() && !req.force_rebuild) write_file_atomic(marker, code_hash + " O?");  // adopt
   ProcOptions bo = base;
   bo.cwd = rc.source();
   std::string ccache = getenv_str("CCACHE_DIR");
@@ -327,12 +375,14 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
   std::string ucrt = rc.msys.empty() ? "" : pathstr(rc.msys / "ucrt64");
   std::vector<std::string> cfg = {"cmake", "-S", pathstr(rc.source()), "-B", bdir, "-G", "Ninja",
                                   "-DCMAKE_BUILD_TYPE=Release", std::string("-DPSPRECOMP_PROFILE=") + gid_profile(g),
-                                  "-DPSPRECOMP_GENERATED_OPT_LEVEL=g", "-DPSPRECOMP_GENERATED_JOBS=6",
+                                  "-DPSPRECOMP_GENERATED_OPT_LEVEL=" + flag, "-DPSPRECOMP_GENERATED_JOBS=6",
                                   "-DPSPRECOMP_AOT_PRODUCTION_FASTPATHS=ON", "-DPSPRECOMP_BUILD_RECOMPILER_GUI=OFF",
                                   "-DCMAKE_PREFIX_PATH=" + ucrt};
   std::regex ninja(R"(^\[([0-9]+)/([0-9]+)\])");
   if (need) {
     if (rc.msys.empty()) return fail("e_nomsys");
+    job.add_log("Recompiling with -O" + flag);
+    long long t_build = now_ms();
     job.step = 3;
     job.step_progress = 0;
     if (!br.run(cfg)) return fail("");
@@ -370,7 +420,8 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
           }
         }))
       return fail("");
-    write_file_atomic(marker, code_hash);
+    write_file_atomic(marker, code_hash + " O" + flag);
+    record_compile_time(g, flag, (int)((now_ms() - t_build) / 1000));
   } else {
     job.add_log("p2 exe already built for this code: no recompilation");
   }

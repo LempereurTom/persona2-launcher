@@ -129,7 +129,7 @@ VerifyResult verify_variant(GameId g, const fs::path& dir, const std::function<b
   } else {
     std::string built;
     read_file(rc.build_dir(g) / "bin" / ".p2launcher-code", built);
-    built = trim(built);
+    built = trim(built.substr(0, built.find(' ')));  // "<code hash> O<level>"
     std::string code = elf_code_hash(dir / "EBOOT.ELF");
     if (!built.empty() && !code.empty() && built != code) {
       r.code_mismatch = true;

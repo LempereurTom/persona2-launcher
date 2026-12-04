@@ -2,6 +2,7 @@
 #include "catalogue.h"
 #include "i18n.h"
 #include "paths.h"
+#include "prepare.h"
 #include "recomp.h"
 #include "ui/app.h"
 #include "ui/audio.h"
@@ -243,10 +244,30 @@ std::vector<Row> App::hub_rows(int c) {
       break;
     }
     case 6: {  // advanced
-      rows.push_back(action_row(p + "ad_recomp", "ad_recomp", "d_recomp", [this] {
-        confirm(tr("ad_recomp"), tr("q_recomp"),
-                {{tr("yes"), [this] { modals.pop_back(); start_wizard(true); }}, {tr("no"), [this] { modals.pop_back(); }}});
-      }));
+      auto mins = [](int s) { return std::to_string(std::max(1, (s + 30) / 60)) + " min"; };
+      int lvl = std::clamp(store().cfg(g).get("l_optlevel"), 0, 2);
+      {
+        Row r = action_row(p + "ad_recomp", "ad_recomp", "d_recomp", [this] {
+          confirm(tr("ad_recomp"), tr("q_recomp"),
+                  {{tr("yes"), [this] { modals.pop_back(); start_wizard(true); }}, {tr("no"), [this] { modals.pop_back(); }}});
+        });
+        r.desc = trf("d_recomp", {{"t", mins(compile_estimate_s(g, lvl))}});
+        rows.push_back(std::move(r));
+      }
+      {
+        Row r = choice_row(g, p + "ad_opt", "ad_opt", "d_opt", "l_optlevel",
+                           {{0, "-Og"}, {1, "-O1"}, {2, "-O2"}});
+        r.value += " · ~" + mins(compile_estimate_s(g, lvl));
+        std::string built = built_opt_flag(g);
+        if (!built.empty() && built != "?" && built != opt_flag(lvl))
+          r.desc = trf("d_opt_pending", {{"o", "-O" + built}});
+        r.act = [this, built, lvl] {
+          if (built.empty() || built == opt_flag(lvl)) return nudge(foc);
+          confirm(tr("ad_recomp"), tr("q_recomp"),
+                  {{tr("yes"), [this] { modals.pop_back(); start_wizard(true); }}, {tr("no"), [this] { modals.pop_back(); }}});
+        };
+        rows.push_back(std::move(r));
+      }
       {
         Row r = action_row(p + "ad_verify", "ad_verify", "d_verify", [this, g, gdir] {
           if (verify || gdir.empty()) return nudge(foc);
