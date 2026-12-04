@@ -1,0 +1,406 @@
+# M0014 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}S'ils sont dans une salle de concert à cette heure...
+{ind}ces jeunes ont monté un groupe, peut-être ?
+{ind}Ou alors... c'est juste un petit boulot ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Le gamin, il parle de {1121}, hein ?
+{ind}Il est vraiment célèbre, dis donc.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Le gamin dont parlait Nanjo n'est pas là, hein ?
+{ind}Il paraît que le Joker le visait...
+{ind}Peut-être... qu'il est en pleine cavale ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}...Pardon, c'était déplacé.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Eikichi est bien passé voir tout le monde.
+{ind}Tant mieux~ Les laisser tous s'inquiéter,
+{ind}ç'aurait été trop triste.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Ici... l'ambiance n'est pas très saine.
+{ind}Un endroit pareil, si près d'un lycée,
+{ind}ne peut qu'avoir une mauvaise influence.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Non, aimer la musique n'a rien de mal.
+{ind}Je joue moi-même de la guitare espagnole...
+{ind}Justement, une ambiance plus saine serait mieux.
+{clr}{wait}{end}
+
+@8
+{name:11}Makimura{name:1}
+{ind}T'as le temps de venir ici ?
+{ind}...Pourquoi vous dites rien, inspecteur ?
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Oh, rien, je me demandais
+{ind}si je n'allais pas te laisser ici.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Des lycéens, ça doit avoir
+{ind}de l'énergie comme eux.
+{ind}...Mais un endroit plus lumineux serait mieux.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Ils sont jeunes, c'est vrai...
+{ind}mais pas si différents de nous, si ?
+{ind}Ah, non, ce n'est pas mon âge qui m'inquiète...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Au commissariat, on avait peut-être
+{ind}des préjugés sur le lycée Kasugayama.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Non, ceux qui ont des préjugés, ce sont
+{ind}les adultes qui ont oublié leur jeunesse... tous.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Il y avait donc une boîte comme ça, ici.
+{ind}Mais c'est clairement pas mon territoire.
+{ind}Trop puéril pour que je m'y amuse.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Bah, autant le coller dans une vraie cellule.
+{ind}C'est sombre, la bouffe est infecte,
+{ind}le sol est glacé... le paradis, quoi.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Impossible de boire tranquille dans un endroit pareil.
+{ind}C'est un repaire de gamins, ici.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}C'est pas l'âge qui sépare l'enfant de l'adulte.
+{ind}C'est la façon dont on a vécu, voilà la question.
+{ind}...Mais eux, c'est encore des gosses, hein ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Plus on se donne à fond, plus on est mal compris.
+{ind}Les voyous, ils veulent juste s'affirmer.
+{ind}...Y en a aussi chez les adultes, non ?
+{clr}{wait}{end}
+
+@19
+{name:11}Nanjo{name:1}
+{ind}Se créer son petit monde dans un tel endroit,
+{ind}c'est bien une affaire d'enfants.
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}J'avais jugé Mishina sur son apparence,
+{ind}et c'était une grave erreur.
+{ind}...Mais « Michel », franchement, ça se discute !?
+{clr}{wait}{end}
+
+@21
+{name:11}Elly{name:1}
+{ind}Hi hi hi...
+{ind}Les jeunes sont décidément pleins d'énergie.
+{clr}{wait}{end}
+
+@22
+{name:11}Elly{name:1}
+{ind}Kei m'avait dit qu'un boy rencontré
+{ind}au labo de physique traînait ici...
+{ind}Mais il n'est pas là. Quel dommage.
+{clr}{wait}{end}
+
+@23
+{name:11}Eikichi{name:1}
+{ind}Raaah !!
+{ind}Nul ! Complètement nul !!
+{ind}Vous avez zéro sens musical !!
+{clr}{wait}{end}
+
+@24
+{name:11}Eikichi{name:1}
+{ind}Hm, qu'y a-t-il, baby !
+{ind}Tu t'intéresses à moi~ ?
+{clr}{wait}{end}
+
+@25
+{name:11}Eikichi Mishina{name:1}
+{ind}{name:9}Élève de 2e année et chef de bande
+{ind}du lycée Kasugayama.
+{ind}On a l'impression de l'avoir déjà vu...{name:1}
+{clr}{wait}{end}
+
+@26
+{name:11}Eikichi{name:1}
+{ind}Moi, le chanteur de Gas Chamber, le plus beau
+{ind}gosse du lycée Kasugayama, le number one,
+{ind}ouiii ! C'est moiii !! Micheeeel...
+{clr}{wait}{end}
+
+@27
+{name:11}Eikichi{name:1}
+{ind}Dès cet instant, tu es un petit oiseau
+{ind}prisonnier de la cage de l'amour...
+{clr}{wait}{end}
+
+@28
+{name:11}Eikichi{name:1}
+{ind}Ceux qui lancent la malédiction du Joker deviennent
+{ind}le Joker, ils l'ont dit à la télé.
+{ind}...Sugimoto, il va bien... ?
+{clr}{wait}{end}
+
+@29
+{name:11}Ken{name:1}
+{ind}Je l'avais dit, un instrument, c'est pas pour moi.
+{ind}La dernière fois, c'était la flûte au collège...
+{ind}Ce serait bizarre d'y arriver d'un coup.
+{clr}{wait}{end}
+
+@30
+{name:11}Ken{name:1}
+{ind}Michel, c'est notre chef au lycée.
+{ind}Il est marrant, comme vous voyez,
+{ind}mais il se fait toujours des ennemis.
+{clr}{wait}{end}
+
+@31
+{name:11}Ken{name:1}
+{ind}Franchement, il me dit de contacter {tatsuya}
+{ind}de Seven Sisters pour le faire entrer dans
+{ind}Gas Chamber, et c'est lui qui disparaît.
+{clr}{wait}{end}
+
+@32
+{name:11}Ken{name:1}
+{ind}...Hein, {tatsuya} de Seven Sisters ?
+{ind}Le mec le plus cool de Seven Sisters, il a
+{ind}le look et les filles l'adorent, à ce qu'on dit...
+{clr}{wait}{end}
+
+@33
+{name:11}Ken{name:1}
+{ind}Notre chef... Michel voulait
+{ind}le faire entrer dans le groupe.
+{clr}{wait}{end}
+
+@34
+{name:11}Ken{name:1}
+{ind}{tatsuya} de Seven Sisters a disparu,
+{ind}notre chef est pas là non plus,
+{ind}je fais quoi, moi ?
+{clr}{wait}{end}
+
+@35
+{name:11}Shogo{name:1}
+{ind}Le patron demande toujours l'impossible.
+{ind}Un groupe, c'est vraiment pas pour moi.
+{clr}{wait}{end}
+
+@36
+{name:11}Shogo{name:1}
+{ind}En fait, la famille de Michel tient un resto
+{ind}de sushis à Rengedai. Dur à imaginer, hein ?
+{ind}...Hein, vous saviez ?
+{clr}{wait}{end}
+
+@37
+{name:11}Shogo{name:1}
+{ind}Le patron m'a dit de reprendre son resto.
+{ind}Il a dit juste ça, avec un air hyper sérieux,
+{ind}et il est parti.
+{clr}{wait}{end}
+
+@38
+{name:11}Shogo{name:1}
+{ind}J'ai pas envie d'être sushiman, mais
+{ind}devant ce regard sérieux, j'ai rien pu dire.
+{clr}{wait}{end}
+
+@39
+{name:11}Shogo{name:1}
+{ind}Le resto de la famille du patron... ça a l'air dur.
+{ind}Ça doit sentir le poisson... juste galère.
+{ind}Le mieux, c'est de manger !
+{clr}{wait}{end}
+
+@40
+{name:11}Takeshi{name:1}
+{ind}Le nom du groupe ?
+{ind}C'est Gas Chamber... Pourquoi ?
+{ind}Vous vous intéressez à notre groupe... ?
+{clr}{wait}{end}
+
+@41
+{name:11}Takeshi{name:1}
+{ind}Le père de Michel serait
+{ind}un type super costaud.
+{clr}{wait}{end}
+
+@42
+{name:11}Takeshi{name:1}
+{ind}Karaté, judo, et puis... ah, capoeira !
+{ind}Tout ça cumulé, ça fait 18 dan, il paraît.
+{ind}Michel dit souvent qu'il le tuerait s'il désobéissait.
+{clr}{wait}{end}
+
+@43
+{name:11}Takeshi{name:1}
+{ind}Où il est passé, Michel !?
+{ind}C'est pas le genre à sécher les cours ou le boulot...
+{ind}Qu'est-ce qui a pu se passer ?
+{clr}{wait}{end}
+
+@44
+{name:11}Takeshi{name:1}
+{ind}Michel est rentré chez lui, vous croyez~
+{ind}Son père doit sûrement s'inquiéter.
+{ind}Il en a pas l'air, mais il est inquiet de nature...
+{clr}{wait}{end}
+
+@45
+{name:11}Miyabi{name:1}
+{ind}Hi hi, c'est drôle de les regarder, non ?
+{ind}Mais ils sont toujours comme ça.
+{ind}Ils aiment se retrouver ici.
+{clr}{wait}{end}
+
+@46
+{name:11}Miyabi{name:1}
+{ind}Eikichi est habillé comme ça,
+{ind}mais en fait, il est très sérieux.
+{clr}{wait}{end}
+
+@47
+{name:11}Miyabi{name:1}
+{ind}Même dans un lycée aussi mal vu que Kasugayama,
+{ind}personne ne fume, parce qu'Eikichi
+{ind}l'interdit sévèrement.
+{clr}{wait}{end}
+
+@48
+{name:11}Miyabi{name:1}
+{ind}Eikichi a dit qu'il avait quelque chose à faire...
+{ind}Il m'a dit de l'attendre ici, et il est sorti.
+{clr}{wait}{end}
+
+@49
+{name:11}Miyabi{name:1}
+{ind}...Inquiète ? ...Bien sûr que je le suis.
+{ind}Mais il m'a dit d'attendre ici.
+{ind}Alors j'attends sagement.
+{clr}{wait}{end}
+
+@50
+{name:11}Miyabi{name:1}
+{ind}Eikichi est parti sans
+{ind}rien dire de précis.
+{clr}{wait}{end}
+
+@51
+{name:11}Miyabi{name:1}
+{ind}...Je ne sais pas ce qui s'est passé, mais
+{ind}il dit avoir l'impression d'oublier un truc important.
+{clr}{wait}{end}
+
+@52
+MBIT AIS 29
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@53
+EBIT E0037
+Fin de l'accueil du commissariat
+Bit On !!
+{clr}{wait}{end}
+
+@54
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@55
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@56
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@57
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@58
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@59
+{name:11}Miyabi Hanakouji{name:9}
+{ind}Élève du lycée Seven Sisters, petite amie d'Eikichi.
+{ind}Elle dirige aussi le club de journalisme.
+{clr}{wait}{end}
+
+@60
+{name:11}Miyabi Hanakouji{name:9}
+{ind}Élève de Seven Sisters, chef du club de journalisme.
+{ind}Elle semble sortir avec Eikichi Mishina,
+{ind}fils du chef du Gatten Sushi...
+{clr}{wait}{end}
+
+@61
+{name:11}Miyabi Hanakouji{name:9}
+{ind}Élève du lycée Seven Sisters, petite amie d'Eikichi.
+{ind}Elle dirige aussi le club de journalisme.
+{clr}{wait}{end}

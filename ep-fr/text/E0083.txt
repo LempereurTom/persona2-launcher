@@ -1,0 +1,37 @@
+# E0083 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Là, là !
+{ind}Il en reste encore un !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Tss... !
+{ind}Ce salaud de Tatsuzô veut couler le navire !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Voix de {1121}{name:1}
+{ind}Montez vite dedans et fuyez... !
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}{1121} !?
+{ind}Tu n'as que le permis moto,
+{ind}c'est dangereux de piloter ça !!
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Abruti ! Qu'est-ce que tu racontes !
+{ind}Viens vite !!
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Comment ça, abruti !
+{1107}{clr}{wait}{end}

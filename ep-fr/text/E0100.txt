@@ -1,0 +1,54 @@
+# E0100 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+J'ouvris le tableau et remis l'ascenseur sous
+tension. Apparemment, le courant se coupait
+tout seul quand l'ascenseur ne servait pas
+pendant un certain temps.
+{clr}{wait}{end}
+
+@1
+Une sécurité bien pénible, mais s'ils en
+prenaient la peine, c'est qu'ils avaient
+des informations à protéger.
+{clr}{wait}Je montai dans l'ascenseur et appuyai
+sur le bouton du 2e étage.
+{1107}{clr}{wait}{end}
+
+@2
+Quand les portes s'ouvrirent, un robot inconnu
+braquait sur moi une mitrailleuse lourde.
+{ind}
+{clr}{wait}Il rappelait l'Ordre de la Lance sacrée de
+l'autre côté. Un numéro de modèle, X-0,
+était peint sur sa carcasse.
+{clr}{wait}{end}
+
+@3
+{name:11}X-0{name:1}
+{ind}Jette ton arme et rends-toi.
+{ind}Gamin ou pas, je ne ferai pas de quartier.
+{clr}{wait}{end}
+
+@4
+Il y avait quelqu'un dedans.
+Derrière la grille, à côté, le jeune que
+j'avais assommé braillait.
+{clr}{wait}{end}
+
+@5
+{name:11}Voix d'un jeune vigile{name:1}
+{ind}Fais-toi hacher menu, sale môme !
+{clr}{wait}{end}
+
+@6
+Il s'était bien réveillé, visiblement,
+et avait fait son rapport à ses supérieurs.
+{clr}{wait}{end}
+
+@7
+Celui qui savait aller au 4e étage devait
+être le type à l'intérieur. Il ne restait
+qu'à l'en sortir et le faire parler.
+{1107}{clr}{wait}{end}

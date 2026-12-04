@@ -1,0 +1,336 @@
+# M0046 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}C'est bien d'être honnête avec soi-même.
+{ind}Bon, causer des ennuis aux autres, c'est moins bien...
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Les éditeurs et la télé croient le Shinsei-juku,
+{ind}puis les gens croient ce qu'ils diffusent...
+{ind}Alors ça devient de plus en plus vrai, c'est ça ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}On s'excitait sur le « garçon du déjà-vu »...
+{ind}Ça me paraît loin, tout ça.
+{ind}Et pourtant c'était il y a pas si longtemps.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Le déjà-vu, c'était des souvenirs d'un autre monde.
+{ind}Oh, alors ce que je prenais pour des erreurs,
+{ind}c'était peut-être aussi des souvenirs de là-bas ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Le Château de Sumaru a son histoire !
+{ind}On a dû apprendre l'histoire locale à l'école...
+{ind}Mais j'ai tout oublié. Ahahaha !
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}La fille de l'accueil, elle a commencé avec toi ?
+{ind}Elle est aussi insouciante que toi, dis donc~
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Je m'étais perdu de vue.
+{ind}...Je n'ai rien à ajouter.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Avec tous ces incidents, les gens sont dans un
+{ind}état très fragile. Le terrain était donc prêt
+{ind}pour qu'ils croient le Shinsei-juku...
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Amano-kun...
+{ind}Allons-y vite...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Je ne vois pas de différence nette, mais
+{ind}le {1121} qui est là-bas
+{ind}n'est pas le {1121} que je connais.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}...Je n'arrive toujours pas à y croire.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Le Château de Sumaru... Tout était prévu depuis
+{ind}l'époque de Kiyotada Sumaru ?
+{ind}...Le Shinsei-juku se servirait même de l'histoire ?
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Hahaha, elle est insouciante, c'est vrai.
+{ind}Mais on ne peut pas lui en vouloir. Personne
+{ind}ne sait rien de Nyarlathotep.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Bah, {tatsuya} est un type droit, hein.
+{ind}Si droit que ça en devient gênant à regarder.
+{ind}Enfin, c'est sa qualité.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Rendre les rumeurs réelles... ils voient grand.
+{ind}Nous, on se contente de changer les rayons d'une
+{ind}boutique. ...Bon sang, ça me met en rogne !
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Pas si vite.
+{ind}Il a enfin décidé de parler.
+{ind}Allons jusqu'au bout avec lui. ...Hein ?
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}« L'autre côté », c'est pas complètement différent,
+{ind}en fait. Remarque, un monde totalement différent,
+{ind}ça doit bien exister quelque part.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Je comprends les doutes de {tatsuya}.
+{ind}...Mais c'est inutile de se torturer.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Autrefois, il y avait le Château de Sumaru,
+{ind}et aujourd'hui, au même endroit, il y en a un.
+{ind}...C'est tout.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Personne ne voit l'ombre de son propre cœur...
+{ind}Ou alors ils font semblant de ne pas la voir.
+{ind}C'est pur, ou c'est idiot, au choix.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Le comportement de l'inspecteur {tatsuya} est clair.
+{ind}Tant qu'on est humain, on se laisse
+{ind}forcément guider par ses émotions...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Nous avons peut-être oublié que le monde
+{ind}change sans cesse.
+{ind}Tout est éphémère... on aurait pu le prévoir.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}La vraie valeur se juge en termes relatifs.
+{ind}Le secret de {tatsuya} est-il vraiment important ?
+{ind}Impossible de le dire avant qu'il ne parle.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Ce qu'a fait Mr. Katsuya est lié au passé
+{ind}de son père.
+{ind}...On ne peut pas lui en vouloir.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Bôryû-jutsu... feng shui... lignes ley... Les veines
+{ind}du dragon sont évoquées depuis toujours, partout.
+{ind}Comment ai-je pu passer à côté...
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Je vois de la détermination au fond des yeux de
+{ind}{1121}. Ce qu'il va nous dire est sans aucun
+{ind}doute très important pour lui.
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}...Pour l'instant, je n'ai... rien à dire.
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Cet endroit... n'a pas changé.
+{ind}Rien de différent par rapport à là-bas.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Baofu a raison.
+{ind}Il n'existait pas de « l'autre côté ».
+{ind}De « ce côté », il existe. ...C'est tout.
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}...C'est mon... notre combat.
+{ind}Personne n'a besoin de savoir.
+{clr}{wait}{end}
+
+@31
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Dis, Maya... qu'est-ce qui t'arrive ?
+{ind}T'es toujours en reportage, jamais à la rédaction.
+{ind}On te laisse plus écrire d'articles ?
+{clr}{wait}{end}
+
+@32
+{name:11}Hôtesse d'accueil{name:1}
+{ind}...Hein, je me fais des idées ? Tant mieux.
+{ind}Mais quand même...
+{ind}c'est pas la vieille chef qui te met des bâtons ?
+{clr}{wait}{end}
+
+@33
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Ah, Maya ! Toi, tu dois savoir, hein !?
+{ind}Le Bôryû-jutsu, ça peut vraiment détruire le monde ?
+{ind}Dis, tu sais, non ? T'as pas fait de reportage ?
+{clr}{wait}{end}
+
+@34
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Allez, quoi !
+{clr}{wait}{end}
+
+@35
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Ah, Maya ! Tu t'en es sortie !?
+{ind}J'ai eu peur que tu sois restée en bas.
+{ind}Mais t'as pas reçu la purification du Kegare, si ?
+{clr}{wait}{end}
+
+@36
+{name:11}Hôtesse d'accueil{name:1}
+{ind}C'est dangereux ! Il paraît qu'ils vont purger !
+{ind}...Moi non plus, je l'ai pas reçue, remarque.
+{clr}{wait}{end}
+
+@37
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Oh, Maya~ Contente que tu t'en sois sortie~
+{ind}Quand même, cette affaire... l'affaire Shinsei-juku ?
+{ind}Ça va rester dans l'histoire.
+{clr}{wait}{end}
+
+@38
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Alors on est des témoins vivants de l'histoire !
+{ind}Cette affaire, je l'oublierai jamais.
+{ind}...Au fait, pourquoi le ciel a cette couleur ?
+{clr}{wait}{end}
+
+@39
+{name:11}Escalier de secours{name:1}
+{ind}{name:9}Accès interdit.{name:1}
+{1107}{clr}{wait}{end}
+
+@40
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée
+Bit On !!
+{clr}{wait}{end}
+
+@41
+MBIT{ind}AIS{ind}32
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@42
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@43
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@44
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@45
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@46
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@47
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@48
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@49
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@50
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@51
+{name:11}Sortie de secours{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}

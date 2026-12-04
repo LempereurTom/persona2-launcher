@@ -1,0 +1,301 @@
+# E009c - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}{1121}{name:1}
+{ind}Tu te souviens, maintenant...?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Et ensuite... que s'est-il passé...?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Maya, qui portait le même nom que Maya Okamura,
+{ind}est morte... Et la prophétie de la fin s'est réalisée...
+{end}
+
+@4
+{ind}Notre monde a été détruit...
+{ind}Il n'en est resté que Sumaru, dans le ciel...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Dans le monde de l'inconscient collectif
+{ind}où nous l'avons combattu, les pensées fortes
+{ind}deviennent réalité...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}En effaçant notre rencontre d'il y a 10 ans,
+{ind}en échange de tout ce qui s'était passé et de nos
+{ind}souvenirs, on a créé un autre monde possible...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Et ce monde-là... c'est celui-ci, hein...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Maya nous a dit de l'oublier...
+{ind}D'accepter tout ça, et d'aller de l'avant...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Mais... on n'a pas pu le supporter...
+{end}
+
+@10
+{ind}Alors on a créé ce monde contre nos souvenirs,
+{ind}et on est venus s'y réfugier...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}En se raccrochant au faible espoir
+{ind}de ne jamais oublier...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}C'était trop facile... Un tel espoir
+{ind}ne pouvait pas se réaliser...
+{end}
+
+@14
+{ind}Mes amis, unis à leur moi de "ce côté-ci",
+{ind}ont oublié "l'autre côté", et ils se sont oubliés...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}Et pourtant... moi...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}C'est pour ça qu'Amano et le gamin Jun
+{ind}ne se souviennent pas de "l'autre côté"...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}Si nous n'avons aucun souvenir de "l'autre côté",
+{ind}c'est que nous sommes des gens purement
+{ind}de "ce côté-ci", n'est-ce pas...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Nanjô{name:1}
+{ind}Nous qui sommes purement de "ce côté-ci",
+{ind}il est normal que nous n'ayons aucun souvenir
+{ind}de "l'autre côté"...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}Mais ça aussi, ça change...
+{ind}"Il" a dit que j'étais une singularité...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}Ce monde repose sur une loi :
+{ind}l'effacement des souvenirs de nous cinq...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}{1121}{name:1}
+{ind}Si on retrouve tous la mémoire, la distorsion
+{ind}de la frontière entre les deux mondes grandira...
+{ind}et ce monde lui-même disparaîtra...
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}{1121}{name:1}
+{ind}Je ne veux plus que Maya soit mêlée à tout ça...
+{ind}Vous comprenez, maintenant...
+{end}
+
+@23
+{ind}Laissez tomber...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}On parlait de quoi, déjà...? Serizawa...?
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Ulala{name:1}
+{ind}Aucune idée...{1205}{001e}
+{end}
+
+@26
+{ind}C'était pas que tromper les gamins,
+{ind}c'est le privilège des adultes ?
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Katsuya{name:1}
+{ind}Non...{1205}{001e}
+{end}
+
+@28
+{ind}On disait que réparer les bêtises des enfants,
+{ind}c'est le rôle des adultes...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Vous m'avez eu...
+{1107}{clr}{wait}{end}
+
+@31
+{ind}Vous m'avez eu...
+{1208}{0002}Idiot...! Tu es couvert de blessures...
+C'est bon... maintenant... c'est bon...
+{1109}{wait}{end}
+
+@32
+{name:11}{1121}{name:1}
+{ind}M-moi, je...!
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}{1121}{name:1}
+{ind}Pardon...
+{ind}J'ai compris... ne te fâche pas...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}Maya... je n'ai pas le droit de...!
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}J'ai... le droit d'être ici...?
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}Merci...
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Elly{name:1}
+{ind}Mon rôle s'arrête ici, semble-t-il...
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Elly{name:1}
+{ind}{1121}... la suite, c'est le combat de You et des autres...
+{end}
+
+@40
+{ind}Protégez bien Ms. Amano,
+{ind}d'accord ?
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Ulala{name:1}
+{ind}Et toi, Elly, tu vas faire quoi ?
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Elly{name:1}
+{ind}Je vais aider Kei et les gens de la ville.
+{end}
+
+@43
+{ind}Et je tiendrai ma promesse.
+{end}
+
+@44
+{ind}Pour moi-même.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Ulala{name:1}
+{ind}T'as une belle tête, là !
+{end}
+
+@46
+{ind}Alors ça ira, j'en suis sûre.
+{ind}Bon courage !
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Nanjô{name:1}
+{ind}Hmph...
+{ind}Il semble que mon rôle s'arrête ici...
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Nanjô{name:1}
+{ind}Tu es entouré de bons adultes, petit...
+{end}
+
+@49
+{ind}Rends-leur ce que tu leur dois, au péril de ta vie.
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Katsuya{name:1}
+{ind}Et vous, qu'allez-vous faire...?
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Nanjô{name:1}
+{ind}Suivre la voie en laquelle je crois.
+{end}
+
+@52
+{ind}Moi, je ferai tout pour ramener l'ordre en ville.
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}Baofu{name:1}
+{ind}Hé hé...
+{ind}Si on s'en sort vivants, on ira boire un verre...
+{1107}{clr}{wait}{end}
+
+@54
+{name:9}Elly quitte l'équipe et {1121}
+la rejoint. Il n'y a plus de place dans l'équipe.
+Libérez une place pour un membre.{name:1}
+{clr}{wait}{end}
+
+@55
+{name:9}Nanjô quitte l'équipe et {1121}
+la rejoint. Il n'y a plus de place dans l'équipe.
+Libérez une place pour un membre.{name:1}
+{clr}{wait}{end}

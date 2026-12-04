@@ -1,0 +1,446 @@
+# M0010 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}T'as pas mal aux épaules, Ma-ya ?
+{ind}Moi, t'as vu, j'ai une sacrée poitrine, non ?
+{ind}Alors mes épaules dérouillent...{1205}{000f}Ahaa.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Elly, elle est mannequin, hein ?
+{ind}C'est chouette, ça a la classe, non ?
+{ind}Ça a l'air marrant, mais c'est dur, j'imagine ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}La chambre de Nanjo attaquée...
+{ind}Juste quand on tenait enfin une piste,
+{ind}ça sent vraiment pas bon.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Pauvre Nanjo.
+{ind}C'est ce qu'on appelle l'éducation d'un héritier ?
+{ind}Pour son avenir, d'accord, mais à ce moment-là ?
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}C'est bien ici, mais je préfère les sources chaudes.
+{ind}Elles reposent le corps, et aussi l'esprit.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Makimura...
+{ind}J'ai le devoir et la responsabilité de te protéger.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Je travaille sérieusement à prévenir les crimes.
+{ind}Je ne vois pas de quoi tu te plains.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Ha ha ha. Mon métier use le corps, certes,
+{ind}mais je n'ai que 25 ans. Trop tôt pour être fichu.
+{ind}...D'ailleurs, mon père souffrait du dos.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Les femmes rêvent donc de métiers brillants ?
+{ind}Enfin, c'est vrai, quitte à peiner au travail,
+{ind}autant que ce soit dans un milieu brillant...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}{1121}... Pourquoi...
+{ind}Pourquoi est-ce que tu ne me dis rien !?
+{ind}......Qu'est-ce que tu es, au juste...
+{clr}{wait}{end}
+
+@11
+{name:11}Kataoka{name:1}
+{ind}Ne doit pas apparaître : à supprimer.
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}La chiropraxie ? J'en ai pas besoin, moi.
+{ind}Parce que je connais le meilleur remède.
+{ind}Le roi des remèdes ! Même pour les chagrins !
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Protéger un criminel ? Te fais pas d'illusions !
+{ind}Ce qui t'arrive, je m'en fiche. Seulement,
+{ind}s'il devient un assassin, ça se complique.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Laisse tomber Serizawa...
+{ind}Amano, t'as pas froid aux mains et aux pieds ?
+{ind}...J'ai connu quelqu'un qui en souffrait...
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Un boulot facile, ça n'existe pas.
+{ind}Tout le monde galère, c'est évident, non ?
+{ind}Gagner sa vie sans peine, c'est pour les truands.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}J'ai l'impression que le Nouvel Ordre
+{ind}nous fait tourner en bourrique.
+{ind}...Faut avancer prudemment.
+{clr}{wait}{end}
+
+@17
+{name:11}Nanjo{name:1}
+{ind}Quand on est insatisfait de sa situation,
+{ind}on envie celle des autres.
+{ind}L'herbe est plus verte ailleurs, comme on dit.
+{clr}{wait}{end}
+
+@18
+{name:11}Nanjo{name:1}
+{ind}Kandori... Le pouvoir de ressusciter un mort...
+{ind}Le Kotodama a-t-il donc un tel pouvoir !?
+{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Le métier de model est très dur,
+{ind}mais je le trouve plus gratifiant encore.
+{ind}But... il y a aussi bien des soucis.
+{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Kotodama... Bôryû... Kandori...
+{ind}Une grande force, non, une volonté est à l'œuvre.
+{ind}Pourvu que ce ne soit que mon imagination...
+{clr}{wait}{end}
+
+@21
+{name:11}Vieil homme{name:1}
+{ind}Il paraît que le docteur Tomi guérit tout !!
+{ind}Quoi ? Tu doutes ? Ah, ces jeunes !
+{ind}Fais-toi masser une fois. ...Ça marche !
+{clr}{wait}{end}
+
+@22
+{name:11}Vieil homme{name:1}
+{ind}Y a des jeunes qui se plaignent du dos.
+{ind}C'est que leurs abdos ou leurs dorsaux sont faibles !
+{ind}Musclez-vous avant d'aller chez le docteur !!
+{clr}{wait}{end}
+
+@23
+{name:11}Vieil homme{name:1}
+{ind}C'est quoi, ces jeunes ? Positive thinking ?
+{ind}Ils se ressemblent, et ils disent tous pareil ?
+{ind}Ils savent pas être autonomes. Ah, c'est navrant !
+{clr}{wait}{end}
+
+@24
+{name:11}Papi guéri ?{name:1}
+{ind}Ma belle-fille est une bonne belle-fille, mais...
+{ind}elle oublie tout.
+{ind}Et me mettre tout sur le dos, c'est pas du jeu.
+{clr}{wait}{end}
+
+@25
+{name:11}Papi guéri ?{name:1}
+{ind}...Qu'est-ce qu'il y a ?
+{ind}Tu me veux encore quelque chose ?
+{clr}{wait}{end}
+
+@26
+{ind}Qu'est-ce que tu veux ?
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@27
+TAICHI NAGASE
+{end}
+
+@28
+{name:11}Papi guéri ?{name:1}
+{ind}Héééé ?
+{ind}De qui tu parles ?
+{clr}{wait}{end}
+
+@29
+{name:11}Taichi Nagase{name:1}
+{ind}Hein !?
+{ind}Comment tu connais mon nom ?
+{ind}...Ma belle-fille me cherche !?
+{clr}{wait}{end}
+
+@30
+{name:11}Taichi Nagase{name:1}
+{ind}...Je vois, je vois.
+{ind}Je l'ai inquiétée, on dirait.
+{ind}Pourtant, je lui avais dit que je venais ici, non ?
+{clr}{wait}{end}
+
+@31
+{name:11}Taichi Nagase{name:1}
+{ind}Bah, je vais appeler à la maison.
+{ind}Vraiment, c'est une bonne belle-fille.
+{ind}...Dommage qu'elle oublie tout comme ça.
+{clr}{wait}{end}
+
+@32
+{name:11}Papi un peu gâteux{name:1}
+{ind}C'est vous, le docteur Tomi ? On dirait une femme.
+{ind}Au fait, docteur, il paraît que vous guérissez tout ?
+{ind}Alors, guérissez-moi donc ma démence.
+{clr}{wait}{end}
+
+@33
+{name:11}Papi un peu gâteux{name:1}
+{ind}Hmm, vous aussi, vous êtes le docteur Tomi ?
+{ind}Plusieurs docteurs Tomi, c'est qu'il est célèbre.
+{ind}Allez, massez-moi de vos doigts si doux.
+{clr}{wait}{end}
+
+@34
+{name:11}Papi guéri ?{name:1}
+{end}
+
+@35
+{name:11}Taichi Nagase{name:1}
+{end}
+
+@36
+{ind}C'est vrai que le docteur Tomi guérit tout.
+{ind}J'oublie plus rien, et en plus, je me souviens
+{ind}même de choses qui sont jamais arrivées.
+{clr}{wait}{end}
+
+@37
+{name:11}Makimura{name:1}
+{ind}Pourquoi vous m'amenez ici ?
+{ind}Vous êtes censés me protéger, non ?
+{ind}Alors faites votre boulot sérieusement !!
+{clr}{wait}{end}
+
+@38
+{name:11}Mr. Tomi{name:1}
+{ind}Bienvenue au cabinet Tominaga, Gold Finger !!{1205}{001e}
+{ind}Je suis Mr. Tomi, l'homme aux doigts d'or.
+{1208}{0004}Recevoir des soins
+Parler à Mr. Tomi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@39
+{name:11}Mr. Tomi{name:1}
+{ind}Go~~~ld Finger !!{1205}{001e}
+{ind}Pourquoi suis-je si content de te voir !?
+{ind}Oui, aujourd'hui, je te fais un prix !
+{1208}{0004}Recevoir des soins
+Parler à Mr. Tomi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@40
+{name:11}Mr. Tomi{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@41
+{name:11}Mr. Tomi{name:1}
+{ind}Gold Finger !!{1205}{001e}
+{ind}Je suis le Maître de la Chiropraxie,
+{ind}formé dans son berceau, aux États-Unis !!
+{clr}{wait}{end}
+
+@42
+{name:11}Mr. Tomi{name:1}
+{ind}Allons, confie-moi ton dos sans crainte.
+{ind}Dans une colonne droite loge une âme saine !{1205}{001e}
+{ind}Gold Finger !!
+{clr}{wait}{end}
+
+@43
+{name:11}Mr. Tomi{name:1}
+{ind}Possédé par une aura néfaste, on devient JOKER... !?
+{ind}Je vois, j'ai compris !!
+{clr}{wait}{end}
+
+@44
+{name:11}Mr. Tomi{name:1}
+{ind}Possédé par une aura néfaste, donc fatigué !
+{ind}Le JOKER, c'est un muscle plein d'acide lactique !
+{ind}Alors un petit massage avec ce Gold Finger......
+{clr}{wait}{end}
+
+@45
+{name:11}Mr. Tomi{name:1}
+{ind}Hmm, beaucoup se plaignent de troubles de mémoire.
+{ind}C'est étrange, mais la cause doit être le coccyx !
+{ind}...Mon coccyx serait-il déplacé, lui aussi ?
+{clr}{wait}{end}
+
+@46
+{name:11}Mr. Tomi{name:1}
+{ind}Autre chose ?
+{ind}Avec mon Gold Finger,
+{ind}tous tes problèmes seront réglés !?
+{1208}{0004}Recevoir des soins
+Parler à Mr. Tomi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@47
+{name:11}Mr. Tomi{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@48
+{name:11}Mr. Tomi{name:1}
+{ind}Reviens quand tu seras fatigué.
+{ind}Rien ne résiste à mes doigts d'or !
+{ind}Gold Finger !!
+{clr}{wait}{end}
+
+@49
+{name:11}Mr. Tomi{name:1}
+{ind}Hm ? Mais vous êtes tous en pleine santé.
+{ind}L'excès en tout est un défaut.
+{ind}Pas besoin de traitement.
+{clr}{wait}{end}
+
+@50
+{name:11}Mr. Tomi{name:1}
+{ind}Oh, c'est grave. La colonne est très déformée.
+{ind}Il faut une correction, en effet.
+{ind}Au fait, le traitement coûte dans les 3000 yens...
+{clr}{wait}{end}
+
+@51
+{name:11}Mr. Tomi{name:1}
+{ind}Hmm, voilà qui...
+{ind}C'est grave, la colonne est très déformée.
+{ind}Tant pis, je te fais le traitement à 1500 yens.
+{clr}{wait}{end}
+
+@52
+{name:11}Mr. Tomi{name:1}
+{ind}Tu veux le traitement ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@53
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@54
+{name:11}Mr. Tomi{name:1}
+{ind}Mmmmh !! Hélas, il te manque de l'argent.
+{ind}Je ne peux pas te soigner comme ça.
+{clr}{wait}{end}
+
+@55
+{name:11}Mr. Tomi{name:1}
+{ind}Allons donc...
+{ind}Avec mon Gold Finger, ces blessures
+{ind}guériraient...{1205}{000f}Ne force pas trop.
+{clr}{wait}{end}
+
+@56
+{name:11}Mr. Tomi{name:1}
+{ind}Entendu. Alors... je trace les repères au feutre...
+{ind}C'est parti !! Ma botte secrète !!
+{ind}Gold Fingeeeeer !!!
+{clr}{wait}{end}
+
+@57
+MBIT{ind}AIS{ind}54
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@58
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@59
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@60
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@61
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@62
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@63
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@64
+{name:11}Mr. Tomi{name:1}
+{ind}Bien, tu veux savoir comment je soigne.
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Choisis « Recevoir des soins », et mon massage
+{ind}en personne te rendra tes PV et tes SP, et
+{ind}guérira les altérations d'état, poison compris.
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Mes soins ne sont pas donnés, mais je soigne
+{ind}tout le groupe : c'est moins cher que les remèdes.
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Voilà, c'est tout. Envie de goûter
+{ind}à mes doigts d'or, maintenant ?
+{clr}{wait}{end}

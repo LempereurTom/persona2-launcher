@@ -1,0 +1,74 @@
+# E00B9 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}...Et là, il me sort ça, tu vois.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}...Hé, Maya, tu m'écoutes !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}...Encore ton garçon du déjà-vu ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Franchement, toi, t'as de la chance...
+{ind}Alors que moi...
+{ind}Pourquoi j'ai si peu de chance avec les mecs !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Ça a toujours été comme ça, depuis le début !
+{ind}C'est toujours Maya qu'on chouchoute !
+{ind}Je suis moche !? Je suis plutôt mignonne, non !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}J'ai bien plus de talents que toi.
+{ind}Art floral, anglais, kimono, tennis,
+{ind}et même le flamenco, je prends des cours !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Pfff... qu'est-ce qui cloche chez moi...
+{ind}D'accord, j'ai peut-être pas beaucoup de poitrine...
+{ind}Mais je me donne à fond dans un boulot nul...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}C'est peut-être ça...
+{ind}Je suis pas en paix avec moi-même...
+{ind}J'ai pas ma place, en quelque sorte...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Je t'envie vraiment...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}...Hé, tu dors, là !?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}T'es vraiment pas possible...
+{ind}Bon, tu bosses tard tous les jours, aussi...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Allez, on rentre, Maya...
+{ind}Tiens, prends ton sac.
+{1107}{clr}{wait}{end}

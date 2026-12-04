@@ -1,0 +1,461 @@
+# M006D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Réinitialisation de la divination
+{ind}Wang Long ajoutée.
+{1107}{clr}{wait}{end}
+
+@1
+Réinitialiser l'effet de la divination Wang Long ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@2
+Lancer l'événement de debug
+du test d'affinités ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@3
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+{end}
+
+@4
+Numéro sans correspondance.{clr}{wait}{end}
+
+@5
+Affinité avec
+{1121}
+en hausse.
+{clr}{wait}{end}
+
+@6
+Affinité avec
+Comte du Château du Temps
+en hausse.
+{clr}{wait}{end}
+
+@7
+Affinité avec
+Ulala
+en hausse.
+{clr}{wait}{end}
+
+@8
+Affinité avec
+Mr. Tomi
+en hausse.
+{clr}{wait}{end}
+
+@9
+Affinité avec
+Chikarin
+en hausse.
+{clr}{wait}{end}
+
+@10
+Affinité avec
+Wang Long Chizuru
+en hausse.
+{clr}{wait}{end}
+
+@11
+Affinité avec
+Sumaru Genie
+en hausse.
+{clr}{wait}{end}
+
+@12
+Affinité avec
+Hanaji
+en hausse.
+{clr}{wait}{end}
+
+@13
+Affinité avec
+Kankichi
+en hausse.
+{clr}{wait}{end}
+
+@14
+Affinité avec
+Dr Reiko
+en hausse.
+{clr}{wait}{end}
+
+@15
+Affinité avec
+Ginji
+en hausse.
+{clr}{wait}{end}
+
+@16
+Affinité avec
+Serveur blasé
+en hausse.
+{clr}{wait}{end}
+
+@17
+Affinité avec
+Leo
+en hausse.
+{clr}{wait}{end}
+
+@18
+Affinité avec
+Frérot
+en hausse.
+{clr}{wait}{end}
+
+@19
+Affinité avec
+Sugimoto
+en hausse.
+{clr}{wait}{end}
+
+@20
+Affinité avec
+Baofu
+en hausse.
+{clr}{wait}{end}
+
+@21
+Affinité avec
+Patron du bar
+en hausse.
+{clr}{wait}{end}
+
+@22
+Affinité avec
+Maki
+en hausse.
+{clr}{wait}{end}
+
+@23
+Affinité avec
+Chef Todoroki
+en hausse.
+{clr}{wait}{end}
+
+@24
+Affinité avec
+Nanjo
+en hausse.
+{clr}{wait}{end}
+
+@25
+Affinité avec
+Ken
+en hausse.
+{clr}{wait}{end}
+
+@26
+Affinité avec
+Trish
+en hausse.
+{clr}{wait}{end}
+
+@27
+Affinité avec
+Tony
+en hausse.
+{clr}{wait}{end}
+
+@28
+Affinité avec
+Brown
+en hausse.
+{clr}{wait}{end}
+
+@29
+Affinité avec
+Tamaki
+en hausse.
+{clr}{wait}{end}
+
+@30
+Affinité avec
+Continent de Mu
+en hausse.
+{clr}{wait}{end}
+
+@31
+Affinité avec
+Lisa
+en hausse.
+{clr}{wait}{end}
+
+@32
+Affinité avec
+Rosa Candida
+en hausse.
+{clr}{wait}{end}
+
+@33
+Affinité avec
+Shiraishi
+en hausse.
+{clr}{wait}{end}
+
+@34
+Affinité avec
+Esthéticienne
+en hausse.
+{clr}{wait}{end}
+
+@35
+Affinité avec
+Nameless
+en hausse.
+{clr}{wait}{end}
+
+@36
+Affinité avec
+Yukino
+en hausse.
+{clr}{wait}{end}
+
+@37
+Affinité avec
+Créateur de bijoux
+en hausse.
+{clr}{wait}{end}
+
+@38
+Affinité avec
+Reiji
+en hausse.
+{clr}{wait}{end}
+
+@39
+Affinité avec
+Elly
+en hausse.
+{clr}{wait}{end}
+
+@40
+Affinité avec
+Igor
+en hausse.
+{clr}{wait}{end}
+
+@41
+Affinité avec
+Siffleur
+en hausse.
+{clr}{wait}{end}
+
+@42
+Affinité avec
+Commissaire Shimazu
+en hausse.
+{clr}{wait}{end}
+
+@43
+Affinité avec
+Kandori
+en hausse.
+{clr}{wait}{end}
+
+@44
+Affinité avec
+Toro
+en hausse.
+{clr}{wait}{end}
+
+@45
+Affinité avec
+Yung Pao
+en hausse.
+{clr}{wait}{end}
+
+@46
+Affinité avec
+Mipo
+en hausse.
+{clr}{wait}{end}
+
+@47
+Affinité avec
+Eikichi
+en hausse.
+{clr}{wait}{end}
+
+@48
+Affinité avec
+Toku
+en hausse.
+{clr}{wait}{end}
+
+@49
+Affinité avec
+Kaori
+en hausse.
+{clr}{wait}{end}
+
+@50
+Affinité avec
+Garçon Soejima
+en hausse.
+{clr}{wait}{end}
+
+@51
+Affinité avec
+Barmaid
+en hausse.
+{clr}{wait}{end}
+
+@52
+Affinité avec
+Mme Saeko
+en hausse.
+{clr}{wait}{end}
+
+@53
+Affinité avec
+Ixquic
+en hausse.
+{clr}{wait}{end}
+
+@54
+Affinité avec
+Jolly Roger
+en hausse.
+{clr}{wait}{end}
+
+@55
+Affinité avec
+Serveuse
+en hausse.
+{clr}{wait}{end}
+
+@56
+Affinité avec
+Jun
+en hausse.
+{clr}{wait}{end}
+
+@57
+Affinité avec
+Asacchi
+en hausse.
+{clr}{wait}{end}
+
+@58
+Affinité avec
+Katsuya
+en hausse.
+{clr}{wait}{end}
+
+@59
+Affinité avec
+Belladonna
+en hausse.
+{clr}{wait}{end}
+
+@60
+Affinité avec
+Sœur Satomi 1 (Aoba)
+en hausse.
+{clr}{wait}{end}
+
+@61
+Affinité avec
+Sœur Satomi 2 (Kounan)
+en hausse.
+{clr}{wait}{end}
+
+@62
+Affinité avec
+Sœur Satomi 5 (Hirasaska)
+en hausse.
+{clr}{wait}{end}
+
+@63
+Affinité avec
+Sœur Satomi 6 (Rengedai)
+en hausse.
+{clr}{wait}{end}
+
+@64
+Affinité avec
+Sœur Satomi 7 (Yumezaki)
+en hausse.
+{clr}{wait}{end}
+
+@65
+Que voulez-vous poursuivre ?
+{1208}{0006}Guitare
+Yukino et Anna
+Chingyan (chéri)
+Metal Eikichi
+Metal Ginko
+Metal Jun
+{1109}{wait}{end}
+
+@66
+{name:11}Kaneda{name:1}
+PS : Metal Jun remet tous les BIT à zéro.
+{clr}{wait}{end}

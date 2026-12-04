@@ -1,0 +1,87 @@
+# E0082 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}{1121}... !!
+{end}
+
+@1
+{ind}Tu es blessé !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Pourquoi tu es venue... !!
+{1107}{clr}{wait}{end}
+
+@3
+{ind}Pourquoi tu es venue... !!
+{1208}{0002}{1121}-kun...
+Pourquoi... ?
+{1109}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}La douleur du corps, je peux la supporter !!
+{ind}Mais... !
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Ngh...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}{1121}... !!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Pardonne-moi, Amano...
+{end}
+
+@8
+{ind}Ce n'est pas lui, d'habitude...
+{end}
+
+@9
+{ind}Pardonne-lui...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}C'est la première fois que je vois {1121} aussi en colère...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Ce gamin, à forcer comme ça...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Tatsuzô nous a filé entre les doigts, mais on peut
+{ind}pas laisser filer ceux qui vont aux ruines...
+{end}
+
+@13
+{ind}Amano, on cherche un moyen de les suivre.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Elly{name:1}
+{ind}Il a l'air de souffrir...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}Celle qui peut sauver son cœur,
+{ind}c'est sûrement vous... Ms. Amano...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Nanjô{name:1}
+{ind}Ça fait mal à voir...
+{1107}{clr}{wait}{end}

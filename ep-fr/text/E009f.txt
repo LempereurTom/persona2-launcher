@@ -1,0 +1,103 @@
+# E009f - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Salle de contrôle de l'Ame-no-Torifune
+{end}
+
+@2
+{name:11}Tatsuzô{name:1}
+{ind}Officiers et soldats de l'armée Tenchû !
+{ind}La légende du Torifune, si chère au Gozen,
+{ind}est enfin devenue réalité !!
+{clr}{wait}{end}
+
+@3
+{name:11}Tatsuzô{name:1}
+{ind}Il ne reste plus qu'à libérer Joka par le rite
+{ind}de maîtrise des dragons, pour que les 12 dragons
+{ind}bienfaiteurs purifient ce monde de sa souillure !!
+{clr}{wait}{end}
+
+@4
+{name:11}Tatsuzô{name:1}
+{ind}Nous posons la question !!
+{ind}Qu'a donc été jusqu'ici l'histoire humaine !!
+{clr}{wait}{end}
+
+@5
+{name:11}Tatsuzô{name:1}
+{ind}Religions disparates ! Peuples ! Désirs ! Valeurs !
+{ind}L'histoire de l'humanité qu'ils ont colorée
+{ind}n'est-elle pas l'histoire d'un "péché" !!
+{clr}{wait}{end}
+
+@6
+{name:11}Tatsuzô{name:1}
+{ind}Comblées de biens, privées d'idéal, les masses ont
+{ind}oublié de s'interroger : sans expier le péché de
+{ind}leur naissance, elles laissent passer le temps !
+{clr}{wait}{end}
+
+@7
+{name:11}Tatsuzô{name:1}
+{ind}À nous de solder cette civilisation pourrie et blette,
+{ind}et de donner le rêve d'un avenir refait à neuf !!
+{clr}{wait}{end}
+
+@8
+{name:11}Tatsuzô{name:1}
+{ind}Ceci est la "punition" !!
+{ind}Et les élus connaîtront !!
+{ind}L'avenir "sans péché originel" qui s'ouvre à nous !
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Général Sugawara{name:1}
+{ind}Quel malade...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Tatsuzô{name:1}
+{ind}Sugawara...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Général Sugawara{name:1}
+{ind}Oui...
+{clr}{wait}{end}
+
+@12
+{name:11}Tatsuzô{name:1}
+{ind}Je vous confie le Torifune.
+{ind}Nous montons à l'Utena avec le Gozen.
+{ind}Préparez le Petit DEVA...
+{clr}{wait}{end}
+
+@13
+{name:11}Général Sugawara{name:1}
+{ind}Oui... je le fais préparer tout de suite.
+{clr}{wait}{end}
+
+@14
+{name:11}Tatsuzô{name:1}
+{ind}C'est vrai... vous êtes atteint d'un mal grave...
+{ind}Le Gozen est très satisfait de vos services.
+{ind}Votre vœu d'immortalité sera bientôt exaucé.
+{clr}{wait}{end}
+
+@15
+{name:11}Général Sugawara{name:1}
+{ind}Oh... !
+{ind}Voilà qui donne du cœur à l'ouvrage !
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Tatsuzô{name:1}
+{ind}Votre corps changera peut-être un peu, cela dit...
+{clr}{wait}{end}
+
+@17
+{name:11}Général Sugawara{name:1}
+{ind}Pardon...?
+{clr}{wait}{end}

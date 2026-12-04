@@ -1,0 +1,112 @@
+# E0079 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Salle de réunion, quelque part
+{end}
+
+@2
+{name:11}Vieil homme à la canne{name:1}
+{ind}...Eh bien, c'est entendu.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Tatsuzô Sudô{name:1}
+{ind}{name:9}Ministre des Affaires étrangères retors, chef
+{ind}des dirigeants du Nouvel Ordre, il pilote le plan.{name:1}
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Homme au teint blême{name:1}
+{ind}Eh bien, ce n'est pas la méthode qu'on attendrait
+{ind}de quelqu'un qui prône un monde sans péché.
+{ind}Non, je dis que c'est du beau travail.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Général Sugawara{name:1}
+{ind}{name:9}Dirigeant désinvolte du Nouvel Ordre, commandant
+{ind}la 15e division de l'Armée de terre.
+{ind}Il semble malade, vu son teint blême.{name:1}
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Tatsuzô{name:1}
+{ind}Épargne-moi tes sarcasmes.
+{ind}Les préparatifs sont prêts... ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Général Sugawara{name:1}
+{ind}Rien n'a été négligé.
+{ind}Ce sera un bon test pour « X-1 ».
+{ind}Sur ce, je me retire...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Général Sugawara{name:1}
+{ind}Un renard qui se pare de la force du tigre...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Dirigeant du Nouvel Ordre{name:1}
+{ind}Pour l'instant, le plan se déroule bien...
+{ind}L'inconnue, c'est cet enfant, la « singularité ».
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Dirigeant du Nouvel Ordre{name:1}
+{ind}Pourquoi laisser cet obstacle en place ?
+{ind}D'ailleurs, qu'est-ce que cette « singularité » ?
+{ind}Franchement, ces derniers temps, le Gozen...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Tatsuzô{name:1}
+{ind}Tais-toi... Tu es devant le Gozen.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Tatsuzô{name:1}
+{ind}Les pensées du Gozen
+{ind}nous dépassent de très loin.
+{ind}Que chacun accomplisse sa mission.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Homme aux lunettes noires{name:1}
+{ind}Hm...
+{ind}Qui est le plus coupable... ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Takahisa Kandori{name:1}
+{ind}{name:9}Manieur de Persona qui voulait détruire
+{ind}le monde, vaincu par Nanjô, Elly et les autres.
+{ind}Il devait être mort depuis trois ans...{name:1}
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Kandori{name:1}
+{ind}Des vieillards rongés d'ambition...
+{ind}Les humains qui font du chaos le chaos...
+{ind}Ou bien...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Kandori{name:1}
+{ind}Hm...
+{ind}Qui est le plus coupable... ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Kandori{name:1}
+{ind}Des vieillards rongés d'ambition...
+{ind}Les humains qui font du chaos le chaos...
+{ind}Ou bien...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Momie appelée Gozen{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}

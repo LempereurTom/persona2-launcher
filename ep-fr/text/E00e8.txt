@@ -1,0 +1,351 @@
+# E00e8 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}13/XX{ind}{ind}2 h 03{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}Yumezaki, club Zodiac{ind}{ind}{ind}{ind}{ind}{ind}
+{end}
+
+@2
+{name:11}Anna{name:1}
+{ind}{1121}.
+{1107}{clr}{wait}{end}
+
+@3
+En arrivant au club, Yoshizaka m'aperçut et accourut.
+Elle traînait un peu la jambe droite :
+une séquelle de l'accident avec délit de fuite.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Pourquoi t'es encore là, Yoshizaka ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Anna{name:1}
+{ind}Pardon, mais...
+{1107}{clr}{wait}{end}
+
+@6
+Quand Yoshizaka eut fini de m'expliquer, un employé
+m'aborda, l'air nerveux. Il connaissait bien
+le moi de ce côté-ci : un certain Nakamura,
+si je me souvenais bien.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nakamura{name:1}
+{ind}Hé, {1121}, Anna m'a dit que ce {tatsuya}
+{ind}de la judiciaire, c'est ton frère ?
+{ind}Moi, appeler les flics depuis le club, jamais.
+{clr}{wait}{end}
+
+@8
+{name:11}Nakamura{name:1}
+{ind}Et cette fliquette, tu la connais aussi ?
+{ind}Déjà que le nouveau patron est du milieu,
+{ind}c'est vraiment pas drôle...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Nakamura-san, prête-moi la clé du fond.
+{ind}T'as un double, non ?
+{ind}Je vais régler ça.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Nakamura{name:1}
+{ind}Régler quoi...
+{ind}Elle m'a dit d'appeler si quelqu'un essayait d'entrer.
+{ind}C'est une flic, je te dis, une flic !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}T'as pas besoin d'appeler.
+{1107}{clr}{wait}{end}
+
+@12
+Je trouvai sur le comptoir la carte que la policière
+avait dû laisser et la pris.
+Shiori Miyashiro... Je retins son nom
+et son numéro, à tout hasard.
+{1107}{clr}{wait}{end}
+
+@13
+L'instant d'après, la carte s'embrasa dans
+ma main et tomba en cendres.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nakamura{name:1}
+{ind}Un t-tour de magie !?
+{1107}{clr}{wait}{end}
+
+@15
+Nakamura poussa un cri de surprise. Même
+Yoshizaka, qui change rarement d'expression,
+écarquillait les yeux. Ils ne pouvaient pas avoir vu
+le bras de ma Persona, Apollo.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}La clé.
+{1107}{clr}{wait}{end}
+
+@17
+Je tendis la main ; Nakamura sortit une clé
+de son porte-clés et me la remit timidement.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Nakamura{name:1}
+{ind}Le seul double ici, c'est celui de cette porte...
+{ind}Tu sais qu'il y a une autre porte au fond.
+{clr}{wait}{name:11}Nakamura{name:1}
+{ind}Cette clé-là,
+{ind}je l'ai oubliée dans la salle du personnel.
+{1107}{clr}{wait}{end}
+
+@19
+J'acquiesçai et pris au passage un sabre de bois
+fourré dans le porte-parapluies derrière le comptoir.
+Dans un club pareil, les clients se battent parfois.
+{clr}{wait}{end}
+
+@20
+Le moi d'ici savait que Nakamura le gardait
+pour se défendre. Donc, moi aussi.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Nakamura{name:1}
+{ind}H-hé, c'est pas toi le Joker,
+{ind}quand même... hein ?
+{1107}{clr}{wait}{end}
+
+@22
+Je levai les yeux vers lui, toujours penché,
+et Nakamura recula.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Lance pas de drôles de rumeurs.
+{ind}Si c'est comme de l'autre côté, ça va mal tourner.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Nakamura{name:1}
+{ind}L'autre côté ?
+{ind}Qu'est-ce qui t'arrive...
+{ind}T'es bizarre, toi.
+{1107}{clr}{wait}{end}
+
+@25
+Je laissai Nakamura et me dirigeai vers l'espace VIP,
+mais Yoshizaka me barra le chemin.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Anna{name:1}
+{ind}...T'es bizarre, ces temps-ci.
+{ind}C'est vraiment toi, {1121} ?
+{1107}{clr}{wait}{end}
+
+@27
+Les femmes ont vraiment de l'intuition.
+À moitié juste, à moitié fausse.
+Mais ses doutes étaient légitimes.
+{clr}{wait}{end}
+
+@28
+Le moi d'ici était bien plus ouvert avec eux.
+Il faisait parfois le pitre, imitant les gens
+avec maladresse pour faire rire Yoshizaka.
+Il n'était pas comme moi.
+{clr}{wait}{end}
+
+@29
+Yoshizaka ne bougerait pas tant qu'elle
+ne serait pas convaincue. Je me résolus
+à lui dire la vérité.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Je suis moi.
+{ind}Je ressemble à quelqu'un d'autre ?
+{1107}{clr}{wait}{end}
+
+@31
+J'emprunte le corps du moi de ce côté-ci.
+Ma cicatrice dans le dos, on ne la voit
+que si j'enlève mes vêtements.
+{clr}{wait}{end}
+
+@32
+Le moi venu de l'autre côté porte au dos
+la cicatrice du couteau de Sudô, il y a dix ans.
+Le moi d'ici ne devrait... pas l'avoir.
+{clr}{wait}{end}
+
+@33
+Ici, monde né quand on a effacé notre rencontre
+d'il y a dix ans, à Maya, Eikichi, Lisa, Jun et moi,
+Maya et moi n'avons jamais été attaqués par Sudô.
+{clr}{wait}{end}
+
+@34
+Mais depuis que je prends le contrôle de ce corps,
+la cicatrice y apparaît aussi.
+Le signe que ce côté-ci est peu à peu
+rongé par l'autre côté.
+{clr}{wait}{end}
+
+@35
+Yoshizaka me fixait sans répondre, levant les yeux.
+Elle est grande, mais j'ai une tête de plus.
+Elle ne pouvait pas deviner que j'étais
+le {1121} d'un autre monde.
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}{1121}{name:1}
+{ind}Tu devais pas faire ce que je t'ai dit ?
+{ind}Rentre vite, Yoshizaka, avant que ça se complique.
+{1107}{clr}{wait}{end}
+
+@37
+Yoshizaka détourna les yeux.
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Anna{name:1}
+{ind}...Elle va se faire tuer ?
+{ind}Je lui ai dit des trucs méchants.
+{1107}{clr}{wait}{end}
+
+@39
+J'ignorais ce qu'elle lui avait dit, mais Yoshizaka
+n'avait pas à s'en faire. Un autre était
+responsable de tout ça.
+C'est à lui d'en répondre.
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}{1121}{name:1}
+{ind}T'en fais pas, Yoshizaka.
+{ind}Elle se fera pas tuer.
+{ind}Je suis venu pour ça.
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Anna{name:1}
+{ind}Dis...
+{ind}Tu vas faire quoi, {1121}...
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}{1121}{name:1}
+{ind}Expier... mes péchés.
+{ind}Laisse-moi tranquille, pendant un moment.
+{1107}{clr}{wait}{end}
+
+@43
+Sur ces mots, je passai à côté de Yoshizaka.
+Chaque lien avec les autres apporte cette douleur.
+{clr}{wait}Je ne veux plus infliger ça à personne.
+Je vais tout terminer. Tout.
+{1107}{clr}{wait}{end}
+
+@44
+{name:9}Ce n'est pas le moment de sortir.{name:1}
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Anna{name:1}
+{ind}{1121}...
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Jeune homme{name:1}
+{ind}La femme qui est entrée au fond tout à l'heure...
+{ind}Une beauté qui détonnait, ici.
+{ind}Qu'est-ce qu'elle venait faire ?
+{clr}{wait}{name:11}Jeune homme{name:1}
+{ind}...!
+{clr}{wait}{end}
+
+@47
+{name:11}Jeune homme{name:1}
+{ind}Elle a peut-être rompu après une longue relation,
+{ind}et elle vient se changer les idées... ?
+{clr}{wait}{name:11}Jeune homme{name:1}
+{ind}Alors si je la drague maintenant,
+{ind}j'ai toutes mes chances ?
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Jeune femme{name:1}
+{ind}Le Joker...?
+{ind}Bof, du moment qu'on s'amuse, on s'en fiche, non ?
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Jeune femme{name:1}
+{ind}Tout à l'heure, une nana trop classe est entrée
+{ind}au fond. C'est qui, à ton avis ?
+{ind}...Elle traîne avec des gens louches, peut-être ?
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Jeune femme{name:1}
+{ind}Elle est belle, d'accord, mais avec cet air-là,
+{ind}elle manigance sûrement un truc. Je te jure.
+{clr}{wait}{name:11}Jeune femme{name:1}
+{ind}Et puis parle pas d'une autre fille devant moi !
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Jeune fille{name:1}
+{ind}Le DJ, sa prédiction s'est réalisée, mais moi,
+{ind}au Wang Long, ça va mal en ce moment...
+{ind}Pourquoi c'est toujours sur moi que ça tombe !?
+{1107}{clr}{wait}{end}
+
+@52
+{name:11}DJ Kanada{name:1}
+{ind}HEY YO, HEY YO ! {08d5}
+{ind}Écoute le flow de Kanada ! {08d5}
+{ind}Le style K-A-N-A-D-A !{08d5}
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}DJ Kanada{name:1}
+{ind}La voyance, c'est le top, plus besoin de choisir !{08d5}
+{ind}Au hasard de la vie, la voyance, faut l'avoir !{08d5}
+{ind}Toi aussi, moi aussi, YO YO YO ! {08d5}
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Jeune homme{name:1}
+{ind}Wang Long Chizuru, de la divination Wang Long,
+{ind}elle est canon~ J'aimerais qu'elle me tire les
+{ind}cartes en personne, rien qu'une fois... C'est cher~ ?
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Nakamura{name:1}
+{ind}Je dirai plus rien, mais...
+{ind}Me démolis pas le club, hein.
+{clr}{wait}{end}
+
+@56
+{name:11}Nakamura{name:1}
+{ind}Ah, et ce sabre de bois, c'est le mien,
+{ind}alors fais-y gaffe !
+{1107}{clr}{wait}{end}

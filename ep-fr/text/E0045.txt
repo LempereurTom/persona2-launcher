@@ -122,19 +122,19 @@
 @19
 {name:11}Elly{name:1}
 {ind}Il est clair que le Nouvel Ordre a besoin
-{ind}des JOKER, pour une raison ou une autre.
+{ind}des Joker, pour une raison ou une autre.
 {1107}{clr}{wait}{end}
 
 @20
 {name:11}Elly{name:1}
-{ind}Et la divination est liée à la vague JOKER...
+{ind}Et la divination est liée à la vague Joker...
 {ind}Ne s'en servirait-on pas pour manipuler
 {ind}l'information... les rumeurs, à grande échelle ?
 {1107}{clr}{wait}{end}
 
 @21
 {name:11}Nanjô{name:1}
-{ind}Les rumeurs créent des JOKER, la divination
+{ind}Les rumeurs créent des Joker, la divination
 {ind}trie heureux et malheureux, et multiplie ceux
 {ind}qui veulent maudire... Absurde, mais c'est ça.
 {1107}{clr}{wait}{end}
@@ -153,7 +153,7 @@
 
 @24
 {name:11}Nanjô{name:1}
-{ind}Les JOKER enlevés auraient été transportés
+{ind}Les Joker enlevés auraient été transportés
 {ind}dans un laboratoire de sciences tout proche.
 {ind}Ce Kamijô y entre et sort régulièrement...
 {1107}{clr}{wait}{end}

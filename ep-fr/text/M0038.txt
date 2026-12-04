@@ -1,0 +1,339 @@
+# M0038 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre membres dans l'équipe.
+{ind}Ça va planter.
+{ind}Contactez Kaneda ou Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}D-dis donc, Maya.
+{ind}Si tu ramènes un homme dans ta chambre,
+{ind}range un peu avant, au moins...
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}...Non... laisse tomber.
+{ind}T'es pas du genre à t'en soucier...
+{ind}Bon... c'est à moitié ma faute aussi...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Hein ? Pas fumer dans l'appart ?
+{ind}Allez, Maya, sois pas radine.
+{ind}À t'occuper des détails, tu vas te rider.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Au fait, Maya, ça fait combien d'années
+{ind}qu'on vit ensemble dans cet appart ?
+{ind}Franchement, une coloc' bien bordélique...
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Au fait, je te l'ai pas dit, Maya, mais
+{ind}je me suis mise au flamenco, récemment.
+{ind}Tu veux que je te montre ? Je suis douée {067e}
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}C... c'est... un cambriolage !?
+{end}
+
+@7
+{ind}Il manque quelque chose ?
+{ind}Vérifie tout de suite. Je m'occupe du signalement !
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Quoi ? C'est toujours comme ça ?
+{ind}Mais... tout de même, là...
+{ind}Non... enfin... vraiment ?
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Sans vouloir vous offenser,
+{ind}notre appartement est bien mieux rangé.
+{ind}C'est peut-être un préjugé... mais des femmes...
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Hé... elle a une bonne chaîne hi-fi.
+{ind}C'est le seul truc correct de cet appart.
+{end}
+
+@11
+{ind}Chez Giga Macho, ils doivent vendre des CD.
+{end}
+
+@13
+{name:11}Nanjo{name:1}
+{ind}C... c'est ça, la chambre d'une jeune fille... ?
+{ind}Même avec un travail très prenant...
+{ind}Il vaudrait mieux engager un bon majordome.
+{clr}{wait}{end}
+
+@14
+{name:11}Elly{name:1}
+{ind}Vous vivez donc ici avec Ms. Ulala.
+{ind}Vivre à deux avec une amie,
+{ind}ça a l'air amusant, je vous envie.
+{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}Ms. Ulala apprend
+{ind}le flamenco, paraît-il.
+{ind}À vrai dire, je m'y connais un peu, moi aussi.
+{clr}{wait}{end}
+
+@16
+{name:11}Elly{name:1}
+{ind}Laquelle de nous deux est la meilleure...
+{ind}Je vous montrerai un de ces jours.
+{ind}J'ai hâte.
+{clr}{wait}{end}
+
+@17
+{name:11}Makimura{name:1}
+{ind}Hé hé, je ne suis plus surpris.
+{ind}Tu ne le sais sûrement pas, mais
+{ind}Ulala m'a déjà invité ici plusieurs fois.
+{clr}{wait}{end}
+
+@18
+{ind}Elle dit que c'est toi qui as tout mis en désordre ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@19
+{name:11}Makimura{name:1}
+{ind}Hé hé, ça m'est égal, tu sais.
+{ind}Au contraire, le désordre de cette pièce
+{ind}met encore plus en valeur ta beauté...
+{clr}{wait}{end}
+
+@20
+{name:11}Makimura{name:1}
+{ind}Ah bon. Alors Ulala m'a menti.
+{ind}Elle est mal placée pour critiquer.
+{ind}Elle s'est servie de toi pour se mettre en valeur.
+{clr}{wait}{end}
+
+@21
+{name:9}C'est fermé à clé.{name:1}
+{clr}{wait}{end}
+
+@22
+{name:11}Ulala{name:1}
+{ind}Hé, Maya !!
+{ind}On entre pas dans la chambre des autres !
+{ind}À partir d'ici, c'est mon sanctuaire.
+{clr}{wait}{end}
+
+@23
+{name:11}Chaîne hi-fi{name:1}
+{ind}{name:9}Une chaîne hi-fi dernier cri...
+{ind}C'est la seule chose encore propre.{name:1}
+{clr}{wait}{end}
+
+@24
+{name:9}Écouter un CD ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@25
+{name:9}Choisissez un groupe.{name:1}
+{1208}{0009}{182a}{0005}{046b}{046a}{0469}{0468}{0459}{0000}Erste
+{1828}{0000}{0005}{046b}{046a}{0469}{0468}{0459}{name:3}Non acheté{name:1}
+{182a}{0005}{0467}{0466}{0465}{0464}{0458}{0000}Zweite
+{1828}{0000}{0005}{0467}{0466}{0465}{0464}{0458}{name:3}Non acheté{name:1}
+{182a}{0005}{0463}{0462}{0461}{0460}{045f}{0000}Dritte
+{1828}{0000}{0005}{0463}{0462}{0461}{0460}{045f}{name:3}Non acheté{name:1}
+{182a}{0005}{045e}{045d}{045c}{045b}{045a}{0000}Vierte
+{1828}{0000}{0005}{045e}{045d}{045c}{045b}{045a}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@26
+{name:9}Vous n'avez encore acheté
+aucun CD de ce groupe.{name:1}
+{clr}{wait}{end}
+
+@27
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{046b}{0000}CD 1
+{1428}{0000}{0001}{046b}{name:3}Non acheté{name:1}
+{1428}{0001}{046a}{0000}CD 2
+{1428}{0000}{0001}{046a}{name:3}Non acheté{name:1}
+{1428}{0001}{0469}{0000}CD 3
+{1428}{0000}{0001}{0469}{name:3}Non acheté{name:1}
+{1428}{0001}{0468}{0000}CD 4
+{1428}{0000}{0001}{0468}{name:3}Non acheté{name:1}
+{1428}{0001}{0459}{0000}CD caché 1
+{1428}{0000}{0001}{0459}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@28
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@29
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{0467}{0000}CD 5
+{1428}{0000}{0001}{0467}{name:3}Non acheté{name:1}
+{1428}{0001}{0466}{0000}CD 6
+{1428}{0000}{0001}{0466}{name:3}Non acheté{name:1}
+{1428}{0001}{0465}{0000}CD 7
+{1428}{0000}{0001}{0465}{name:3}Non acheté{name:1}
+{1428}{0001}{0464}{0000}CD 8
+{1428}{0000}{0001}{0464}{name:3}Non acheté{name:1}
+{1428}{0001}{0458}{0000}CD caché 2
+{1428}{0000}{0001}{0458}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@30
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@31
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{0463}{0000}CD 9
+{1428}{0000}{0001}{0463}{name:3}Non acheté{name:1}
+{1428}{0001}{0462}{0000}CD 10
+{1428}{0000}{0001}{0462}{name:3}Non acheté{name:1}
+{1428}{0001}{0461}{0000}CD 11
+{1428}{0000}{0001}{0461}{name:3}Non acheté{name:1}
+{1428}{0001}{0460}{0000}CD 12
+{1428}{0000}{0001}{0460}{name:3}Non acheté{name:1}
+{1428}{0001}{045f}{0000}CD 13
+{1428}{0000}{0001}{045f}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@32
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@33
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{045e}{0000}CD 14
+{1428}{0000}{0001}{045e}{name:3}Non acheté{name:1}
+{1428}{0001}{045d}{0000}CD 15
+{1428}{0000}{0001}{045d}{name:3}Non acheté{name:1}
+{1428}{0001}{045c}{0000}CD 16
+{1428}{0000}{0001}{045c}{name:3}Non acheté{name:1}
+{1428}{0001}{045b}{0000}CD 17
+{1428}{0000}{0001}{045b}{name:3}Non acheté{name:1}
+{1428}{0001}{045a}{0000}CD 18
+{1428}{0000}{0001}{045a}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@34
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@35
+{name:9}Lecture : CD 1...{name:1}
+{end}
+
+@36
+{name:9}Lecture : CD 2...{name:1}
+{end}
+
+@37
+{name:9}Lecture : CD 3...{name:1}
+{end}
+
+@38
+{name:9}Lecture : CD 4...{name:1}
+{end}
+
+@39
+{name:9}Lecture : CD caché 1...{name:1}
+{end}
+
+@40
+{name:9}Lecture : CD 5...{name:1}
+{end}
+
+@41
+{name:9}Lecture : CD 6...{name:1}
+{end}
+
+@42
+{name:9}Lecture : CD 7...{name:1}
+{end}
+
+@43
+{name:9}Lecture : CD 8...{name:1}
+{end}
+
+@44
+{name:9}Lecture : CD caché 2...{name:1}
+{end}
+
+@45
+{name:9}Lecture : CD 9...{name:1}
+{end}
+
+@46
+{name:9}Lecture : CD 10...{name:1}
+{end}
+
+@47
+{name:9}Lecture : CD 11...{name:1}
+{end}
+
+@48
+{name:9}Lecture : CD 12...{name:1}
+{end}
+
+@49
+{name:9}Lecture : CD 13...{name:1}
+{end}
+
+@50
+{name:9}Lecture : CD 14...{name:1}
+{end}
+
+@51
+{name:9}Lecture : CD 15...{name:1}
+{end}
+
+@52
+{name:9}Lecture : CD 16...{name:1}
+{end}
+
+@53
+{name:9}Lecture : CD 17...{name:1}
+{end}
+
+@54
+{name:9}Lecture : CD 18...{name:1}
+{end}
+
+@55
+{name:9}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}
+{ind}Appuyez sur {01c0} ou {0343} pour arrêter.
+{ind}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{name:1}
+{clr}{wait}{end}

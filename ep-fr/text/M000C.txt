@@ -1,0 +1,1131 @@
+# M000C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Je vous ai causé des ennuis, hein...
+{ind}Pardon ! Je vous en supplie, pardonnez-moi.
+{ind}...Non ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Ça m'énerve un peu...
+{ind}On dirait qu'on nous dit : « Pas le même milieu ! »
+{ind}Dis, Maya, tu trouves pas ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Beurk !? C'est quoi, ça !?
+{ind}Regarde, Maya, des raviolis à la pâte de haricot !
+{ind}J'ai jamais entendu parler d'un truc pareil.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}C'est elle, la Man Searcher ?
+{ind}Je ne veux pas juger sur les apparences, mais...
+{ind}peut-on lui faire confiance ?
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Tu n'as vraiment pas compris ta situation.
+{ind}Écoute, Makimura ! Sans l'aide de la patronne,
+{ind}tu serais peut-être mort, à l'heure qu'il est !
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Comment dire... euh... Serizawa !
+{ind}Oubliez vite ce genre de vermine !
+{ind}...Un chien errant vous a mordue, voilà tout...
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Mon métier m'amène souvent dans ce genre de bar,
+{ind}mais je n'y avais jamais vraiment prêté attention.
+{ind}Chaque milieu a sa façon de voir.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Que viennent donc chercher les habitués ici ?
+{ind}Ses histoires amusantes ? Ce menu spécial ?
+{ind}Allons... c'est absurde.
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}La patronne d'ici est encore plus louche qu'on dit.
+{ind}Oups, je suis mal placé pour parler ?
+{ind}On est de la même espèce.
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Cet escroc se prenait pour un vrai criminel, hein ?
+{ind}Personne de normal sort des répliques pareilles.
+{ind}Il regarde trop de séries policières !
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Serizawa s'est forcée.
+{ind}Bah, elle aura un peu grandi, comme ça ?
+{ind}...Hé, Serizawa ! Fais pas ta gamine gâtée !
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Les gens bien élevés qui connaissent rien à la vie
+{ind}comprendront jamais le charme de ce bar.
+{ind}...Tends l'oreille, et tu entendras...
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Le match de base-ball !? Je l'avais oublié !
+{ind}Aujourd'hui, les Hanshin Jaguars jouent !
+{ind}Bon sang, moi qui les rate jamais...
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Des nouilles banane cinq parfums et des raviolis
+{ind}aux haricots ? Même à Hong Kong, paradis
+{ind}de la gastronomie, ça existe pas.
+{clr}{wait}{end}
+
+@15
+{name:11}Nanjo{name:1}
+{ind}Je n'apprécie guère ce genre d'ambiance.
+{ind}...Mais c'est l'idéal pour connaître le cœur des gens.
+{clr}{wait}{end}
+
+@16
+{name:11}Nanjo{name:1}
+{ind}Il y a ici des plats que je n'ai jamais goûtés.
+{ind}Hmm, la cuisine de notre Japon est bien profonde.
+{ind}Je suis las des festins... Si j'en essayais un ?
+{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}C'est donc cela, un bar à lanterne rouge ?
+{ind}Wow ! Quelle surprise.
+{ind}...Où est le menu ?
+{clr}{wait}{end}
+
+@18
+{name:11}Elly{name:1}
+{ind}Oh no ! Je manquais de culture.
+{ind}Le Japon a donc des plats comme ceux-là.
+{ind}...Mais quelles étranges combinaisons, non ?
+{clr}{wait}{end}
+
+@19
+{name:11}Makimura{name:1}
+{ind}C'est la vieille, là ?
+{ind}C'est elle qui a dit où j'étais !?
+{ind}Grr, elle va me le payer !
+{clr}{wait}{end}
+
+@20
+{name:11}Étudiant recalé{name:1}
+{ind}Ouah, la cuisine de la patronne, c'est radical.
+{ind}Ça vous réchauffe tout le corps.
+{ind}Là, j'ai l'impression d'être imbattable !
+{clr}{wait}{end}
+
+@21
+{name:11}Étudiant recalé{name:1}
+{ind}...Hein, vous avez trouvé l'escroc ?
+{ind}Ouah, les infos de la patronne, c'est du solide.
+{ind}C'est bien une Man Searcher !
+{clr}{wait}{end}
+
+@22
+{name:11}Étudiant recalé{name:1}
+{ind}Maintenant, les gens vont croire
+{ind}ce que raconte la patronne !
+{clr}{wait}{end}
+
+@23
+{name:11}Étudiant recalé{name:1}
+{ind}Il y a plein d'enlèvements, apparemment.
+{ind}Et l'affaire Joker, ça va finir comment...
+{ind}Vraiment, quelle époque dangereuse.
+{clr}{wait}{end}
+
+@24
+{name:11}Étudiant recalé{name:1}
+{ind}Les jeunes perdent leur personnalité, hein...
+{ind}Bon, la vie de la patronne, elle, en a trop.
+{ind}...Mais qu'est-ce qui est vrai, là-dedans ?
+{clr}{wait}{end}
+
+@25
+{name:11}Étudiant recalé{name:1}
+{ind}La patronne s'est mise à faire Man Searcher
+{ind}ouvertement ! Ça pouvait pas rester caché
+{ind}éternellement, alors elle assume.
+{clr}{wait}{end}
+
+@26
+{name:11}Étudiant recalé{name:1}
+{ind}La patronne, quand même,
+{ind}réaliser son rêve, c'est trop fort.
+{ind}J'ai hâte que ça sorte !!
+{clr}{wait}{end}
+
+@27
+{name:11}Étudiant recalé{name:1}
+{ind}La patronne, quand même,
+{ind}réaliser son rêve, c'est trop fort.
+{ind}...Mais moi, je préfère m'abstenir.
+{clr}{wait}{end}
+
+@28
+{name:11}Garde du corps{name:1}
+{ind}La patronne, une Man Searcher ?
+{ind}Ahahahah.
+{ind}Alors moi, je serai son garde du corps.
+{clr}{wait}{end}
+
+@29
+{name:11}Garde du corps{name:1}
+{ind}Eh oui, je suis le garde du corps du bar !
+{ind}C'est un secret, hein, ma petite ?
+{ind}...Ahahahah !!
+{clr}{wait}{end}
+
+@30
+{name:11}Garde du corps{name:1}
+{ind}Je te l'avais pas dit ?
+{ind}La patronne est une Man Searcher.
+{clr}{wait}{end}
+
+@31
+{name:11}Garde du corps{name:1}
+{ind}Et moi, je suis le garde du corps du bar !
+{ind}Compris, ma petite ?
+{ind}...Ahahahah !!
+{clr}{wait}{end}
+
+@32
+{name:11}Garde du corps{name:1}
+{ind}C'est quoi, cette malédiction du Joker ?
+{ind}Je vois pas pourquoi tout le monde s'affole.
+{ind}...Bon, c'est ce qu'on comprend pas qui fait peur.
+{clr}{wait}{end}
+
+@33
+{name:11}Garde du corps{name:1}
+{ind}Il s'en passe, des choses, à Sumaru.
+{ind}Les attentats en série de l'autre jour, quelle horreur.
+{ind}...Hein ? Tu connais pas ? Allons, c'était énorme !
+{clr}{wait}{end}
+
+@34
+{name:11}Garde du corps{name:1}
+{ind}Quoi ! T'as oublié mes infos
+{ind}de première main ?
+{ind}...Pff, c'est pas croyable.
+{clr}{wait}{end}
+
+@35
+{name:11}Garde du corps{name:1}
+{ind}Toi aussi, tu cherches quelqu'un, ma petite ?
+{ind}En fait, moi, j'aide la patronne
+{ind}dans ses recherches.
+{clr}{wait}{end}
+
+@36
+{name:11}Garde du corps{name:1}
+{ind}Garde du corps et associé, quoi.
+{ind}...Enfin, je crois pas que ce soit ça.
+{ind}Au fait, tu cherches quelqu'un ?
+{clr}{wait}{end}
+
+@37
+{name:11}Garde du corps{name:1}
+{ind}Si t'as du mal à trouver quelqu'un,
+{ind}je peux te refiler mes infos toutes fraîches.
+{ind}Disons... 20 % de la récompense, ça te va ?
+{clr}{wait}{end}
+
+@38
+{name:11}Garde du corps{name:1}
+{ind}Pour les recherches, faut s'entraider, alors
+{ind}je peux te refiler mes infos toutes fraîches.
+{ind}Disons... 20 % de la récompense, ça te va ?
+{clr}{wait}{end}
+
+@39
+{ind}Tu m'achètes mes infos pour \{120e}{0000} ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@40
+{name:11}Garde du corps{name:1}
+{ind}Bon, alors je te dis tout.
+{ind}Voyons, tu cherches...
+{clr}{wait}{end}
+
+@41
+{name:11}Garde du corps{name:1}
+{ind}Ryoichi Honda ?
+{ind}Il s'est mis aux antiquités, ces temps-ci.
+{ind}Il serait pas dans ce genre de boutique ?
+{clr}{wait}{end}
+
+@42
+{name:11}Garde du corps{name:1}
+{ind}Osamitsu Tanaka...
+{ind}Il rêvait de devenir grand journaliste.
+{ind}Et si tu essayais ce genre d'endroit ?
+{clr}{wait}{end}
+
+@43
+{name:11}Garde du corps{name:1}
+{ind}Takuya Murata. On l'a peu vu. Mais quand il
+{ind}rentre de temps en temps, il sent bon,
+{ind}comme un parfum. Ça peut être une piste ?
+{clr}{wait}{end}
+
+@44
+{name:11}Garde du corps{name:1}
+{ind}Ah, Taichi Nagase.
+{ind}Il oublie tout et dit des trucs bizarres,
+{ind}mais à son âge, faut le comprendre.
+{clr}{wait}{end}
+
+@45
+{name:11}Garde du corps{name:1}
+{ind}Gonzo Satsuma... q-quel nom.
+{ind}Il se prend pour un vrai joueur, paraît-il.
+{ind}Où on peut parier, dans le coin...
+{clr}{wait}{end}
+
+@46
+{name:11}Garde du corps{name:1}
+{ind}Yûichi Suzuki... un drôle de numéro.
+{ind}Il racontait à ses amis qu'il était noble.
+{ind}...C'est peut-être un surnom, noble ?
+{clr}{wait}{end}
+
+@47
+{name:11}Garde du corps{name:1}
+{ind}Yûta Ikenaka...
+{ind}Ces temps-ci, il s'est mis à la divination.
+{clr}{wait}{end}
+
+@48
+{name:11}Garde du corps{name:1}
+{ind}Ah, le type surnommé « Humphrey ».
+{ind}Il joue les durs, et répète des trucs comme
+{ind}« Ça me regarde pas ». ...La classe, hein.
+{clr}{wait}{end}
+
+@49
+{name:11}Garde du corps{name:1}
+{ind}Shoichi Shimizu et Shizue Tanaka.
+{ind}Ils s'appellent par des surnoms.
+{ind}La fille est timide et renfermée.
+{clr}{wait}{end}
+
+@50
+{name:11}Garde du corps{name:1}
+{ind}Yayoi Kimura adore la divination du Wang Long
+{ind}et les bijoux. Bref, une dame comme les autres.
+{clr}{wait}{end}
+
+@51
+{name:11}Garde du corps{name:1}
+{ind}Euh... la petite Keiko Yokoyama. Ses devoirs,
+{ind}c'est un journal d'observation, apparemment.
+{ind}J'ignore ce qu'elle observe, par contre.
+{clr}{wait}{end}
+
+@52
+{name:11}Garde du corps{name:1}
+{ind}Ah, Saori Kudo. Elle a l'habitude de travailler
+{ind}debout. Elle se vante d'avoir souvent été
+{ind}abordée par des célébrités.
+{clr}{wait}{end}
+
+@53
+{name:11}Garde du corps{name:1}
+{ind}Oui, oui, Satomi Iida.
+{ind}Elle s'est mise au Wang Long, ces temps-ci.
+{ind}Elle s'y connaît pas mal, apparemment.
+{clr}{wait}{end}
+
+@54
+{name:11}Garde du corps{name:1}
+{ind}Junji Kinoshita... Le client le dit très
+{ind}responsable, mais c'est qu'un lycéen !
+{ind}Pourquoi rester au lycée sans rentrer chez lui ?
+{clr}{wait}{end}
+
+@55
+{name:11}Garde du corps{name:1}
+{ind}Ah, Nekomata !! On sait même pas si elle
+{ind}existe. Presque personne l'a vue.
+{ind}La piste... ce serait les chats, non ?
+{clr}{wait}{end}
+
+@56
+{name:11}Garde du corps{name:1}
+{ind}Setsu Nishitani...
+{ind}La cliente est mère de deux enfants.
+{ind}Alors sa mère à elle... doit être bien âgée.
+{clr}{wait}{end}
+
+@57
+{name:11}Garde du corps{name:1}
+{ind}Kenichi Nakatani aime ce qui est à la mode.
+{ind}Il fréquente les endroits branchés. Il se donne
+{ind}des airs de pro du show-biz, personne y croit.
+{clr}{wait}{end}
+
+@58
+{name:11}Garde du corps{name:1}
+{ind}Jun Saito... hmm. Il disait vouloir effacer
+{ind}sa mémoire. Il avait le moral à zéro, alors
+{ind}il est peut-être dans un hôpital spécialisé ?
+{clr}{wait}{end}
+
+@59
+{name:11}Garde du corps{name:1}
+{ind}Ah, Hiromi Matsushita. Elle a pris au sérieux
+{ind}le conseil d'une amie : « Si les hommes te font
+{ind}peur, deviens un homme »...
+{clr}{wait}{end}
+
+@60
+{name:11}Garde du corps{name:1}
+{ind}Junko Ikeda... L'homme qu'elle aime est un
+{ind}coureur de jupons notoire. Elle reproche,
+{ind}en façade, ses manies au patron du bar.
+{clr}{wait}{end}
+
+@61
+{name:11}Garde du corps{name:1}
+{ind}Ah, Takumi Asano.
+{ind}C'est une demande d'un gamin, non ?
+{ind}Faut pas prendre ça au sérieux.
+{clr}{wait}{end}
+
+@62
+{name:11}Garde du corps{name:1}
+{ind}Le légendaire forgeron d'armes ?
+{ind}Un artisan pareil, dans ce pays ? Impossible.
+{ind}...Tu veux quand même l'info ? Bon, d'accord.
+{clr}{wait}{end}
+
+@63
+{name:11}Garde du corps{name:1}
+{ind}Il paraît qu'un homme pensif, au
+{ind}{name:13}sanctuaire Araya{name:1}, était {name:13}forgeron d'armes{name:1}.
+{ind}Mais c'est qu'une rumeur !
+{clr}{wait}{end}
+
+@64
+{name:11}Garde du corps{name:1}
+{ind}Il paraît qu'un homme pensif, au sanctuaire
+{ind}Araya, était forgeron d'armes.
+{ind}Il travaillait chez lui... mais c'est qu'une rumeur !
+{clr}{wait}{end}
+
+@65
+{name:11}Garde du corps{name:1}
+{ind}Dommage, ma petite.
+{ind}T'as pas assez d'argent, on dirait.
+{clr}{wait}{end}
+
+@66
+{name:11}Garde du corps{name:1}
+{ind}Si t'as besoin, appelle-moi.
+{ind}Salut, ma petite.
+{clr}{wait}{end}
+
+@67
+{name:11}Colporteur Toku-san{name:1}
+{ind}Hm ?
+{ind}Que veut une jeune personne comme vous
+{ind}à un vieux sans-abri comme moi ?
+{clr}{wait}{end}
+
+@68
+{name:11}Colporteur Toku-san{name:9}
+{ind}Un vagabond qui squatte le Shiraishi. Il connaît
+{ind}plein de rumeurs et philosophe sur tout.
+{ind}En fait, c'est un homme très cultivé.{name:1}
+{clr}{wait}{end}
+
+@69
+{name:11}Colporteur Toku-san{name:1}
+{ind}...Quoi ? La patronne serait une Man Searcher ?
+{ind}Je connais cette rumeur, mais... c'est sûrement faux.
+{ind}Quelqu'un a cru aux mensonges de la patronne.
+{clr}{wait}{end}
+
+@70
+{name:11}Colporteur Toku-san{name:1}
+{ind}Venir ici en croyant une rumeur pareille...
+{ind}Vous aimez les rumeurs, vous aussi ?
+{clr}{wait}{end}
+
+@71
+{name:11}Colporteur Toku-san{name:1}
+{ind}J'écoute en ce moment les murmures de la société.
+{ind}Si vous connaissez une rumeur amusante, dites-la-moi.
+{ind}En échange, je vous dirai les miennes.
+{clr}{wait}{end}
+
+@72
+{name:11}Colporteur Toku-san{name:1}
+{ind}Hm ?
+{ind}Que veut une jeune personne comme vous
+{ind}à un vieux sans-abri comme moi ?
+{clr}{wait}{end}
+
+@73
+{name:11}Colporteur Toku-san{name:9}
+{ind}Un vagabond qui squatte le Shiraishi. Il connaît
+{ind}plein de rumeurs et philosophe sur tout.
+{ind}En fait, c'est un homme très cultivé.{name:1}
+{clr}{wait}{end}
+
+@74
+{name:11}Colporteur Toku-san{name:1}
+{ind}J'écoute en ce moment les murmures de la société.
+{ind}Si vous connaissez une rumeur amusante, dites-la-moi.
+{ind}En échange, je vous dirai les miennes.
+{clr}{wait}{end}
+
+@75
+{name:11}Colporteur Toku-san{name:1}
+{ind}Tiens, c'est vous.{1205}{000a}
+{ind}Bonjour.{clr}{wait}{end}
+
+@76
+{ind}Que puis-je pour vous aujourd'hui ?
+{1208}{0003}Écouter une rumeur
+Parler à Toku-san
+Rien
+{1109}{wait}{end}
+
+@77
+{name:11}Colporteur Toku-san{name:1}
+{ind}Pour l'instant, je vous ai dit toutes mes rumeurs.
+{ind}Je vous en dirai d'autres quand j'en aurai.
+{ind}Préparez-moi aussi des infos intéressantes.
+{clr}{wait}{end}
+
+@78
+{name:11}Colporteur Toku-san{name:1}
+{ind}Une rumeur... bon, d'accord.
+{ind}Mais avant cela...
+{ind}dites-moi celle que vous connaissez.
+{clr}{wait}{end}
+
+@79
+{name:11}Colporteur Toku-san{name:1}
+{ind}Pour convaincre un colporteur comme moi,
+{ind}une rumeur banale ne suffira pas... ça ira ?
+{ind}...Eh bien, je vous écoute.
+{clr}{wait}{end}
+
+@80
+{name:11}Colporteur Toku-san{name:1}
+{ind}Beaucoup de gens mentent en parlant de rumeurs.
+{ind}Même moi, j'ai du mal à les distinguer.
+{ind}...Votre rumeur n'est pas un mensonge, au moins ?
+{clr}{wait}{end}
+
+@81
+{name:11}Colporteur Toku-san{name:1}
+{ind}Oh, je vois.
+{ind}Alors à mon tour de vous dire la mienne.
+{clr}{wait}{end}
+
+@82
+{name:11}Colporteur Toku-san{name:1}
+{ind}Hmm, voilà une rumeur fort intéressante.
+{ind}Je vais donc vous raconter la mienne ?
+{clr}{wait}{end}
+
+@83
+{name:11}Colporteur Toku-san{name:1}
+{ind}Oh, c'est une sacrée information.
+{ind}Bon, je ne vais pas être en reste.
+{clr}{wait}{end}
+
+@84
+{name:11}Colporteur Toku-san{name:1}
+{ind}Une boutique de Hirasaka, {name:13}Toa Defense{name:1},
+{ind}vendrait des {name:13}armes très spéciales{name:1}...
+{ind}Spéciales en quoi, je me le demande ?
+{clr}{wait}{end}
+
+@85
+{name:11}Colporteur Toku-san{name:1}
+{ind}Vous connaissez la salle d'arcade {name:13}Mu{name:1}
+{ind}à Yumezaki ? C'est en fait un {name:13}casino{name:1}
+{ind}et {name:13}le poker y est avantageux{name:1}.
+{clr}{wait}{end}
+
+@86
+{name:11}Colporteur Toku-san{name:1}
+{ind}Avec le magazine {name:13}Miracle{name:1}, on peut gagner
+{ind}un {name:13}objet spécial{name:1} en participant au concours.
+{clr}{wait}{end}
+
+@87
+{name:11}Colporteur Toku-san{name:1}
+{ind}En participant au concours du magazine
+{ind}{name:13}Fantasy World{name:1}, on peut gagner
+{ind}une {name:13}vraie armure{name:1}.
+{clr}{wait}{end}
+
+@88
+{name:11}Colporteur Toku-san{name:1}
+{ind}{name:13}Clair de Lune{name:1}, le restaurant de Soejima,
+{ind}le « garçon de l'enfer », vendrait
+{ind}des {name:13}armures mystérieuses{name:1}.
+{clr}{wait}{end}
+
+@89
+{name:11}Colporteur Toku-san{name:1}
+{ind}La patronne du {name:13}Shiraishi{name:1} a réalisé
+{ind}{name:13}son rêve{name:1}.
+{ind}Ce n'est pas donné à tout le monde.
+{clr}{wait}{end}
+
+@90
+{name:11}Colporteur Toku-san{name:1}
+{ind}C'est connu, mais la patronne du {name:13}Shiraishi{name:1}
+{ind}est une {name:13}Man Searcher{name:1}. C'est la vérité.
+{clr}{wait}{end}
+
+@91
+{name:11}Colporteur Toku-san{name:1}
+{ind}Elle a même reçu une demande pour trouver un
+{ind}escroc au mariage, et elle l'a bel et bien trouvé.
+{clr}{wait}{end}
+
+@92
+{name:11}Colporteur Toku-san{name:1}
+{ind}Vous connaissez le bar Parabellum ?
+{ind}Il est très populaire chez les filles,
+{ind}mais les noms de ses cocktails déplaisent.
+{clr}{wait}{end}
+
+@93
+{name:11}Colporteur Toku-san{name:1}
+{ind}Beaucoup de gens sont irritables, ces temps-ci.
+{ind}On dit que c'est ceux qui ont peur
+{ind}de devenir Joker.
+{clr}{wait}{end}
+
+@94
+{name:11}Colporteur Toku-san{name:1}
+{ind}Autrefois, la patronne tenait un restaurant de ramen.
+{ind}Mais d'un coup, les clients se sont faits rares.
+{clr}{wait}{end}
+
+@95
+{name:11}Colporteur Toku-san{name:1}
+{ind}Ensuite, un camion dont le chauffeur s'était
+{ind}endormi a foncé dans la boutique, à ce qu'elle dit.
+{ind}On ne peut que parler de malchance.
+{clr}{wait}{end}
+
+@96
+{name:11}Colporteur Toku-san{name:1}
+{ind}C'est pour ça qu'elle a fermé le restaurant de ramen.
+{ind}...Vous ne le saviez pas non plus, hein ?
+{clr}{wait}{end}
+
+@97
+{name:11}Colporteur Toku-san{name:1}
+{ind}Je vois.
+{ind}Revenez quand vous voudrez d'autres rumeurs.
+{ind}Je suis toujours là.
+{clr}{wait}{end}
+
+@98
+{name:11}La patronne{name:1}
+{ind}T'as bien trouvé, à ce qu'il paraît !
+{ind}Le client vient de m'appeler.
+{ind}Tiens, ta récompense. Reviens quand tu veux !
+{clr}{wait}{end}
+
+@99
+{name:9}Maya reçoit une récompense de 500 \.{name:1}
+{1107}{clr}{wait}{end}
+
+@100
+{name:9}Maya reçoit une récompense de 50000 \.{name:1}
+{1107}{clr}{wait}{end}
+
+@101
+{name:9}Maya reçoit une récompense de 40000 \.{name:1}
+{1107}{clr}{wait}{end}
+
+@102
+{name:9}Maya reçoit une récompense de 30000 \.{name:1}
+{1107}{clr}{wait}{end}
+
+@103
+{name:9}Maya reçoit une récompense de 20000 \.{name:1}
+{1107}{clr}{wait}{end}
+
+@104
+{name:9}Maya reçoit une récompense de 10000 \.{name:1}
+{1107}{clr}{wait}{end}
+
+@105
+{name:11}La patronne{name:1}
+{ind}...Man Searcher... quel métier maudit, hein...
+{ind}Moi, je voulais mourir en femme ordinaire...
+{ind}Mais le monde ne me l'a pas permis...
+{clr}{wait}{end}
+
+@106
+{name:11}La patronne{name:1}
+{ind}Ouf... plus besoin de me cacher, maintenant.
+{ind}Si t'as du temps, tu m'aides à chercher des gens ?
+{ind}Je te paierai, bien sûr.
+{clr}{wait}{end}
+
+@107
+{name:11}La patronne{name:1}
+{ind}Voilà. Qu'est-ce que tu prends aujourd'hui ?
+{ind}Ah, au fait, j'ai un nouveau plat.
+{ind}Le plat de mes rêves, goûte-le, hein !
+{clr}{wait}{end}
+
+@108
+{name:11}La patronne{name:1}
+{ind}Oh, un nouveau client, hein ?
+{ind}Ça me fait plaisir que tu viennes ici.
+{ind}Allez, aujourd'hui, je te fais un prix !
+{clr}{wait}{end}
+
+@109
+{name:11}La patronne{name:1}
+{ind}Oh, tu es encore venue aujourd'hui ?
+{ind}Ça me fait vraiment plaisir quand tu viens.
+{ind}Allez, aujourd'hui, je te fais un prix !
+{clr}{wait}{end}
+
+@110
+{name:11}La patronne{name:1}
+{ind}...Man Searcher... quel métier maudit, hein...
+{ind}Moi, je voulais mourir en femme ordinaire...
+{ind}Mais le monde ne me l'a pas permis...
+{clr}{wait}{end}
+
+@111
+{name:11}La patronne{name:1}
+{ind}Ouf... plus besoin de me cacher, maintenant.
+{ind}Si t'as du temps, tu m'aides à chercher des gens ?
+{ind}Je te paierai, bien sûr.
+{clr}{wait}{end}
+
+@112
+{name:11}La patronne{name:1}
+{ind}N'empêche, quand tu viens,
+{ind}ça me met de bonne humeur !
+{ind}Allez, aujourd'hui, je te fais un prix !
+{clr}{wait}{end}
+
+@113
+{name:11}La patronne{name:1}
+{ind}Oh, tu es encore venue aujourd'hui ?
+{ind}Ça me fait vraiment plaisir quand tu viens.
+{ind}...Ah, au fait, j'ai un nouveau plat.
+{clr}{wait}{end}
+
+@114
+{name:11}La patronne{name:1}
+{ind}Allez, aujourd'hui, je te fais un prix.
+{ind}Goûte le plat de mes rêves, hein ?
+{clr}{wait}{end}
+
+@115
+{name:11}La patronne{name:1}
+{ind}Voilà.
+{ind}Qu'est-ce que tu prends aujourd'hui, chérie ?
+{1208}{0004}Manger
+Parler à la patronne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@116
+{name:11}La patronne{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@117
+{name:11}La patronne{name:1}
+{ind}Voilà.
+{ind}Qu'est-ce que tu prends aujourd'hui, chérie ?
+{1208}{0005}Recherche
+Manger
+Parler à la patronne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@118
+{name:11}La patronne{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@119
+{name:11}La patronne{name:1}
+{ind}Voilà.{1205}{000a}
+{ind}Reviens quand tu veux, hein ?
+{clr}{wait}{end}
+
+@120
+{name:11}La patronne{name:1}
+{ind}Autre chose ?
+{1208}{0004}Manger
+Parler à la patronne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@121
+{name:11}La patronne{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@122
+{name:11}La patronne{name:1}
+{ind}Autre chose ?
+{1208}{0005}Recherche
+Manger
+Parler à la patronne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@123
+{name:11}La patronne{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@124
+{name:11}La patronne{name:1}
+{ind}Quoi ? Man Searcher ?
+{ind}J'ai eu ce passé-là, peut-être ?
+{ind}Mais aujourd'hui, je tiens juste un petit bar !
+{clr}{wait}{end}
+
+@125
+{name:11}La patronne{name:1}
+{ind}Savoir où est un escroc au mariage, hein...
+{ind}Ah, tiens, le bar Parabellum, à Aoba,
+{ind}est très populaire chez les filles, ces temps-ci.
+{clr}{wait}{end}
+
+@126
+{name:11}La patronne{name:1}
+{ind}Pour piéger les filles, il doit
+{ind}fréquenter ce genre d'endroit, non ?
+{clr}{wait}{end}
+
+@127
+{name:11}La patronne{name:1}
+{ind}Ah, il y avait vraiment un escroc au mariage ?
+{ind}Bah, il suffit de me faire confiance, voilà.
+{ind}Le talent, ça fait peur, hein !
+{clr}{wait}{end}
+
+@128
+{name:11}La patronne{name:1}
+{ind}Mon dernier boulot de Man Searcher,
+{ind}c'était retrouver l'ex-maîtresse d'un président !
+{ind}Un homme qui s'accrochait, celui-là !
+{clr}{wait}{end}
+
+@129
+{name:11}La patronne{name:1}
+{ind}Il y a plein de clients qui me demandent de
+{ind}chercher des gens, j'en ai un peu marre.
+{ind}La police veut rien savoir, apparemment.
+{clr}{wait}{end}
+
+@130
+{name:11}La patronne{name:1}
+{ind}Les jeunes d'aujourd'hui manquent de personnalité !
+{ind}Hollywood, à l'époque, c'était autre chose.
+{ind}Tout le monde brillait, chacun avait son style !
+{clr}{wait}{end}
+
+@131
+{name:11}La patronne{name:1}
+{ind}Un rêve, ça vaut la peine qu'on le poursuive !
+{ind}...J'ai pas réalisé mon rêve, tu dis ?
+{ind}Pas encore ! J'en suis encore au milieu !
+{clr}{wait}{end}
+
+@132
+{name:11}La patronne{name:1}
+{ind}Quoi ? J'ai réalisé mon rêve, tu dis ?
+{ind}Hé, parle pas si fort !
+{ind}Tu vas me faire rougir !
+{clr}{wait}{end}
+
+@133
+{name:11}La patronne{name:1}
+{ind}...Publier mon autobiographie.
+{ind}C'était ça, mon rêve !
+{clr}{wait}{end}
+
+@134
+{name:11}La patronne{name:1}
+{ind}Il y avait un client d'un magazine,
+{ind}qui m'a dit qu'il tenait à me publier.
+{ind}Quelle chance, hein !
+{clr}{wait}{end}
+
+@135
+{name:11}La patronne{name:1}
+{ind}Un rêve, faut pas juste le poursuivre !
+{ind}C'est en le réalisant qu'il a un sens !
+{ind}...Tu veux le lire ? Je vais te le lire, moi !
+{clr}{wait}{end}
+
+@136
+{name:9}Mon amour, l'homme au permis d'or
+{ind}  Le Moon-Ball du Président, Not Enough
+{ind}       Bons baisers de Shiraishi
+{clr}{wait}{end}
+
+@137
+Aussi loin que je me souvienne, j'étais guerrière...
+Celui qui me sauva, enfant, aux derniers instants
+de la dynastie Nomanov, était un soldat
+de l'Ouest. C'était lui...
+{clr}{wait}{end}
+
+@138
+M'a-t-il sauvée par devoir ? Ou bien...
+Nul ne le sait aujourd'hui. Mon dernier souvenir,
+c'est notre combat commun pour le socialisme.
+J'ai jeté mon passé et dérivé jusqu'à Paris...
+{clr}{wait}{end}
+
+@139
+{name:11}La patronne{name:1}
+{ind}Ouf, on va s'arrêter là pour aujourd'hui !
+{ind}Je te lirai la suite une autre fois !
+{clr}{wait}{end}
+
+@140
+{name:11}La patronne{name:1}
+{ind}La suite ? Tu veux connaître la suite, hein ?
+{ind}D'accord, je vais te la lire !
+{clr}{wait}{end}
+
+@141
+{name:9}Mon amour, l'homme au permis d'or
+{ind}  Le Moon-Ball du Président, Not Enough
+{ind}       Bons baisers de Shiraishi
+{clr}{wait}{end}
+
+@142
+J'ai laissé ma vie de top-modèle pour devenir
+la dernière idole du XXe siècle. Ce n'était
+la faute de personne... Mais je ne pouvais
+répondre aux sentiments du Président.
+{clr}{wait}{end}
+
+@143
+Ma seule place, c'était cette scène éclatante.
+Une idole... C'était tout ce que je voulais...
+Je savais que nulle part je ne vivrais en paix,
+mais je ne pouvais plus rester dans ce monde...
+{clr}{wait}{end}
+
+@144
+{name:11}La patronne{name:1}
+{ind}C'est tout pour l'instant. La suite, achète-le !
+{ind}Édité par Kismet,
+{ind}1600 \ (prévisionnel) !
+{clr}{wait}{end}
+
+@145
+{name:11}La patronne{name:1}
+{ind}La suite de l'autobiographie ? Ah non !
+{ind}Achète-le et lis-le, hein !
+{ind}...Mais la date de sortie n'est pas fixée.
+{clr}{wait}{end}
+
+@146
+MBIT KE SIRAMAN
+Rumeur du Man Searcher
+Bit On !!
+{clr}{wait}{end}
+
+@147
+MBIT KE SIRAHENNI
+Rumeur mutée décidée
+Bit On !!
+{clr}{wait}{end}
+
+@148
+MBIT AIS 29
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@149
+EBIT E0037
+Fin de l'accueil du commissariat
+Bit On !!
+{clr}{wait}{end}
+
+@150
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@151
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@152
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@153
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@154
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@155
+{name:11}La patronne{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}{1428}{0001}{05e1}{0000}Les recherches
+Les repas
+Rien
+{1109}{wait}{end}
+
+@156
+{name:11}La patronne{name:1}
+{ind}Tu peux accepter de rechercher quelqu'un.
+{ind}Tu gagnes une récompense en trouvant
+{ind}une personne de la liste des « avis ».
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}Quand tu acceptes une demande, le nom et
+{ind}les signes distinctifs de la personne
+{ind}s'affichent. Cherche avec ces indices.
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}Pour chercher, parle aux gens de la ville.
+{ind}Si quelqu'un semble correspondre
+{ind}au signalement, reparle-lui.
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}Si c'est la bonne personne, elle te demande
+{ind}ce que tu lui veux. Si tu entres son nom
+{ind}correctement, la recherche est terminée.
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}Tu ne peux accepter qu'une demande
+{ind}de recherche à la fois.
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}Une fois la personne trouvée,
+{ind}reviens ici chercher ta récompense.
+{clr}{wait}{end}
+
+@157
+{name:11}La patronne{name:1}
+{ind}Les repas ?
+{ind}Choisis « Manger » ici.
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}Manger peut augmenter temporairement
+{ind}les capacités de tes personnages.
+{clr}{wait}{name:11}La patronne{name:1}
+{ind}L'effet change selon le plat, et tant que
+{ind}l'effet du dernier repas dure,
+{ind}tu ne peux pas remanger.
+{clr}{wait}{end}
+
+@158
+{name:11}La patronne{name:1}
+{ind}Ça fera \{120e}{0000}
+{ind}Tu manges ici ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@159
+{name:11}La patronne{name:1}
+{ind}Ça te coûtera \{120e}{0000}
+{ind}Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@160
+{name:11}La patronne{name:1}
+{ind}Ah non ! Termine d'abord la demande
+{ind}que tu as déjà acceptée !
+{clr}{wait}{end}
+
+@161
+{name:11}La patronne{name:1}
+{ind}Je peux pas confier ça à un adulte
+{ind}qui peut même pas payer les frais !
+{clr}{wait}{end}
+
+@162
+{name:11}La patronne{name:1}
+{ind}Cette demande est déjà réglée, voyons !
+{ind}T'as oublié ?
+{clr}{wait}{end}
+
+@163
+{name:9}Interdit aux mineurs de boire !
+{clr}{wait}{end}

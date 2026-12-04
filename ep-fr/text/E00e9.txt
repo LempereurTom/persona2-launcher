@@ -1,0 +1,60 @@
+# E00e9 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+De l'autre côté, la déco de ce couloir était
+de la pacotille ornée de constellations, fidèle
+au nom du club, le Zodiac. Ici, elle avait été
+refaite dans un style chinois, tout en rouge.
+{clr}{wait}{end}
+
+@1
+Nakamura avait parlé d'un nouveau patron :
+ils voulaient peut-être faire du fond
+un restaurant chinois.
+{clr}{wait}Au plafond du couloir pendaient plusieurs
+monstres ailés, comme je n'en avais jamais vu.
+{clr}{wait}{end}
+
+@2
+Ni chauves-souris, ni guêpes, ni crabes, ni fourmis.
+Des créatures indescriptibles, répugnantes,
+effrayantes et sinistres.
+{clr}{wait}{end}
+
+@3
+Si je n'avais pas éveillé ma Persona, rien qu'à
+les voir, j'aurais sans doute perdu la tête
+et je me serais enfui en hurlant.
+{clr}{wait}Ils avaient de quoi frapper les esprits.
+{clr}{wait}{end}
+
+@4
+Ils se mirent à battre bruyamment des membranes
+de leur dos, et leur croupion gonflé comme
+un abdomen de guêpe émit un bourdonnement
+{clr}{wait}d'incantation. Ce qui leur servait de tête avait
+une bouche, mais le son sortait d'ailleurs.
+{clr}{wait}{end}
+
+@5
+Je ne saurais pas le prononcer exactement, mais ça
+ressemblait à "Byakhee", "Byakhee", "Ia ia Hastur".
+Encore un coup de "lui", à coup sûr.
+{clr}{wait}Désormais, il y aurait des démons
+sur mon chemin.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Un échauffement, c'est ça ?
+{ind}Désolé, mais des mouches, c'est trop peu.
+{ind}Montre-toi, toi, et vite.
+{1107}{clr}{wait}{end}
+
+@7
+À peine eus-je murmuré ces mots à "celui" qui
+m'observait, qu'ils poussèrent tous de leur croupion
+un "ia ia" strident et foncèrent sur moi
+à toute vitesse dans l'étroit couloir.
+{1107}{clr}{wait}{end}

@@ -1,0 +1,480 @@
+# M002C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Une Persona, c'est une part de nous-mêmes, hein ?
+{ind}Ça veut dire que...
+{ind}j-j'ai un côté comme ça, moi !?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Satomi Tadashi, c'est une boîte en pleine croissance.
+{ind}Elle a l'air invincible, à ce qu'on dit.
+{ind}Ah, c'est vrai, son ennemi, c'est des lycéennes ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}...Pardon, pardon, hein ?
+{ind}Mais bon, on a pu vérifier que ceux qui font
+{ind}la malédiction de JOKER deviennent JOKER !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Quand les sentiments de l'autre sont trop forts,
+{ind}on n'arrive plus à être franc~
+{ind}C'était sûrement pareil pour Anna.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}La fille sur la photo... je l'ai déjà vue quelque part.
+{ind}Ma-ya, elle te dit rien ?
+{ind}Hmm, c'était qui, déjà ? Une star ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Ah~ j'en reviens pas.
+{ind}Quoi, il s'est passé un truc avec {tatsuya} ?
+{ind}Hé, Ma-ya ! Raconte !
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Tu es bien calme.
+{ind}Ce pouvoir qu'on appelle Persona, j'ai
+{ind}l'impression qu'il me dépasse...
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}On dit que les lycéens volent souvent ici,
+{ind}mais avec une ambiance aussi ouverte...
+{ind}on peut dire qu'il n'y a aucun effet dissuasif.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}...Baofu a raison.
+{ind}Je ne tiens plus à faire partie de la police.
+{ind}Je suivrai la voie juste, en tant qu'homme.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Même un criminel peut dire des choses utiles.
+{ind}Il a une autre orientation, un autre domaine.
+{ind}Mais je ne mettrai jamais ça en pratique.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}JOKER... une Persona symbole des péchés humains...
+{ind}Chacun aurait cette part en lui.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}L'amour profond de Noriko pour Anna.
+{ind}Exploiter les sentiments purs des jeunes...
+{ind}C'est impardonnable !
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Les deux sur la photo...
+{ind}Aucun n'est recherché dans le secteur.
+{ind}Ils n'ont pas de casier, semble-t-il.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}...Ah, Amano, qu'y a-t-il ?
+{ind}M-Moi ?
+{ind}Je regardais juste cet article...
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Y a plus d'adultes pour gronder les gosses, alors
+{ind}la délinquance juvénile augmente, normal, non ?
+{ind}Faut aussi apprendre la culpabilité aux enfants.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Les affaires où on a été mêlés passent toutes
+{ind}pour des accidents. Ils manipulent l'info via plein
+{ind}d'organismes. ...Ce naïf de {tatsuya} va tenir ?
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Alors, {tatsuya}, t'as savouré la police pourrie ?
+{ind}Ta propre naïveté t'a dégoûté, non ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}C'est vrai, l'alcool pas cher est devenu bon,
+{ind}mais le bas de gamme imite juste le haut de gamme.
+{ind}Se réjouir de ça, bof.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Tout le monde peut devenir JOKER.
+{ind}Serizawa l'a prouvé, pour le coup.
+{ind}...Ironique, hein.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Y a plein de gens à la volonté faible.
+{ind}Ceux qui en profitent... sages ou idiots ?
+{ind}Difficile à dire.
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Vous devriez réexaminer cette photo.
+{ind}Vous regardez que les visages, hein ?
+{ind}Une photo contient bien plus d'infos qu'on croit !
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Quoi !
+{ind}{tatsuya} vient de devenir tout rouge.
+{ind}Amano, tu lui as fait quoi ?
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Le brigadier {tatsuya} peut faire cette tête-là.
+{ind}Je le croyais plus impassible,
+{ind}plus froid...
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Pourquoi Mr. Katsuya est-il si agité ?
+{ind}Il s'est passé quelque chose de grave ?
+{clr}{wait}{end}
+
+@25
+{name:11}Compositeur{name:1}
+{ind}Ceux qui, comme moi, vivent pour créer, partent
+{ind}parfois vers un monde que nul ne voit.
+{ind}...Un monde spécial, au bout des nuits blanches.
+{clr}{wait}{end}
+
+@26
+{name:11}Compositeur{name:1}
+{ind}Et là, on la voit apparaître.
+{ind}...Non, elle est là, tout simplement.
+{ind}Une porte bleue, celle de la « Velvet Room ».
+{clr}{wait}{end}
+
+@27
+{name:11}Compositeur{name:1}
+{ind}On vend de vraies armes, donc...
+{ind}Un billet de concert des MUSES, les idoles,
+{ind}ou une vraie arme, au même prix : que choisir ?
+{clr}{wait}{end}
+
+@28
+{name:11}Compositeur{name:1}
+{ind}Moi...
+{ind}je l'avoue, je veux les deux~ !!
+{clr}{wait}{end}
+
+@29
+{name:11}Compositeur{name:1}
+{ind}La malédiction de JOKER crée un nouveau JOKER...
+{ind}Les spéculations vont bon train.
+{ind}Le Wang Long a vraiment de l'influence.
+{clr}{wait}{end}
+
+@30
+{name:11}Compositeur{name:1}
+{ind}Des gens possédés par le péché, l'envie... oui !
+{ind}L'artiste moderne doit affronter ce tumulte !
+{ind}Ce que je dois créer, c'est... de l'apaisant ?
+{clr}{wait}{end}
+
+@31
+{name:11}Homme désinvolte{name:1}
+{ind}Dis, t'as entendu ?
+{ind}Le proviseur de Seven Sisters s'est fait tuer.
+{ind}...Proviseur, c'est un métier qui attire la haine ?
+{clr}{wait}{end}
+
+@32
+{name:11}Homme désinvolte{name:1}
+{ind}On peut acheter des armes dans un bar ?
+{ind}J'en avais entendu parler, mais c'était vrai...
+{ind}Ça m'étonne pas, mais quelle époque dangereuse.
+{clr}{wait}{end}
+
+@33
+{name:11}Homme désinvolte{name:1}
+{ind}Encore la divination Wang Long...
+{ind}Quand on a peur, on veut se raccrocher à un truc,
+{ind}mais faut savoir distinguer réalité et délire, non ?
+{clr}{wait}{end}
+
+@34
+{name:11}Homme désinvolte{name:1}
+{ind}JOKER ? Il y en a vraiment de plus en plus ?
+{ind}Je crois que c'est les médias qui s'amusent...
+{ind}Moi, j'en ai jamais vu, d'abord.
+{clr}{wait}{end}
+
+@35
+{name:11}Makimura{name:1}
+{ind}C'est la crise, en ce moment, non ?
+{ind}Je conseille le rencard au magasin à 100 yens !
+{ind}Ça plaît aux filles qui veulent pas dépenser.
+{clr}{wait}{end}
+
+@36
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ouhyohyohyo.
+{ind}Bienvenue au Satomi Tadashi d'Aoba~
+{ind}Alors alors, il vous faut quoi ? Ouhyohyohyo.
+{clr}{wait}{end}
+
+@37
+{name:11}Sœur Satomi 1{name:1}
+{ind}Bienvenue au Satomi Tadashi d'Aoba~
+{ind}Oh ! Une nouvelle cliente~
+{ind}Pour l'occasion, je vous fais un prix~
+{clr}{wait}{end}
+
+@38
+{name:11}Sœur Satomi 1{name:1}
+{ind}Bienvenue au Satomi Tadashi d'Ao... oh !!
+{ind}Ouhyohyohyo !! Merci de votre fidélité~
+{ind}Pour l'occasion, je vous fais un prix~
+{clr}{wait}{end}
+
+@39
+{name:11}Sœur Satomi 1{name:1}
+{ind}Bienvenuuuuue...
+{ind}Ouhyohyohyo.
+{1208}{0006}Acheter
+Vendre
+Parler à la 1re sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@40
+{name:11}Sœur Satomi 1{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@41
+{name:11}Sœur Satomi 1{name:1}
+{ind}De quoi voulez-vous parler~ ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@42
+{name:11}Sœur Satomi 1{name:1}
+{ind}Autre chose pour votre service~ ?
+{ind}...Ouhyohyohyo.
+{1208}{0006}Acheter
+Vendre
+Parler à la 1re sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@43
+{name:11}Sœur Satomi 1{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@44
+{name:11}Sœur Satomi 1{name:1}
+{ind}De quoi voulez-vous parler~ ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@45
+{name:11}Sœur Satomi 1{name:1}
+{ind}Quoi ? Vous m'avez déjà vue ? Ouhyohyohyo.
+{ind}Mes sœurs me ressemblent trait pour trait~
+{ind}Moi, je suis l'aînée des sept sœurs Satomi~
+{clr}{wait}{end}
+
+@46
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ouhyohyohyo !!
+{ind}Eh bien, comptez sur nous,
+{ind}et sur les boutiques de mes sœurs~
+{clr}{wait}{end}
+
+@47
+{name:11}Sœur Satomi 1{name:1}
+{ind}Tant qu'il y a cette chanson, les clients affluent !
+{ind}Même si JOKER se montre, on ne ferme pas !
+{ind}En fait, c'est le moment de s'enrichir~
+{clr}{wait}{end}
+
+@48
+{name:11}Sœur Satomi 1{name:1}
+{ind}Vous savez ? Le Wang Long fait peur, maintenant~
+{ind}« Et si vos proches étaient JOKER ? », qu'ils disent.
+{ind}...C'était dans un magazine, chez le coiffeur~
+{clr}{wait}{end}
+
+@49
+{name:11}Sœur Satomi 1{name:1}
+{ind}Merci bien~
+{ind}Revenez nous voir~
+{ind}Ouhyohyohyo.
+{clr}{wait}{end}
+
+@50
+MBIT{ind}AIS{ind}65
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@51
+EBIT{ind}E0015
+Seven Sisters terminé{0213}{03ee}{02ab}{03e3}{00c4}{00c1}{00dd}
+Bit On !!
+{clr}{wait}{end}
+
+@52
+EBIT{ind}E0018
+Bar fini, 1re arrivée de Baofu{0229}{04e4}{02e4}
+Bit On !!
+{clr}{wait}{end}
+
+@53
+EBIT{ind}E0033
+{0000}Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@54
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@55
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@56
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@57
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@58
+EBIT{ind}E0044
+{0000}Parc Aoba terminé
+Bit On !!
+{clr}{wait}{end}
+
+@59
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@60
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@61
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@62
+{name:11}Sœur Satomi 1{name:1}
+{ind}Vous n'avez rien à vendre~{clr}{wait}{end}
+
+@63
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va~ ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@64
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va~ ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

@@ -1,0 +1,777 @@
+# M0025 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Ginji Sasaki était un sbire du Nouvel Ordre aussi.
+{ind}...Donc les MUSES aussi, ce serait le Nouvel Ordre !?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Oh non ! Ce type a reçu la purification.
+{ind}Assister à une conférence aussi louche...
+{ind}C'est qu'il a peur, en fait.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ha ha ha ! Trop drôle, celle-là !
+{ind}{tatsuya} parle de « délinquance juvénile » !
+{ind}Plus personne dit « délinquant », de nos jours !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Il y avait une grotte pareille au mont Iwato.
+{ind}Ma-ya, tu le savais... ah, bien sûr que oui.
+{ind}Tu te souviens de « l'autre côté », maintenant.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}On va pas les laisser faire !
+{ind}On s'accroche, Ma-ya.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}On va pas laisser faire Nyarlathotep !
+{ind}On s'accroche, Ma-ya.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Même si leurs chefs sont du Nouvel Ordre,
+{ind}ça ne veut pas dire que leurs subordonnés
+{ind}le sont aussi. ...Tu comprends ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Hm ? Il laissait entendre qu'il avait lui-même
+{ind}fait la malédiction de JOKER...
+{ind}Heureusement qu'il n'a pas été enlevé par le labo.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Tenue, fréquentations, dépenses...
+{ind}on dit que ce sont des signes de délinquance.
+{ind}...{1121}, ça va, toi !?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}La mode de l'antique, l'œuvre du Nouvel Ordre...
+{ind}Si tout n'était que pour réaliser les rumeurs,
+{ind}aucune vraie recherche n'a dû être faite.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}...Pas étonnant qu'ils n'aient pas
+{ind}remarqué la grotte du mont Iwato.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Même loin de la police,
+{ind}mon cœur n'a pas changé.
+{ind}Je rendrai aux gens leur vie paisible !
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}S'ils tenaient un groupe d'idoles populaire,
+{ind}ils s'en seraient servis depuis longtemps.
+{ind}Ça attirerait plus de monde que ce producteur.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}...Serizawa tire des conclusions trop vite.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Autant de gens qui ont subi un lavage de cerveau...
+{ind}Le Nouvel Ordre récolte bien le Kegare, on dirait.
+{ind}...Quelle galère.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Je trouvais les articles d'ici voyants, mais
+{ind}la tenue de {1121}... un design sobre,
+{ind}d'accord, mais... ça reste voyant.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Ils parlent d'histoire antique, d'oparts, mais
+{ind}ils savaient rien de la grotte du mont Iwato ?
+{ind}...En fouillant la ville, ils l'auraient trouvée, non ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}J'ai une rancune perso contre ces types...
+{ind}Tant qu'on y est, je vais m'en donner à cœur joie.
+{ind}...Personne y voit d'objection, hein ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}J'ai rien contre Nyarlathotep, mais
+{ind}il m'a mêlé à tout ça.
+{ind}Il va falloir qu'il paie l'addition, hein ?
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}Avec les MUSES comme vitrine, ils auraient attiré
+{ind}beaucoup de jeunes simplement curieux.
+{ind}...Peut-être pas très souillés, cela dit.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Le Nouvel Ordre est passé maître en manipulation.
+{ind}C'est peut-être nécessaire pour mener les foules,
+{ind}mais ce genre de méthode, je ne l'aime pas !
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}...Vous prenez votre temps, Mlle Amano.
+{ind}L'histoire de ce garçon ne vous inquiète pas ?
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Avec les MUSES, ils auraient attiré
+{ind}beaucoup de Young simplement curieux.
+{ind}...Peut-être pas très souillés, cela dit.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Offrir à la fois la peur et le salut...
+{ind}Pour un ennemi, la méthode est Excellent.
+{ind}Ils connaissent le cœur humain.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Des vêtements qui iraient à {1121}... ?
+{ind}Remettons ça à plus tard, Ms. Amano ?
+{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Je n'ai rien à faire ici.
+{ind}...Ma tenue actuelle ne va pas, c'est ça ?
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Cette grotte non plus n'était pas comme « là-bas ».
+{ind}Normal... le Parti du Masque n'existe pas.
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Arrêtons le rituel !
+{ind}...Il est encore temps !
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Je vaincrai Nyarlathotep !
+{ind}...Et je mettrai fin à tout !
+{clr}{wait}{end}
+
+@30
+{name:11}Dame bavarde{name:1}
+{ind}Tiens, l'habitué de toujours, on ne le voit plus.
+{ind}Au fait, très chère, vous savez ?
+{ind}Il paraît que beaucoup de gens disparaissent.
+{clr}{wait}{end}
+
+@31
+{name:11}Dame cossue{name:1}
+{ind}L'homme qui était là ? Je l'ai vu dehors, voyez-vous.
+{ind}Il courait partout en hurlant,
+{ind}on l'a maîtrisé. Et depuis, plus rien, voyez-vous.
+{clr}{wait}{end}
+
+@32
+{name:11}Dame bavarde{name:1}
+{ind}Très chère ! Vous connaissez le Nouvel Ordre ?
+{ind}L'inversion des pôles, c'est ça ? J'aimerais savoir...
+{ind}Même si je ne crois pas que le monde va finir.
+{clr}{wait}{end}
+
+@33
+{name:11}Dame cossue{name:1}
+{ind}Le Nouvel Ordre ? L'inversion des pôles ?
+{ind}Même moi, je n'en sais rien, voyez-vous.
+{ind}...Il me semble que l'axe terrestre va...
+{clr}{wait}{end}
+
+@34
+{name:11}Dame bavarde{name:1}
+{ind}Dire que cette histoire est devenue réalité !
+{ind}Alors... c'est la fin du monde !?
+{ind}Q-Que faire, très chère !!
+{clr}{wait}{end}
+
+@35
+{name:11}Dame cossue{name:1}
+{ind}J-J'ai toujours rêvé d'être riche.{1205}{000f} Je parle ainsi,
+{ind}je m'habille ainsi, mais je suis criblée de dettes...
+{ind}{1205}{000f}je travaille chaque jour pour rembourser...
+{clr}{wait}{end}
+
+@36
+{name:11}Dame cossue{name:1}
+{ind}La fin du monde me réjouissait, voyez-vous.
+{ind}Argent, rang... plus besoin de faire semblant.
+{ind}Voilà. ...Quelle triste femme, voyez-vous.
+{clr}{wait}{end}
+
+@37
+{name:11}Dame bavarde{name:1}
+{ind}Le dragon... il volait... je n'y crois toujours pas.
+{ind}Après avoir vu ça, les beaux vêtements...
+{ind}Qu'en pensez-vous, très chère ?
+{clr}{wait}{end}
+
+@38
+{name:11}Dame cossue{name:1}
+{ind}Dehors, c'est la catastrophe, et pourtant,
+{ind}je me sens comme libérée, voyez-vous.
+{clr}{wait}{end}
+
+@39
+{name:11}Dame cossue{name:1}
+{ind}Ce à quoi je tenais n'avait aucune importance.
+{ind}Je viens de le comprendre, voyez-vous !
+{ind}Je me sens le cœur léger, voyez-vous !!
+{clr}{wait}{end}
+
+@40
+{name:11}Dame bavarde{name:1}
+{ind}Très chère, vous êtes sans doute au courant ?
+{ind}Cette boutique...
+{clr}{wait}{end}
+
+@41
+{name:11}Dame cossue{name:1}
+{ind}Qu'elle vend de vraies armures ?
+{ind}Je le sais depuis lo~ngtemps, voyez-vous.
+{ind}Tout le monde le sait.
+{clr}{wait}{end}
+
+@42
+{name:11}Dame bavarde{name:1}
+{ind}Dites, très chère, vous êtes au courant ?
+{ind}La vendeuse d'ici a été emportée par une vague.
+{ind}La mer de Bali est dangereuse, dites donc~
+{clr}{wait}{end}
+
+@43
+{name:11}Dame cossue{name:1}
+{ind}J-Je le sais, voyez-vous.
+{ind}Là-bas... les vagues sont les plus hautes du monde.
+{ind}...J-Je n'en sais pas plus, mais bon.
+{clr}{wait}{end}
+
+@44
+{name:11}Dame bavarde{name:1}
+{ind}Dites, très chère, vous êtes au courant ?
+{ind}La vendeuse d'ici revient de Paris.
+{ind}Une nouvelle vague de mode déferle, paraît-il !
+{clr}{wait}{end}
+
+@45
+{name:11}Dame cossue{name:1}
+{ind}Oui, une vague de mode arrive de Paris, voyez-vous.
+{ind}Cette année, il faut suivre ce créateur, là...
+{ind}...S-Son nom m'échappe un peu, voyez-vous.
+{clr}{wait}{end}
+
+@46
+{name:11}Une femme ?{name:1}
+{ind}J'étais une idiote qui ne pensait qu'à elle.
+{ind}Un cœur souillé. Mais plus maintenant !
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@47
+{name:11}Une femme ?{name:1}
+{ind}Nos péchés, ceux de l'humanité, vont être expiés.
+{ind}Allons, tout le monde, acceptons tout.
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@48
+{name:11}Une femme ?{name:1}
+{ind}Tiens, les péchés de l'humanité sont expiés ?
+{ind}Ou un signe : à moi de purger les autres ?
+{clr}{wait}{end}
+
+@49
+{name:11}Une femme ?{name:1}
+{ind}...Hmm, j'ai compris.
+{ind}Personne n'était souillé !
+{ind}Let's positive thinking !!
+{clr}{wait}{end}
+
+@50
+{name:11}Vendeuse{name:1}
+{ind}Oh, bienvenue.
+{ind}Alors ? Rien que de beaux vêtements, non ?
+{clr}{wait}{end}
+
+@51
+{name:11}Vendeuse{name:1}
+{ind}Oh, bienvenue.
+{ind}Notre nouveau concept, c'est l'armure ! L'AR-MU-RE !
+{ind}Un habit d'acier blanc... j'en frissonne.
+{clr}{wait}{end}
+
+@52
+{name:11}Vendeuse{name:1}
+{ind}Joli, hein ? Superbe, hein ?
+{ind}Quoi, tu ne vois pas ? ...Tant pis.
+{clr}{wait}{end}
+
+@53
+{name:11}Vendeuse{name:1}
+{ind}Bienvenue.
+{ind}Alors ? Rien que de beaux vêtements, non ?
+{ind}...Encore faut-il les porter.
+{clr}{wait}{end}
+
+@54
+{name:11}Vendeuse{name:1}
+{ind}...Ma sœur ? Ah, moi, je suis la cadette.
+{ind}Ma sœur est partie à Bali en congé,
+{ind}et là-bas, une vague l'a emportée...
+{clr}{wait}{end}
+
+@55
+{name:11}Vendeuse{name:1}
+{ind}Oh~ bonjou~r.
+{ind}Je rentre tout juste de Paris.
+{ind}Tu tombes bien~ Viens donc jeter un œil.
+{clr}{wait}{end}
+
+@56
+{name:11}Vendeuse{name:1}
+{ind}Bienvenue. Je t'attendais~
+{ind}Tu as de l'allure ! Tu prends de l'allure !
+{ind}Nos vêtements t'ont adoptée, on dirait.
+{clr}{wait}{end}
+
+@57
+{name:11}Vendeuse{name:1}
+{ind}Non, ce sont nos vêtements qui t'ont changée !
+{ind}Quelle joie~ Pour fêter ça, c'est cadeau !
+{ind}Soldes rien que pour toi ! Allez, choisis !
+{clr}{wait}{end}
+
+@58
+{name:11}Vendeuse{name:1}
+{ind}Oh, bienvenue.
+{ind}Tu as plutôt de l'allure !
+{ind}Nos vêtements pourraient t'aller.
+{clr}{wait}{end}
+
+@59
+{name:11}Vendeuse{name:1}
+{ind}Non, nos vêtements vont te transformer !
+{ind}Encore plus ! Encore plus belle ! Allez, choisis !
+{ind}Spécial aujourd'hui : soldes rien que pour toi !
+{clr}{wait}{end}
+
+@60
+{name:11}Vendeuse{name:1}
+{ind}Oh, bienvenue.
+{ind}Notre nouveau concept, c'est l'armure ! L'AR-MU-RE !
+{ind}Un habit d'acier blanc... j'en frissonne.
+{clr}{wait}{end}
+
+@61
+{name:11}Vendeuse{name:1}
+{ind}Joli, hein ? Superbe, hein ?
+{ind}...Quoi, tu comprends !? Quelle joie~
+{ind}Pour fêter ça, aujourd'hui, je te fais un prix !
+{clr}{wait}{end}
+
+@62
+{name:11}Vendeuse{name:1}
+{ind}Bienvenue.
+{ind}Alors ? Rien que de beaux vêtements, non ?
+{ind}...Encore faut-il les porter.
+{clr}{wait}{end}
+
+@63
+{name:11}Vendeuse{name:1}
+{ind}...Ma sœur ? Ah, moi, je suis la cadette.
+{ind}Ma sœur est partie à Bali en congé,
+{ind}et là-bas, une vague l'a emportée...
+{clr}{wait}{end}
+
+@64
+{name:11}Vendeuse{name:1}
+{ind}...Tant qu'à faire, je te fais un prix aujourd'hui.
+{clr}{wait}{end}
+
+@65
+{name:11}Vendeuse{name:1}
+{ind}Oh~ bonjou~r.
+{ind}Je rentre tout juste de Paris.
+{ind}Tu tombes bien~ Viens donc jeter un œil.
+{clr}{wait}{end}
+
+@66
+{name:11}Vendeuse{name:1}
+{ind}...Tu n'as pas beaucoup sur toi ?
+{ind}Ne t'en fais pas ! Aujourd'hui, c'est cadeau !
+{ind}Soldes rien que pour toi ! Allez, choisis !
+{clr}{wait}{end}
+
+@67
+{name:11}Vendeuse{name:1}
+{ind}Si ça te plaît, achète-le.
+{1208}{0005}Acheter des armures
+Vendre
+Parler à la vendeuse
+Rien
+Sortir
+{1109}{wait}{end}
+
+@68
+{name:11}Vendeuse{name:1}
+{ind}Que veux-tu vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@69
+{name:11}Vendeuse{name:1}
+{ind}Bon, que veux-tu savoir ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@70
+{name:11}Vendeuse{name:1}
+{ind}Autre chose ?
+{1208}{0005}Acheter des armures
+Vendre
+Parler à la vendeuse
+Rien
+Sortir
+{1109}{wait}{end}
+
+@71
+{name:11}Vendeuse{name:1}
+{ind}Que veux-tu vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@72
+{name:11}Vendeuse{name:1}
+{ind}Bon, que veux-tu savoir ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@73
+{name:11}Vendeuse{name:1}
+{ind}Cette solidité, cette chaleur, ce côté pratique...
+{ind}Dommage de n'y voir qu'un simple vêtement de mode.
+{ind}Et si je le proposais à la police ?
+{clr}{wait}{end}
+
+@74
+{name:11}Vendeuse{name:1}
+{ind}Ah, qu'est-ce qui va se passer ?
+{ind}Une grande marque comme nous ne peut pas fuir...
+{ind}Et avec la situation, on a plein de clients...
+{clr}{wait}{end}
+
+@75
+{name:11}Vendeuse{name:1}
+{ind}Notre gamme prévoyait toutes les situations...
+{ind}Mais je n'aurais jamais imaginé ça !
+{ind}Je vais périr avec la boutique !?
+{clr}{wait}{end}
+
+@76
+{name:11}Vendeuse{name:1}
+{ind}Quoi qu'il arrive, j-je n'ai pas peur !
+{ind}L-La beauté est éternelle...
+{ind}Le ciel n'abandonnera pas ces beaux articles.
+{clr}{wait}{end}
+
+@77
+{name:11}Vendeuse{name:1}
+{ind}Nous, avec notre beauté et notre goût suprêmes,
+{ind}le ciel ne peut pas nous abandonner !
+{ind}...Hein, tu le penses aussi ? Dis-le !
+{clr}{wait}{end}
+
+@78
+{name:11}Vendeuse{name:1}
+{ind}Quelle sotte, ma sœur...
+{ind}Les plus beaux vêtements du monde,
+{ind}si on ne peut plus les porter...
+{clr}{wait}{end}
+
+@79
+{name:11}Vendeuse{name:1}
+{ind}...Hein ? Mais non, ma sœur va très bien !
+{ind}Elle vit heureuse sur l'île où elle a échoué.
+{ind}Elle court partout toute nue, paraît-il.
+{clr}{wait}{end}
+
+@80
+{name:11}Vendeuse{name:1}
+{ind}Une nouvelle vague déferle sur Paris !
+{ind}Tu saisis ? La nouvelle vague de la mode !
+{ind}Ah, je veux faire partager cette merveille !
+{clr}{wait}{end}
+
+@81
+{name:11}Vendeuse{name:1}
+{ind}Non, c'est ma mission de la faire connaître !
+{ind}C'est moi qui la lancerai depuis Sumaru !
+{ind}Et toi, tu en seras la pionnière !
+{clr}{wait}{end}
+
+@82
+{name:11}Vendeuse{name:1}
+{ind}Voici{name:9}{120e}{0001}{name:1}
+{ind}rapporté tout droit de Paris !
+{ind}C'est \200000... Tu le prends, hein !?
+{clr}{wait}{end}
+
+@83
+{name:11}Vendeuse{name:1}
+{ind}Voici{name:9}{120e}{0001}{name:1}
+{ind}rapporté de Paris ! Je te le laisse
+{ind}à \160000... Tu le prends, hein !?
+{clr}{wait}{end}
+
+@84
+{ind}Tu le prends, hein !?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@85
+{name:11}Vendeuse{name:1}
+{ind}Quoi !? Tu n'as pas assez d'argent !
+{ind}Bon~ tant pis.
+{ind}...Ne m'en veux pas s'il part ailleurs.
+{clr}{wait}{end}
+
+@86
+{name:11}Vendeuse{name:1}
+{ind}Tu ne le prends pas ? Ah bon ?
+{ind}Bon~ tant pis.
+{ind}...Ne m'en veux pas s'il part ailleurs.
+{clr}{wait}{end}
+
+@87
+{name:11}Vendeuse{name:1}
+{ind}Tu as fait une bonne affaire.
+{ind}La mode de l'année commence avec toi !
+{ind}...Voilà l'idée.
+{clr}{wait}{end}
+
+@88
+{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@89
+{name:11}Vendeuse{name:1}
+{ind}Après avoir vu nos articles,
+{ind}impossible d'acheter ailleurs.
+{ind}Reviens nous voir~
+{clr}{wait}{end}
+
+@90
+{name:11}Vendeuse{name:1}
+{ind}La pointe de la mode passe vite,
+{ind}mais cette boutique ne s'enfuit pas.
+{ind}Je t'attends toujours ici.
+{clr}{wait}{end}
+
+@91
+{name:11}Vendeuse{name:1}
+{ind}Ma sœur n'étant plus là, je dois tenir bon !
+{ind}Je vais faire de cette boutique la meilleure.
+{ind}Comptez sur moi, comme avant.
+{clr}{wait}{end}
+
+@92
+MBIT{ind}KE{ind}ROSADEF
+Rumeur vente d'armures : fixée
+Bit On !!
+{clr}{wait}{end}
+
+@93
+MBIT{ind}KE{ind}ROSAHENNI
+Rumeur mutation : fixée
+Bit On !!
+{clr}{wait}{end}
+
+@94
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@95
+Argent modifié
+Vous avez désormais 0 yen.{031b}{00ab}{00c6}{00f2}{00fb}{001a}{001e}{007f}
+{clr}{wait}{end}
+
+@96
+MBIT{ind}AIS{ind}65
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@97
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@98
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@99
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@100
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@101
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@102
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@103
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@104
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@105
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@106
+{name:11}Vendeuse{name:1}
+{ind}Hé.{1205}{000a}
+{ind}C'est la cabine d'essayage.{1205}{000a}
+{ind}N'y entre pas sans raison.
+{clr}{wait}{end}
+
+@107
+{name:11}Vendeuse{name:1}
+{ind}Hé.{1205}{000a}
+{ind}C'est la cabine d'essayage.{1205}{000a}
+{ind}N'y entre pas sans raison.
+{clr}{wait}{end}
+
+@108
+{name:11}Vendeuse{name:1}
+{ind}Tu veux savoir comment acheter ?
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Bon... d'abord, l'achat. Choisis
+{ind}« Acheter des armures » pour acheter
+{ind}nos superbes armures.
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Certaines armures ne vont qu'à certains.
+{ind}Vérifie bien avant d'acheter !
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Ensuite, la vente. Choisis « Vendre »,
+{ind}puis le type d'objet à vendre,
+{ind}et enfin l'objet lui-même.
+{clr}{wait}{name:11}Vendeuse{name:1}
+{ind}Je rachète environ à moitié prix.
+{ind}Rien de ce que tu portes, ni certains objets
+{ind}spéciaux. Voilà, c'est à peu près tout.
+{clr}{wait}{end}
+
+@109
+{name:11}Vendeuse{name:1}
+{ind}Tu n'as rien que je puisse racheter.{clr}{wait}{end}
+
+@110
+{name:11}Vendeuse{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@111
+{name:11}Vendeuse{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

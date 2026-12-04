@@ -1,0 +1,124 @@
+# E011d - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Là où Dagon avait disparu
+flottait une pure lumière éclatante.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:9}Juste à côté, Zula surgit d'un bond,
+comme s'il traversait l'espace.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Beau travail, section !
+{ind}Salut de félicitations !
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Iaia, de rien...
+{ind}Enfin, j'ai encore la tête qui cogne...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Ouais...
+{ind}Une gueule de bois, c'est rien à côté...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Ia!!!!{ind}Ia!!!!
+{ind}Cthulhu!!!!!
+{ind}fhtagn!!!!!!!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Hé, {tatsuya}-nii !?
+{ind}C'est fini, là !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Hein...?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Q-quel ennemi terrible...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Lamentable. Prends exemple sur Amano.
+{1107}{clr}{wait}{end}
+
+@10
+{ind}Lamentable. Prends exemple sur Amano.
+{1208}{0002}Ia !{ind}Ia !{ind}Cthulhu{ind}fhtagn !!
+Ça va, {1121}-kun ?
+{1109}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Hé... !
+{ind}Maya, pourquoi tu fais ce grand sourire !?
+{1107}{clr}{wait}{end}
+
+@12
+{name:9}Maya revint brusquement à elle.{name:1}
+{1107}{clr}{wait}{end}
+
+@13
+{name:9}Maya et les autres obtinrent 50 cartes {120e}{0000}.
+{name:1}
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Iaa... Non, ce n'est rien.
+{clr}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}Ça fait neuf avec celui-là.
+{ind}Plus que deux, dépêchons-nous, Maya-nee.
+{1107}{clr}{wait}{end}
+
+@16
+{name:9}Maya hocha la tête.{name:1}
+{1107}{clr}{wait}{end}
+
+@17
+{name:9}Maya et les autres obtinrent 50 cartes {120e}{0000}.
+{name:1}
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Et n'oubliez pas le Trapézoèdre de Carter.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Ulala{name:1}
+{ind}Ah, j'avais complètement oublié.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Enfin, en récupérant ainsi les Trapézoèdres
+{ind}de Shiori Miyashiro, vous le croiserez
+{ind}forcément.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Vous avez déjà attiré son attention...
+{1107}{clr}{wait}{end}
+
+@21
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de la Perception de Shiori, et quittèrent
+la tour de la Perception.{name:1}
+{1107}{clr}{wait}{end}

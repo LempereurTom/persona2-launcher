@@ -1,0 +1,186 @@
+# M009F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}J'aurais jamais cru revoir cette tête ici...
+{ind}Mais bon, ça me rassure un peu, j'avoue.
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}N'empêche, où est-ce qu'ils se fournissent
+{ind}pour ce qu'ils vendent ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Pourquoi y a-t-il un Satomi Tadashi ici !?
+{ind}Et qui est cette commerçante ?
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}On m'avait dit qu'elles étaient sept sœurs...
+{ind}Alors qui est donc celle-là ?
+{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Les mêmes articles que partout ailleurs ?
+{ind}Pas drôle.
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}Planté dans un coin aussi paumé, avec des
+{ind}produits locaux, les clients viendraient...
+{ind}Non, même pas, soyons honnêtes.
+{clr}{wait}{end}
+
+@4
+{name:11}Nanjo{name:1}
+{ind}............
+{clr}{wait}{end}
+
+@5
+{name:11}Elly{name:1}
+{ind}............
+{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}C'est... Ça aussi, c'est une part du cœur de Shiori ?
+{ind}...Non, ce n'est pas ça.
+{clr}{wait}{name:11}{1121}{name:1}
+{ind}Ce Satomi Tadashi a été créé par l'inconscient
+{ind}collectif de nous tous... peut-être.
+{clr}{wait}{end}
+
+@7
+{name:11}Sœur Satomi ?{name:1}
+{ind}Oui, oui, bienvenuuue !!
+{ind}Aujourd'hui encore, le charme du son Satomi
+{ind}conquiert le cœur des clients !
+{clr}{wait}{name:11}Sœur Satomi ?{name:1}
+{ind}Et on le garde jusque dans la vie suivante,
+{ind}ouhyohyohyo !
+{clr}{wait}{end}
+
+@8
+{name:11}Sœur Satomi ?{name:1}
+{ind}Ouhyohyohyo...
+{ind}Bienvenuuue !
+{1208}{0006}Acheter
+Vendre
+Parler à la sœur ?
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@9
+{name:11}Sœur Satomi ?{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@10
+{name:11}Sœur Satomi ?{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@11
+{name:11}Sœur Satomi ?{name:1}
+{ind}Vous désirez autre chose ?
+{1208}{0006}Acheter
+Vendre
+Parler à la sœur ?
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@12
+{name:11}Sœur Satomi ?{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@13
+{name:11}Sœur Satomi ?{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@14
+{name:11}Sœur Satomi ?{name:1}
+{ind}Les Satomi Tadashi visent la conquête du pays,
+{ind}alors tous nos magasins ouvrent toute l'année !
+{ind}Pensez aussi aux autres Satomi Tadashi !
+{clr}{wait}{end}
+
+@15
+{name:11}Sœur Satomi ?{name:1}
+{ind}Merci bien, à la prochaine !
+{clr}{wait}{end}
+
+@16
+Erreur : provenance inconnue...
+{end}
+
+@17
+{name:11}Sœur Satomi ?{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi ?{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi ?{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi ?{name:1}
+{ind}Ensuite, vendre. Choisissez « Vendre »,
+{ind}puis le type d'objet, puis l'objet
+{ind}que vous voulez vendre.
+{clr}{wait}{name:11}Sœur Satomi ?{name:1}
+{ind}On reprend à environ la moitié du prix.
+{ind}Impossible de vendre ce que vous avez équipé,
+{ind}et certains objets ne se vendent pas.
+{clr}{wait}{name:11}Sœur Satomi ?{name:1}
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@18
+{name:11}Sœur Satomi ?{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@19
+{name:11}Sœur Satomi ?{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@20
+{name:11}Sœur Satomi ?{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

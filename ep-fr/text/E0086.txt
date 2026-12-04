@@ -1,0 +1,126 @@
+# E0086 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}Mr. Kandori... !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nanjô{name:1}
+{ind}Kandori... !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Kandori{name:1}
+{ind}Un peu trop tard...
+{ind}Je viens d'achever de briser le sceau.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Kandori{name:1}
+{ind}Cette pierre-clé est un sceau qui bride les dragons.
+{ind}Il en existe encore onze semblables dans le monde.
+{end}
+
+@4
+{ind}Mais elles sont toutes descellées...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Chizuru{name:1}
+{ind}Le dragon, c'est l'énergie colossale du sous-sol...
+{end}
+
+@6
+{ind}Il suffit de libérer la souillure,
+{ind}et un désastre sans précédent frappera ce monde.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Chizuru{name:1}
+{ind}Le Gozen et Tatsuzô-sama rejoignent le Torifune...
+{end}
+
+@8
+{ind}Vous avez perdu.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Kandori{name:1}
+{ind}Je vous dirais bien de les poursuivre,
+{end}
+
+@10
+{ind}mais j'obéis... je ne peux pas vous laisser partir.
+{end}
+
+@11
+{ind}Affrontons-nous.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Nanjô{name:1}
+{ind}Kandori...
+{ind}Lors de notre combat, tu as reconnu ta faiblesse...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Nanjô{name:1}
+{ind}Cesse de jouer les meneurs de jeu.
+{ind}Je ne veux pas te voir aussi déchu...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Kandori{name:1}
+{ind}Encore ta pitié...
+{ind}La lumière a son rôle... l'ombre a le sien...
+{ind}Voilà tout...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nanjô{name:1}
+{ind}Alors je te mettrai à terre une seconde fois !
+{end}
+
+@16
+{ind}Petit... je te laisse la femme !
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Kandori{name:1}
+{ind}Je vous dirais bien de les poursuivre,
+{end}
+
+@18
+{ind}mais j'obéis... je ne peux pas vous laisser partir.
+{end}
+
+@19
+{ind}Affrontons-nous.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Chizuru{name:1}
+{ind}Takahisa-sama... laissez-les-moi.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Kandori{name:1}
+{ind}Bien...
+{ind}Mon adversaire sera donc le garçon « singularité ».
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Chizuru{name:1}
+{ind}Je vais te rendre la monnaie de ta pièce.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Ce regard triste... vous...
+{end}
+
+@24
+{ind}Entendu... je vous affronterai loyalement.
+{1107}{clr}{wait}{end}

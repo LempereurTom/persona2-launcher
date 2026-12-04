@@ -1,0 +1,70 @@
+# E007e - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Nichirin Maru, dock des sous-marins
+{end}
+
+@2
+{name:11}Kandori{name:1}
+{ind}Comment vont les vieillards... ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Chizuru{name:1}
+{ind}Ils veulent qu'on brise le sceau au plus vite...
+{ind}Ils s'impatientent un peu.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Chizuru{name:1}
+{ind}Kamijô... non, Kandori-sama.
+{ind}Il y a une chose que je voulais vous demander.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Chizuru{name:1}
+{ind}Pourquoi un homme comme vous
+{ind}se contente-t-il de servir Tatsuzô-sama... ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Kandori{name:1}
+{ind}Tu le hais...{1205}{001e}
+{ind}Parce que tu es une femme... ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Chizuru{name:1}
+{ind}...Écartez les vieillards et prenez la tête !
+{ind}Guidez-nous...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Kandori{name:1}
+{ind}Cela m'est égal...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Chizuru{name:1}
+{ind}Seuls le garçon « singularité »
+{ind}et eux vous intéressent...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Chizuru{name:1}
+{ind}Pourquoi tenez-vous tant à eux !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Kandori{name:1}
+{ind}Hm...{1205}{001e}
+{ind}Je n'ai peut-être... pas assez joué...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Kandori{name:1}
+{ind}La singularité...{1205}{001e}
+{ind}Les acteurs se rassemblent...
+{ind}Partons.
+{1107}{clr}{wait}{end}

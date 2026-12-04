@@ -1,0 +1,89 @@
+# E0089 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}...Attends, {1121} !!
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce que tu caches, enfin ?
+{ind}Tu pourrais bien me le dire... maintenant... ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Je t'en prie... ne t'en mêle pas...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Dis donc...
+{ind}Tu savais que ton frère économise pour toi
+{ind}sou après sou sur son petit salaire ?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Hé... comment tu sais ça !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Il a demandé à Nanjô de se renseigner sur toi.
+{ind}Vraiment, il supporte pas de perdre...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Amano aussi, rien que pour te revoir,
+{ind}a jeté l'emblème et pris des risques...
+{ind}Bon, c'était l'autre abrutie qui était visée.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Ouch...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}T'as assez tout porté seul, non... ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Je ne suis... pas ton frère...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce que ça veut dire !?
+{ind}Tu es mon frère !! Quoi qu'il arrive !!
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Hé, du calme, grand frère {tatsuya} !
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Si je vous dis tout... vous laisserez tomber... ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Ça dépend de ce que t'as à dire... hein, Amano...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}Je vais au sanctuaire Alaya... suivez-moi...
+{1107}{clr}{wait}{end}

@@ -1,0 +1,79 @@
+# M0048 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Dis, Maya. La fille là-bas aurait reçu
+{ind}une carte du Joker.
+{end}
+
+@1
+{ind}C'est sûrement une blague de quelqu'un.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Franchement, qui irait envoyer une carte
+{ind}d'avertissement avant de venir tuer ?
+{ind}On n'est pas dans un manga.
+{clr}{wait}{end}
+
+@3
+{name:11}Lycéenne terrifiée{name:1}
+{ind}Qu'est-ce que je fais... J'ai reçu une carte hier...
+{ind}La fameuse carte du Joker...
+{ind}Ceux qui l'ont reçue se font tuer, non ?
+{clr}{wait}{name:11}Lycéenne terrifiée{name:1}
+{ind}Q-qu'est-ce que je dois faire ?
+{ind}Non... je veux pas mourir...
+{ind}Snif... snif...
+{clr}{wait}{end}
+
+@4
+{name:11}Lycéenne désemparée{name:1}
+{ind}T-tout va bien !
+{ind}C'est forcément une blague de quelqu'un !
+{ind}T'en fais pas !
+{clr}{wait}{end}
+
+@5
+{name:11}Lycéen amoureux{name:1}
+{ind}Haa...
+{ind}Noriko-senpai... qu'elle est mignonne...
+{ind}Et si je me déclarais, carrément...
+{clr}{wait}{end}
+
+@6
+{name:11}Lycéen terre à terre{name:1}
+{ind}Euh, écoute... je pense que c'est fichu.
+{ind}Elle ne pense qu'à cette Anna, tu sais.
+{ind}Les autres, elle les voit même pas.
+{clr}{wait}{end}
+
+@7
+{name:11}Lycéen amoureux{name:1}
+{ind}M-mais Noriko-senpai et Anna sont deux filles !
+{ind}L'admiration et l'amour, c'est pas pareil.
+{ind}Les garçons l'intéressent peut-être quand même...
+{clr}{wait}{end}
+
+@8
+{name:11}Lycéen terre à terre{name:1}
+{ind}Le cœur des filles, ça se raisonne pas.
+{ind}Amour, admiration, amitié, c'est pareil au fond.
+{ind}On change juste le mot selon le cas.
+{clr}{wait}{end}
+
+@9
+{name:11}Lycéenne au regard inquiétant{name:1}
+{ind}Hihihi, bien fait pour elle.
+{ind}Ça lui apprendra à tourner autour de mon copain...
+{ind}Qu'elle tremble autant qu'elle veut... hihihi.
+{clr}{wait}{end}
+
+@10
+{name:11}Lycéenne au regard inquiétant{name:1}
+{ind}Il suffit d'appeler son propre portable, et le
+{ind}seigneur Joker se charge du meurtre...
+{ind}...Alors c'était vrai... hihihi.
+{clr}{wait}{end}

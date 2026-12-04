@@ -1,0 +1,160 @@
+# E00C3 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nyarlathotep{name:1}
+{ind}Fu ha ha ha ha ha ha ha ha !!
+{ind}Vous avez appris une grande leçon.
+{ind}Il est des choses sans remède : c'est la loi !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nyarlathotep{name:1}
+{ind}Je suis l'ombre de tous les humains.
+{ind}Tant que leur cœur sera obscur, je subsisterai.
+{ind}Recevez l'ultime épreuve du Chaos rampant !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Philémon{name:1}
+{ind}Il existe un moyen de changer cette réalité...
+{ind}Effacer le fait que vous vous êtes
+{ind}rencontrés, ce soir d'été...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Philémon{name:1}
+{ind}Les fils maudits du destin qu'il a tissés
+{ind}partent tous de ce jour-là...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Philémon{name:1}
+{ind}Effacez ce seul point, et naîtront un autre axe
+{ind}temporel et un autre monde, séparés depuis ce jour,
+{ind}où une telle tragédie n'aura pas lieu...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Eikichi{name:1}
+{ind}C'est... possible...?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Philémon{name:1}
+{ind}Le cœur humain renferme depuis toujours
+{ind}une grande force, qui peut changer le cours du réel.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Philémon{name:1}
+{ind}Point besoin de Xibalba ni du crâne de cristal :
+{ind}votre volonté et vos actes sont la seule
+{ind}énergie capable de changer la réalité.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Philémon{name:1}
+{ind}Oui... même la force qui a fait naître votre univers
+{ind}est de même nature que celle de vos cœurs...
+{ind}Dans l'inconscient collectif, c'est possible.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Jun{name:1}
+{ind}Tout réinitialiser...
+{ind}C'est ça...?
+{ind}En échange de nos souvenirs... de tout...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ginko{name:1}
+{ind}On va... tout oublier... !?
+{ind}Non... je veux pas !!
+{ind}Il y a pas d'autre moyen !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Philémon{name:1}
+{ind}Pas dans ce monde, où son pouvoir est grand.
+{ind}Les sombres pensées des gens qui désirent leur perte
+{ind}sans le savoir sont la source de son pouvoir...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Philémon{name:1}
+{ind}Pour le contenir,
+{ind}il faut que l'humain lui-même change...
+{ind}Ce nouveau monde, c'est à vous de le créer.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Jun{name:1}
+{ind}Moi... je n'oublierai jamais...
+{ind}Jamais je n'oublierai...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Eikichi{name:1}
+{ind}Évidemment...
+{ind}Pas question d'oublier... !!
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Eikichi{name:1}
+{ind}Si ce salaud a tout manigancé jusque-là,
+{ind}on va jouer son jeu...
+{ind}Et lui montrer qu'il fera plus ce qu'il veut...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ginko{name:1}
+{ind}Hein...
+{ind}On se reverra... forcément ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Philémon{name:1}
+{ind}Alors, imaginez avec force ce que vous devez être.
+{ind}Votre volonté vous mènera à un nouveau présent.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ginko{name:1}
+{ind}Un porte-bonheur...
+{ind}Comme ça, je t'oublierai sûrement pas, {1121}...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Philémon{name:1}
+{ind}Eh bien... séparons-nous pour un temps.
+{ind}Avez-vous quelque chose à me dire,
+{ind}pour finir ?
+{1107}{clr}{wait}{end}
+
+@20
+{ind}Avez-vous quelque chose à me dire,
+{ind}pour finir ?
+{1208}{0002}Le remercier
+Le frapper
+{1109}{wait}{end}
+
+@21
+{name:11}Philémon{name:1}
+{ind}Inutile de me remercier.
+{ind}Puissiez-vous briser la loi du destin et
+{ind}vous souvenir les uns des autres... Adieu.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Philémon{name:1}
+{ind}Je suis celui qui demeure à la frontière entre
+{ind}la conscience et l'inconscient de tous les humains...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Philémon{name:1}
+{ind}Je suis toi, et tu es moi...
+{ind}Je veillerai toujours sur toi, en toi.
+{ind}Adieu...
+{1107}{clr}{wait}{end}

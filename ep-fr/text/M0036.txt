@@ -1,0 +1,506 @@
+# M0036 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Le jeu va se bloquer !
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Il sait...
+{ind}Ce que j'ai fait...
+{ind}À ce rythme, il va... s'en prendre à Maya...
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}C'est ça, ma vraie nature... ?
+{ind}Franchement, je me dégoûte.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Quand on voit des trucs pareils...
+{ind}On se rend compte qu'on a affaire
+{ind}à des gens vraiment pas ordinaires...
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Si les affaires JOKER sont son œuvre,
+{ind}les meurtres sordides d'avant
+{ind}le sont très probablement aussi.
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Mais... les méthodes sont trop différentes...
+{ind}Lui n'utiliserait sûrement pas d'arme à feu.
+{ind}De toute façon, il faudra l'arrêter et le faire parler.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Cet homme avec le superviseur...
+{ind}Je ne l'avais jamais vu. Qui est-ce ?
+{ind}Il n'avait pas l'air d'un homme du gouvernement...
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Un tueur à gages qui aide la police...
+{ind}C'est une blague !
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Ce genre de combat a peut-être toujours eu lieu,
+{ind}quelque part, sans que nous le sachions.
+{ind}Baofu, lui, devait le savoir...
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}La patronne... 6e sœur, 7e sœur, tout ça...
+{ind}Moi, je les distingue pas.
+{ind}Bah, si elles vendent pareil, on s'en fiche...
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Le monde de « l'autre côté »... hein.
+{ind}Me dis pas que c'est un truc de vies antérieures ?
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}C'est un peu tard pour avoir la trouille, non ?
+{ind}Ils connaissent déjà nos têtes.
+{ind}Même si on se tire, ça changera rien.
+{clr}{wait}{end}
+
+@12
+{name:11}Nanjo{name:1}
+{ind}Ngh... b-bon sang...
+{ind}Encore... l'endoctrinement...
+{ind}J'aurais dû entrer avec des bouchons d'oreilles !
+{clr}{wait}{end}
+
+@13
+{name:11}Nanjo{name:1}
+{ind}Points de viiie~
+{end}
+
+@14
+{ind}...!? N-non... à ce rythme...
+{ind}Points de soin... soin... soin...
+{clr}{wait}{end}
+
+@15
+{name:11}Nanjo{name:1}
+{ind}L'ennemi a peut-être attendu que nous allions
+{ind}au laboratoire pour attaquer le penthouse.
+{ind}Si au moins j'avais été là-bas...
+{clr}{wait}{end}
+
+@16
+{name:11}Elly{name:1}
+{ind}D'ailleurs, Kei était complètement
+{ind}intoxiqué par la musique de ce magasin...
+{ind}Il ne s'est pas encore fait avoir, au moins...
+{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}Ce {1121}...
+{ind}J'ai l'impression de l'avoir vu avant la télé...
+{ind}Une simple ressemblance, peut-être ?
+{clr}{wait}{end}
+
+@18
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouhyohyohyohyo... C'est moi, la 2e sœur...
+{ind}Avec les nouvelles 6e et 7e sœurs,
+{ind}on va bientôt conquérir Sumaru...
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Alors soutenez la boutique de la 2e sœur !
+{ind}Achetez plein d'articles funky
+{ind}en écoutant de la musique funky...
+{clr}{wait}{end}
+
+@19
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouhyohyohyohyo... C'est moi, la 2e sœur...
+{ind}Avec les nouvelles 6e et 7e sœurs,
+{ind}on va bientôt conquérir Sumaru...
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Alors soutenez la boutique de la 2e sœur !
+{ind}On a l'air de bien s'entendre,
+{ind}alors je vous fais une remise...
+{clr}{wait}{end}
+
+@20
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ooh, vous êtes venue~
+{ind}Je ne sais pas pourquoi, ça me fait plaisir~
+{ind}J'enfreins le règlement et je vous fais un rabais~
+{clr}{wait}{end}
+
+@21
+{name:11}Sœur Satomi 2{name:1}
+{ind}Bienvenue~
+{ind}Ouhyohyohyo.
+{ind}Bienvenue chez Satomi Tadashi, à Kounan~{08d5}
+{clr}{wait}{end}
+
+@22
+{name:11}Sœur Satomi 2{name:1}
+{ind}Bienvenue !
+{ind}Ouhyohyohyo...
+{1208}{0006}Acheter
+Vendre
+Parler à la 2e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@23
+{name:11}Sœur Satomi 2{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@24
+{name:11}Sœur Satomi 2{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@25
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouiii, ouiiii...
+{ind}Vous désirez autre chose... ?
+{1208}{0006}Acheter
+Vendre
+Parler à la 2e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@26
+{name:11}Sœur Satomi 2{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@27
+{name:11}Sœur Satomi 2{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@28
+{name:11}Sœur Satomi 2{name:1}
+{ind}J'aimerais dire « soutenez nos boutiques »~
+{ind}Mais chaque année, on compare nos chiffres !
+{ind}Même en famille, on est rivales~ alors venez ici~
+{clr}{wait}{end}
+
+@29
+{name:11}Sœur Satomi 2{name:1}
+{ind}Vous savez ce qui s'est passé au musée ?
+{ind}On voyait l'explosion d'ici, vous savez.
+{ind}Ça n'avait rien d'un simple incendie.
+{clr}{wait}{end}
+
+@30
+{name:11}Sœur Satomi 2{name:1}
+{ind}C'est le moment ou jamais...
+{ind}Si je vendais un remède anti-JOKER,
+{ind}ce serait un succès assuré !
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Zuuuut ! ...Mais je ne sais pas comment le faire...
+{ind}Ça veut dire quoi, « devenir JOKER »... ?
+{ind}Se transfooooormer... ?
+{clr}{wait}{end}
+
+@31
+{name:11}Sœur Satomi 2{name:1}
+{ind}Merci bien~
+{ind}Revenez nous voir~
+{clr}{wait}{end}
+
+@32
+{name:11}Makimura{name:1}
+{ind}Aïe aïe aïe... J'ai... j'ai mal au ventre
+{ind}tout d'un coup, sans raison...
+{ind}Je... je peux aller aux toilettes ?
+{clr}{wait}{name:11}Makimura{name:1}
+{ind}...Plus personne ne tombe dans le panneau...
+{clr}{wait}{end}
+
+@33
+{name:11}Fan de divination{name:1}
+{ind}Ah... vivement qu'il arrive... la personne que j'attends.
+{ind}L'horoscope dit qu'elle viendra si je reste ici.
+{ind}Ça doit être quelqu'un de merveilleux...
+{clr}{wait}{end}
+
+@34
+{name:11}Fan de divination{name:1}
+{ind}Hein...
+{ind}Vous voulez encore quelque chose ?
+{clr}{wait}{end}
+
+@35
+{ind}Que voulez-vous ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@36
+SATOMI IIDA
+{end}
+
+@37
+{name:11}Fan de divination{name:1}
+{ind}Hein ?
+{ind}Je m'appelle pas comme ça.
+{ind}Vous vous trompez de personne, non ?
+{clr}{wait}{end}
+
+@38
+{name:11}Fan de divination{name:1}
+{ind}Hein !!
+{ind}Comment vous connaissez mon nom !?
+{ind}N-ne me dites pas... c'est vous que j'attendais...
+{clr}{wait}{end}
+
+@39
+{name:11}Satomi Iida{name:1}
+{ind}Hein ? Une demande de recherche pour moi ?
+{ind}...Je vois... c'est encore mon petit frère !!
+{ind}Franchement ! Un avis de recherche, carrément !
+{clr}{wait}{name:11}Satomi Iida{name:1}
+{ind}Ah... mais merci beaucoup.
+{ind}Je vais appeler Shiraishi.
+{ind}Désolée pour le dérangement.
+{clr}{wait}{end}
+
+@40
+{name:11}Fan de divination{name:1}
+{end}
+
+@41
+{name:11}Satomi Iida{name:1}
+{end}
+
+@42
+{ind}Désormais, c'est la divination Wang Long.
+{ind}Fini d'aller voir le Génie de Sumaru.
+{ind}Cette fois, je vais trouver la personne idéale !
+{clr}{wait}{end}
+
+@43
+{name:11}Fan de divination{name:1}
+{end}
+
+@44
+{name:11}Satomi Iida{name:1}
+{end}
+
+@45
+{ind}Moi, je suis née en mars, donc Dragon Blanc !
+{ind}Un tempérament très émotif, il paraît.
+{ind}Et le Blanc va bien avec le Dragon de Lumière.
+{clr}{wait}{end}
+
+@46
+{name:11}Fan de divination{name:1}
+{end}
+
+@47
+{name:11}Satomi Iida{name:1}
+{end}
+
+@48
+{ind}T'es au courant ? Le Génie de Sumaru
+{ind}s'est mis à la divination Wang Long.
+{ind}Fais attention à la formule magique !
+{clr}{wait}{end}
+
+@49
+{name:11}Fan de divination{name:1}
+{end}
+
+@50
+{name:11}Satomi Iida{name:1}
+{end}
+
+@51
+{ind}Le Génie de Sumaru,
+{ind}depuis qu'il est passé au Wang Long,
+{ind}il retombe juste, paraît-il.
+{clr}{wait}{end}
+
+@52
+{name:11}Fan de divination{name:1}
+{end}
+
+@53
+{name:11}Satomi Iida{name:1}
+{end}
+
+@54
+{ind}Kyaaa ! Enfin !
+{ind}Le Génie de Sumaru fait des tests d'affinité !
+{ind}Avec le Wang Long, il tombe juste, ça promet !
+{clr}{wait}{end}
+
+@55
+{name:11}Fan de divination{name:1}
+{end}
+
+@56
+{name:11}Satomi Iida{name:1}
+{end}
+
+@57
+{ind}J'adore la divination {067e}
+{ind}Si on fait ce qu'on nous dit, on se plante
+{ind}jamais, et surtout, on a pas à se prendre la tête !
+{clr}{wait}{end}
+
+@58
+{name:11}Fan de divination{name:1}
+{end}
+
+@59
+{name:11}Satomi Iida{name:1}
+{end}
+
+@60
+{ind}« Sortilège », ça fait mignon, mais au fond,
+{ind}c'est quelqu'un qui jette un sort.
+{ind}Ça fait un peu peur, non ?
+{clr}{wait}{end}
+
+@61
+{name:11}Fan de divination{name:1}
+{end}
+
+@62
+{name:11}Satomi Iida{name:1}
+{end}
+
+@63
+{ind}D'ailleurs, la « malédiction » JOKER,
+{ind}on pourrait aussi bien l'appeler « charme » JOKER.
+{clr}{wait}{end}
+
+@64
+{name:11}Fan de divination{name:1}
+{end}
+
+@65
+{name:11}Satomi Iida{name:1}
+{end}
+
+@66
+{ind}Une malédiction, ça tue aussi celui qui la lance.
+{ind}Je sentais que la malédiction JOKER, c'était risqué.
+{ind}Heureusement que je l'ai pas faite.
+{clr}{wait}{end}
+
+@67
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}On dirait que les écoliers croient que
+{ind}le dirigeable sur le toit du musée est vrai.
+{ind}C'est ce que m'a dit mon fils...
+{clr}{wait}{name:11}Monsieur d'âge mûr{name:1}
+{ind}D'ailleurs, il y est justement
+{ind}en sortie scolaire...
+{ind}Il doit être en train de faire du chahut.
+{clr}{wait}{end}
+
+@68
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}Quel soulagement... Mon fils, qui était
+{ind}au musée, est sain et sauf. Mon cœur s'est
+{ind}presque arrêté quand j'ai appris l'incendie.
+{clr}{wait}{name:11}Monsieur d'âge mûr{name:1}
+{ind}Mais il est rentré trempé, et il dit qu'il s'est
+{ind}enfui sur le dirigeable, tombé dans la mer...
+{ind}Que s'est-il passé là-bas... ?
+{clr}{wait}{end}
+
+@69
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}Ce que disait Wang Long Chizuru est vrai ?
+{ind}L'incendie du musée... j'ai l'impression
+{ind}que toute la ville commence à dérailler.
+{clr}{wait}{end}
+
+@70
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@71
+{name:11}Sœur Satomi 2{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@72
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@73
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

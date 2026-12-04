@@ -1,0 +1,717 @@
+# M0026 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}...C'est la première fois que je vois un cadavre.
+{ind}Ça fait un drôle d'effet.
+{ind}Si ç'avait été quelqu'un que je connais... beurk !!
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Hé, Ma-ya ! Une « éther-esthétique » !
+{ind}Ha ha ha ! Ça sent l'arnaque, non ?
+{ind}Alors, tu tentes le coup ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}C'est l'intérieur qui compte !
+{ind}Hommes ou femmes, c'est l'intérieur !
+{ind}Voilà la leçon à retenir !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Anna et {1121} avaient l'air proches.
+{ind}Ils traînaient souvent dans ce club, apparemment.
+{ind}Alors, Ma-ya, ça te fait quoi ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ce Sneak a dit un truc sous-entendu
+{ind}à {tatsuya}, non ? Refaire l'erreur de son père...
+{ind}Qu'est-ce qu'il voulait dire ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}On t'a déjà fait du stalking ? Hein, oui !?
+{ind}Un monsieur qui court... tout nu... la nuit ?
+{ind}...Ma-yaa, ça, c'est du streaking.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Inspecteur, ce n'est pas un métier glamour.
+{ind}On confond avec les séries, mais c'est de la fiction.
+{ind}...Un meurtre par semaine dans le secteur ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Comme le dit Mlle Serizawa,
+{ind}cet endroit a quelque chose d'anormal...
+{ind}Il n'exercerait pas sans autorisation, au moins ?
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Je sentais bien qu'il y avait une ombre
+{ind}derrière la gaieté de Mlle Serizawa...
+{ind}J'espère seulement qu'elle ne fera pas d'erreur.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Les hommes se maquillent, de nos jours !
+{ind}Moi-même, je n'oublie jamais d'entretenir mes sourcils.
+{ind}...Baofu est plus vieux jeu qu'on ne croit, hein ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Elle est touchante... Mlle Serizawa...
+{ind}Disons qu'elle a payé cher sa formation d'épouse ?
+{ind}...Non, je ne pardonne pas au criminel pour autant.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}{1121} fréquentait ce club...
+{ind}Je croyais comprendre mon frère,
+{ind}mais en réalité... je ne comprenais rien.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Mon père...
+{ind}...mon père...
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Les femmes sont souvent victimes de harceleurs,
+{ind}mais peu savent régler ça seules comme Kirishima.
+{ind}Sans loi adaptée, les victimes vont se multiplier.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Si tu veux mon avis, tous les instituts sont louches.
+{ind}Au fond, ils apaisent juste les complexes des clients.
+{ind}Comme quand on se réfugie dans l'alcool. ...Non ?
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}{tatsuya}~ ! Ohé, {tatsuya}~ !!
+{ind}...Amano, on dirait que {tatsuya} est pas là !
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Bien sûr que Serizawa a sa part d'ombre.
+{ind}L'escroquerie au mariage en fait sûrement partie.
+{ind}Les gens d'aujourd'hui sont tous malades.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}De mon temps, y avait pas de soins pour hommes.
+{ind}Fallait du courage pour acheter de l'eau de Cologne.
+{ind}...Où est passée la virilité, hein ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}On grandit tous en se faisant des blessures.
+{ind}Si t'en as tiré une leçon, c'est déjà ça.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}L'amour du grand frère n'atteint pas le petit, hein.
+{ind}Cet amour, c'est pas plutôt l'ego du grand frère ?
+{ind}Faut aussi se mettre à la place de l'autre.
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}{tatsuya} !
+{ind}C'est pas en en parlant que tu vas régler ça.
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Ou tu veux juste te soulager en parlant ?
+{ind}Dans ce cas, t'es qu'un gamin gâté !
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}S'en prendre à une manieuse de Persona,
+{ind}le harceleur est pas tombé sur la bonne.
+{ind}...S'il l'avait su, il l'aurait pas suivie, hein ?
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Kirishima a été harcelée, il paraît,
+{ind}mais qu'est-ce qui motive un harceleur ?
+{ind}Il se contente de suivre une femme ?
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}J'ai été victime d'un Stalker l'autre jour.
+{ind}J'ai porté plainte à la police...
+{ind}mais sans loi, il n'y a rien à faire.
+{clr}{wait}{end}
+
+@26
+{name:11}Jeune femme{name:1}
+{ind}« Va dans une boutique dont on parle », hein...
+{ind}D'après Wang Long, c'est ici mon lieu de chance !
+{ind}...Normalement, mais c'est quoi, l'éther-esthétique ?
+{clr}{wait}{end}
+
+@27
+{name:11}Jeune femme{name:1}
+{ind}Ici, ce n'est pas que de la beauté.
+{ind}Ça guérit les blessures, ça rend la santé, trop fort !
+{ind}...J'ai bien fait de croire à la divination Wang Long.
+{clr}{wait}{end}
+
+@28
+{name:11}Jeune femme{name:1}
+{ind}Quoi ? Elle fait trop peur, la dame.
+{ind}Pourquoi elle est si en colère ?
+{clr}{wait}{end}
+
+@29
+{name:11}Jeune femme{name:1}
+{ind}...O-Oh non, elle me fusille du regard.
+{clr}{wait}{end}
+
+@30
+{name:11}Jeune femme{name:1}
+{ind}La dame qui était là, elle aurait pas...
+{ind}fait la malédiction de JOKER ?
+{ind}Elle allait devenir une tueuse ! Trop flippant !
+{clr}{wait}{end}
+
+@31
+{name:11}Jeune femme{name:1}
+{ind}L'éther-esthétique encore plus puissante,
+{ind}trop bien~ !
+{ind}Mais un partenaire diabolique, ça veut dire quoi ?
+{clr}{wait}{end}
+
+@32
+{name:11}Jeune femme{name:1}
+{ind}Cet institut a changé ses soins
+{ind}pour se démarquer des autres.
+{ind}...Avant, il se démarquait déjà assez, non ?
+{clr}{wait}{end}
+
+@33
+{name:11}Mannequin{name:1}
+{ind}Moi, je travaille comme mannequin,
+{ind}un monde très compétitif. ...Non, une guerre.
+{ind}Le physique seul ne suffit pas.
+{clr}{wait}{end}
+
+@34
+{name:11}Mannequin{name:1}
+{ind}Ah, si le dragon ne s'était pas déplacé...
+{ind}Wang Long voit trop juste, même en mal !
+{ind}...C'est décidé... tout est permis pour gagner !
+{clr}{wait}{end}
+
+@35
+{name:11}Mannequin{name:1}
+{ind}Hein ? Pourquoi je suis à l'institut ?
+{ind}Pour devenir belle, évidemment !
+{ind}Pour être un top-modèle, je suis prête à tout !
+{clr}{wait}{end}
+
+@36
+{name:11}Mannequin{name:1}
+{ind}Graaah ! Pourquoi c'est impossible !!
+{ind}Me refaire le nez, c'est pas compliqué, si !?
+{ind}L'éther-esthétique n'était pas toute-puissante !?
+{clr}{wait}{end}
+
+@37
+{name:11}Dame{name:1}
+{ind}Ces temps-ci, beaucoup de femmes
+{ind}s'épanouissent après trente ans, non ?
+{ind}Comme l'actrice Junko Kurosu, par exemple.
+{clr}{wait}{end}
+
+@38
+{name:11}Dame{name:1}
+{ind}Tout mettre sur le dos de l'âge,
+{ind}quel ennui. Moi aussi, je viens ici
+{ind}pour faire de nouveaux efforts.
+{clr}{wait}{end}
+
+@39
+{name:11}Dame{name:1}
+{ind}Une grande actrice, et une bonne mère.
+{ind}Ah~ comment devenir comme elle ?
+{ind}Mme Kurosu... quelle femme extraordinaire.
+{clr}{wait}{end}
+
+@40
+{name:11}Dame{name:1}
+{ind}Tu m'écoutes ? Je voulais fuir la monotonie,
+{ind}me trouver un nouveau moi... changer.
+{ind}Je venais ici pour approcher mon idéal.
+{clr}{wait}{end}
+
+@41
+{name:11}Dame{name:1}
+{ind}J'étais pressée, j'avais l'impression que
+{ind}si je ne faisais rien, le temps filerait...
+{ind}C'est ridicule ? ...Mais tu me comprends, hein ?
+{clr}{wait}{end}
+
+@42
+{name:11}Dame{name:1}
+{ind}Que cherchent ceux qui maudissent via JOKER ?
+{ind}Maudire les autres, ça a changé quelque chose ?
+{ind}Moi aussi... Non, non, il faut vivre positivement !
+{clr}{wait}{end}
+
+@43
+{name:11}Dame{name:1}
+{ind}Ah, j'étais une idiote qui ne pensait qu'à elle.
+{ind}Tout existe pour créer un monde sans Kegare.
+{clr}{wait}{end}
+
+@44
+{name:11}Dame{name:1}
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@45
+{name:11}Makimura{name:1}
+{ind}Les soins esthétiques, j'adore.
+{ind}Rendre les femmes un peu plus belles.
+{ind}...Ceux pour hommes, je les fais, évidemment.
+{clr}{wait}{end}
+
+@46
+{name:11}Esthéticienne{name:1}
+{ind}Oh, bienvenu~e.
+{ind}Bienvenue à Etheria{067e}{067e}
+
+{clr}{wait}{end}
+
+@47
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}{067e}
+{ind}Vous êtes bien de la maison d'édition ?
+{ind}...Oui ! Ah, tant mieux !!
+{clr}{wait}{end}
+
+@48
+{name:11}Esthéticienne{name:1}
+{ind}Aujourd'hui, j'aimerais vous faire une remise.
+{ind}Oh, pas d'arrière-pensée, voyons~
+{ind}Je veux juste vous rendre belle par nos soins{067e}{067e}
+{clr}{wait}{end}
+
+@49
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}{067e}
+{ind}Depuis cette semaine, nous avons plus de soins.
+{ind}Essayez-les, si vous voulez.
+{clr}{wait}{end}
+
+@50
+{name:11}Esthéticienne{name:1}
+{ind}Avec, bien sûr, des effets propres à la maison !
+{ind}Chaque soin révélera votre charme.
+{ind}Même un partenaire diabolique va craquer !!
+{clr}{wait}{end}
+
+@51
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}
+{ind}Depuis cette semaine, nous avons plus de soins.
+{ind}Avec, bien sûr, des effets propres à la maison !
+{clr}{wait}{end}
+
+@52
+{name:11}Esthéticienne{name:1}
+{ind}Chaque soin révélera votre charme.
+{ind}Même un partenaire diabolique va craquer !!
+{ind}...En ce moment, je vous fais un prix ?
+{clr}{wait}{end}
+
+@53
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}{067e}
+{ind}Merci de votre fidélité.
+{ind}Vous tombez à pic !
+{clr}{wait}{end}
+
+@54
+{name:11}Esthéticienne{name:1}
+{ind}L'éther-esthétique passe à la vitesse supérieure !!
+{ind}Le prix des soins ? Rassurez-vous !
+{ind}Les tarifs... ne changent pa~s !
+{clr}{wait}{end}
+
+@55
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}{067e}
+{ind}Merci de votre fidélité.
+{ind}Vous tombez à pic !
+{clr}{wait}{end}
+
+@56
+{name:11}Esthéticienne{name:1}
+{ind}L'éther-esthétique passe à la vitesse supérieure !!
+{ind}Bien sûr, le prix des soins reste le même !
+{ind}...En ce moment, je vous fais un prix ?
+{clr}{wait}{end}
+
+@57
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}{067e}
+{ind}Merci de votre fidélité.
+{ind}Vous tombez à pic !
+{clr}{wait}{end}
+
+@58
+{name:11}Esthéticienne{name:1}
+{ind}L'éther-esthétique passe à la vitesse supérieure !!
+{ind}Encore plus de soins.
+{ind}Mais on a arrêté ceux pour hommes. Pardon{067e}{067e}
+{clr}{wait}{end}
+
+@59
+{name:11}Esthéticienne{name:1}
+{ind}Bienvenue à Etheria{067e}{067e}
+{ind}Merci de votre fidélité.
+{ind}Vous tombez à pic !
+{clr}{wait}{end}
+
+@60
+{name:11}Esthéticienne{name:1}
+{ind}L'éther-esthétique passe à la vitesse supérieure !!
+{ind}Plus de soins. En ce moment, je vous fais un prix ?
+{ind}...Mais on a arrêté ceux pour hommes. Pardon{067e}{067e}
+{clr}{wait}{end}
+
+@61
+{name:11}Esthéticienne{name:1}
+{ind}Alors, que désirez-vous aujourd'hui ?
+{1208}{0004}Récupérer
+Parler à l'esthéticienne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@62
+{name:11}Esthéticienne{name:1}
+{ind}Je vous écoute.
+{1208}{0002}Bavarder
+Les soins
+{1109}{wait}{end}
+
+@63
+{name:11}Esthéticienne{name:1}
+{ind}Alors, que désirez-vous aujourd'hui ?
+{1208}{0005}Récupérer
+Soin esthétique
+Parler à l'esthéticienne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@64
+{name:11}Esthéticienne{name:1}
+{ind}Je vous écoute.
+{1208}{0002}Bavarder
+Les soins
+{1109}{wait}{end}
+
+@65
+{name:11}Esthéticienne{name:1}
+{ind}Un mélange des mots « éther » et « materia »...
+{ind}Ça donne « Etheria ». Joli, non ?
+{ind}...Puis-je faire autre chose pour vous ?
+{1208}{0004}Récupérer
+Parler à l'esthéticienne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@66
+{name:11}Esthéticienne{name:1}
+{ind}Je vous écoute.
+{1208}{0002}Bavarder
+Les soins
+{1109}{wait}{end}
+
+@67
+{name:11}Esthéticienne{name:1}
+{ind}Un mélange des mots « éther » et « materia »...
+{ind}Ça donne « Etheria ». Joli, non ?
+{ind}...Puis-je faire autre chose pour vous ?
+{1208}{0005}Récupérer
+Soin esthétique
+Parler à l'esthéticienne
+Rien
+Sortir
+{1109}{wait}{end}
+
+@68
+{name:11}Esthéticienne{name:1}
+{ind}Je vous écoute.
+{1208}{0002}Bavarder
+Les soins
+{1109}{wait}{end}
+
+@69
+{name:11}Esthéticienne{name:1}
+{ind}Nos soins agissent directement sur l'éther,
+{ind}source de vie, et activent la beauté du corps.
+{ind}C'est pour ça qu'ils sont si efficaces.
+{clr}{wait}{end}
+
+@70
+{name:11}Esthéticienne{name:1}
+{ind}En plus, avec l'alchimie, ils agissent aussi
+{ind}sur blessures et maladies... ils les guérissent !
+{ind}Oui, ils guérissent tout !
+{clr}{wait}{end}
+
+@71
+{name:11}Esthéticienne{name:1}
+{ind}Vous doutez de l'éther-esthétique ?
+{ind}Tout le monde, au début. Mais la rumeur dit vrai.
+{ind}Elle guérit bel et bien maladies et blessures.
+{clr}{wait}{end}
+
+@72
+{name:11}Esthéticienne{name:1}
+{ind}Certains clients se trompent, c'est pénible.
+{ind}Me refaire le nez, m'allonger les jambes...
+{ind}On n'est pas un cabinet de chirurgie esthétique.
+{clr}{wait}{end}
+
+@73
+{name:11}Esthéticienne{name:1}
+{ind}Le bouche-à-oreille, c'est fou.
+{ind}Un peu de buzz, et les clients affluent.
+{ind}...Et on guérit même les blessures, allez savoir.
+{clr}{wait}{end}
+
+@74
+{name:11}Esthéticienne{name:1}
+{ind}La concurrence est rude dans le métier.
+{ind}On s'est démarqués en réservant aux femmes.
+{ind}...Ce n'est pas bien ?
+{clr}{wait}{end}
+
+@75
+{name:11}Esthéticienne{name:1}
+{ind}La concurrence est rude dans le métier.
+{ind}On a tout fait pour se démarquer.
+{ind}Ce prix, seul un institut prospère peut l'offrir !
+{clr}{wait}{end}
+
+@76
+{name:11}Esthéticienne{name:1}
+{ind}Si ça ne va pas, venez quand vous voulez.
+{ind}Vous aussi, offrez-vous beauté et santé
+{ind}grâce à l'éther-esthétique.
+{clr}{wait}{end}
+
+@77
+{name:11}Esthéticienne{name:1}
+{ind}Oh là là ?
+{ind}Mais vous avez tous l'air en forme ?
+{ind}Pas besoin de soins, il me semble...
+{clr}{wait}{end}
+
+@78
+{name:11}Esthéticienne{name:1}
+{ind}Très bien.
+{ind}Alors, voyons voir...
+{ind}Pour tout le groupe, ça fera \3000 ?
+{clr}{wait}{end}
+
+@79
+{name:11}Esthéticienne{name:1}
+{ind}Très bien.
+{ind}Alors, voyons voir... oui ! \1500, ça ira.
+{ind}Pour tout le groupe, bien sûr{067e}{067e}
+{clr}{wait}{end}
+
+@80
+{name:11}Esthéticienne{name:1}
+{ind}Ça vous convient ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@81
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@82
+{name:11}Esthéticienne{name:1}
+{ind}Oh là là là,
+{ind}vous n'avez pas assez d'argent...
+{ind}Il faut d'abord de quoi payer. Désolée{067e}{067e}
+{clr}{wait}{end}
+
+@83
+{name:11}Esthéticienne{name:1}
+{ind}Hein ? Pourquoi ?
+{ind}Vous ne croyez pas à l'éther-esthétique ?
+{ind}La foi sauve, vous savez. Si, si.
+{clr}{wait}{end}
+
+@84
+{name:11}Esthéticienne{name:1}
+{ind}OK ! Alors détendez-vous...{1205}{000f}
+{ind}Voici notre soin exclusif !
+{ind}L'éther-esthétique !
+{clr}{wait}{end}
+
+@85
+Soin lancé par rumeur
+Bit On !!
+{clr}{wait}{end}
+
+@86
+Rumeur mutation
+Bit On !!
+{clr}{wait}{end}
+
+@87
+MBIT{ind}AIS{ind}65
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@88
+EBIT{ind}E0015
+Seven Sisters terminé{0213}{03ee}{02ab}{03e3}{00c4}{00c1}{00dd}
+Bit On !!
+{clr}{wait}{end}
+
+@89
+EBIT{ind}E0018
+Bar fini, 1re arrivée de Baofu{0229}{04e4}{02e4}
+Bit On !!
+{clr}{wait}{end}
+
+@90
+EBIT{ind}E0033
+{0000}Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@91
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@92
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@93
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@94
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@95
+EBIT{ind}E0044
+{0000}Parc Aoba terminé
+Bit On !!
+{clr}{wait}{end}
+
+@96
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@97
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@98
+{name:11}Esthéticienne{name:1}
+{ind}Je vous écoute.
+{1208}{0003}{1428}{0001}{0619}{0000}Les soins esthétiques
+La récupération
+Rien
+{1109}{wait}{end}
+
+@99
+{name:11}Esthéticienne{name:1}
+{ind}OK ! Je vous explique nos soins spéciaux.
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Choisissez « Soin esthétique »,
+{ind}et votre charme augmentera.
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Résultat : vous plairez davantage
+{ind}à certains types de personnes.
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Par exemple aux vieillards, ou aux jeunes.
+{ind}Incroyable, non ?
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Ça marche même avec les non-humains !
+{clr}{wait}{end}
+
+@100
+{name:11}Esthéticienne{name:1}
+{ind}OK ! Je vous explique dans les grandes
+{ind}lignes comment ça marche.
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Choisissez « Récupérer », et vous
+{ind}regagnerez PV et SP, et serez guéris
+{ind}des altérations comme le poison.
+{clr}{wait}{name:11}Esthéticienne{name:1}
+{ind}Ce n'est pas gratuit, mais le soin agit
+{ind}sur tout le groupe à la fois. Croyez-moi,
+{ind}au bout du compte, c'est économique.
+{clr}{wait}{end}
+
+@101
+{name:11}Esthéticienne{name:1}
+{ind}Ça fera \{120e}{0000} pour tout le groupe.
+{ind}Vous acceptez ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

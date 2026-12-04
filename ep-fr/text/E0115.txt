@@ -1,0 +1,240 @@
+# E0115 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour, un être immense,
+drapé d'une profonde tristesse, était assis.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:11}Izanami{name:1}
+{ind}Je suis Izanami... À Yomotsu Hirasaka, j'ai
+{ind}appris combien le cœur est changeant et fragile...
+{clr}{wait}{name:11}Izanami{name:1}
+{ind}Savez-vous pourquoi
+{ind}je porte un tel masque ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ce grand être est la reine des Enfers qui,
+{ind}trahie par son époux, fit naître la colère,
+{ind}la tristesse et la mort.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Voyons ce que vous allez répondre.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}La création du pays par Izanami et Izanagi,
+{ind}le mythe de Yomotsu Hirasaka et de la porte
+{ind}du rocher Chibiki...
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Tout Japonais connaît cette histoire cruelle.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Izanami mourut en donnant naissance à l'enfant
+{ind}de son bien-aimé Izanagi, et devint
+{ind}une habitante des Enfers.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Quand son époux vint la chercher, elle refusa
+{ind}de lui montrer son corps pourrissant.
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Mais Izanagi rompit sa promesse et vit
+{ind}l'apparence hideuse de sa femme.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Izanagi s'enfuit, effrayé. Izanami, folle de
+{ind}rage d'avoir été humiliée, lança à sa poursuite
+{ind}les démons des Enfers.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Izanagi parvint à fuir et boucha avec le rocher
+{ind}Chibiki la pente de Yomotsu Hirasaka,
+{ind}qui menait au pays des morts.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Mais la colère d'Izanami ne s'apaisa pas.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Elle le maudit en jurant de tuer chaque
+{ind}jour mille des humains de la terre
+{ind}qu'il gouvernait.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Son époux répondit qu'il en ferait naître
+{ind}mille cinq cents chaque jour, et déclara
+{ind}leur divorce éternel.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Izanami a donc été trahie par son mari
+{ind}trois fois... non, quatre ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Il a regardé alors qu'elle le lui défendait,
+{ind}il a fui alors qu'il venait la chercher,
+{ind}et il lui a imposé le divorce.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Elle était morte en enfantant le dieu du feu,
+{ind}mais Izanagi, fou de rage d'avoir perdu sa
+{ind}femme, a décapité cet enfant.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}L'horreur... !
+{ind}Moi, à côté, ça va encore...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Bel exemple du fait que l'être humain,
+{ind}au bout du compte, ne pense qu'à lui.
+{ind}Ce qu'on maîtrise le moins, c'est ses émotions.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}...Qu'est-ce qu'Izanagi aurait dû faire ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Ne pas aller voir sa femme morte, voilà tout.
+{ind}Revenir sur ce qui était réglé, et blesser
+{ind}l'autre et soi-même... Pas malin.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Mais tu sais, ce genre d'idiot, je l'aime bien.
+{ind}C'est tellement humain.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Quand on est amoureux, on n'y peut rien.
+{ind}Même si on peut plus la voir, on veut la voir.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Si cette déesse se cache le visage,
+{ind}c'est peut-être bien pour ça...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Lieutenant-général Zula{name:1}
+{ind}...Vous êtes intéressants.
+{ind}Alors, Maya Amano, qu'en penses-tu ?
+{1107}{clr}{wait}{end}
+
+@21
+{ind}Alors, Maya Amano, qu'en penses-tu ?
+{1208}{0002}Pour étouffer ses émotions...
+Elle ne veut pas qu'il voie son visage pourri.
+{1109}{wait}{end}
+
+@22
+{name:11}Izanami{name:1}
+{ind}C'est vrai...
+{ind}Je hais celui qui a tué mon enfant et m'a
+{ind}humiliée... Je ne lui pardonnerai pas... !
+{clr}{wait}{end}
+
+@23
+{name:9}Les cheveux du grand être se dressèrent, et des
+éclairs vinrent s'enrouler autour de son corps.{name:1}
+{clr}{wait}{end}
+
+@24
+{name:11}Izanami{name:1}
+{ind}S'il en fait naître mille cinq cents,
+{ind}j'en tuerai deux mille !
+{clr}{wait}{end}
+
+@25
+{name:11}Izanami{name:1}
+{ind}Ouikazuchi ! Honoikazuchi ! Kuroikazuchi !
+{ind}Sakuikazuchi ! Wakaikazuchi ! Tsuchiikazuchi !
+{ind}Naruikazuchi ! Fusuikazuchi !
+{clr}{wait}{name:11}Izanami{name:1}
+{ind}Brûlez vifs tous les humains de la terre !
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Izanami{name:1}
+{ind}Oui...
+{ind}Je l'aime encore...
+{clr}{wait}{end}
+
+@27
+{name:11}Izanami{name:1}
+{ind}Même séparés entre le ciel et les profondeurs,
+{ind}même après l'adieu éternel, je ne peux oublier
+{ind}les beaux jours où nous avons enfanté ce pays.
+{clr}{wait}{end}
+
+@28
+{name:11}Izanami{name:1}
+{ind}Ma colère s'est éteinte depuis longtemps.
+{ind}Ma rancune aussi.
+{clr}{wait}{end}
+
+@29
+{name:11}Izanami{name:1}
+{ind}Mais la tristesse et le désir demeurent.
+{ind}Voilà pourquoi je cache mon visage.
+{clr}{wait}{end}
+
+@30
+{name:11}Izanami{name:1}
+{ind}Pour que, s'il vient un jour me chercher,
+{ind}il n'ait pas à voir ce visage hideux...
+{clr}{wait}{end}
+
+@31
+{name:9}Dans la main du grand être apparut
+le Trapézoèdre de l'Émotion, étincelant.{name:1}
+{clr}{wait}{end}
+
+@32
+{name:11}Izanami{name:1}
+{ind}Cette fille aussi avait peut-être quelqu'un
+{ind}comme lui. Prenez-le...
+{clr}{wait}{end}
+
+@33
+{name:9}Le grand être disparut.{name:1}
+{1107}{clr}{wait}{end}
+
+@34
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@35
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de l'Émotion de Shiori, et quittèrent
+la tour de l'Émotion.{name:1}
+{1107}{clr}{wait}{end}

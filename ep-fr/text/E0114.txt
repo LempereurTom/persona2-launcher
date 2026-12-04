@@ -1,0 +1,234 @@
+# E0114 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Là où Azazel avait disparu
+flottait une pure lumière éclatante.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:9}Juste à côté, Zula surgit d'un bond,
+comme s'il traversait l'espace.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Bon travail, soldats.
+{ind}Salut honorable !
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ça t'apprendra, sale bête !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Oh là, elle fait peur.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}T'as dit quelque chose !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Voici le « Trapézoèdre de la Pulsion » de
+{ind}Shiori Miyashiro. Tous ses désirs y sont.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Alors, on devrait pas plutôt le laisser là ?
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}L'argent, les jolies fringues, la bonne bouffe,
+{ind}et puis « ah, je voudrais un mec »...
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}On veut plein de trucs sans jamais être comblé,
+{ind}c'est pour ça qu'on souffre chaque jour, non ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Idiote.
+{ind}Sans ça, on pourrait pas vivre.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Tant qu'on ne se laisse pas mener par eux,
+{ind}vouloir vivre plus heureux est un désir
+{ind}naturel pour un être humain.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Si on y renonce en atteignant l'éveil, c'est
+{ind}autre chose. Mais je ne crois pas que ce soit
+{ind}aux autres d'en décider.
+{clr}{wait} {name:11}Katsuya{name:1}
+{ind}Du moins, tant que ces désirs ne vont pas
+{ind}contre le bonheur du plus grand nombre.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Ça peut te faire vivre,
+{ind}comme ça peut être le poison qui te tue.
+{ind}Hé hé, c'est comme l'alcool.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Ouais, c'est sûr...
+{ind}Bon, tant pis !
+{ind}Moi aussi, je reste comme je suis.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Non, dans ton cas...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Alors, suivons ce désir naturel,
+{ind}et jetons un petit coup d'œil dedans ?
+{ind}Les désirs des autres, ça m'intrigue un peu.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Quel mauvais goût...
+{ind}Enfin, c'est bien toi, Serizawa.
+{1107}{clr}{wait}{end}
+
+@19
+{name:9}Ulala regarda dans le Trapézoèdre de la Pulsion
+de Shiori.{name:1}
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Ulala{name:1}
+{ind}Ouah... ! Dis donc... c'est cru...
+{ind}C'est elle, Shiori ?
+{ind}Hé, mais c'est une super beauté !
+{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}Ah ! Elle fait ça ! Maya, viens, viens !
+{ind}Regarde, toi aussi.
+{ind}Les mecs, pas vous !
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Franchement...
+{ind}Épier le cœur des gens, ce n'est pas joli.
+{1107}{clr}{wait}{end}
+
+@23
+{ind}Épier le cœur des gens,
+{ind}ce n'est pas joli.
+{1208}{0002}Juste un petit peu...
+C'est clair.
+{1109}{wait}{end}
+
+@24
+{name:9}Maya et Ulala regardèrent dans
+le Trapézoèdre de la Pulsion de Shiori.{name:1}
+{clr}{wait}{end}
+
+@25
+{name:9}Plats et loisirs variés, lit moelleux, thé vert,
+lieux de villégiature dont tout le monde rêve...
+Dans ce flot d'images, un petit garçon apparaissait
+sans cesse, tourbillonnait, emporté.{name:1}
+{clr}{wait}{end}
+
+@26
+{name:9}Mêlées à ces images, {1121}
+et Shiori apparaissaient...{name:1}
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Shiori{name:1}
+{ind}C'est d'accord... {1121}-kun.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Maya{name:1}
+{ind}...!
+{1107}{clr}{wait}{end}
+
+@29
+{name:9}Apparemment, Shiori éprouvait
+des désirs complexes envers {1121}.{name:1}
+{1107}{clr}{wait}{end}
+
+@30
+{name:9}Maya et Ulala échangèrent un regard,
+puis regardèrent {1121}.{name:1}
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}...?
+{clr}{wait}{end}
+
+@32
+{name:11}{1121}{name:1}
+{ind}Tu es satisfaite, Maya-nee ?
+{ind}Pendant ce temps, le cœur de Shiori s'efface.
+{ind}Dépêchons-nous.
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Ulala{name:1}
+{ind}Ça, je peux pas le lui dire...
+{1107}{clr}{wait}{end}
+
+@34
+{name:9}Maya et les autres obtinrent 50 cartes {120e}{0000}.
+{name:1}
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Tu es satisfaite, Ulala-san ?
+{ind}Pendant ce temps, le cœur de Shiori s'efface.
+{ind}Dépêchons-nous.
+{1107}{clr}{wait}{end}
+
+@36
+{name:9}Ulala regarda {1121}.{name:1}
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Ulala{name:1}
+{ind}O-ouais.
+{ind}Ça, je peux pas le lui dire...
+{1107}{clr}{wait}{end}
+
+@38
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@39
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de la Pulsion de Shiori, et quittèrent
+la tour de la Pulsion.{name:1}
+{1107}{clr}{wait}{end}

@@ -1,0 +1,883 @@
+# M0069 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}On est toujours bien, ici.
+{ind}Y a la clim quelque part, ou quoi ?
+{ind}...Et d'abord, y a l'électricité, ici ?
+{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}La Persona... l'autre soi du cœur, incarné...
+{ind}Combien de gens en ce monde ont ce pouvoir ?
+{ind}Et combien l'emploient pour commettre des crimes...
+{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Serizawa est bien trop à l'aise...
+{ind}Si on relâche sa vigilance, on y passe.
+{ind}Remarque, se torturer comme {tatsuya}, c'est pas mieux.
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}...Tu lui en parleras, plus tard.
+{clr}{wait}{end}
+
+@3
+{name:11}Nanjo{name:1}
+{ind}Le paysage ici ne change jamais...
+{ind}C'est peut-être pour ça que je repense à nos peines.
+{ind}Haranguer les démons, les appâter... quelle galère.
+{clr}{wait}{end}
+
+@4
+{name:11}Elly{name:1}
+{ind}Comment ces gens se nourrissent-ils donc ?
+{ind}Pour le business, on m'offre des pâtisseries...
+{ind}En apporter leur ferait-il plaisir ?
+{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Si un jour j'ai fini d'expier,
+{ind}que ferai-je... de ma Persona...
+{ind}Reviendrai-je dans cette pièce...
+{clr}{wait}{end}
+
+@6
+{name:11}Igor{name:1}
+{ind}Oh ?
+{ind}On dirait qu'une Persona s'apprête
+{ind}à renaître sous une forme nouvelle.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Igor{name:1}
+{ind}Ah, j'ai oublié de vous expliquer...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Igor{name:1}
+{ind}Connaissez-vous les sorts Fusion ?
+{ind}En les utilisant, il arrive qu'une Persona
+{ind}subisse une mutation soudaine.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Igor{name:1}
+{ind}Ses capacités de base peuvent augmenter, elle
+{ind}peut apprendre un nouveau sort, ou parfois
+{ind}même renaître en une autre Persona.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Igor{name:1}
+{ind}Mais dans ce cas, mon aide est nécessaire.
+{ind}Si une Persona connaît un tel changement,
+{ind}venez donc me voir.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Igor{name:1}
+{ind}Bien entendu,
+{ind}vous n'êtes pas obligés
+{ind}de la faire muter.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Igor{name:1}
+{ind}La Persona mutée revient au rang 1 :
+{ind}c'est donc à vous de décider
+{ind}s'il faut la faire muter ou non.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Igor{name:1}
+{ind}Ah, et {1205}{000f}si vous avez déjà la Persona
+{ind}qui résulterait de la mutation, celle-ci
+{ind}peut être impossible. Prenez-y garde.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{ind}Ici s'éveillent les multiples formes
+{ind}que peut prendre le cœur humain...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Sur l'ordre de notre maître Philémon,
+{ind}nous vous attendions.
+{ind}Mon nom est Igor.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Nous avons pour tâche d'aider à l'éveil
+{ind}de vos nouveaux cœurs, vos nouvelles Personas.
+{ind}Enchanté de faire votre connaissance...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{ind}Qu'est-ce qui vous amène aujourd'hui ?
+{1208}{0008}Invoquer une Persona
+Incarner une Persona
+Renvoyer une Persona
+{1428}{0001}{0a0c}{0000}Faire muter une Persona
+Parler à Igor
+{1428}{0001}{02ac}{0000}Scénario supplémentaire
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@16
+{name:11}Igor{name:1}
+{ind}Désirez-vous autre chose ?
+{1208}{0008}Invoquer une Persona
+Incarner une Persona
+Renvoyer une Persona
+{1428}{0001}{0a0c}{0000}Faire muter une Persona
+Parler à Igor
+{1428}{0001}{02ac}{0000}Scénario supplémentaire
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@17
+{name:11}Igor{name:1}
+{ind}De quoi souhaitez-vous converser ?
+{1208}{0003}Bavarder
+Explications
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@18
+{name:11}Igor{name:1}
+{ind}Votre Persona sera toujours en vous.
+{ind}Même si vous perdez l'occasion d'en user,
+{ind}elle vous guidera et vous protégera.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Igor{name:1}
+{ind}Posez donc vos questions.
+{1208}{0007}Les Personas
+Incarner et activer
+Les arcanes
+Évolution des Personas
+Affinités avec les Personas
+Page suivante
+{1226}{02ac}Objets cachés Retour
+{1109}{wait}{end}
+
+@20
+{name:11}Igor{name:1}
+{ind}Posez donc vos questions.
+{1208}{0008}Cartes Tarot
+Cartes matière
+Cartes de compétence
+Cartes Encens
+Cartes Persona
+Page suivante
+Page précédente
+{1226}{02ac}Objets cachés Retour
+{1109}{wait}{end}
+
+@21
+{name:11}Igor{name:1}
+{ind}Posez donc vos questions.
+{1208}{0007}Bases de l'invocation
+Changement mystique
+Mutation
+Contact
+Personnalité des démons
+Page précédente
+{1226}{02ac}Objets cachés Retour
+{1109}{wait}{end}
+
+@22
+{name:11}Igor{name:1}
+{ind}Le moi plein d'un amour divin. Le moi
+{ind}capable d'une cruauté démoniaque. L'homme vit
+{ind}en portant bien des masques.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Votre visage actuel n'est qu'un de ces masques
+{ind}innombrables. Une Persona est un autre aspect
+{ind}de vous, tapi au plus profond de votre cœur.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ceux qui invoquent les Personas sous une forme
+{ind}matérielle et usent de leur pouvoir sont appelés
+{ind}utilisateurs de Persona.
+{clr}{wait}{end}
+
+@23
+{name:11}Igor{name:1}
+{ind}Pour activer une Persona, autrement dit
+{ind}pour user de son pouvoir, il faut d'abord
+{ind}l'« incarner ».
+{clr}{wait}{name:11}Igor{name:1}
+{ind}« Incarner » une Persona, c'est l'accueillir
+{ind}en vous, utilisateur de Persona.
+{ind}Posséder sa carte ne suffit pas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais vous ne pouvez incarner une Persona dont
+{ind}le niveau dépasse le vôtre de cinq ou plus.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Incarner une Persona modifie aussi
+{ind}les caractéristiques de son utilisateur.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas sont une face cachée de vous...
+{ind}Vous changez donc en conséquence.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}On ne peut incarner qu'une Persona à la fois,
+{ind}mais si vous avez d'autres cartes Persona,
+{ind}vous pouvez les incarner à tout moment.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La Persona incarnée jusque-là
+{ind}redevient alors une carte Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les capacités d'une Persona varient selon
+{ind}son type. Chacune a ses forces
+{ind}et ses faiblesses.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Comprendre les capacités de chaque Persona
+{ind}et en changer selon la situation est la clé
+{ind}pour survivre et vaincre.
+{clr}{wait}{end}
+
+@24
+{name:11}Igor{name:1}
+{ind}Les Personas ont des types, comme les démons.{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur type est représenté par un arcane du Tarot,
+{ind}comme le Magicien, l'Empereur, le Chariot,
+{ind}etc. Il en existe 26.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certains arcanes échappent à mes invocations...
+{ind}Il vous faudra expérimenter par vous-mêmes
+{ind}pour les rencontrer.
+{clr}{wait}{end}
+
+@25
+{name:11}Igor{name:1}
+{ind}Les Personas ont beau être une part cachée de
+{ind}vous, toucher cet autre vous-même inconscient
+{ind}doit vous surprendre.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Personne ne maîtrise pleinement le pouvoir
+{ind}d'une Persona dès le départ.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}C'est surtout vrai des nouvelles Personas...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une Persona ne déploie donc au début
+{ind}qu'une petite part de son vrai pouvoir.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais plus vous activez une Persona, plus vous
+{ind}la maîtrisez. Elle gagnera des capacités
+{ind}et des attaques plus puissantes.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Bien sûr, ce n'est que le fruit de votre
+{ind}maîtrise : les SP nécessaires pour l'activer
+{ind}ne changent pas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La nuance est un peu différente de votre
+{ind}propre évolution, mais on peut voir cela
+{ind}comme l'évolution de la Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}L'évolution d'une Persona compte huit paliers.
+{ind}À chacun, la Persona change.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas influent aussi un peu
+{ind}sur votre propre évolution.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur influence dépend du type de Persona
+{ind}incarnée. Gardez-le à l'esprit.
+{clr}{wait}{end}
+
+@26
+{name:11}Igor{name:1}
+{ind}Une Persona est votre autre moitié...
+{ind}Toutes les Personas sont liées à vous...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines vous sont pourtant proches,
+{ind}d'autres très éloignées.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Si votre lien est faible, vous risquez de ne pas
+{ind}maîtriser la Persona. Il se peut même
+{ind}que vous ne puissiez pas l'incarner.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}À l'inverse, plus elle vous est proche, plus
+{ind}elle est facile à utiliser. Cela se voit
+{ind}surtout dans la consommation de SP.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Un sort peut parfois coûter moins de SP
+{ind}que d'ordinaire, ou davantage. Ces conditions
+{ind}ne sont pas les mêmes pour tout le monde.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Essayez et voyez par vous-mêmes.
+{clr}{wait}{end}
+
+@27
+{name:11}Igor{name:1}
+{ind}Les cartes Tarot sont le support dont j'ai
+{ind}besoin pour invoquer de nouvelles Personas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas sont classées selon les arcanes
+{ind}du Tarot, comme le Magicien
+{ind}ou l'Empereur...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Pour invoquer une Persona du Soleil, il vous
+{ind}faut des cartes de cet arcane.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le nombre de cartes Tarot nécessaires
+{ind}dépend du niveau de la Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Plus son niveau est élevé, plus il faut
+{ind}de cartes Tarot pour l'invoquer.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ce sont les démons qui détiennent les cartes
+{ind}Tarot... Leurs cartes sont du même arcane
+{ind}que le démon lui-même.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il vous faut donc obtenir des cartes Tarot
+{ind}auprès de démons du même arcane que
+{ind}la Persona à invoquer.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais contacter toujours les mêmes démons
+{ind}ne vous servira guère. Plus un démon est fort,
+{ind}plus il détient de cartes Tarot.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Pour invoquer une Persona de haut niveau, mieux
+{ind}vaut négocier avec des démons de haut niveau.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines cartes Tarot, cependant,
+{ind}ne sont détenues par aucun démon.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Si vous trouvez des cartes Tarot libres,
+{ind}consultez le Demon Painter, là-bas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ah, une dernière chose : même avec les cartes
+{ind}requises, impossible d'invoquer une Persona
+{ind}de plus de cinq niveaux au-dessus du vôtre.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ne l'oubliez pas...
+{clr}{wait}{end}
+
+@28
+{name:11}Igor{name:1}
+{ind}Lors d'une invocation, vous pouvez
+{ind}ajouter une carte matière.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une seule carte matière par invocation.
+{ind}En les ajoutant, je peux invoquer
+{ind}des Personas spéciales.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas correspondant à vos cartes matière
+{ind}apparaissent en bleu dans la liste
+{ind}des invocations.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les cartes matière sont indispensables
+{ind}pour créer des Personas puissantes...
+{clr}{wait}{end}
+
+@29
+{name:11}Igor{name:1}
+{ind}Lors d'une invocation, je peux ajouter
+{ind}une carte de compétence, si vous le souhaitez.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une seule carte de compétence par invocation.
+{ind}La Persona invoquée apprendra le sort
+{ind}scellé dans la carte.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Par exemple, ajoutez une carte Agi lors d'une
+{ind}invocation, et la Persona apprendra Agi.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Même des sorts qu'elle n'apprendrait pas
+{ind}normalement peuvent s'acquérir ainsi.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Attention, il y a des affinités entre cartes
+{ind}de compétence et Personas. Si elle est faible,
+{ind}je ne peux pas ajouter la carte.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les démons détiennent beaucoup de cartes de
+{ind}compétence. Le mieux est de les obtenir
+{ind}en négociant avec eux...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il existe aussi des cartes rares, qui s'obtiennent
+{ind}autrement. Je vous suggère d'expérimenter
+{ind}par vous-mêmes.
+{clr}{wait}{end}
+
+@30
+{name:11}Igor{name:1}
+{ind}Si vous le souhaitez, je peux ajouter une carte
+{ind}Encens lors d'une invocation.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une seule carte Encens par invocation.
+{ind}Elle augmente les caractéristiques
+{ind}de la Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Elle ne sert qu'au moment de l'invocation :
+{ind}réfléchissez donc bien avant
+{ind}d'en ajouter une...
+{clr}{wait}{end}
+
+@31
+{name:11}Igor{name:1}
+{ind}Les Personas invoquées mais non incarnées
+{ind}restent sous forme de cartes Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Vous pouvez avoir plusieurs cartes Persona
+{ind}à la fois, mais leur nombre est limité.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Et n'oubliez pas que la Persona incarnée
+{ind}compte dans cette limite.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le pouvoir des Personas est essentiel à votre
+{ind}périple. Je vous conseille de changer
+{ind}de Persona selon la situation.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je garde précieusement ici
+{ind}les Personas nouvellement invoquées.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ma réserve est limitée aussi, mais je peux garder
+{ind}les Personas que vous possédez en plus de
+{ind}celles que j'invoque.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais si ma réserve est pleine, je ne pourrai
+{ind}plus invoquer de nouvelle Persona.
+{ind}Ne l'oubliez pas...
+{clr}{wait}{end}
+
+@32
+{name:11}Igor{name:1}
+{ind}Mon rôle est d'invoquer de nouvelles Personas.
+{ind}Vos cartes Tarot me servent de support pour
+{ind}invoquer celles qui dorment au fond de vous.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Plus vous me fournissez de cartes Tarot,
+{ind}plus la Persona invoquée sera de haut niveau.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Toutefois... réunir des cartes Tarot ne suffit
+{ind}pas pour invoquer toutes les Personas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines exigent des conditions particulières.
+{ind}Elles dorment au fond de l'inconscient...
+{ind}Il vous faut un moyen de les éveiller.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}L'un de ces moyens est de les invoquer
+{ind}à l'aide de cartes matière.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}L'évolution des Personas peut en être
+{ind}un autre... Je vous conseille d'expérimenter
+{ind}pour voir ce qui fonctionne.
+{clr}{wait}{end}
+
+@33
+{name:11}Igor{name:1}
+{ind}Une Persona parvenue au rang maximal,
+{ind}le rang 8, n'évolue plus.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Elle est extrêmement puissante, mais si vous
+{ind}la renvoyez à la mer de l'inconscient,
+{ind}ici, dans la Velvet Room...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}son pouvoir sera libéré. En échange, elle vous
+{ind}laissera un souvenir de vos combats
+{ind}communs.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ce peut être une arme, une armure, un objet...
+{ind}Certains, très rares, ne s'obtiennent
+{ind}que de cette façon.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Essayez et voyez quelles merveilles
+{ind}vous pouvez obtenir...
+{clr}{wait}{end}
+
+@34
+{name:11}Igor{name:1}
+{ind}Si vous utilisez souvent les sorts Fusion, il arrive
+{ind}rarement qu'une Persona subisse une mutation.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La probabilité de mutation dépend
+{ind}beaucoup de vos affinités avec
+{ind}la Persona...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Meilleure est l'affinité, plus
+{ind}la mutation est probable.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La mutation dépend du rang de la Persona.
+{ind}À bas rang, elle peut gagner deux rangs
+{ind}ou quelques points de caractéristiques.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais une Persona de rang élevé peut apprendre
+{ind}de nouveaux sorts... Selon la Persona, elle peut
+{ind}devenir une Persona entièrement différente.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines peuvent même devenir une Persona
+{ind}d'un arcane que je ne peux pas invoquer.
+{ind}Expérimentez donc !{clr}{wait}{end}
+
+@35
+{name:11}Igor{name:1}
+{ind}Les démons ne sont pas si différents de vous.
+{ind}Ils ont joie, colère et d'autres émotions...
+{ind}Vous pouvez leur parler en les contactant.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leurs sentiments se lisent à leurs paroles,
+{ind}leurs blessures, leurs gestes, et une jauge.
+{ind}Voici comment lire la jauge d'émotions...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La joie est représentée en vert. À son
+{ind}maximum, vous pouvez conclure un pacte
+{ind}avec le démon.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Un pacte avec un démon
+{ind}présente plusieurs avantages.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il peut vous donner des cartes Tarot rares
+{ind}ou vous raconter des histoires intéressantes.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais même liés par un pacte, les démons ne vous
+{ind}donneront rien d'eux-mêmes. Vous devrez
+{ind}les contacter à nouveau.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ensuite, la colère est représentée en rouge.
+{ind}À son maximum, les négociations avec
+{ind}le démon sont aussitôt rompues.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le démon n'écoute alors plus rien.
+{ind}Au pire, il vous attaquera.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Cela vaut aussi pour les démons liés
+{ind}par un pacte. C'est très fâcheux.
+{ind}Évitez de les mettre en colère.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ensuite, la peur est représentée en bleu.
+{ind}À son maximum, le démon prend peur
+{ind}et s'enfuit.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Enfin, l'intérêt est représenté en jaune.
+{ind}Porter cette émotion à son maximum
+{ind}a une importance particulière.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Car c'est alors que vous obtenez des cartes
+{ind}Tarot, nécessaires à mes invocations.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas puissantes exigent beaucoup de
+{ind}cartes Tarot : contactez souvent les démons
+{ind}pour les réunir...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Notez que la joie, la colère et la peur peuvent
+{ind}monter en même temps que l'intérêt.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Si la joie et l'intérêt atteignent leur maximum
+{ind}en même temps, par exemple, vous ne pourrez
+{ind}pas conclure de pacte.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Et si la colère ou la peur atteignent leur
+{ind}maximum en même temps que l'intérêt,
+{ind}un autre résultat inhabituel se produira.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Chaque émotion compte normalement trois
+{ind}paliers. Mon conseil : concentrez-vous
+{ind}sur une seule émotion.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Voilà pour l'essentiel. Il arrivera que des
+{ind}démons vous posent des questions ou ouvrent
+{ind}le combat en vous contactant.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais vous découvrirez tout cela
+{ind}par vous-mêmes au fil de vos combats...
+{clr}{wait}{end}
+
+@36
+{name:11}Igor{name:1}
+{ind}Eh bien, laissez-moi vous expliquer
+{ind}la personnalité des démons.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il en va des démons comme des humains :
+il en existe de toutes sortes.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Sages, irascibles, timides...
+{ind}Chacun a ses goûts et ses aversions.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il vous faut en tenir compte
+{ind}pour contacter les démons.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur personnalité se divise en huit catégories :
+{ind}sage, sot, gai, timide, énergique,
+{ind}sombre, irascible et hautain...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Chaque démon en a une ou plusieurs.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur combinaison modifie du tout au tout
+{ind}leurs réactions quand vous
+{ind}les contactez.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Impossible de connaître la personnalité d'un
+{ind}démon jamais contacté, mais après un premier
+{ind}contact, elle vous apparaîtra.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je vous recommande d'essayer
+{ind}et de le constater par vous-mêmes...
+{clr}{wait}{end}
+
+@37
+{name:11}Igor{name:1}
+{ind}Eh bien, à bientôt, quand vous aurez
+{ind}obtenu d'autres cartes Tarot.{clr}{wait}{end}
+
+@38
+{name:11}Belladonna{name:1}
+{ind}Le cœur humain est comme un pendule~
+{ind}Lancez-lui un sentiment fort~ Il vacille~
+{ind}Et peut vous renvoyer ce sentiment~
+{clr}{wait}{end}
+
+@39
+{name:11}Nameless{name:1}
+{ind}Inutile de douter de ce qu'on a ressenti.
+{ind}Ce que l'on voit et entend ne ment pas.
+{clr}{wait}{name:11}Nameless{name:1}
+{ind}Mais on ne peut savoir si c'est réel.
+{ind}As-tu la preuve que les notes que tu entends
+{ind}sont celles que j'ai jouées ?
+{clr}{wait}{end}
+
+@40
+{name:11}Demon Painter{name:1}
+{ind}Je suis le Demon Painter.
+{ind}Le peintre des dieux et démons qui habitent l'homme.
+{ind}Enchanté.
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Demon Painter{name:1}
+{ind}Le Tarot est le modèle du cœur.
+{ind}C'est le cœur qui mène le destin des hommes.
+{ind}Voulez-vous que je peigne quelque chose ?
+{1208}{0004}Demander une carte
+Parler
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@42
+{name:11}Demon Painter{name:1}
+{ind}Autre chose ?
+{1208}{0004}Demander une carte
+Parler
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@43
+{name:11}Demon Painter{name:1}
+{ind}Bien. De quoi parlons-nous ?
+{1208}{0003}Bavarder
+La création de cartes
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@44
+{name:11}Demon Painter{name:1}
+{ind}J'exprime mes sentiments par la peinture.
+{ind}Je ne suis pas très doué pour parler...
+{ind}mais avec vous, je crois qu'on s'entendra.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Demon Painter{name:1}
+{ind}Il m'arrive de me demander si la réalité,
+{ind}ce que nous appelons notre monde,
+{ind}est vraiment unique, ou non.
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Demon Painter{name:1}
+{ind}En moi existe un autre moi.
+{ind}Que dirait cette personnalité en me voyant...
+{ind}Hehe... elle se tordrait de rire, sûrement.
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Demon Painter{name:1}
+{ind}Même nées du même inconscient collectif,
+{ind}certains maîtrisent une Persona, d'autres non.
+{ind}Le cœur humain n'en fait qu'à sa tête...
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Demon Painter{name:1}
+{ind}Ceux d'ici ne connaissent pas la mort.
+{ind}Moi aussi, je l'ai oubliée depuis longtemps.
+{ind}Le regretterai-je un jour... ?
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Demon Painter{name:1}
+{ind}Le meilleur, depuis que je suis ici, c'est de
+{ind}lire le cœur des gens du monde réel à livre ouvert.
+{ind}Et de bien voir comme il s'endurcit...
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Demon Painter{name:1}
+{ind}Il s'est passé quelque chose là-bas ?
+{ind}Le trouble des cœurs trouble même ma toile.
+{ind}Au fond... j'appartiens peut-être à ce monde-là...
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Demon Painter{name:1}
+{ind}Tu cours partout, à ce que je vois.
+{ind}...Certaines choses ne se règlent que par ce pouvoir.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Le bien qu'on fait aux autres nous revient...
+{ind}Tôt ou tard, il te reviendra en bien.
+{clr}{wait}{end}
+
+@52
+{name:11}Demon Painter{name:1}
+{ind}Que vouliez-vous savoir ?
+{1208}{0003}Cartes Tarot libres
+Comment les obtenir
+Comment les utiliser
+{1109}{wait}{end}
+
+@53
+{name:11}Demon Painter{name:1}
+{ind}Les cartes Tarot libres sont des cartes
+{ind}spéciales sur lesquelles rien n'est dessiné.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Des cartes mystérieuses qui peuvent devenir
+{ind}n'importe quelle carte Tarot.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Je peux dessiner sur les cartes Tarot libres
+{ind}pour en faire des cartes utilisables.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Si vous trouvez des cartes Tarot libres,
+{ind}apportez-les-moi.
+{clr}{wait}{end}
+
+@54
+{name:11}Demon Painter{name:1}
+{ind}Tout démon, quel que soit son type, peut
+{ind}avoir des cartes Tarot libres.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Mais une négociation ordinaire ne suffit pas.
+{ind}Les cartes Tarot libres sont précieuses
+{ind}pour les démons aussi.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Pour en obtenir, il faut gagner la confiance
+{ind}des démons. Sur ce point, humains et démons
+{ind}se ressemblent.
+{clr}{wait}{end}
+
+@55
+{name:11}Demon Painter{name:1}
+{ind}Pour invoquer une Persona, il suffit
+{ind}de réunir des cartes Tarot auprès de démons
+{ind}du même arcane...
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Le hic, c'est que certains arcanes de Persona
+{ind}n'ont pas de démons correspondants.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Comment invoquer une Persona de cet
+{ind}arcane, alors ? Simple : c'est là
+{ind}qu'interviennent les cartes Tarot libres.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Elles peuvent compléter les cartes requises
+{ind}pour une invocation normale, mais
+{ind}réfléchissez bien avant de les utiliser ainsi.
+{clr}{wait}{end}
+
+@56
+{name:11}Demon Painter{name:1}
+{ind}Je suis toujours là.
+{ind}Repassez quand l'envie vous prend.
+{ind}Ici, le temps n'a aucun sens.{1107}{clr}{wait}{end}
+
+@57
+{name:11}Demon Painter{name:1}
+{ind}Est-ce bien ce que vous voulez ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@58
+{name:11}Igor{name:1}
+{ind}Cette Persona vous convient-elle ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@59
+{name:11}Igor{name:1}
+{ind}Impossible de faire muter une Persona incarnée.
+{clr}{wait}{end}
+
+@60
+{name:11}Igor{name:1}
+{ind}Cette Persona vous convient-elle ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@61
+{name:11}Igor{name:1}
+{ind}Oh, vous avez déjà la même Persona, semble-t-il.
+{clr}{wait}{end}
+
+@62
+{name:11}Igor{name:1}
+{ind}Voulez-vous vraiment vous défaire de cette Persona ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@63
+{name:11}Igor{name:1}
+{ind}Le moment est donc venu de libérer
+{ind}{name:5}{120e}{0000}{name:1}, une part ancienne
+{ind}de l'âme qui s'était éveillée...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je vais donc changer cet aspect qui a combattu
+{ind}à vos côtés en {name:9}{120e}{0001}{name:1}
+{ind}et vous le rendre...
+{clr}{wait}{end}
+
+@64
+{name:9}Maya et les autres obtiennent {120e}{0001}{120e}{0002}
+{clr}{wait}{end}
+
+@65
+{name:11}Igor{name:1}
+{ind}Votre niveau est encore insuffisant
+{ind}pour invoquer cette Persona...
+{clr}{wait}{end}
+
+@66
+{name:11}Igor{name:1}
+{ind}Vous possédez déjà cette Persona.
+{clr}{wait}{end}
+
+@67
+{name:11}Igor{name:1}
+{ind}Je garde déjà cette Persona pour vous.
+{clr}{wait}{end}
+
+@68
+{name:11}Igor{name:1}
+{ind}Je ne peux pas garder davantage de Personas.
+{clr}{wait}{end}
+
+@69
+{name:11}Igor{name:1}
+{ind}Il vous manque des « cartes Tarot »
+{ind}pour invoquer cette Persona.
+{clr}{wait}{end}
+
+@70
+{name:11}Igor{name:1}
+{ind}Il vous manque des « cartes matière »
+{ind}pour invoquer cette Persona.
+{clr}{wait}{end}

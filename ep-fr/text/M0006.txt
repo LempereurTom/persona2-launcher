@@ -1,0 +1,522 @@
+# M0006 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Hmm hmm... c'est l'ère du teint de porcelaine...
+{ind}Une peau diaphane pour décrocher l'homme idéal...
+{ind}...Ça marche vraiment ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Haa... je m'étais vraiment donnée à fond
+{ind}pour cette soirée de rencontres...
+{ind}Et me voilà mêlée à cette histoire...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Non, non, trop tôt pour abandonner !!
+{ind}À l'aube de mes 25 ans, je me ressaisis !!
+{ind}Je suis coriace, moi, tu sais !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Au fait, le proviseur Hannya serait devenu
+{ind}proviseur grâce à une prédiction juste.
+{ind}Une sacrée promotion.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Et cette Anna, comme prévu par la divination,
+{ind}s'est cassé la jambe...
+{ind}Sa carrière sportive est finie.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}La divination du Wang Long donne des résultats
+{ind}vraiment extrêmes, tu trouves pas ?
+{ind}C'est tout ou rien.
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}La plupart des voyants restent dans le vague, non ?
+{ind}Le Wang Long, lui, est très précis.
+{ind}Et en plus il tombe juste : forcément, ça plaît.
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Le Joker était une Persona.
+{ind}Sans aucun doute, ma Persona...
+{ind}un autre moi.
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Haa... ça me déprime.
+{ind}Je le sais au fond, mais je refuse de l'admettre.
+{ind}Que ce soit ma vraie nature.
+{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Dis, Maya, comment ces tueurs font-ils pour
+{ind}attraper les gens changés en Joker ?
+{ind}Ils savent qui va devenir Joker ?
+{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Hein ? Ce qui s'est passé au bar ?
+{ind}R-rien du tout.
+{ind}J'ai trop joué la comédie... c'est tout.
+{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Au fait, ce Ginji Sasaki, c'est pas le producteur
+{ind}qui a percé grâce à la divination ?
+{ind}Un tube grâce au Wang Long, d'après le journal.
+{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}En ce moment, il produit un trio d'idoles,
+{ind}les Muses.
+{ind}Il est sur toutes les lèvres, quoi.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}L'homme qui a tué le proviseur...
+{ind}Les autres meurtres sont-ils aussi de lui...
+{ind}...Non, il est trop tôt pour conclure.
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Les meurtres se sont multipliés il y a six mois...
+{ind}avant que la mode de la divination ne commence.
+{ind}À l'époque, la malédiction du Joker n'existait pas.
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Ce garçon qui nous aurait sauvés m'intrigue...
+{ind}Pourquoi était-il là-bas...
+{ind}Pourquoi a-t-il disparu...
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Hmm... les meurtres sordides et l'affaire Joker...
+{ind}Y a-t-il un lien de cause à effet...
+{ind}Mais si les rumeurs deviennent réalité... hmm...
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}{1121} n'a plus donné signe de vie depuis...
+{ind}S'il va bien, qu'il appelle, au moins !
+{ind}Vraiment, il est impossible.
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Tout crime naît d'abord d'un motif.
+{ind}La chasse aux Jokers aussi. Il y a un motif.
+{ind}Si on le découvre...
+{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Sneak...
+{ind}Comment cet homme connaît-il notre père...
+{ind}Et cette voix... je l'ai déjà entendue.
+{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}J'ai décidé de faire confiance à ce Sneak.
+{ind}Mais il y a bien une fuite quelque part.
+{ind}Nous laisserait-on courir exprès... ?
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Si Tatsuya Sudô n'est pas le Joker,
+{ind}le meurtrier d'il y a dix ans non plus.
+{ind}Mais moi, je suis sûr que c'est lui.
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Le « kotodama » dont parlait Sudô,
+{ind}ce sont sûrement les « rumeurs ».
+{ind}Il serait devenu Joker par leur pouvoir.
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Le frère du naïf... {1121}, c'est ça ?
+{ind}C'est lui, le garçon de ton déjà-vu, non ?
+{ind}Il connaissait Sudô et le gamin qui était là...
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Et toi aussi... Qui est-il ?
+{ind}Il a un rapport avec « l'autre côté »
+{ind}dont parlait Sudô ?
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Il a dit que la chasse aux Jokers faisait partie
+{ind}du plan. Ces disparitions aussi préparent peut-être
+{ind}quelque chose. Il est pas facile à cerner, le type.
+{clr}{wait}{end}
+
+@27
+{name:11}Baofu{name:1}
+{ind}Aïe... j'ai encore la mâchoire en compote.
+{ind}Les femmes savent pas doser leurs coups...
+{ind}Je vais acheter un antidouleur.
+{clr}{wait}{end}
+
+@28
+{name:11}Baofu{name:1}
+{ind}Frapper une seule conférence
+{ind}changera pas grand-chose...
+{ind}Si on pouvait tomber sur lui, ce serait idéal.
+{clr}{wait}{end}
+
+@29
+{name:11}Nanjo{name:1}
+{ind}Oh... une nouvelle version...
+{ind}Hit Point{08d5}{08d5}
+{ind}Récupé... ration !? Non, pas encore !?
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Nanjo{name:1}
+{ind}À bien y penser, c'est étrange.
+{ind}Me voilà de nouveau aux côtés d'anciens
+{ind}compagnons pour affronter Kandori...
+{clr}{wait}{end}
+
+@31
+{name:11}Elly{name:1}
+{ind}Satomi Tadashi manipulerait ses clients
+{ind}par sa musique d'ambiance...
+{ind}Est-ce vraiment efficace ?
+{clr}{wait}{end}
+
+@32
+{name:11}Elly{name:1}
+{ind}Oh ! Ça me revient, il y en a eu un !
+{ind}Quelqu'un qui s'est fait avoir en beauté !
+{ind}Hihihi... Il doit éternuer en ce moment.
+{clr}{wait}{end}
+
+@33
+{name:11}Elly{name:1}
+{ind}......!?
+{clr}{wait}{end}
+
+@34
+{name:11}Elly{name:1}
+{ind}I'm sorry.
+{ind}Je repensais... au passé...
+{ind}C'est déplacé, en un moment pareil.
+{clr}{wait}{end}
+
+@35
+{name:11}Elly{name:1}
+{ind}I'm sorry.
+{ind}Je repensais... au passé...
+{ind}C'est déplacé, en un moment pareil.
+{clr}{wait}{end}
+
+@36
+{name:11}Monsieur{name:1}
+{ind}Ma fille, qui va à Seven Sisters, est rentrée
+{ind}blanche comme un linge...
+{ind}Il s'est passé quelque chose à l'école ?
+{clr}{wait}{end}
+
+@37
+{name:11}Monsieur{name:1}
+{ind}Ma fille dit que le Joker lui fait peur,
+{ind}mais qu'elle est contente que le proviseur
+{ind}soit mort... Mais de qui tient-elle ça...
+{clr}{wait}{end}
+
+@38
+{name:11}Monsieur{name:1}
+{ind}Depuis l'émission à la télé,
+{ind}ma fille reste enfermée dans sa chambre.
+{ind}Elle n'arrêtait pas de parler de Joka...
+{clr}{wait}{end}
+
+@39
+{name:11}Monsieur{name:1}
+{ind}M-ma fille a disparu...
+{ind}Elle n'est plus là, je ne sais pas depuis quand !
+{ind}On l'aurait enlevée... ?
+{clr}{wait}{end}
+
+@40
+{name:11}Monsieur{name:1}
+{ind}Ma fille a disparu !
+{ind}Elle est peut-être allée à la conférence de la télé...
+{ind}B-bon, je vais y aller aussi !!
+{clr}{wait}{end}
+
+@41
+{name:11}Jeune homme{name:1}
+{ind}L'affaire Joker, tu sais,
+{ind}on ne l'appelle comme ça que depuis peu.
+{ind}Au début, c'était juste des meurtres en série.
+{clr}{wait}{end}
+
+@42
+{name:11}Jeune homme{name:1}
+{ind}Le coupable restait introuvable,
+{ind}puis la malédiction du Joker est devenue à la
+{ind}mode, d'où la rumeur que c'était le Joker.
+{clr}{wait}{end}
+
+@43
+{name:11}Jeune homme{name:1}
+{ind}Satomi Tadashi a des succursales partout,
+{ind}mais la musique change dans chacune.
+{ind}Même patron, mais pas la même musique !
+{clr}{wait}{end}
+
+@44
+{name:11}Jeune homme{name:1}
+{ind}Je te le dis : chez Satomi Tadashi,
+{ind}toutes les succursales vendent la même chose.
+{ind}Comme la tête du patron. Tu savais ?
+{clr}{wait}{end}
+
+@45
+{name:11}Jeune homme{name:1}
+{ind}Dis, toi,
+{ind}t'as déjà fait la malédiction du Joker ?
+{clr}{wait}{end}
+
+@46
+{ind}Franchement ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@47
+{name:11}Jeune homme{name:1}
+{ind}Oh, alors fais gaffe.
+{ind}Ceux qui ont fait ça
+{ind}deviennent tous Joker, non ?
+{clr}{wait}{end}
+
+@48
+{name:11}Jeune homme{name:1}
+{ind}Bah, on peut pas l'avouer, hein.
+{ind}Mais si tu l'as faite, fais gaffe.
+{ind}Après ça, on devient Joker.
+{clr}{wait}{end}
+
+@49
+{name:11}Jeune homme{name:1}
+{ind}Dis, tu savais ?
+{ind}Les gens enlevés en ville, ces temps-ci,
+{ind}c'est que des gens devenus Joker.
+{clr}{wait}{end}
+
+@50
+{name:11}Makimura{name:1}
+{ind}D'autres femmes qu'Ulala m'ont peut-être maudit...
+{ind}Quelle galère...
+{ind}La malédiction du Joker marche pour de vrai...
+{clr}{wait}{end}
+
+@51
+{name:11}Sœur Satomi 6{name:1}
+{ind}Enchantée, bonjour !
+{ind}Je suis la sixième des sept sœurs Satomi !
+{ind}Pour vos achats, pensez à la boutique de la 6e !
+{clr}{wait}{end}
+
+@52
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyo ! Mon cœur bat la chamade !
+{ind}Avec vous, j'imagine des liaisons dangereuses{067e}
+{ind}C'est la complicité, alors je vous fais un prix !
+{clr}{wait}{end}
+
+@53
+{name:11}Sœur Satomi 6{name:1}
+{ind}Enchantée, bonjour !
+{ind}Je suis la sixième des sept sœurs Satomi !
+{ind}Pour vos achats, pensez à la boutique de la 6e !
+{clr}{wait}{end}
+
+@54
+{name:11}Sœur Satomi 6{name:1}
+{ind}...Oh là là, on se connaît à peine, et pourtant !
+{ind}Avec vous, j'imagine des liaisons dangereuses{067e}
+{ind}C'est la complicité, alors je vous fais un prix !
+{clr}{wait}{end}
+
+@55
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo...
+{ind}Bienvenuuue !
+{clr}{wait}{end}
+
+@56
+{name:11}Sœur Satomi 6{name:1}
+{ind}Bienvenue !
+{ind}Ouhyohyohyo...
+{1208}{0006}Acheter
+Vendre
+Parler à la 6e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@57
+{name:11}Sœur Satomi 6{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@58
+{name:11}Sœur Satomi 6{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@59
+{name:11}Sœur Satomi 6{name:1}
+{ind}Vous désirez autre chose ?
+{1208}{0006}Acheter
+Vendre
+Parler à la 6e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@60
+{name:11}Sœur Satomi 6{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@61
+{name:11}Sœur Satomi 6{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@62
+{name:11}Sœur Satomi 6{name:1}
+{ind}Même la famille, ce sont des concurrents !
+{ind}C'est la règle chez les Satomi !
+{ind}À bas l'aînée ! Ouhyohyohyo.
+{clr}{wait}{end}
+
+@63
+{name:11}Sœur Satomi 6{name:1}
+{ind}Si je vendais un remède anti-Joker,
+{ind}je ferais fortune...
+{ind}Quelqu'un pourrait m'en fabriquer ? Ouhyohyo.
+{clr}{wait}{end}
+
+@64
+{name:11}Sœur Satomi 6{name:1}
+{ind}Il y a des enlèvements partout en ville !
+{ind}Que fait donc la police ?
+{ind}Si les clients se font rares, la 6e est embêtée !
+{clr}{wait}{end}
+
+@65
+{name:11}Sœur Satomi 6{name:1}
+{ind}Merci, à la prochaine !
+{clr}{wait}{end}
+
+@66
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@67
+{name:11}Sœur Satomi 6{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@68
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@69
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

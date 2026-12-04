@@ -1,0 +1,30 @@
+# E00c6 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Jeune recrue{name:1}
+{ind}Amano-senpai, la rédac' chef vous demande.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Jeune recrue{name:1}
+{ind}Senpai...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Jeune recrue{name:1}
+{ind}Moi... je vais continuer encore un peu ce boulot.
+{ind}En vous regardant, je me suis dit
+{ind}qu'il fallait que je me bouge aussi...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Jeune recrue{name:1}
+{ind}Je sais pas bien le dire, mais je vais m'accrocher !
+{ind}C'est la voie que j'ai choisie !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}

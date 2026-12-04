@@ -1,0 +1,238 @@
+# E0103 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Au milieu du labo, attaché à une table d'examen
+pivotante dressée à la verticale, un démon pendait
+la tête basse, tel un condamné crucifié.
+{clr}{wait}{end}
+
+@1
+Son visage était caché par de longs cheveux
+couleur de sang. Sa silhouette était humaine,
+mais sa peau d'une teinte indescriptible n'était
+clairement pas de ce monde.
+{clr}{wait}{end}
+
+@2
+S'il le voulait, les serres de ses deux mains
+déchireraient sans peine la table où il était
+attaché, ainsi que les hommes en blouse blanche
+debout de part et d'autre.
+{clr}{wait}Il semblait endormi par un produit quelconque.
+{clr}{wait}{end}
+
+@3
+Les hommes en blouse blanche semblaient savoir
+que je venais. Ils reculèrent de quelques pas,
+mais sans plus de surprise.
+{clr}{wait}Il n'y avait personne d'autre dans la pièce.
+Un horrible pressentiment me remonta l'échine.
+{1107}{clr}{wait}{end}
+
+@4
+Je fixai les hommes en blouse, l'arme braquée,
+et marchai droit sur eux. J'arrachai au type
+aux yeux plissés le porte-bloc qui tenait
+un dossier médical, et le parcourus.
+{clr}{wait}{end}
+
+@5
+Le dossier décrivait, photos à l'appui,
+comment Shiori s'était peu à peu
+changée en démon.
+{clr}{wait}{end}
+
+@6
+Ils laissaient sciemment une Persona s'emparer
+d'un humain pour en faire un démon.
+{clr}{wait}Une expérience pour changer un humain en démon
+en échangeant sa conscience avec un archétype
+démoniaque endormi dans l'inconscient
+collectif.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}...!
+{1107}{clr}{wait}{end}
+
+@8
+Avec un cri sans mots, je logeai deux balles
+dans la jambe du type d'âge mûr qui tremblait
+à côté de celui aux yeux plissés.
+{clr}{wait}Pendant qu'il s'effondrait en couinant comme
+un porc, j'attrapai l'autre par le col et le
+plaquai sur la table d'opération voisine.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Rends-lui sa forme !
+{ind}Tout de suite !!
+{1107}{clr}{wait}{end}
+
+@10
+Je lui écrasai la gorge de l'avant-bras gauche,
+le canon contre son front, et je hurlai.
+{clr}{wait}{end}
+
+@11
+{name:11}Chercheur aux yeux plissés{name:1}
+{ind}J-je ne peux pas !
+{ind}On m'a juste chargé du suivi et de l'anesthésie...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Qui peut le faire !?
+{ind}Quel est le salaud qui a imaginé
+{ind}une saloperie pareille !?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Chercheur aux yeux plissés{name:1}
+{ind}T-Takahisa Kandori... !
+{ind}C'est Kandori qui a fourni la théorie !
+{ind}M-maintenant... il se fait appeler Shinjô...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Où est-il !?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Chercheur aux yeux plissés{name:1}
+{ind}P-plus loin... au JSM...
+{clr}{wait}{end}
+
+@16
+D'un doigt tremblant de peur et de manque d'air,
+il montra la porte du fond.
+{clr}{wait}Je voulais le tuer.
+Que ces ordures crèvent toutes.
+Je ne pouvais empêcher mon bras de serrer
+plus fort sa gorge.
+{clr}{wait}{end}
+
+@17
+{name:11}Chercheur aux yeux plissés{name:1}
+{ind}Gah...
+{ind}Kha... !
+{clr}{wait}{end}
+
+@18
+Ses yeux plissés s'écarquillèrent, sa langue
+sortit en quête d'air. Il tenta d'arracher
+mon bras de ses deux mains, mais avec une
+force pareille, il n'avait aucune chance.
+{1107}{clr}{wait}{end}
+
+@19
+« Écrase-le, comme ça. »
+Une pulsion noirâtre jaillit du fond de mon
+cœur comme une flamme noire. La marque laissée
+par « lui » me serra et me fit mal.
+{1107}{clr}{wait}{end}
+
+@20
+Derrière moi, des cliquetis métalliques
+saccadés, puis le bruit sourd d'une
+masse lourde tombant au sol.
+{clr}{wait}Je revins à moi et me retournai : Shiori,
+à terre, se tordait et tentait de
+se relever.
+{clr}{wait}{end}
+
+@21
+Le type d'âge mûr avait atteint l'ordinateur
+et déverrouillé la table d'examen.
+{clr}{wait}{end}
+
+@22
+{name:11}Shiori démonisée{name:1}
+{ind}G... RU...
+{ind}Ia... Ia... Itha... qua...
+{clr}{wait}{end}
+
+@23
+Shiori murmura ces mots d'un autre monde
+et se mit à genoux. La température de
+la pièce chuta d'un coup sous zéro.
+{clr}{wait}Avec un sifflement, un vent glacial,
+tranchant comme un scalpel, se mit à tourbillonner.
+{clr}{wait}{end}
+
+@24
+{name:11}Chercheur d'âge mûr{name:1}
+{ind}On ne peut plus la ramener !
+{ind}Elle a été totalement échangée avec
+{ind}un archétype de l'inconscient collectif,
+{clr}{wait}{name:11}Chercheur d'âge mûr{name:1}
+{ind}et même Kandori ne sait pas comment
+{ind}rendre un moi perdu... !
+{clr}{wait}{end}
+
+@25
+Gelé peu à peu depuis sa jambe en sang,
+l'homme continuait de hurler, la bave aux
+lèvres. Même ses postillons, emportés par le
+vent glacial, scintillaient en poudreuse.
+{clr}{wait}{end}
+
+@26
+{name:11}Chercheur d'âge mûr{name:1}
+{ind}Hé, hé, hé... !
+{ind}La Persona Joker souillée a tiré de l'inconscient
+{ind}« Celui qui marche sur le vent » !
+{clr}{wait}{end}
+
+@27
+{name:11}Chercheur d'âge mûr{name:1}
+{ind}Elle est devenue l'un des Grands Anciens
+{ind}qui ont jadis régné sur la Terre !
+{clr}{wait}{end}
+
+@28
+{name:11}Chercheur d'âge mûr{name:1}
+{ind}Éveille-toi, Ithaqua le Wendigo !!
+{ind}Ozuki, voyons de nos yeux le fruit
+{ind}de notre expérience !
+{clr}{wait}{end}
+
+@29
+{name:11}Chercheur d'âge mûr{name:1}
+{ind}Des démons incarnés dans un corps humain :
+{ind}un Grand Ancien et un archétype !
+{clr}{wait}{name:11}Chercheur d'âge mûr{name:1}
+{ind}Une occasion unique de savoir lequel
+{ind}exploite le mieux ses capacités !
+{clr}{wait}{end}
+
+@30
+Désespéré, je levai les yeux vers la silhouette
+méconnaissable de Shiori qui s'élevait
+dans les airs.
+Que faire...
+{clr}{wait}{end}
+
+@31
+{name:11}Ozuki{name:1}
+{ind}L'a-anesthésiant...
+{ind}Cette cuve, là...
+{clr}{wait}{end}
+
+@32
+Le type aux yeux plissés, qu'on appelait
+Ozuki, me désigna du regard la grosse
+cuve d'à côté.
+{clr}{wait}C'est vrai, il avait parlé de s'occuper
+de l'anesthésie.
+{clr}{wait}{end}
+
+@33
+Son contenu pourrait peut-être endormir Shiori.
+Tandis que j'y réfléchissais, elle fit pivoter
+sa tête d'un tour complet vers moi.
+{1107}{clr}{wait}{end}

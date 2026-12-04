@@ -1,0 +1,36 @@
+# E00d1 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Philémon{name:1}
+{ind}Maya... Amano...
+{ind}Vas-tu périr là, en ayant toujours oublié la vérité...?
+{clr}{wait}{end}
+
+@1
+{name:11}Philémon{name:1}
+{ind}Seuls vous pouvez venir en aide
+{ind}à celui que l'ombre a envoûté...
+{ind}Allons... repars une fois encore du temps gravé...
+{clr}{wait}{end}
+
+@2
+{name:11}Philémon{name:1}
+{ind}Maya... Amano...
+{ind}La vie qu'ils t'ont donnée en échange
+{ind}de souvenirs précieux... vas-tu la laisser s'éteindre...
+{clr}{wait}{end}
+
+@3
+{name:11}Philémon{name:1}
+{ind}Seuls vous pouvez allumer une lumière
+{ind}dans les sombres cœurs des gens...
+{ind}Allons... repars une fois encore du temps gravé...
+{clr}{wait}{end}
+
+@4
+{name:11}Philémon{name:1}
+{ind}Maya Amano.
+{ind}Ta force ne se limite pas à cela.
+{ind}Allons, repars une fois encore du temps gravé.
+{clr}{wait}{end}

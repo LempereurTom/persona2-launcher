@@ -1,0 +1,43 @@
+# M0068 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{ind}Ici s'éveillent les multiples formes
+{ind}que peut prendre le cœur humain...
+{clr}{wait}{end}
+
+@1
+{name:11}Igor{name:1}
+{ind}Sur l'ordre de notre maître Philémon,
+{ind}nous vous attendions.
+{ind}Mon nom est Igor.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Belladonna{name:1}
+{ind}Je suis Belladonna{08d5}{08d5}{1205}{001e}
+{ind}Je chante pour ceux qui défient{08d5}{08d5}
+{ind}Le démon qu'est le soi{08d5}{08d5}
+{clr}{wait}{end}
+
+@3
+{name:11}Nameless{name:1}
+{ind}Je suis Nameless...{1205}{001e}
+{ind}Le pianiste qui ouvre
+{ind}les portes closes du cœur...
+{clr}{wait}{end}
+
+@4
+{name:11}Demon Painter{name:1}
+{ind}Je suis le Demon Painter.{1205}{001e} Le peintre
+{ind}des dieux et des démons
+{ind}qui habitent l'homme.{clr}{wait}{end}
+
+@5
+{name:11}Igor{name:1}
+{ind}Nous quatre avons pour tâche d'aider à l'éveil
+{ind}de vos nouveaux cœurs, de vos nouvelles Personas.
+{ind}Ravi de faire votre connaissance...
+{clr}{wait}{end}

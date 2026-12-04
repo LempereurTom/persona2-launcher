@@ -1,0 +1,104 @@
+# E0090 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}C'est vrai... on l'avait promis...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nanjô{name:1}
+{ind}Jusqu'ici, je n'ai peut-être fait que me tourmenter,
+{ind}sans saisir le sens de « premier du Japon »...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Nanjô{name:1}
+{ind}Ma voie ne sera pas faite que de beaux principes.
+{ind}Ma raison le sait, mais mes sentiments...
+{ind}le temps passé avec vous ne le permettait pas...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Nanjô{name:1}
+{ind}C'est peut-être pour ça que je voulais fuir sans
+{ind}le savoir... fuir ce que je suis, Kei Nanjô...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Nanjô{name:1}
+{ind}Mais plus maintenant.
+{ind}J'irai jusqu'au bout de ce que je crois juste.
+{ind}En restant Kei Nanjô...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Voilà le pouvoir de cette source...
+{ind}Faites demi-tour tant qu'il est temps...
+{ind}je ne vous retiendrai pas...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Elly{name:1}
+{ind}On se l'était promis...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Elly{name:1}
+{ind}Je mentais sur mes propres sentiments...
+{ind}En vérité, je ne voulais pas que tu partes...
+{ind}Je voulais rester près de toi...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Elly{name:1}
+{ind}Depuis, j'avais perdu de vue mon rêve : être
+{ind}une lady qui ne se ment pas à elle-même...
+{ind}J'avais peur... d'être rejetée...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Elly{name:1}
+{ind}Mon rêve qui s'éloigne... mon sourire crispé...
+{ind}tout vient de mon cœur craintif...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}Voilà le pouvoir de cette source...
+{ind}Faites demi-tour tant qu'il est temps...
+{ind}je ne vous retiendrai pas...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Une amitié que la distance n'entrave pas...
+{ind}C'était beau à voir...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Une promesse, hein...
+{ind}Ils nous montrent de ces trucs...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}C'est beau, quand même, un vrai ami...
+{ind}Mieux vaut un vrai ami que dix amis de façade...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nanjô{name:1}
+{ind}J'ai fait un petit détour...
+{ind}Mais c'est encore toi qui m'as réveillé...
+{ind}Quel homme, vraiment...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}J'ai l'impression d'avoir le cœur plus léger...
+{ind}Je vais changer.
+{ind}Ne serait-ce que pour tenir ma promesse...
+{1107}{clr}{wait}{end}

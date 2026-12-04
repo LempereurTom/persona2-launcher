@@ -1,0 +1,504 @@
+# E006c - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Infos{name:1}
+{ind}Suite de l'affaire des meurtres en série à Sumaru.
+{ind}Depuis le premier crime, le X, des meurtres au hasard,
+{ind}attribués au même auteur, se multipliaient.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Infos{name:1}
+{ind}Ce matin, la cellule d'enquête de la police de XX
+{ind}a déclaré que les XX meurtres ne pouvaient pas
+{ind}être attribués avec certitude au même auteur.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Infos{name:1}
+{ind}La cellule enquêtait jusqu'ici sur l'hypothèse
+{ind}d'un seul et même auteur, sans parvenir
+{ind}à l'identifier. Cette annonce...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Nanjô, Katsuya, Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}...Je vois.
+{ind}Ils ont fait des trucs énormes, ces types...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Tu as trouvé quelque chose ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Quelques fichiers sont encore protégés, mais...
+{ind}Ce gros engin, là, ça s'appelle le « JSM ».
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}J'ai pas compris le principe, mais en gros,
+{ind}c'est une machine qui sépare le Joker
+{ind}de son porteur...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Les Joker séparés sont stockés dans des cuves.
+{ind}Ils appellent ça « KEGARE ».
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Nanjô{name:1}
+{ind}Kegare... ?
+{ind}Et à quoi cela leur sert-il ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Ça, j'en sais rien...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Attends... c'est un relevé d'appels ?
+{ind}Même numéro d'appel et de destination...
+{ind}La liste de ceux qui ont fait le sort du Joker !
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Ils appellent ça une « liste de livraison »...
+{ind}Ils savaient qui allait devenir Joker.
+{ind}Plus moyen de téléphoner tranquille...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Les appels au 110 et même la radio de la police...
+{ind}Ngh... Shimazu... !!
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}C'est pas fini... Un robot, ça... ?
+{ind}Un char bipède avec des nerfs humains greffés...
+{ind}Tiens-toi bien : avec l'Agence de défense.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nanjô{name:1}
+{ind}Et c'est Kandori qui orchestre tout ça...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Serizawa... alors ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Elly avait raison.
+{ind}Avec la prédiction de Wang Long, c'est la panique.
+{ind}Cette fille aux yeux bridés... moi qui y croyais !
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Bon, faisons le point
+{ind}sur ce qu'on sait chacun...
+{ind}Et toi, ma petite, qu'est-ce qui s'est passé ?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Wang Long Chizuru était bien liée
+{ind}au Nouvel Ordre.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Elle a prédit le signe de Joka sur tous les
+{ind}dragons gardiens. Elle dit que les possédés
+{ind}par le Joker vont encore se multiplier...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Elly{name:1}
+{ind}Pour elle, les Joker sont ceux frappés
+{ind}par le mauvais présage, Joka.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Elly{name:1}
+{ind}Beaucoup de gens croient à ses prédictions.
+{ind}La rumeur s'est répandue, et même des gens qui
+{ind}n'ont pas fait le sort deviennent Joker...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Katsuya{name:1}
+{ind}Autre chose ?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Elle nous a échappé de peu, mais elle a dit que
+{ind}les gens comme nous rendaient la divination
+{ind}nécessaire, et qu'elle avait récolté du « Kegare »...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Nanjô{name:1}
+{ind}Encore ce « Kegare »...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Katsuya{name:1}
+{ind}Mais maintenant, c'est clair.
+{ind}Cette voyante fabrique des Joker,
+{ind}et la mafia les chasse...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Katsuya{name:1}
+{ind}Kandori leur retire le Joker, et la police
+{ind}leur fournit des infos et étouffe l'affaire...
+{ind}Je vais tout de suite coincer Shimazu et...
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Baofu{name:1}
+{ind}Attends... Ça suffit pas pour prouver
+{ind}le lien avec Tatsuzô...
+{ind}Coincer du menu fretin, c'est perdre son temps.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}Pareil si on publie les données.
+{ind}Ah, ces flics qui ont le sang chaud...
+{ind}Faut d'abord assurer nos arrières.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Infos{name:1}
+{ind}...Info suivante.
+{ind}Partout à Sumaru, des personnalités organisent
+{ind}des conférences qui attirent les foules.
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Infos{name:1}
+{ind}Elles visent à purifier les cœurs souillés pour
+{ind}chasser le Joker, et sont bien accueillies par une
+{ind}ville assombrie par les rumeurs de meurtres...
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Infos{name:1}
+{ind}À Smile Hirasaka, la galerie de la gare,
+{ind}Ginji Sasaki, célèbre producteur des MUSES,
+{ind}s'associe à Wang Long Chizuru pour...
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Baofu{name:1}
+{ind}On sait où aller, maintenant...
+{ind}Pourquoi ils récoltent du « Kegare »,
+{ind}on va le voir à cette conférence.
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Infos{name:1}
+{ind}Suite de l'affaire des meurtres en série à Sumaru.
+{ind}Depuis le premier crime, le X, des meurtres au hasard,
+{ind}attribués au même auteur, se multipliaient.
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Infos{name:1}
+{ind}Ce matin, la cellule d'enquête de la police de XX
+{ind}a déclaré que les XX meurtres ne pouvaient pas
+{ind}être attribués avec certitude au même auteur.
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Infos{name:1}
+{ind}La cellule enquêtait jusqu'ici sur l'hypothèse
+{ind}d'un seul et même auteur, sans parvenir
+{ind}à l'identifier. Cette annonce...
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Nanjô, Katsuya, Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Katsuya{name:1}
+{ind}Serizawa... alors ?
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Ulala{name:1}
+{ind}Elly avait raison.
+{ind}Avec la prédiction de Wang Long, c'est la panique.
+{ind}Cette fille aux yeux bridés... moi qui y croyais !
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Baofu{name:1}
+{ind}Bon, faisons le point
+{ind}sur ce qu'on sait chacun...
+{ind}Et toi, qu'est-ce qui s'est passé au labo ?
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Nanjô{name:1}
+{ind}Le Kamijô qui fréquentait le labo était bien
+{ind}Takahisa Kandori... Il dit que le Nouvel Ordre
+{ind}l'a ressuscité grâce aux rumeurs.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Nanjô{name:1}
+{ind}Kandori y menait des expériences humaines
+{ind}sur les Joker enlevés.
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Nanjô{name:1}
+{ind}Au fond du labo, nous avons vu une machine
+{ind}gigantesque, apparemment liée aux expériences.
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Nanjô{name:1}
+{ind}Il nous a repérés, et on a juste pu emporter
+{ind}les données de recherche...
+{ind}Voici le disque dur où on les a copiées.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Baofu{name:1}
+{ind}Oh... Pas mal du tout...
+{ind}Beau travail, fils à papa Nanjô.
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Nanjô{name:1}
+{ind}...Je vous prie de ne pas m'appeler ainsi.
+{ind}Plus personne n'a le droit de le faire...
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Baofu{name:1}
+{ind}OK... désolé...
+{ind}Ça en fait, des données...
+{ind}Cette machine, ça s'appelle le « JSM ».
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Baofu{name:1}
+{ind}J'ai pas compris le principe, mais en gros,
+{ind}c'est une machine qui sépare le Joker
+{ind}de son porteur...
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Baofu{name:1}
+{ind}Les Joker séparés sont stockés dans des cuves.
+{ind}Ils appellent ça « KEGARE ».
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Elly{name:1}
+{ind}Encore du « Kegare »... ?
+{ind}Wang Long Chizuru aussi disait avoir
+{ind}récolté beaucoup de « Kegare »...
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Elly{name:1}
+{ind}Mais que veulent-ils en faire ?
+{1107}{clr}{wait}{end}
+
+@52
+{name:11}Baofu{name:1}
+{ind}Ça, j'en sais rien...
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}Katsuya{name:1}
+{ind}Attends... c'est un relevé d'appels ?
+{ind}Même numéro d'appel et de destination...
+{ind}La liste de ceux qui ont fait le sort du Joker !
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Baofu{name:1}
+{ind}Ils appellent ça une « liste de livraison »...
+{ind}Ils savaient qui allait devenir Joker.
+{ind}Plus moyen de téléphoner tranquille...
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Katsuya{name:1}
+{ind}Les appels au 110 et même la radio de la police...
+{ind}Ngh... Shimazu, hein... !!
+{1107}{clr}{wait}{end}
+
+@56
+{name:11}Baofu{name:1}
+{ind}C'est pas fini... Un robot, ça... ?
+{ind}Un char bipède avec des nerfs humains greffés...
+{ind}Tiens-toi bien : avec l'Agence de défense.
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}Nanjô{name:1}
+{ind}Et c'est Kandori qui orchestrait tout ça...
+{ind}Pourquoi... Kandori... toi qui...
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Katsuya{name:1}
+{ind}Mais maintenant, c'est clair.
+{ind}Cette voyante fabrique des Joker,
+{ind}et la mafia les chasse...
+{1107}{clr}{wait}{end}
+
+@59
+{name:11}Katsuya{name:1}
+{ind}Kandori leur retire le Joker, et la police
+{ind}leur fournit des infos et étouffe l'affaire...
+{ind}Je vais tout de suite coincer Shimazu et...
+{1107}{clr}{wait}{end}
+
+@60
+{name:11}Baofu{name:1}
+{ind}Attends... Ça suffit pas pour prouver
+{ind}le lien avec Tatsuzô...
+{ind}Coincer du menu fretin, c'est perdre son temps.
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Baofu{name:1}
+{ind}Pareil si on publie les données.
+{ind}Ah, ces flics qui ont le sang chaud...
+{ind}Faut d'abord assurer nos arrières.
+{1107}{clr}{wait}{end}
+
+@62
+{name:11}Infos{name:1}
+{ind}...Info suivante.
+{ind}Partout à Sumaru, des personnalités organisent
+{ind}des conférences qui attirent les foules.
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Infos{name:1}
+{ind}Elles visent à purifier les cœurs souillés pour
+{ind}chasser le Joker, et sont bien accueillies par une
+{ind}ville assombrie par les rumeurs de meurtres...
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Infos{name:1}
+{ind}À Smile Hirasaka, la galerie de la gare,
+{ind}Ginji Sasaki, célèbre producteur des MUSES,
+{ind}s'associe à Wang Long Chizuru pour...
+{1107}{clr}{wait}{end}
+
+@65
+{name:11}Baofu{name:1}
+{ind}On sait où aller, maintenant...
+{ind}Pourquoi ils récoltent du « Kegare »,
+{ind}on va le voir à cette conférence.
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Ulala{name:1}
+{ind}Ouh... monsieur le flic, ça pique...
+{ind}C'est pas grave de faire un peu de divination
+{ind}ou un sort... c'est pas sérieux...
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Katsuya{name:1}
+{ind}La bonté innée, âme du Japon, hein...
+{ind}Personne ne naît mauvais, je le crois aussi,
+{ind}mais ce n'est pas une excuse.
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Katsuya{name:1}
+{ind}On veut toujours rejeter la faute sur les autres
+{ind}ou la malchance... Je n'aime pas ça.
+{ind}Cette idée de « Kegare »...
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Baofu{name:1}
+{ind}J'ai un peu réfléchi...
+{ind}D'après ce qu'on a trouvé, ce que le Nouvel Ordre
+{ind}veut le plus, c'est le « Kegare »... ?
+{1107}{clr}{wait}{end}
+
+@70
+{name:11}Baofu{name:1}
+{ind}Pour ça, ils ont créé le Joker par la rumeur...
+{ind}Que le Kegare soit le « péché », le « mal »,
+{ind}la part d'ombre des gens, je l'imagine...
+{1107}{clr}{wait}{end}
+
+@71
+{name:11}Baofu{name:1}
+{ind}Le péché le plus évident, c'est le meurtre...
+{ind}Donc ils chassent les Joker, des blocs de Kegare...
+{ind}Jusque-là, je pige.
+{1107}{clr}{wait}{end}
+
+@72
+{name:11}Baofu{name:1}
+{ind}Mais pourquoi récolter le Kegare des gens normaux ?
+{ind}Et les purs, ils deviennent quoi ?
+{ind}Y a un truc bien plus profond là-dessous...
+{1107}{clr}{wait}{end}
+
+@73
+{name:11}Nanjô{name:1}
+{ind}On dit que ce n'est pas sérieux, et on finit
+{ind}par se fier aux présages... c'est humain.
+{1107}{clr}{wait}{end}
+
+@74
+{name:11}Nanjô{name:1}
+{ind}L'homme n'est pas si fort. Je ne le nie pas,
+{ind}mais trop s'y plonger, c'est autre chose.
+{ind}Et c'est ce qui arrive à cette ville.
+{1107}{clr}{wait}{end}
+
+@75
+{name:11}Elly{name:1}
+{ind}Le « Kegare »... on en parle souvent dans le shintô.
+{ind}En bref, c'est le mal ou la malchance qui poussent
+{ind}l'homme, bon par nature, à fauter.
+{1107}{clr}{wait}{end}
+
+@76
+{name:11}Elly{name:1}
+{ind}Si l'on faute ou si un malheur arrive, c'est
+{ind}la faute du Kegare... d'où la tradition
+{ind}des purifications et des exorcismes.
+{1107}{clr}{wait}{end}

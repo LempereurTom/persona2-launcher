@@ -1,0 +1,534 @@
+# M003C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Nanjo et Elly aussi ont des Personas !
+{ind}Pff~ il y en a tant que ça, dans le monde ?
+{ind}C'est un peu décevant.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Tiens ? La dame très maquillée, là-bas,
+{ind}elle parle de « positive thinking ».
+{ind}C'est ton influence, Maya ? ...Ou alors !?
+{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}L'âge mis à part, pour les Personas,
+{ind}Nanjo et Mlle Kirishima sont mes aînés.
+{ind}...J'ai à apprendre d'eux.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}À ce rythme, le Nouvel Ordre fait ce qu'il veut !
+{ind}N'avons-nous aucun moyen de les arrêter ?
+{ind}...Et si tous nos actes étaient... prévus ?
+{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Attends un peu, {tatsuya} !
+{ind}Pour les Personas, c'est moi ton aîné, non ?
+{ind}C'est ma façon de me battre qu'il faut apprendre.
+{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Faire leurs coups en achetant les médias...
+{ind}Ils sont pas manchots, au Nouvel Ordre.
+{ind}...Se mettre la foule à dos, ça fait peur.
+{clr}{wait}{end}
+
+@7
+{name:11}Nanjo{name:1}
+{ind}...M-Mr. Baofu ?
+{ind}Pour cela, l'ancienneté importe peu...
+{ind}Inutile de le dire avec un tel triomphe.
+{clr}{wait}{end}
+
+@8
+{name:11}Nanjo{name:1}
+{ind}La modération est importante, mais la pensée
+{ind}positive pour se mentir à soi-même est
+{ind}le comble de la bêtise. Vous ne croyez pas ?
+{clr}{wait}{end}
+
+@9
+{name:11}Elly{name:1}
+{ind}J'ai une mauvaise nouvelle pour Ms. Ulala.
+{ind}Mes amis... neuf d'entre eux, Kei compris,
+{ind}sont aussi des utilisateurs de PERSONA.
+{clr}{wait}{end}
+
+@10
+{name:11}Elly{name:1}
+{ind}La pensée positive ne réussit pas
+{ind}à tout le monde.
+{ind}Au fond, tout dépend du caractère de chacun.
+{clr}{wait}{end}
+
+@11
+{name:11}Dame très maquillée{name:1}
+{ind}Oh, vous m'avez reconnue ?
+{ind}Oui, oui, j'ai compris. Un autographe, c'est ça ?
+{ind}{1205}{001e}Hein... ce n'est pas ça ?
+{clr}{wait}{end}
+
+@12
+{name:11}Dame très maquillée{name:1}
+{ind}Évidemment.
+{ind}Je suis une femme du passé, après tout...
+{clr}{wait}{end}
+
+@13
+{name:11}Dame très maquillée{name:1}
+{ind}Ahaha, il ne faut pas rester prisonnière du passé !
+{ind}J'oublie le temps où j'étais une idole !
+{ind}Oui, mon passé de vedette n'a aucun sens !
+{clr}{wait}{end}
+
+@14
+{name:11}Dame très maquillée{name:1}
+{ind}J'ai une mission... je dois agir pour tout le monde !
+{ind}Mais oui, je suis née pour ça, n'est-ce pas !?
+{end}
+
+@15
+{ind}Leeet's positive thinking !!
+{clr}{wait}{end}
+
+@16
+{name:11}Homme prétentieux{name:1}
+{ind}Ce garçon est un ancien de la Légion étrangère,
+{ind}on l'appelle le « garçon de l'enfer ».
+{ind}...Chut : ils vendent du matériel militaire ici.
+{clr}{wait}{end}
+
+@17
+{name:11}Employée{name:1}
+{ind}Du matériel militaire ici ? Tu parles d'un secret !
+{ind}Il n'y avait que des plats normaux sur la carte.
+{ind}...C'était un prétexte pour m'inviter ?
+{clr}{wait}{end}
+
+@18
+{name:11}Employée{name:1}
+{ind}Oh, c'est vrai, en plus.
+{ind}Tu dis la vérité, de temps en temps.
+{ind}...Pour un prétexte, c'est plutôt réussi, non ?
+{clr}{wait}{end}
+
+@19
+{name:11}Homme prétentieux{name:1}
+{ind}Alors, chérie ?
+{ind}J'ai eu raison de ne pas aller voir l'émission, non ?
+{ind}Grâce à mon don de prémonition... unique.
+{clr}{wait}{end}
+
+@20
+{name:11}Employée{name:1}
+{ind}...Ton don, c'était ton mal de ventre soudain ?
+{ind}Et puis, ton meilleur ami réalisateur
+{ind}de l'émission, c'était vrai, ça ?
+{clr}{wait}{end}
+
+@21
+{name:11}Employée{name:1}
+{ind}...Tu mens encore, hein ?
+{clr}{wait}{end}
+
+@22
+{name:11}Homme prétentieux{name:1}
+{ind}Tu vois, l'histoire du matériel militaire,
+{ind}c'était vrai, hein ?
+{ind}Alors, chérie ?
+{clr}{wait}{end}
+
+@23
+{name:11}Employée{name:1}
+{ind}Oh, c'est vrai, en plus.
+{ind}Tu dis la vérité, de temps en temps.
+{ind}...Pour un prétexte, c'est plutôt réussi, non ?
+{clr}{wait}{end}
+
+@24
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune.
+{ind}Que désirez-vous aujourd'hui ?
+{clr}{wait}{end}
+
+@25
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@26
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons désormais les meilleurs plats
+{ind}et des armures très raffinées.
+{clr}{wait}{end}
+
+@27
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@28
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons désormais les meilleurs plats
+{ind}et des armes très raffinées.
+{clr}{wait}{end}
+
+@29
+{name:11}Garçon Soejima{name:1}
+{ind}Bienvenue au Clair de Lune.
+{ind}Que prendrez-vous ? {1205}{001e}...Oh, très bien !!
+{ind}J'allais justement vous le recommander.
+{clr}{wait}{end}
+
+@30
+{name:11}Garçon Soejima{name:1}
+{ind}...En tant que garçon, j'en suis ravi.
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@31
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@32
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons les meilleurs plats et des
+{ind}armures raffinées. Non, non, j'insiste...
+{clr}{wait}{end}
+
+@33
+{name:11}Garçon Soejima{name:1}
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@34
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@35
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons les meilleurs plats et des
+{ind}armes raffinées. Non, non, j'insiste...
+{clr}{wait}{end}
+
+@36
+{name:11}Garçon Soejima{name:1}
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@37
+{name:11}Garçon Soejima{name:1}
+{ind}Prenez votre temps, je vous en prie.
+{1208}{0004}Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@38
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@39
+{name:11}Garçon Soejima{name:1}
+{ind}Prenez votre temps, je vous en prie.
+{1208}{0007}{1429}{0001}{0629}{0000}Acheter des armures
+{1428}{0001}{0629}{0000}Acheter des armes
+Vendre
+Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@40
+{name:11}Garçon Soejima{name:1}
+{ind}Que pouvez-vous me vendre ?
+{1208}{0007}{1428}{0001}{02ac}{0000}Objets cachés
+Consommables
+Armes
+{1428}{0001}{02ac}{0000}Casques
+Armures
+{1428}{0001}{02ac}{0000}Jambières
+Accessoires
+{1109}{wait}{end}
+
+@41
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@42
+{name:11}Garçon Soejima{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{ind}N'hésitez pas à demander.
+{1208}{0004}Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@43
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@44
+{name:11}Garçon Soejima{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{ind}N'hésitez pas à demander.
+{1208}{0007}{1429}{0001}{0629}{0000}Acheter des armures
+{1428}{0001}{0629}{0000}Acheter des armes
+Vendre
+Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@45
+{name:11}Garçon Soejima{name:1}
+{ind}Que pouvez-vous me vendre ?
+{1208}{0007}{1428}{0001}{02ac}{0000}Objets cachés
+Consommables
+Armes
+{1428}{0001}{02ac}{0000}Casques
+Armures
+{1428}{0001}{02ac}{0000}Jambières
+Accessoires
+{1109}{wait}{end}
+
+@46
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@47
+{name:11}Garçon Soejima{name:1}
+{ind}Il nous arrive de prier un client grossier de partir.
+{ind}Préserver l'ambiance fait partie
+{ind}de mon rôle de garçon.
+{clr}{wait}{end}
+
+@48
+{name:11}Garçon Soejima{name:1}
+{ind}Il y a une cliente bien trop gaie.
+{ind}Cela ne sied guère à l'ambiance de la maison...
+{ind}Faut-il la prier de partir... ? J'hésite.
+{clr}{wait}{end}
+
+@49
+{name:11}Garçon Soejima{name:1}
+{ind}Je vois, une telle rumeur...
+{ind}Quelqu'un connaît donc mon passé.
+{ind}À vrai dire... elle dit vrai.
+{clr}{wait}{end}
+
+@50
+{name:11}Garçon Soejima{name:1}
+{ind}La Légion ne vit que pour accomplir ses missions.
+{ind}Mes combats n'avaient besoin d'aucun but.
+{ind}...Tout cela est du passé... ma jeunesse.
+{clr}{wait}{end}
+
+@51
+{name:11}Garçon Soejima{name:1}
+{ind}Mes souvenirs de cette époque sont flous...
+{ind}Mais c'est grâce à ce passé que j'ai pu
+{ind}répondre aux souhaits de nos clients.
+{clr}{wait}{end}
+
+@52
+{name:11}Garçon Soejima{name:1}
+{ind}Au revoir...{1205}{000f}
+{ind}Au plaisir de vous revoir très bientôt.
+{clr}{wait}{end}
+
+@53
+Changement par rumeur
+Bit On !!
+{clr}{wait}{end}
+
+@54
+Vente d'armes magiques
+Bit On !!
+{clr}{wait}{end}
+
+@55
+MBIT{ind}KE{ind}CLE
+Bit On !!
+{clr}{wait}{end}
+
+@56
+Vente d'armures magiques
+Bit On !!
+{clr}{wait}{end}
+
+@57
+MBIT{ind}AIS{ind}48
+Affinités
+Bit On !!
+{clr}{wait}{end}
+
+@58
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@59
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@60
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}{1428}{0001}{062b}{0000}Les achats
+Les repas
+Rien
+{1109}{wait}{end}
+
+@61
+{name:11}Garçon Soejima{name:1}
+{ind}Permettez-moi de vous présenter
+{ind}notre sélection hors carte.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Si vous choisissez « Acheter des armures »,
+{ind}je vous présenterai notre équipement.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Chaque armure ne convient qu'à certains
+{ind}personnages : réfléchissez avant d'acheter.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Nous rachetons aussi vos affaires.
+{ind}Choisissez « Vendre », et je vous
+{ind}proposerai les types d'objets à vendre.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Choisissez-en un, puis l'objet à me vendre :
+{ind}je vous le rachèterai à environ
+{ind}la moitié de son prix d'origine.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Retenez qu'on ne peut vendre
+{ind}ce que l'on porte sur soi, ni certains
+{ind}objets spéciaux.
+{clr}{wait}{end}
+
+@62
+{name:11}Garçon Soejima{name:1}
+{ind}Permettez-moi de vous présenter
+{ind}notre sélection hors carte.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Si vous choisissez « Acheter des armes »,
+{ind}je vous présenterai notre équipement.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Chaque arme ne convient qu'à certains
+{ind}personnages : réfléchissez avant d'acheter.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Nous rachetons aussi vos affaires.
+{ind}Choisissez « Vendre », et je vous
+{ind}proposerai les types d'objets à vendre.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Choisissez-en un, puis l'objet à me vendre :
+{ind}je vous le rachèterai à environ
+{ind}la moitié de son prix d'origine.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Retenez qu'on ne peut vendre
+{ind}ce que l'on porte sur soi, ni certains
+{ind}objets spéciaux.
+{clr}{wait}{end}
+
+@63
+{name:11}Garçon Soejima{name:1}
+{ind}Permettez-moi d'expliquer les repas. Choisissez
+{ind}« Dîner » pour commander à la carte.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Nos plats augmentent certaines capacités
+{ind}un temps. Laquelle dépend du plat.
+{ind}Je vous conseille de tous les goûter.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Mais après un repas, vous n'aurez plus faim
+{ind}jusqu'à ce que son effet se dissipe.
+{ind}Veuillez vous en souvenir.
+{clr}{wait}{end}
+
+@64
+{name:11}Garçon Soejima{name:1}
+{ind}Cela fera \{120e}{0000}.
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@65
+{name:11}Garçon Soejima{name:1}
+{ind}Il semble que vous n'ayez rien
+{ind}que nous puissions racheter.
+{clr}{wait}{end}
+
+@66
+{name:11}Garçon Soejima{name:1}
+{ind}Cela fera \{120e}{0000}.
+{ind}Souhaitez-vous l'acheter ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@67
+{name:11}Garçon Soejima{name:1}
+{ind}Je peux vous le racheter \{120e}{0000}.
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@68
+{name:9}Interdit aux mineurs de boire !
+{clr}{wait}{end}

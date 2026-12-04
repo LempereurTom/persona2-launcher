@@ -1,0 +1,29 @@
+# E00f6 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Vigile d'élite{name:1}
+{ind}Je me disais bien que quelque chose clochait.
+{ind}C'est toi, l'intrus !
+{1107}{clr}{wait}{end}
+
+@1
+Je laissai Eikichi dehors et entrai dans
+la salle de sécurité. Comme prévu,
+des fusils se braquèrent sur moi.
+{clr}{wait}Les vigiles avaient dû remarquer l'anomalie
+et monter des autres étages pour voir
+ce qui se passait.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Vigile d'élite{name:1}
+{ind}Quoi, un gamin ?
+{ind}D'où est-ce que tu...
+{1107}{clr}{wait}{end}
+
+@3
+Je n'étais pas un justicier : rien ne m'obligeait
+à attendre la fin de leur tirade. Avant qu'ils
+aient fini de parler, je me baissai et fonçai.
+{1107}{clr}{wait}{end}

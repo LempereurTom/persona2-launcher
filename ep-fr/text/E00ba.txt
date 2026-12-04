@@ -1,0 +1,128 @@
+# E00ba - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ombre d'Ulala{name:1}
+{ind}T'es vraiment pathétique~
+{ind}Tu te soûles, tu râles, tu jalouses.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ombre d'Ulala{name:1}
+{ind}Zéro charme. Nulle. Ratée, comme femme.
+{ind}Une fille comme toi, personne la regarde~
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ombre d'Ulala{name:1}
+{ind}Et si tu t'occupes d'elle,
+{ind}c'est pour cacher tes complexes, hein~
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ugh... t'es pas obligée d'en rajouter !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ombre d'Ulala{name:1}
+{ind}Mais{067e}pour{067e}tant{067e}{067e}
+{ind}Même une idiote finit par comprendre,
+{ind}à sa manière d'idiote, pas vrai~ ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ombre d'Ulala{name:1}
+{ind}Toi, sa meilleure amie, tu le sais, non ?
+{ind}Si elle a réussi à se trouver...
+{ind}Réponds à sa place, al-lez.
+{1107}{clr}{wait}{end}
+
+@6
+{ind}Réponds à sa place, al-lez.
+{1208}{0002}Ce n'est pas à moi de répondre...
+Ulala s'est déjà trouvée !
+{1109}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Merci, Maya...
+{ind}C'était une erreur de chercher...
+{ind}Soi-même, on se cherche pas, on se crée !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}On trouvera jamais son moi par terre !
+{ind}Faut décider "je serai comme ça", point !!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ombre d'Ulala{name:1}
+{ind}Bof, c'est pas drôle...
+{ind}Ça m'a refroidie.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ombre d'Ulala{name:1}
+{ind}Ha ha ha ! Tu crois ça~ ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Désolée, Maya...
+{ind}Je peux pas encore dire ça...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Mais je commence à comprendre qu'on se crée !
+{ind}En vous regardant, toi et les autres, je le sens.
+{ind}Si je reste avec vous...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ombre d'Ulala{name:1}
+{ind}Hi hi... il te reste de l'attachement, hein ?
+{ind}J'ai hâte de voir la suite~{067e}{067e}
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}Dans toute cette histoire, il y a eu un truc bien...
+{ind}Vous avoir rencontrés...
+{ind}Pour ça au moins, je remercierai le destin...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Mais... que veulent-ils, au juste ?
+{ind}Pourquoi ne nous attaquent-ils pas...
+{ind}Pourquoi ces détours...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}En nous montrant nos ombres et notre passé,
+{ind}ils comptent nous pousser à nous détruire...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Il veut prouver qu'on ne l'appelle pas
+{ind}le Chaos rampant pour rien, mais je ne
+{ind}tomberai pas dans le piège...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Soi-même, on se cherche pas, on se crée...
+{ind}Pour Serizawa, c'est plutôt sensé...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}C'est sa méthode habituelle...
+{ind}Montrer nos ombres, ébranler notre moi...
+{ind}Résistez... ou l'ombre vous engloutira...
+{1107}{clr}{wait}{end}

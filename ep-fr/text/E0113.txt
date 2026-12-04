@@ -1,0 +1,141 @@
+# E0113 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour, un être immense
+et maléfique était assis.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:11}Azazel{name:1}
+{ind}Oh, une femme à mon goût.
+{ind}Je vais t'apprendre à te maquiller, toi aussi.
+{ind}Une fois déchue, tu seras ma femme.
+{clr}{wait}{end}
+
+@2
+{name:11}Azazel{name:1}
+{ind}Si tu es à moi, comme cette femme, tu goûteras
+{ind}des plaisirs qui ne sont pas de ce monde.
+{clr}{wait}{end}
+
+@3
+{name:9}Azazel jouait d'un geste obscène avec le
+Trapézoèdre de la Pulsion, dans sa main.{name:1}
+{clr}{wait}{end}
+
+@4
+{name:11}Azazel{name:1}
+{ind}Bijoux, étoffes, tout ce que les femmes de ce
+{ind}monde envient en se tordant de désir... Je te
+{ind}donnerai tout ce que tu voudras.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Cette créature indécente était l'un des
+{ind}Égrégores, chargés d'observer et
+{ind}d'instruire les humains.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Mais, pris de désir pour les femmes
+{ind}humaines, il a commis avec elles
+{ind}le péché de fornication.
+{clr}{wait}{end}
+
+@6
+{name:11}Lieutenant-général Zula{name:1}
+{ind}C'est aussi lui qui a appris aux femmes le
+{ind}maquillage et l'art de séduire les hommes.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Rends-nous le cœur de Shiori.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Azazel{name:1}
+{ind}Si vous m'offrez en échange une femme à mon
+{ind}goût, je pourrais y réfléchir.
+{ind}Alors ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:9}Les hommes regardèrent tous Ulala.{name:1}
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Hé... Qu'est-ce que vous regardez !?
+{ind}Vous rigolez ou quoi !
+{ind}Pourquoi moi, avec ce monstre... !!
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Ah, non, pardon, Serizawa-kun.
+{ind}C'est parti tout seul...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Vu sous tous les angles, c'est ton tour...
+{ind}Va te jeter dans ses bras, à fond.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Azazel{name:1}
+{ind}Je refuse !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Azazel{name:1}
+{ind}Une femme déjà maquillée à en avoir l'air
+{ind}masquée, et en chaleur en permanence ?
+{ind}Très peu pour moi.
+{clr}{wait}{end}
+
+@15
+{name:11}Azazel{name:1}
+{ind}Donnez-moi une femme plus digne d'être
+{ind}corrompue : celle aux cheveux noirs.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Maya{name:1}
+{ind}...!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Je refuse !
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{1121}{name:1}
+{ind}Tu m'as mis en colère... !
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Ulala{name:1}
+{ind}Pourquoi cette différence !?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Bien envoyé.
+{ind}J'ai pas pu m'empêcher de rire.
+{ind}Un point pour toi.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}Ah ! Là, ça me met en rogne !!
+{ind}Arrête de discuter et file-le-nous,
+{ind}espèce de gros pervers !!
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Bon, faut bien qu'on s'y mette aussi.
+{1107}{clr}{wait}{end}

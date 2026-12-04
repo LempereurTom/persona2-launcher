@@ -1,0 +1,203 @@
+# E00ef - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Debout au milieu de la piste, emplie d'une fumée
+âcre, {1121}-kun, les épaules basses,
+se laissait frapper par l'eau des sprinklers.
+{clr}{wait}{end}
+
+@1
+Le sabre de Sudô, planté dans le sol devant lui,
+évoquait une stèle funéraire.
+Une ombre solitaire sous la pluie, pleurant
+un amour perdu il y a bien longtemps.
+{clr}{wait}"Ombre solitaire"... On aurait dit un tableau
+portant ce titre, découpé tel quel :
+une silhouette désolée.
+{clr}{wait}{end}
+
+@2
+La fureur qu'il venait de montrer n'était
+peut-être qu'un rêve. Les flammes étaient éteintes,
+mais l'alarme incendie n'avait pas sonné.
+{clr}{wait}Pas installée, ou coupée, sans doute.
+Infraction à la réglementation incendie.
+{clr}{wait}{end}
+
+@3
+Sudô s'était enfui. Juste avant que le sabre de bois
+de {1121}-kun ne lui fende le visage, il avait
+disparu, comme aspiré dans une sphère de ténèbres
+ouverte dans l'espace.
+{clr}{wait}{end}
+
+@4
+Depuis, {1121}-kun était resté là, immobile.
+Et moi, je le regardais simplement.
+J'étais trempée de la tête aux pieds.
+{1107}{clr}{wait}{end}
+
+@5
+Enfin, tête baissée, il arracha le sabre
+laissé par Sudô et murmura :
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Le nom de ton frère...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Shiori{name:1}
+{ind}Jinya.
+{ind}S'il était vivant, il aurait ton âge.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Il est mort quand...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Shiori{name:1}
+{ind}Par une nuit d'été étouffante.
+{ind}Il y a dix ans, le XX août.
+{ind}Dans l'enceinte du sanctuaire de Rengedai.
+{clr}{wait}{end}
+
+@10
+{name:11}Shiori{name:1}
+{ind}C'est moi qui l'ai trouvé.
+{ind}Sudô s'enfuyait, après avoir jeté la tête de Jinya.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}C'était ce jour-là...
+{ind}Bon sang...
+{1107}{clr}{wait}{end}
+
+@12
+{1121}-kun me regarda avec un visage qui me serra
+le cœur. Le golden retriever que nous avions,
+Jinya et moi, quand nous étions petits, avait
+cet air poignant quand ma mère le grondait.
+{clr}{wait}{end}
+
+@13
+Mais ce garçon n'était pas de ceux qu'on apprivoise.
+Plutôt un lion blessé qui avait quitté la meute
+de lui-même.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Shiori{name:1}
+{ind}Quand j'ai dit avoir vu Sudô, seuls ton père
+{ind}et un autre policier m'ont crue.
+{ind}Ton père m'a promis d'arrêter Sudô.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Et trois jours après...
+{clr}{wait}{end}
+
+@15
+{name:11}Shiori{name:1}
+{ind}ton père a été révoqué pour corruption
+{ind}passive.
+{clr}{wait}{end}
+
+@16
+{name:11}Shiori{name:1}
+{ind}Il aurait touché des pots-de-vin énormes en
+{ind}échange d'informations données à la pègre.
+{ind}Tout ça, c'est des mensonges.
+{clr}{wait}{end}
+
+@17
+{name:11}Shiori{name:1}
+{ind}Ton père a été piégé.
+{ind}Par le père de Sudô et l'autre policier.
+{ind}Trahi par son partenaire.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@19
+Je ne pouvais plus m'arrêter.
+Ce n'était pas à moi de lui apprendre ça.
+Mais pour qu'il me dise ce qu'il savait,
+j'aurais été lâche de ne pas tout lui dire.
+{clr}{wait}{end}
+
+@20
+Je voulais partager ce qu'il portait.
+Sinon, il allait tomber dans un abîme sans fond.
+Je ne pouvais m'ôter cette idée de la tête.
+{clr}{wait}{end}
+
+@21
+Comme la lame qu'il tenait à la main,
+il se tenait à peine debout sur une arête
+très fine. Un garçon de cet âge ne devrait pas
+avoir un tel visage.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Shiori{name:1}
+{ind}Mais moi aussi, je ne l'ai su que récemment.
+{ind}J'en ai longtemps voulu à ton père.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}C'est pour ça que je suis entrée dans la police.
+{ind}On ne pouvait pas compter sur elle.
+{clr}{wait}{end}
+
+@23
+{name:11}Shiori{name:1}
+{ind}Pardonne-moi...
+{ind}Ton père était un policier exemplaire.
+{clr}{wait}{end}
+
+@24
+{name:11}Shiori{name:1}
+{ind}Pour protéger ton frère, toi, moi, et l'ami qui l'a
+{ind}trahi de Sudô, il a porté le chapeau.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Ça a dû être si dur pour lui...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}C'était donc ça...
+{1107}{clr}{wait}{end}
+
+@26
+Je faisais peut-être une terrible erreur.
+Mais je n'avais pas la clé d'argent capable
+d'ouvrir la porte qu'il gardait bien close.
+{clr}{wait}{end}
+
+@27
+Celle qui l'avait, c'était sûrement une certaine
+Maya Amano. J'avais envie de la forcer,
+avec un fil de fer ou n'importe quoi.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Pardon...
+{ind}Ce que disait Sudô est vrai.
+{ind}Si ton frère est mort, c'est à cause de moi...
+{1107}{clr}{wait}{end}
+
+@29
+À ce moment-là, je ne comprenais encore rien
+au poids de la culpabilité qu'il portait,
+ni à la gravité de la situation.
+{1107}{clr}{wait}{end}
+
+@30
+À{ind}suivre...
+{1107}{clr}{wait}{end}

@@ -1,0 +1,383 @@
+# E0076 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Divisionnaire Togashi... !?
+{ind}Non... impossible !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Pardonne-moi, sergent {tatsuya}...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Je ne peux plus te demander de me croire, mais...
+{ind}on ne m'avait pas prévenu de l'attaque.
+{end}
+
+@3
+{ind}L'organisation n'a pas confiance en moi...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Tire si tu veux.
+{ind}Mais écoute-moi d'abord...{1205}{001e}
+{end}
+
+@5
+{ind}Je veux expier mes fautes...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Je vais tout reprendre dans l'ordre...{1205}{001e}
+{end}
+
+@7
+{ind}Le Nouvel Ordre a à sa tête une momie
+{ind}bouddhique, qu'ils appellent « Gozen ».
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Kiyotada Sumaru... tu connais au moins ce nom.
+{end}
+
+@9
+{ind}Oui... le seigneur qui régnait ici à l'époque Sengoku.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Il y a 20 ans... lors de la construction du parc
+{ind}Honmaru, on a trouvé sa momie sous terre.
+{ind}Tout est parti de là...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Les dirigeants de l'organisation
+{ind}travaillaient alors sur ce chantier.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Simples notables d'une ville de province, ils ont
+{ind}acquis assez de pouvoir pour diriger le pays...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Grâce à la magie de Kiyotada... au Kotodama.
+{end}
+
+@14
+{ind}Pour moi, ce n'est qu'une momie,
+{ind}mais eux disent entendre sa voix...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Ils vénèrent cette momie muette,
+{ind}et veulent détruire le monde, hormis Sumaru,
+{ind}pour bâtir un nouveau monde idéal.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}C'est absurde...
+{end}
+
+@17
+{ind}Qu'est-ce qu'ils y gagneraient !?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Pour eux, le monde actuel est en soi un « péché »...
+{end}
+
+@19
+{ind}Un monde sans péché n'existe que par un seul
+{ind}peuple, soumis à des valeurs et un idéal uniques...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Divisionnaire Togashi{name:1}
+{ind}D'où l'expiation des « péchés » et le « châtiment »...
+{end}
+
+@21
+{ind}La divination, la propagation du Joker...
+{ind}tout sert ce plan.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Quelle arrogance... !
+{end}
+
+@23
+{ind}Oui, les hommes pèchent. Ils s'entretuent !
+{end}
+
+@24
+{ind}Mais ils peuvent expier, non !?
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Katsuya{name:1}
+{ind}Ses péchés, on doit les expier soi-même.
+{end}
+
+@26
+{ind}Nous, les policiers, nous sommes
+{ind}les mieux placés pour le savoir, non !?
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Divisionnaire Togashi{name:1}
+{ind}...Le problème, c'est leur volonté et leur pouvoir...
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Tu le sais peut-être : la divination à la mode
+{ind}vient d'une magie ancienne, le Bôryû-jutsu...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Dans le Bôryû-jutsu, le dragon, c'est l'énergie
+{ind}colossale sous la terre... les veines de la terre.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Depuis toujours, l'homme a observé ces veines,
+{ind}et parfois les a manipulées pour prospérer...
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Eux veulent se servir de ces dragons
+{ind}pour faire tout le contraire.
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Divisionnaire Togashi{name:1}
+{ind}D'après la tradition, les veines de la terre
+{ind}haïssent la souillure humaine. Libérez-en beaucoup,
+{ind}et les dragons furieux s'y rueront pour l'anéantir...
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Il en résultera...
+{ind}des cataclysmes et un basculement des pôles...
+{ind}L'axe terrestre penchera, et le monde périra...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Katsuya{name:1}
+{ind}Basculement des pôles... ?
+{ind}C'est absurde... !?
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Katsuya{name:1}
+{ind}Le Joker servait à ça !?
+{ind}Le Nouvel Ordre n'en sortirait pas indemne...
+{ind}C'est insensé... !
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Ils ont tout prévu...
+{ind}Pendant ce temps, ils s'élèveront avec la ville
+{ind}à bord d'un vaisseau antique, le Torifune.
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Le Kotodama donne déjà forme au Torifune.
+{end}
+
+@38
+{ind}Plus personne ne peut arrêter la rumeur... !
+{end}
+
+@39
+{ind}Il faut abattre Sudô et le Gozen...
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Voix du commissaire Shimazu{name:1}
+{ind}La trahison, c'est fâcheux, Divisionnaire.
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Commissaire Shimazu{name:1}
+{ind}Et c'est la deuxième fois...
+{end}
+
+@42
+{ind}La première, votre meilleur ami... la deuxième, nous ?
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Katsuya{name:1}
+{ind}Quoi !?
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Commissaire Shimazu{name:1}
+{ind}Ton père était doué, paraît-il.
+{end}
+
+@45
+{ind}Il y a 10 ans, il a failli arrêter
+{ind}Tatsuya Sudô.
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Commissaire Shimazu{name:1}
+{ind}Mais il ne pensait pas être trahi par son partenaire.
+{end}
+
+@47
+{ind}Son meilleur ami, allié au père du coupable,
+{ind}pour monter une fausse accusation... Héhéhé...
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Il a raison...
+{ind}J'ai vendu ton père...
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Quand j'ai su son fils à l'école de police...
+{ind}j'ai su que ce jour viendrait...
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Je le savais...
+{ind}Tu es devenu inspecteur pour laver
+{ind}ton père de cette fausse accusation...
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Et pour reconstruire les liens familiaux
+{ind}que j'ai brisés...
+{1107}{clr}{wait}{end}
+
+@52
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Mais crois au moins ceci...
+{ind}Ton père est un homme d'honneur...
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Pour me protéger, et vous protéger, sa famille,
+{ind}il a endossé un crime qu'il n'avait pas commis...
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Commissaire !
+{ind}J'ai déjà tout révélé à des gens fiables !
+{ind}Hors de portée de Sudô !
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Bientôt, tout le monde connaîtra notre existence.
+{ind}La comédie est terminée !
+{1107}{clr}{wait}{end}
+
+@56
+{name:11}Commissaire Shimazu{name:1}
+{ind}Hahaha !
+{ind}Pauvre vieux naïf...
+{end}
+
+@57
+{ind}C'est justement ce que nous voulions.
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Commissaire Shimazu{name:1}
+{ind}Concrétiser par le Kotodama demande de la prudence.
+{ind}Une histoire trop farfelue ne devient pas une rumeur.
+{ind}Il nous fallait du crédible et l'intérêt des foules...
+{1107}{clr}{wait}{end}
+
+@59
+{name:11}Commissaire Shimazu{name:1}
+{ind}Rien de mieux, pour cela, que de faire connaître
+{ind}notre existence, nos buts et notre pouvoir...
+{end}
+
+@60
+{ind}Vous nous avez fait une excellente publicité.
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Misérable... et tu te dis serviteur de l'État !?
+{1107}{clr}{wait}{end}
+
+@62
+{name:11}Katsuya{name:1}
+{ind}Divisionnaire !!
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Commissaire Shimazu{name:1}
+{ind}Échec et mat... Héhéhé.
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Baofu{name:1}
+{ind}Pour toi, oui...
+{1107}{clr}{wait}{end}
+
+@65
+{name:11}Katsuya{name:1}
+{ind}Amano... !?
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Ulala{name:1}
+{ind}Crache vite où se cache le vieux Tatsuzô.
+{ind}Maya est furax, tu vas y passer pour de vrai...
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Commissaire Shimazu{name:1}
+{ind}Héhéhé... Voilà un jeu qui me plaît...
+{end}
+
+@68
+{ind}On est à égalité.
+{ind}Que comptes-tu faire ?
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@70
+{name:11}Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}

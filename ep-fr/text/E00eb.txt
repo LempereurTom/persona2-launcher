@@ -1,0 +1,106 @@
+# E00eb - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Cette pièce aussi était close, mais Shiori Miyashiro
+n'y était pas. D'après Yoshizaka, elle avait demandé
+qu'on la tue pour arrêter le Joker.
+{clr}{wait}{end}
+
+@1
+Normalement, un flic n'irait pas aussi loin seul.
+Et qu'elle ait interdit de prévenir d'autres
+policiers que mon frère m'intriguait aussi.
+{clr}{wait}{end}
+
+@2
+Elle devait avoir ses raisons...
+Y aurait-il un lien entre la police et le Joker ?
+{1107}{clr}{wait}{end}
+
+@3
+Je vis la clé sur la table et m'approchai, quand
+dans une odeur écœurante, un coin se tordit,
+et plusieurs tentacules immondes jaillirent
+de l'espace déformé.
+{clr}{wait}{end}
+
+@4
+J'esquivai d'un bond in extremis ; les tentacules
+se collèrent aux quatre murs en giclant de bave.
+Les murs se mirent à fumer.
+Ses bras les faisaient fondre.
+{clr}{wait}{end}
+
+@5
+Prenant appui sur ses tentacules collés aux murs,
+quelque chose déchirait les dimensions pour forcer
+le passage jusqu'ici.
+{clr}{wait}Comme les murs, j'eus la chair de poule.
+Encore une chose jamais vue.
+{clr}{wait}{end}
+
+@6
+Les démons d'ici sont plus abjects et plus
+grotesques que ceux que j'avais vus là-bas.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Monstre immonde{name:1}
+{ind}IA ! SHUB-NIGGURATH !
+{1107}{clr}{wait}{end}
+
+@8
+Sur son corps, pareil à une nuée purulente,
+à un poumon, à un arbre tordu, d'innombrables
+bouches baveuses claquaient des dents.
+{clr}{wait}Ses pattes noires étaient fendues comme des sabots
+de chèvre. Un humain ordinaire deviendrait fou
+en voyant une chose pareille.
+{1107}{clr}{wait}{end}
+
+@9
+Qui éveille le pouvoir de Persona peut invoquer
+un autre soi, doté de la force d'un dieu ou
+d'un démon : sa Persona.
+{clr}{wait}En appelant un dieu du feu, comme mon Apollo,
+on peut manier les flammes à volonté.
+{clr}{wait}{end}
+
+@10
+Au plus profond du cœur humain, il est un domaine
+où vivent des archétypes mythiques communs à tous,
+qui influencent la personnalité de chacun.
+C'est pour ça que les mythes du monde entier
+{clr}{wait}ont des divinités et des épisodes semblables,
+disait Maya.
+{clr}{wait}{end}
+
+@11
+Dieux et démons ne vivent ni aux cieux
+ni aux enfers, mais dans le cœur humain.
+La Persona agit aussi sur le corps et l'esprit.
+{clr}{wait}Si je manie le sabre comme un maître
+et résiste à la peur, c'est grâce à elle.
+{clr}{wait}{end}
+
+@12
+Dieux et démons ne sont pas les seuls archétypes
+qui dorment en nous.
+{clr}{wait}Si l'inconscient collectif est le lieu d'où viennent
+et où retournent tous les cœurs, le maître sabreur
+ou le tireur d'élite que je suis existe aussi quelque
+part dans le monde de l'inconscient.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}Mais toi comme moi, on n'a rien à faire ici.
+{ind}Tu vas repartir.
+{1107}{clr}{wait}{end}
+
+@14
+Il fallait en finir vite : entre son odeur et
+celle des murs qui brûlaient, j'allais étouffer.
+Même un utilisateur de Persona meurt sans air.
+{1107}{clr}{wait}{end}

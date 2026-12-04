@@ -1,0 +1,574 @@
+# M000F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Ici aussi, il y a des gens qui ont reçu la purification.
+{ind}Tout le monde a peur, en fait.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Haa... J'ai envie de m'enfuir.
+{ind}Un petit verre, ça me soulagerait peut-être ?
+{ind}...Beurk, compter sur l'alcool, c'est du Baofu !?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Oh là là, c'est quoi ces têtes d'enterrement ?
+{ind}Souriez ! Allez !{1205}{001e} (soupir)
+{ind}...C'est pas vraiment le moment, hein.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Pour aller à l'Ame-no-Torifune, on prend
+{ind}ce fameux métro, non ? ...Alors, peut-être
+{ind}qu'on sera les tout premiers passagers ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ooh, ce patron si peu aimable qui dit un truc pareil !
+{ind}Haa... ça m'ouvre les yeux.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Un lavage de cerveau appelé purification...
+{ind}Exploiter la peur des gens, c'est le plus vil.
+{ind}...Je ne le pardonnerai jamais !!
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}On boit soit pour le plaisir de boire,
+{ind}soit pour fuir la réalité, dit-on.
+{ind}...Pour laquelle des deux boit Baofu ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}...{1121}.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Je vois, en l'état, nous voyagerions sans billet.
+{ind}...Pour cette fois, je fermerai les yeux.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Il ne faut pas juger les gens sur leur mine.
+{ind}C'est bien vrai.
+{ind}L'amabilité n'a rien à voir avec la bienveillance.
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Vu la situation, ils sont peut-être plus
+{ind}heureux lavés du cerveau. Ils ont l'air contents.
+{ind}...Mais moi, jamais de la vie !
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}...Pourquoi je bois ? Pas de raison particulière.
+{ind}À la rigueur : « Même les dieux ont leur saké. »
+{ind}Mais... t'as pas l'air de connaître, hein ?
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Partout, on offre de l'alcool aux dieux.
+{ind}Même les dieux boivent. Alors c'est normal
+{ind}que les humains aient envie de boire.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}...Hm ? Fais pas cette tête inquiète.
+{ind}T'es prête à entendre ce qu'il a à dire, non ?
+{ind}On est tous avec toi, ça va aller.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Un passager, c'est quelqu'un qui a payé, non ?
+{ind}On fait quoi, Amano ? On achète des billets ?
+{ind}{1205}{001e}...Ta... Serizawa, va acheter les billets !!
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Ben ça, le patron d'ici !?
+{ind}C'est un brave type, malgré les apparences.
+{ind}Je le vois un peu autrement, maintenant.
+{clr}{wait}{end}
+
+@17
+{name:11}Nanjo{name:1}
+{ind}C'est la joie et la peine qui font une vie.
+{ind}Et c'est parce qu'il porte des souillures
+{ind}que l'homme est humain. Voilà ce que je pense.
+{clr}{wait}{end}
+
+@18
+{name:11}Nanjo{name:1}
+{ind}Boire pour fuir la réalité... quelle sottise.
+{ind}L'avenir est derrière le haut mur du réel.
+{ind}Il ne faut pas fuir dans l'alcool. N'est-ce pas ?
+{clr}{wait}{end}
+
+@19
+{name:11}Nanjo{name:1}
+{ind}Vous n'avez pas bonne mine...
+{ind}Tout va bien, Mlle Amano ?
+{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Ceux qui sont allés à la purification ne pensaient
+{ind}sûrement pas subir un lavage de cerveau.
+{ind}...La faute en revient entièrement au Nouvel Ordre.
+{clr}{wait}{end}
+
+@21
+{name:11}Elly{name:1}
+{ind}Fuir la réalité dans l'alcool...
+{ind}Hmm... ce n'est certes pas une bonne chose.
+{ind}But ! Ce genre de détente compte aussi.
+{clr}{wait}{end}
+
+@22
+{name:11}Elly{name:1}
+{ind}Vous n'avez pas bonne mine...
+{ind}Ms. Amano, vous êtes inquiète, n'est-ce pas ?
+{ind}Je comprends très bien ce sentiment.
+{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}...On n'a rien à faire ici.
+{ind}Tu n'es pas prête à entendre ce que j'ai à dire ?
+{clr}{wait}{end}
+
+@24
+{name:11}{1121}{name:1}
+{ind}Si Nii-san ferme les yeux,
+{ind}je vais peut-être l'imiter ?
+{ind}{1205}{001e}...Heh.
+{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}Beaucoup de gens nous soutiennent.
+{ind}...En entendant ce patron, je l'ai vraiment senti.
+{clr}{wait}{end}
+
+@26
+{name:11}Femme positive{name:1}
+{ind}Let's positive thinking !
+{ind}Haa, quelle belle formule ! N'est-ce pas, hein !
+{ind}Elle va changer le monde ! N'est-ce pas !
+{clr}{wait}{end}
+
+@27
+{name:11}Femme positive{name:1}
+{ind}Non, il ne faut pas penser qu'à soi !
+{ind}Il faut se purifier de ses souillures ! Hein !
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@28
+{name:11}Femme positive{name:1}
+{ind}Le dragon danse au ciel, nos péchés sont expiés.
+{ind}Acceptons tout ! N'est-ce pas, hein !
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@29
+{name:11}Femme positive{name:1}
+{ind}Let's positive thinking !!
+{ind}Mais qui va nous guider ?
+{ind}...Dites-le-moi ! N'est-ce pas, hein !
+{clr}{wait}{end}
+
+@30
+{name:11}Femme étrange{name:1}
+{ind}...Ah, j'aurais pas dû croire un type
+{ind}rencontré dans un bar. J'aurais pas dû
+{ind}écouter les histoires d'un ivrogne. ...Haa.
+{clr}{wait}{end}
+
+@31
+{name:11}Femme étrange{name:1}
+{ind}Quoi, dans un moment pareil !?
+{ind}...Qu'est-ce que tu veux !?
+{clr}{wait}{end}
+
+@32
+{ind}...Qu'est-ce que tu veux !?
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@33
+HIROMI MATSUSHITA
+{end}
+
+@34
+{name:11}Femme étrange{name:1}
+{ind}Qu'est-ce que tu racontes ?
+{ind}Tu me confonds pas avec quelqu'un d'autre ?
+{clr}{wait}{end}
+
+@35
+{name:11}Hiromi Matsushita{name:1}
+{ind}Comment tu connais mon nom ?
+{ind}...Haa, y a quelqu'un qui me cherche ?
+{clr}{wait}{end}
+
+@36
+{name:11}Hiromi Matsushita{name:1}
+{ind}...Hein !! La fille du bar, ce soir-là !?
+{ind}Alors c'était ça... Elle s'en fait pour moi.
+{ind}Oui, compris. Je la contacte tout de suite.
+{clr}{wait}{end}
+
+@37
+{name:11}Femme étrange{name:1}
+{ind}Pourquoi les mecs sont si peu fiables ?
+{ind}Comme homme, je vaux mieux qu'eux, non !
+{ind}...Je pige pas les filles qui craquent...
+{clr}{wait}{end}
+
+@38
+{name:11}Femme étrange{name:1}
+{ind}Qu'est-ce qui va se passer ?
+{ind}Tu sais, toi ? Cette ville est dangereuse ?
+{ind}...Je vais mourir sans avoir jamais aimé...?
+{clr}{wait}{end}
+
+@39
+{name:11}Femme étrange{name:1}
+{end}
+
+@40
+{name:11}Hiromi Matsushita{name:1}
+{end}
+
+@41
+{ind}Non ! Je veux pas mourir comme ça !
+{ind}Je dirai plus que les hommes m'intéressent pas !
+{ind}Mon Dieu, je me confesse ! ...Alors sauvez-moi !
+{clr}{wait}{end}
+
+@42
+{name:11}Femme étrange{name:1}
+{end}
+
+@43
+{name:11}Hiromi Matsushita{name:1}
+{end}
+
+@44
+{ind}Désormais, je compte vivre franchement.
+{ind}Je sais pas ce qui se passe dehors, mais
+{ind}si on a peur d'être blessé, on fait rien.
+{clr}{wait}{end}
+
+@45
+{name:11}Femme étrange{name:1}
+{end}
+
+@46
+{name:11}Hiromi Matsushita{name:1}
+{end}
+
+@47
+{ind}...Je vais prendre mon courage et me déclarer.
+{clr}{wait}{end}
+
+@48
+{name:11}Femme étrange{name:1}
+{end}
+
+@49
+{name:11}Hiromi Matsushita{name:1}
+{end}
+
+@50
+{ind}J'en avais entendu parler, mais
+{ind}le patron a vraiment changé de goûts.
+{ind}Il vend des armures bizarres maintenant.
+{clr}{wait}{end}
+
+@51
+{name:11}Femme étrange{name:1}
+{end}
+
+@52
+{name:11}Hiromi Matsushita{name:1}
+{end}
+
+@53
+{ind}J'en avais entendu parler, mais
+{ind}le patron a vraiment changé de goûts.
+{ind}Il vend aussi des armes bizarres maintenant.
+{clr}{wait}{end}
+
+@54
+{name:11}Le Siffleur{name:1}
+{ind}Y a de la nouvelle marchandise.
+{ind}Du spécial... mais si t'achètes pas, dégage...
+{clr}{wait}{end}
+
+@55
+{name:11}Le Siffleur{name:1}
+{ind}Un nouveau client...
+{ind}Tu veux du spécial... ?
+{clr}{wait}{end}
+
+@56
+{name:11}Le Siffleur{name:1}
+{ind}Si t'achètes, je te fais un prix.
+{ind}Mais aujourd'hui seulement...
+{ind}...Fiou, fiou fiouuu......
+{clr}{wait}{end}
+
+@57
+{name:11}Le Siffleur{name:1}
+{ind}Si t'achètes, je fais un prix. Aujourd'hui seulement...
+{ind}J'ai aussi du spécial...
+{ind}...Fiou, fiou fiouuu......
+{clr}{wait}{end}
+
+@58
+{name:11}Le Siffleur{name:1}
+{ind}Qu'est-ce que tu veux ?
+{1208}{0006}{1429}{0001}{0000}{0000}Acheter des armures
+{1428}{0001}{0000}{0000}Acheter des armes
+Vendre
+Parler au Siffleur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@59
+{name:11}Le Siffleur{name:1}
+{ind}Qu'est-ce que t'as pour moi ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@60
+{name:11}Le Siffleur{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@61
+{name:11}Le Siffleur{name:1}
+{ind}Tu veux encore quelque chose ?
+{1208}{0006}{1429}{0001}{0000}{0000}Acheter des armures
+{1428}{0001}{0000}{0000}Acheter des armes
+Vendre
+Parler au Siffleur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@62
+{name:11}Le Siffleur{name:1}
+{ind}Qu'est-ce que t'as pour moi ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@63
+{name:11}Le Siffleur{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@64
+{name:11}Le Siffleur{name:1}
+{ind}Achète ou dégage, vite...
+{clr}{wait}{end}
+
+@65
+{name:11}Le Siffleur{name:1}
+{ind}Touche pas à la marchandise...
+{clr}{wait}{end}
+
+@66
+{name:11}Le Siffleur{name:1}
+{ind}Dehors, c'est dangereux...{1205}{001e}
+{ind}Mets au moins une armure sur ton dos...
+{clr}{wait}{end}
+
+@67
+{name:11}Le Siffleur{name:1}
+{ind}.........Bon courage...
+{clr}{wait}{end}
+
+@68
+{name:11}Le Siffleur{name:1}
+{ind}Allez, dégage.
+{clr}{wait}{end}
+
+@69
+MBIT{ind}KE{ind}TOA
+Toa Defense : marchandise fixée
+(changement par rumeur)
+Bit On !!
+{clr}{wait}{end}
+
+@70
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition Nanjo : répandue{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@71
+MBIT{ind}AIS{ind}37
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@72
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@73
+EBIT{ind}E0077
+{0000}Smile Hirasaka fini, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@74
+EBIT{ind}E007A
+{0000}Amphi plein air fini, Katsuya rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@75
+EBIT{ind}E007B
+{0000}Écoute appel Tatsuzô / tueur
+Bit On !!
+{clr}{wait}{end}
+
+@76
+EBIT{ind}E007F
+{0000}Usine désaffectée finie, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@77
+EBIT{ind}E008C
+{0000}Ruines sous-marines finies
+Bit On !!
+{clr}{wait}{end}
+
+@78
+EBIT{ind}E009F
+{0000}Iwatoyama fini, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@79
+EBIT{ind}E00AF
+{0000}Ame-no-Torifune finie
+Bit On !!
+{clr}{wait}{end}
+
+@80
+EBIT{ind}E00B8
+{0000}Château de Sumaru fini
+Bit On !!
+{clr}{wait}{end}
+
+@81
+{name:11}Le Siffleur{name:1}
+{ind}Faut vraiment t'expliquer comment acheter ?
+{ind}Pfff. Choisis « Acheter des armures » et t'achètes.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Certaines armures sont réservées à certains.
+{ind}Vérifie avant d'acheter, parce qu'ici,
+{ind}pas de reprise.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Ou choisis « Vendre » si t'as un truc
+{ind}dont tu veux te débarrasser. Choisis le type
+{ind}d'objet, puis ce que tu veux vendre.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Je paie à peu près la moitié du prix. C'est
+{ind}comme ça. Et j'achète rien de ce que t'as
+{ind}équipé, ni ce qui me sert à rien.
+{clr}{wait}{end}
+
+@82
+{name:11}Le Siffleur{name:1}
+{ind}Faut vraiment t'expliquer comment acheter ?
+{ind}Pfff. Choisis « Acheter des armes »
+{ind}et t'achètes des armes.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Certaines armes sont réservées à certains.
+{ind}Vérifie avant d'acheter, parce qu'ici,
+{ind}pas de reprise.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}...Un truc qui n'est pas une arme ?
+{ind}Y en a des tonnes dans l'entrepôt.
+{ind}...T'occupe pas des détails.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Ou choisis « Vendre » si t'as un truc
+{ind}dont tu veux te débarrasser. Choisis le type
+{ind}d'objet, puis ce que tu veux vendre.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Je paie à peu près la moitié du prix. C'est
+{ind}comme ça. Et j'achète rien de ce que t'as
+{ind}équipé, ni ce qui me sert à rien.
+{clr}{wait}{end}
+
+@83
+{name:11}Le Siffleur{name:1}
+{ind}T'as rien à vendre, toi.{clr}{wait}{end}
+
+@84
+{name:11}Le Siffleur{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@85
+{name:11}Le Siffleur{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

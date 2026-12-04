@@ -1,0 +1,146 @@
+# E0067 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Lisa{name:1}
+{ind}Chin... yan... ?
+{end}
+
+@1
+{ind}P-pourquoi es-tu ici... ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Wang Long Chizuru{name:1}
+{ind}Hmhm...
+{end}
+
+@3
+{ind}C'est toi, la « singularité » dont parle Hisataka-sama...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Wang Long Chizuru{name:1}
+{ind}Un insolent qui attire l'attention de mon maître...
+{end}
+
+@5
+{ind}Je vais t'envoyer ad patres !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Recule, Ginko...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Lisa{name:1}
+{ind}Gin... ko... ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Lisa{name:1}
+{ind}{tatsuya}... senpai... ?
+{end}
+
+@9
+{ind}P-pourquoi es-tu ici... ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Wang Long Chizuru{name:1}
+{ind}Hmhm...
+{end}
+
+@11
+{ind}C'est toi, la « singularité » dont parle Hisataka-sama...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Wang Long Chizuru{name:1}
+{ind}Un insolent qui attire l'attention de mon maître...
+{end}
+
+@13
+{ind}Je vais t'envoyer ad patres !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Recule, Lisa...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Lisa{name:1}
+{ind}Lisa... ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}{1121}... !?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Wang Long Chizuru{name:1}
+{ind}Tss... !
+{end}
+
+@18
+{ind}Junko Kurosu !
+{ind}Tue ce gamin !!
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Joker Junko{name:1}
+{ind}À vos ordres~{067e}
+{end}
+
+@20
+{ind}Qu'il est mignon, ce petit...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}Moi qui croyais à tes prédictions !
+{end}
+
+@22
+{ind}Tu m'as bien trahie, hein !!
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Wang Long Chizuru{name:1}
+{ind}Hmhm...
+{ind}Les gens comme toi rendent la divination nécessaire.
+{end}
+
+@24
+{ind}Grâce à vous, j'ai récolté beaucoup de « souillure »...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Wang Long Chizuru{name:1}
+{ind}Toi, là ! Tu as dit que la magie était dépassée...
+{end}
+
+@26
+{ind}J'ai été méprisée et rejetée
+{ind}par des gens comme toi...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Wang Long Chizuru{name:1}
+{ind}Un pouvoir inutile aujourd'hui ! Un sang impur !
+{ind}Vous n'acceptez pas ceux qui sont différents.
+{end}
+
+@28
+{ind}Quels êtres stupides et souillés de péchés !
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Wang Long Chizuru{name:1}
+{ind}Regardez donc la situation !
+{ind}Et admettez-le !
+{ind}On ne peut vivre sans oracles ni présages !
+{1107}{clr}{wait}{end}

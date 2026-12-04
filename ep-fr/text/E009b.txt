@@ -1,0 +1,178 @@
+# E009b - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Philémon{name:1}
+{ind}À jouer le père, tu t'es attaché ?
+{ind}Chaos rampant... Nyarlathotep.
+{1205}{001e}{end}
+
+@1
+Tu as dû comprendre ce que je disais.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Nyarlathotep{name:1}
+{ind}Hm...{1205}{001e}
+{ind}C'est vrai qu'eux pourraient nous offrir
+{ind}de bons résultats d'observation...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ginko{name:1}
+{ind}Qu'est-ce que tu racontes... Philémon !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Philémon{name:1}
+{ind}Nous sommes la source du cœur humain...{1205}{001e}
+{ind}Incarnations de l'inconscient collectif,
+{ind}nous sommes les deux faces d'une même pièce.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Philémon{name:1}
+{ind}Depuis toujours, nous observons les hommes...{1205}{001e}
+{ind}Moi, je guide ceux qui ont le cœur fort ; le Chaos
+{ind}rampant entraîne les faibles dans l'abîme.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Philémon{name:1}
+{ind}Tout cela pour voir si le cœur humain,
+{ind}plein de contradictions, peut évoluer
+{ind}vers un être accompli.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Philémon{name:1}
+{ind}Vous en avez montré la possibilité.
+{ind}Si les gens comme vous se multiplient, un jour,
+{ind}l'homme saura sa raison d'être, accompli.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Tout...{1205}{001e}
+{ind}Tout ça, c'est vous qui l'avez manigancé !?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Nyarlathotep{name:1}
+{ind}J'aimerais que tu me vouvoies.{1205}{001e}
+{end}
+
+@10
+{ind}Lui, il ne sait que regarder.
+{ind}Mais... moi, c'est différent.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . !?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Maya-neeee !!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Eikichi{name:1}
+{ind}Bon sang !!
+{ind}Ginkooo !!
+{ind}Fais vite quelque chose avec ta magie !!
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ginko{name:1}
+{ind}J'essaie !!
+{end}
+
+@15
+{ind}Mais... mais...
+{ind}Le sang s'arrête pas !!
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ginko{name:1}
+{ind}Pourquoi...{1205}{001e}
+{end}
+
+@17
+{ind}Pourquoi la magie ne marche pas !?
+{ind}Philémon !?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Philémon{name:1}
+{ind}Nyarlathotep...{1205}{001e}
+{ind}C'est pour ça que tu as propagé
+{ind}la légende de la Sainte Lance...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Nyarlathotep{name:1}
+{ind}On dit que du corps de Jésus percé par cette lance,
+{ind}le sang n'a cessé de couler.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Nyarlathotep{name:1}
+{ind}Une légende que vous, les humains,
+{ind}transmettez depuis deux mille ans... une « rumeur ».
+{ind}Sur une blessure mortelle, l'effet est garanti, non ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Oublier vite... tu dis... ?
+{ind}Ne dis pas de bêtises... !!
+{ind}Comment je pourrais oublier... !!
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}Oui... je le réaliserai...
+{ind}C'est toi qui me l'as appris, Maya-nee...
+{ind}Mon rêve, je le réaliserai... alors...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Ngh... !
+{ind}.........
+{end}
+
+@27
+{ind}Aaaaaaaaaaaaaaaaaaaah !!!
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Nyarlathotep{name:1}
+{ind}Hé hé... chacun a le droit de réaliser ses rêves ?
+{ind}{1205}{001e}Accrochée à ses illusions jusqu'au bout,
+{ind}elle a offert son homonyme. Voilà son rêve !
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Nyarlathotep{name:1}
+{ind}En son honneur,
+{ind}je vais exaucer le rêve
+{ind}de destruction que vous, humains, désiriez !!
+{1107}{clr}{wait}{end}

@@ -8,7 +8,7 @@ Sumaru TV, studio 1
 @2
 {name:11}Présentateur{name:1}
 {ind}Eh bien, demandons maintenant à Wang Long Chizuru
-{ind}de prédire l'issue de l'affaire JOKER
+{ind}de prédire l'issue de l'affaire Joker
 {ind}qui agite toute la ville.
 {1107}{clr}{wait}{end}
 
@@ -59,7 +59,7 @@ Sumaru TV, studio 1
 
 @11
 {name:11}Wang Long Chizuru{name:1}
-{ind}Ainsi, les possédés par le JOKER
+{ind}Ainsi, les possédés par le Joker
 {ind}vont encore se multiplier !!
 {ind}Purifions la souillure avant qu'il soit trop tard !!
 {1107}{clr}{wait}{end}

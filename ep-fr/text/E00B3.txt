@@ -1,0 +1,58 @@
+# E00B3 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala/Maya{name:1}
+{ind}.........Énorme...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Tatsuzô{name:1}
+{ind}Ha ha ha !! Hyaaa ha ha ha !!
+{end}
+
+@2
+{ind}Regardez !!
+{ind}Le dragon de terre va détruire le monde avec Joka !!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Tatsuzô{name:1}
+{ind}L'axe bascule, et la populace d'en bas va périr !!
+{end}
+
+@4
+{ind}J'ai changé le cours de l'Histoire !!
+{end}
+
+@5
+{ind}Que vaut une vie qui n'accomplit même pas cela !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Tatsuzô{name:1}
+{ind}Gwah... !?
+{ind}Grrrr... G-Gozen...
+{ind}Pourquoi moi aussiiiii !?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Chasseur abhorré{name:1}
+{ind}SHAGYAAAAAAA !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Encore un... qui est tombé...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}T'es pitoyable... Tatsuzô...
+{ind}Voilà où mènent les tromperies et les traquenards !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Vos péchés, votre souillure... nous allons les purifier !
+{1107}{clr}{wait}{end}

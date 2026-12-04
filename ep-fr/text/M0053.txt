@@ -1,0 +1,705 @@
+# M0053 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Voilà donc le lycée Kasugayama... pas terrible, hein ?
+{ind}Pas étonnant qu'on l'appelle le « lycée Kasu »~
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Ces gamins, c'est bien des « Kasu », hein.
+{ind}À côté de Nanjo ou d'Elly...
+{ind}Haa~ qu'ils sont ternes~
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Les élèves d'ici,
+{ind}ils sont tous comme ça ?
+{ind}...Y a pas de beaux gosses stylés ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Je viens de capter : Eikichi est aussi à Kasu, non ?
+{ind}Avec son style si particulier,
+{ind}il doit détonner, ici.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Dis, Maya, tu te demandes pas quelle vie de
+{ind}lycéen mène {1121} ?
+{ind}...Déjà, est-ce qu'il va vraiment en cours ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Au lycée, on rêvait d'être adultes, hein !
+{ind}...Enfin, surtout d'alcool et de clopes !!
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Et me voilà experte en alcool !
+{ind}Le temps qui passe, c'est terrible.
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}...Maya... t'as entendu ?
+{ind}Le toit d'un lycée, c'est un espace spécial !
+{ind}Tu savais !?
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Et si des êtres de la quatrième dimension
+{ind}débarquaient, on fait quoi !?
+{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}...Hein ? ...Une Tequila Sunrise ?
+{ind}C'est un nom de cocktail, ça.
+{ind}Pao aime vraiment l'alcool... j'abandonne.
+{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Allez, on y va, Maya !
+{ind}T'inquiète, je suis là !!
+{ind}Fais-moi confiance, en avant !
+{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Nyarlathotep...
+{ind}Rien qu'à entendre le nom, ça fait mignon.
+{ind}...Je rigole. Ahahahaha !!
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}La brigade des mineurs dénigrait ce lycée...
+{ind}Je le trouve tout à fait dans la norme.
+{ind}...Pour un lycée de garçons, s'entend.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}.........Hmm.
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Les élèves d'ici détestent Seven Sisters,
+{ind}paraît-il...
+{ind}Il s'est passé quelque chose autrefois ?
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Ils sont encore en pleine croissance.
+{ind}On ignore ce qu'ils deviendront...
+{ind}Serizawa-kun, est-ce bien de parler ainsi ?
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}...Depuis quand {1121}
+{ind}s'habille-t-il comme ça ?
+{ind}Seulement en civil ? Pas l'uniforme aussi... ?
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}La tenue de Mishina-kun est spéciale aussi...
+{ind}Mais depuis quand {1121}
+{ind}s'habille-t-il comme ça ?
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}...{1121} a cessé de rentrer à la maison.
+{ind}Avec le recul, c'est peut-être depuis
+{ind}ce moment-là qu'il se battait seul.
+{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Les élèves de Kasugayama ont mauvaise réputation,
+{ind}mais ils sont très rarement pris à fumer.
+{ind}...Les consignes de Mishina-kun sont bien suivies.
+{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}Je suis désolé, Amano-kun.
+{ind}Mais {1121} a ses raisons, il semble.
+{ind}Laisse-le tranquille pour l'instant.
+{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}De « l'autre côté », je n'ai pas pu vous aider...
+{ind}Mais ici, c'est différent ! Comme frère de {1121}
+{ind}et défenseur de la justice, je vous aiderai.
+{clr}{wait}{end}
+
+@23
+{name:11}Katsuya{name:1}
+{ind}Dans un combat, on peut perdre.
+{ind}Mais celui-ci, on ne peut pas le perdre.
+{ind}...Courage, Amano-kun.
+{clr}{wait}{end}
+
+@24
+{name:11}Katsuya{name:1}
+{ind}Ces trois-là sont aussi tes précieux amis, non ?
+{ind}Allons, dépêchons-nous, Amano-kun.
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Rien que parce que c'est un lycée de garçons,
+{ind}tout le monde les voit à part.
+{ind}...Oh, pareil pour les lycées de filles.
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Hé, {tatsuya} ?
+{ind}Ce type, c'est pénible de le traîner.
+{ind}Et si on le balançait d'ici ?
+{clr}{wait}{end}
+
+@27
+{name:11}Makimura{name:1}
+{ind}Hé, hé, toi encore, passe, mais
+{ind}lui, c'est un flic, quand même ?
+{ind}Il ne peut pas faire ça...
+{clr}{wait}{end}
+
+@28
+{name:11}Katsuya{name:1}
+{ind}J'y pensais justement.
+{ind}Il suffira de mettre ça sur le dos du Joker,
+{ind}ça ne posera aucun problème.
+{clr}{wait}{end}
+
+@29
+{name:11}Makimura{name:1}
+{ind}...Mais...
+{clr}{wait}{end}
+
+@30
+{name:11}Baofu{name:1}
+{ind}Deux lycées dans le même quartier, on les compare
+{ind}forcément, non ? Une vieille rivalité ?
+{ind}J'en ai jamais entendu parler.
+{clr}{wait}{end}
+
+@31
+{name:11}Baofu{name:1}
+{ind}Est-il appelé « Kasu » parce qu'il est terne,
+{ind}ou est-il terne parce qu'on l'appelle « Kasu » ?
+{ind}Avant, je sais pas... maintenant, c'est le second.
+{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Personnalité... originalité...
+{ind}Tant qu'on porte l'uniforme, ça se voit pas, hein ?
+{ind}Remarque, les voyous d'avant étaient originaux.
+{clr}{wait}{end}
+
+@33
+{name:11}Baofu{name:1}
+{ind}Eikichi, hein... héhéhé.
+{ind}Ce caïd détonnerait n'importe où, non ?
+{ind}...Mais « détonner », c'est un peu cruel.
+{clr}{wait}{end}
+
+@34
+{name:11}Baofu{name:1}
+{ind}On n'a qu'à dire... « original » ?
+{clr}{wait}{end}
+
+@35
+{name:11}Baofu{name:1}
+{ind}Des lycéens risquent leur vie au combat,
+{ind}et d'autres perdent leur temps comme ça.
+{ind}Les uns comme les autres sont à plaindre.
+{clr}{wait}{end}
+
+@36
+{name:11}Baofu{name:1}
+{ind}Ces gamins font semblant de s'y connaître en alcool.
+{ind}L'alcool, c'est pas juste de l'éthanol !
+{ind}Les gosses, sucez donc vos idées toutes roses !
+{clr}{wait}{end}
+
+@37
+{name:11}Baofu{name:1}
+{ind}Jouer les durs, d'accord, mais il en fait
+{ind}pas un peu trop, à vouloir faire l'adulte ?
+{ind}Tu voudrais qu'il compte un peu sur toi ? Héhé.
+{clr}{wait}{end}
+
+@38
+{name:11}Baofu{name:1}
+{ind}Deux mondes qui ne devraient jamais se chevaucher...
+{ind}Une frontière qui devient floue... hein.
+{ind}Hmph, comme une Tequila Sunrise.
+{clr}{wait}{end}
+
+@39
+{name:11}Baofu{name:1}
+{ind}Elle, digne de confiance ?
+{ind}Serizawa, c'est plutôt un bateau qui prend l'eau.
+{ind}Héhé, on coule ! Sauve qui peut !
+{clr}{wait}{end}
+
+@40
+{name:11}Baofu{name:1}
+{ind}Nyarlathotep...
+{ind}Il joue avec la vie des autres, on dirait.
+{ind}Non mais pour qui il se prend !!
+{clr}{wait}{end}
+
+@41
+{name:11}Nanjo{name:1}
+{ind}Que font-ils donc ici ?
+{ind}À gaspiller ainsi un temps précieux,
+{ind}jamais ils ne seront les premiers !
+{clr}{wait}{end}
+
+@42
+{name:11}Nanjo{name:1}
+{ind}La plupart des lycéens sont liés par l'uniforme.
+{ind}Ses vertus éducatives sont connues, mais il
+{ind}entrave en partie l'épanouissement individuel.
+{clr}{wait}{end}
+
+@43
+{name:11}Nanjo{name:1}
+{ind}Le devoir d'un élève est d'étudier.
+{ind}Mais apprendre par cœur, ce n'est pas étudier.
+{ind}Trop de gens ne le comprennent pas.
+{clr}{wait}{end}
+
+@44
+{name:11}Nanjo{name:1}
+{ind}Certains parlent de leurs exigences sur l'alcool...
+{ind}Mais à l'excès, ça devient juste pénible.
+{ind}Qu'on ne m'impose pas son dandysme.
+{clr}{wait}{end}
+
+@45
+{name:11}Nanjo{name:1}
+{ind}Lycéen, le toit de l'école était un lieu à part.
+{ind}Pour {1121} aussi, sans doute.
+{clr}{wait}{end}
+
+@46
+{name:11}Elly{name:1}
+{ind}C'est bien de pouvoir s'enthousiasmer
+{ind}ainsi pour des choses sans importance.
+{clr}{wait}{end}
+
+@47
+{name:11}Elly{name:1}
+{ind}Certains diront que c'est futile,
+{ind}mais pour eux, ce sont sûrement
+{ind}des moments très précieux.
+{clr}{wait}{end}
+
+@48
+{name:11}Elly{name:1}
+{ind}...Hein, la façon dont Kei portait l'uniforme ?
+{ind}Rien de spécial, il me semble.
+{ind}...À part le « 1 » dessus. Hihihi.
+{clr}{wait}{end}
+
+@49
+{name:11}Elly{name:1}
+{ind}Quand je repense au lycée,
+{ind}ce sont mes amis qui me reviennent.
+{ind}...Ce qui s'est passé, ...et cette personne.
+{clr}{wait}{end}
+
+@50
+{name:11}Elly{name:1}
+{ind}...L'alcool ?
+{ind}J'en bois très modérément.
+{ind}Ah, la bière est trop amère pour moi.
+{clr}{wait}{end}
+
+@51
+{name:11}Elly{name:1}
+{ind}Au lycée, pour moi, le toit était
+{ind}un endroit à part.
+{ind}Pour lui aussi, apparemment.
+{clr}{wait}{end}
+
+@52
+{name:11}{1121}{name:1}
+{ind}.........Laissez-moi tranquille...
+{clr}{wait}{end}
+
+@53
+{name:11}{1121}{name:1}
+{ind}En vérité... je ne voulais impliquer personne...
+{ind}Surtout pas toi... Maya-nee...
+{clr}{wait}{end}
+
+@54
+{name:11}{1121}{name:1}
+{ind}Heh... Vous n'avez pas l'air d'adultes.
+{ind}Pareils que mes amis... de « l'autre côté ».
+{clr}{wait}{end}
+
+@55
+{name:11}{1121}{name:1}
+{ind}Je ne peux pas perdre.
+{ind}...Ni face à Nyarlathotep... ni face à moi-même.
+{clr}{wait}{end}
+
+@56
+{name:11}Makimura{name:1}
+{ind}Le toit du lycée~ Je séchais les cours
+{ind}pour y flirter avec les filles.
+{ind}Hmm, ça me rappelle des souvenirs~
+{clr}{wait}{end}
+
+@57
+{name:11}Lycéen{name:1}
+{ind}Yasuo-san, je peux vous demander un truc ?
+{ind}Le jour de la fête de Kasuga, une ambulance est
+{ind}venue, non ? Il s'est passé quoi ?
+{clr}{wait}{end}
+
+@58
+{name:11}Yasuo{name:1}
+{ind}Tu savais pas ? Une fille d'un autre lycée
+{ind}s'est effondrée dans la remise du sous-sol.
+{clr}{wait}{end}
+
+@59
+{name:11}Yasuo{name:1}
+{ind}Elle délirait, paraît-il : un abri maudit sous
+{ind}le lycée, un monstre dans le noir des couloirs,
+{ind}ce genre de trucs.
+{clr}{wait}{end}
+
+@60
+{name:11}Yasuo{name:1}
+{ind}Ça s'est déformé en se répandant,
+{ind}et maintenant on passe pour un lycée maudit.
+{ind}...Merci bien.
+{clr}{wait}{end}
+
+@61
+{name:11}Yasuo{name:1}
+{ind}Si j'étais président du conseil...
+{ind}le clou de la fête de Kasuga... une mascarade !
+{ind}Hein ? Pas mal, non ?
+{clr}{wait}{end}
+
+@62
+{name:11}Lycéen{name:1}
+{ind}Une mascarade, c'est un bal masqué, non ?
+{ind}Danser avec des filles le visage caché... trop bien !
+{ind}Mais les masques, on les trouve où ?
+{clr}{wait}{end}
+
+@63
+{name:11}Yasuo{name:1}
+{ind}Si chacun apporte le sien, il y aura peu de monde.
+{ind}Le conseil fabrique les masques et les distribue
+{ind}en ville. Ça fera de la pub... oui, c'est ça.
+{clr}{wait}{end}
+
+@64
+{name:11}Yasuo{name:1}
+{ind}Un quota de 5 masques par jour... peut-être ?
+{clr}{wait}{end}
+
+@65
+{name:11}Yasuo{name:1}
+{ind}Le caïd aurait disparu, paraît-il.
+{ind}Malgré son allure... il est assez apprécié.
+{clr}{wait}{end}
+
+@66
+{name:11}Lycéen{name:1}
+{ind}Bah, il se remarque, il cogne fort, mais il
+{ind}s'en prend pas aux faibles. Un type bien, quoi.
+{ind}...Tout le contraire de vous, Yasuo-san ?
+{clr}{wait}{end}
+
+@67
+{name:11}Yasuo{name:1}
+{ind}La ferme !
+{ind}C'est parce que j'ai une santé fragile !
+{ind}En bonne santé, je serais pareil !
+{clr}{wait}{end}
+
+@68
+{name:11}Yasuo{name:1}
+{ind}Celle du milieu, dans les MUSES, elle est mignonne~
+{clr}{wait}{end}
+
+@69
+{name:11}Lycéen{name:1}
+{ind}Hein !? Vous savez pas, Yasuo-san ?
+{ind}Elle s'appelle Lisa Silverman !
+{ind}Une célébrité de Seven Sisters !
+{clr}{wait}{end}
+
+@70
+{name:11}Yasuo{name:1}
+{ind}Je le sais très bien !!
+{ind}Aah~ si une fille comme ça sortait avec moi~
+{clr}{wait}{end}
+
+@71
+{name:11}Lycéen{name:1}
+{ind}Yasuo-san, vous avez vu la télé ?
+{ind}Il paraît que le Bôryû-jutsu,
+{ind}l'inversion des pôles, c'est le Shinsei-juku ?
+{clr}{wait}{end}
+
+@72
+{name:11}Lycéen{name:1}
+{ind}...On fait quoi ?
+{clr}{wait}{end}
+
+@73
+{name:11}Yasuo{name:1}
+{ind}T'as rien compris, toi, hein ?
+{ind}Et puis c'est quoi, « vous avez vu la télé ? »
+{ind}C'est « vous avez vu les infos à la télé ? »
+{clr}{wait}{end}
+
+@74
+{name:11}Yasuo{name:1}
+{ind}Bah, peu importe ce qui se passe dehors.
+{ind}Le lycée, c'est tout notre monde.
+{ind}C'est ici que se décide notre valeur...
+{clr}{wait}{end}
+
+@75
+{name:11}Lycéen{name:1}
+{ind}Ah, Yasuo-san !!
+{ind}Regardez là-bas, ce qui était Narumi !
+{ind}C'est complètement détruit !?
+{clr}{wait}{end}
+
+@76
+{name:11}Yasuo{name:1}
+{ind}Vu d'ici, tout paraît minuscule.
+{ind}Haa~ si j'avais compris ça plus tôt,
+{ind}ma vie aurait été un peu différente~
+{clr}{wait}{end}
+
+@77
+{name:11}Yasuo{name:1}
+{ind}Au fond... qu'est-ce que je veux faire ?
+{clr}{wait}{end}
+
+@78
+{name:11}Yasuo{name:1}
+{ind}J'aurais dû me présenter à
+{ind}l'élection du conseil, l'autre jour.
+{ind}...Bah, inutile de regretter le passé.
+{clr}{wait}{end}
+
+@79
+{name:11}Yasuo{name:1}
+{ind}À partir de maintenant, je tenterai tout.
+{ind}Fini de rêver à « si j'avais fait ceci ou cela ».
+{clr}{wait}{end}
+
+@80
+{name:11}Lycéen{name:1}
+{ind}Tiens, Yasuo-san, vous avez l'air soulagé ?
+{ind}Il s'est passé un truc ?
+{ind}Je parie que vous mijotez quelque chose !!
+{clr}{wait}{end}
+
+@81
+{name:11}Yasuo{name:1}
+{ind}La fête de Kasuga n'a pas fait d'étincelles.
+{ind}Comme d'habitude...
+{clr}{wait}{end}
+
+@82
+{name:11}Yasuo Inoue{name:9}
+{ind}Élève tout à fait ordinaire du lycée Kasugayama.
+{ind}Il rêve de devenir président du conseil des élèves
+{ind}et d'être sous les projecteurs, sans rien faire.{name:1}
+{clr}{wait}{end}
+
+@83
+{name:11}Yasuo{name:1}
+{ind}Haa~ si j'étais président du conseil~
+{ind}J'en aurais fait un truc plus fou,
+{ind}pour attirer plein de monde.
+{clr}{wait}{end}
+
+@84
+{name:11}Lycéen{name:1}
+{ind}Vous vous êtes même pas présenté, Yasuo-san.
+{ind}Sans candidature, c'est impossible, hein ?
+{ind}Vous êtes bête, Yasuo-san.
+{clr}{wait}{end}
+
+@85
+{name:11}Yasuo{name:1}
+{ind}Me traite pas de bête !
+{ind}Je suis un génie !
+{ind}Je le sais bien, tout ça !
+{clr}{wait}{end}
+
+@86
+{name:11}Lycéen{name:1}
+{ind}Haa~ le monstre « Kudan », hein.
+{ind}Kudan... « ledit », « le fameux » : c'était
+{ind}juste le mot « kudan », en fait.
+{clr}{wait}{end}
+
+@87
+{name:11}Lycéen{name:1}
+{ind}...Yasuo-san,
+{ind}vous vous êtes bien fait avoir, hein ?
+{clr}{wait}{end}
+
+@88
+{name:11}Yasuo{name:1}
+{ind}« Y avait un truc au fond », quelle mise en scène !
+{ind}Mais ça ne prouve pas que le Kudan n'existe pas.
+{ind}On en parle un peu partout, ces temps-ci.
+{clr}{wait}{end}
+
+@89
+{name:11}Yasuo{name:1}
+{ind}...S'il existait vraiment, lui aussi serait surpris.
+{clr}{wait}{end}
+
+@90
+{name:11}Yasuo{name:1}
+{ind}Vous voulez quelque chose......!?
+{ind}C-c'est la tête du Kudan !?
+{ind}Vous... me la donnez ?
+{clr}{wait}{end}
+
+@91
+{name:11}Yasuo{name:1}
+{ind}Merci beaucoup !!
+{ind}Avec ça, je vais pouvoir surprendre le comité...
+{ind}Ah, en échange, prenez ceci.
+{clr}{wait}{end}
+
+@92
+{name:9}Maya obtient un set de 3 Persona Gear{name:1}.
+{clr}{wait}{end}
+
+@93
+{name:11}Lycéen{name:1}
+{ind}Tant mieux pour vous, Yasuo-san !
+{ind}...Mais ça sent drôlement le poisson, ce truc.
+{clr}{wait}{end}
+
+@94
+EBIT E0037
+« Retour de Katsuya »
+Bit on!!
+{clr}{wait}{end}
+
+@95
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@96
+EBIT E003E
+« Ulala rejoint »
+Bit on!!
+{clr}{wait}{end}
+
+@97
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@98
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@99
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@100
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@101
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@102
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@103
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@104
+EBIT E009F
+Mont Iwato terminé : Nanjo/Elly partent, {1121} rejoint
+Bit on!!
+{clr}{wait}{end}
+
+@105
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@106
+MBIT KE DEVIL10
+« Rumeur : apparition du Kudan »
+Bit on!!
+{clr}{wait}{end}
+
+@107
+IBIT RUMOR KUDAN
+« Tête du Kudan »
+Bit on!!
+{clr}{wait}{end}

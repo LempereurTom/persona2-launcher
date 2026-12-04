@@ -48,7 +48,7 @@
 {end}
 
 @10
-{ind}Et avant, on coupe les tendons pour qu'il bouge plus.
+{ind}Avant, on lui coupe les tendons, qu'il bouge plus.
 {1107}{clr}{wait}{end}
 
 @11

@@ -1,0 +1,58 @@
+# E00A0 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Ben ça alors...
+{ind}Quelle taille...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}{1121}{name:1}
+{ind}Il transporte une ville entière dans le ciel...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Dis, il paraît que c'est le vaisseau d'un dieu
+{ind}ou d'extraterrestres, non...?
+{ind}Il y aura pas des pièges terribles, des fois...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Sur ce vaisseau, appelé Xibalba de "l'autre côté",
+{ind}les pensées négatives deviennent réalité...
+{ind}Mieux vaut ne pas penser n'importe quoi.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Pourquoi une chose pareille...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Les peurs des gens... leurs angoisses... leurs attentes...
+{ind}Façonné par elles sous forme de rumeur,
+{ind}ce vaisseau incarne le monde de l'inconscient...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Philémon a dit que dans le monde
+{ind}de l'inconscient, les pensées deviennent réalité...
+{ind}C'est sûrement pour ça...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Alors il suffit de penser à des trucs joyeux.
+{ind}Facile, non ? Tadaaam !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Non... ici, c'est son terrain...
+{ind}Ne pense à rien...
+{1107}{clr}{wait}{end}

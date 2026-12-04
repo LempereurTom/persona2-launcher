@@ -1,0 +1,414 @@
+# E0072 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Bon, on fait quoi ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Qu'on attrape Sasaki ou qu'on casse la machine,
+{ind}avec tout ce monde, il y aura des victimes,
+{ind}non ?
+{1107}{clr}{wait}{end}
+
+@2
+{ind}avec tout ce monde, il y aura des victimes, non ?
+{1208}{0002}Que faire... ?
+On met le feu !
+{1109}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Servons-nous de ça...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}L'alarme incendie... ?
+{ind}On l'arrache pour la leur balancer ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Non... ce n'est pas ça...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Je rigole, je rigole.
+{ind}Pour rire, pas pour frire.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Abrutie...
+{ind}Venant de toi, ça sonne pas comme une blague...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Grrr !
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Elly{name:1}
+{ind}On provoque la panic, c'est ça ?
+{ind}Et si on faisait de la fumée par ce duct ?
+{ind}Ce sera sûrement efficace.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Alors séparons-nous en deux : un groupe fait
+{ind}la fumée et entre, l'autre déclenche l'alarme.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Ils me prennent tous pour une idiote, ou quoi ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}J'essaie de détendre l'atmosphère, ils
+{ind}le voient pas, ces deux-là ?
+{ind}Pour rire, pas pour frire ? C'est drôle, non ?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Elly{name:1}
+{ind}Ils sont tous les deux bien sérieux.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Rire de Katsuya{name:1}
+{ind}Pff...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Maya, Ulala, Elly{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Elly{name:1}
+{ind}Il rit à retardement... peut-être...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Servons-nous de ça...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ulala{name:1}
+{ind}L'alarme incendie... ?
+{ind}On l'arrache pour la leur balancer ?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Non... ce n'est pas ça...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Ulala{name:1}
+{ind}Je rigole, je rigole.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Abrutie...
+{ind}Venant de toi, ça sonne pas comme une blague...
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Ulala{name:1}
+{ind}Grrr !
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Nanjô{name:1}
+{ind}Il suffit de leur faire croire à un incendie.
+{ind}Et si on brûlait aussi des déchets dans le conduit ?
+{ind}Plus efficace qu'une simple alarme.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Katsuya{name:1}
+{ind}Alors séparons-nous en deux : un groupe fait
+{ind}la fumée et entre, l'autre déclenche l'alarme.
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Ils me prennent tous pour une idiote, ou quoi ?
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Ulala{name:1}
+{ind}J'essaie de détendre l'atmosphère, ils
+{ind}le voient pas, ces deux-là ?
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Nanjô{name:1}
+{ind}Ils sont tous les deux sérieux.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Maya, Ulala{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Nanjô{name:1}
+{ind}Quoi donc ?
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Maya, Ulala{name:1}
+{ind}Non... rien...
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Ulala{name:1}
+{ind}Tu oses dire ça devant {tatsuya}, un flic...
+{ind}L'incendie criminel, c'est grave, tu sais ?
+{ind}C'est la peine de mort !
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Katsuya{name:1}
+{ind}Non... ça me paraît bien, non ?
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Ulala{name:1}
+{ind}Quoi, c'est pas vrai... !
+{ind}Après tout ton cinéma sur les crimes,
+{ind}tu passes tout à Maya ?
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Katsuya{name:1}
+{ind}Non... ce n'est pas ça...
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Ulala{name:1}
+{ind}Tiens, tiens, en voilà une surprise.
+{ind}Si la police est comme ça, le Japon est fichu.
+{ind}Ben voyons~
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Baofu{name:1}
+{ind}Abrutie... regarde en haut, en haut.
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Elly{name:1}
+{ind}L'alarme incendie...
+{ind}Du moment qu'on provoque la panic,
+{ind}pas besoin de mettre le feu.
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Elly{name:1}
+{ind}Même si j'aurais bien aimé voir ça.
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Baofu{name:1}
+{ind}Et brûle aussi des déchets dans le conduit.
+{ind}C'est mieux qu'une simple alarme.
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Katsuya{name:1}
+{ind}Séparons-nous en deux : un groupe fait
+{ind}la fumée et entre, l'autre déclenche l'alarme.
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Ils me prennent tous pour une idiote, ou quoi ?
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Ulala{name:1}
+{ind}Moi, je trouve que c'est vous, avec vos têtes
+{ind}si froides dans ces moments-là, les bizarres...
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Elly{name:1}
+{ind}Tu te fais des idées.
+{ind}Comment dire... tu es si natural, je t'envie.
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Elly{name:1}
+{ind}Et puis on dit qu'une femme un peu étourdie,
+{ind}c'est mignon.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Ulala{name:1}
+{ind}Euh~
+{ind}C'est pas vraiment me rassurer, ça...
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Ulala{name:1}
+{ind}Tu oses dire ça devant {tatsuya}, un flic...
+{ind}L'incendie criminel, c'est grave, tu sais ?
+{ind}C'est la peine de mort !
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Katsuya{name:1}
+{ind}Non... ça me paraît bien, non ?
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Ulala{name:1}
+{ind}Quoi, c'est pas vrai... !
+{ind}Après tout ton cinéma sur les crimes,
+{ind}tu passes tout à Maya ?
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Katsuya{name:1}
+{ind}Non... ce n'est pas ça...
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Ulala{name:1}
+{ind}Tiens, tiens, en voilà une surprise.
+{ind}Si la police est comme ça, le Japon est fichu.
+{ind}Ben voyons~
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Baofu{name:1}
+{ind}Abrutie... regarde en haut, en haut.
+{1107}{clr}{wait}{end}
+
+@52
+{name:11}Nanjô{name:1}
+{ind}L'alarme incendie...
+{ind}Il suffit de leur faire croire à un incendie,
+{ind}pas besoin d'allumer un vrai feu.
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}Nanjô{name:1}
+{ind}Et si on brûlait aussi des déchets dans le conduit ?
+{ind}Un peu de fumée, et ce sera
+{ind}plus efficace qu'une simple alarme.
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Katsuya{name:1}
+{ind}Séparons-nous en deux : un groupe fait
+{ind}la fumée et entre, l'autre déclenche l'alarme.
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Ils me prennent tous pour une idiote, ou quoi ?
+{1107}{clr}{wait}{end}
+
+@56
+{name:11}Ulala{name:1}
+{ind}Moi, je trouve que c'est vous, avec vos têtes
+{ind}si froides dans ces moments-là, les bizarres...
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}Nanjô{name:1}
+{ind}C'est votre réaction qui est normale.
+{ind}Nous sommes habitués à ce genre de situation...
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Nanjô{name:1}
+{ind}Mais vous, Ms. Amano, je ne vous comprends pas...
+{ind}D'où vient votre déjà-vu ?
+{1107}{clr}{wait}{end}
+
+@59
+{name:11}Ulala{name:1}
+{ind}N'empêche, Pao, il m'énerve...
+{ind}« Abrutie » par-ci, par-là, c'est un perroquet !
+{1107}{clr}{wait}{end}
+
+@60
+{name:11}Elly{name:1}
+{ind}Let's go.
+{ind}Ces messieurs nous attendent.
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Nanjô{name:1}
+{ind}Allons-y.
+{ind}Le sergent et les autres attendent.
+{1107}{clr}{wait}{end}
+
+@62
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@65
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@70
+{name:11}Toilettes{name:9}
+{ind}Il n'y a personne.{name:1}
+{1107}{clr}{wait}{end}
+
+@71
+{name:11}Local d'entretien{name:9}
+{ind}Impossible d'ouvrir.{name:1}
+{1107}{clr}{wait}{end}

@@ -1,0 +1,155 @@
+# E007b - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Tu peux plus t'enfuir... Abandonne...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Yung Pao{name:1}
+{ind}Tatsuzô m'a trahi.
+{ind}Je le tuerai...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Yung Pao{name:1}
+{ind}Tu ne peux pas me laisser filer... ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Non...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Yung Pao{name:1}
+{ind}Je vois...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Yung Pao{name:1}
+{ind}.........
+{ind}Depuis... combien d'années... ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Cinq ans...
+{ind}Trop peu pour que la blessure se referme...
+{ind}Adieu...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Voix de Katsuya{name:1}
+{ind}Arrête, Saga... !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Ancien procureur spécial du parquet de Sumaru,
+{ind}Kaoru Saga...
+{end}
+
+@9
+{ind}J'ai demandé à Nanjô de se renseigner...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Non... procureur...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Il y a cinq ans, un procureur et une greffière sont
+{ind}morts dans un accident, en voyage à Taïwan...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Ce n'était ni un voyage, ni un accident...
+{end}
+
+@13
+{ind}L'affaire du Tien Tao Lien étouffée au ministère...
+{end}
+
+@14
+{ind}Je l'ignorais...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Ton but, c'est de venger Miki Asai... ?
+{end}
+
+@16
+{ind}De te venger de Tatsuzô ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Ferme-la, {tatsuya}...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Tu savais aussi que l'écoute était découverte...
+{end}
+
+@19
+{ind}Et tu as foncé dans le piège en le sachant.
+{end}
+
+@20
+{ind}Pour nous retenir et pouvoir tuer cet homme...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}C... c'est vrai... ?
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}C'était ton intention dès le départ... ?
+{ind}Te servir de nous...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Si t'as tout compris, {tatsuya}, me gêne pas !
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Katsuya{name:1}
+{ind}Je vais l'arrêter...
+{end}
+
+@25
+{ind}Je comprends, mais le tuer, c'est faire comme eux.
+{end}
+
+@26
+{ind}On va lui faire avouer les crimes de Tatsuzô...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Ulala{name:1}
+{ind}Arrêtez !
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Soldat de l'armée Tenchû{name:1}
+{ind}Gahh...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}Tout le monde se met en travers de ma route...
+{end}
+
+@30
+{ind}Très bien... Venez !
+{1107}{clr}{wait}{end}

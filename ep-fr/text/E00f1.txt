@@ -1,0 +1,107 @@
+# E00f1 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:1}>Shiori({035b}{0403}{0002}{0293}{00a0}{0014}{0010}{0002}{0290}{001a}{0010}
+{ind}{01d0}{0085}{0086}{0119}{0015}{03b3}{0016}{0002}{0305}{039e})
+{1107}{clr}{wait}{end}
+
+@1
+{name:1}>Shiori({066e}{010f}{040f}{0002}{01d0}{0085}{0086}{0119}{0015}{03b3}{0016})
+{ind}Femme 20 ans, Femme 30 ans, Présentatrice
+{1107}{clr}{wait}{end}
+
+@2
+{name:1}>Nakamura({035b}{0403}{0002}{01d2}{01d2}{00c1}){0002}30{008c}{01e7}{01fd}{0002}
+{ind}Père de Tatsuya, Swami Chandraputra({035b}{0403})
+{1107}{clr}{wait}{end}
+
+@3
+{name:1}>Swami Chandraputra({035b}{0403})
+{ind}Anna Yoshizaka{0003}{00fa}{048e}({035b}{0403}{0002}{03c3}{01f6})
+{ind}{05b3}{0799}{00ad}{0233}{00c7}{0000}{058d}{0002}Général chat Zula
+{1107}{clr}{wait}{end}
+
+@4
+{name:1}>Sabre de bois
+{1107}{clr}{wait}{end}
+
+@5
+{name:7}>Anna({0233}){ind}7
+{1107}{clr}{wait}{end}
+
+@6
+{name:3}>{01c8}{01c2}{044c}{05c2}{0012}{ind}2
+{1107}{clr}{wait}{end}
+
+@7
+{name:3}>{01a2}{00b3}{0159}{0003}{01e7}{ind}3
+{1107}{clr}{wait}{end}
+
+@8
+{name:5}>{01a2}{00b3}{0159}{0003}{0103}{ind}4
+{1107}{clr}{wait}{end}
+
+@9
+{name:5}>Homme en blouse (Ozuki){ind}5
+{1107}{clr}{wait}{end}
+
+@10
+{name:7}>Homme mûr en blouse{ind}6
+{1107}{clr}{wait}{end}
+
+@11
+{name:7}>Nakamura{ind}7
+{1107}{clr}{wait}{end}
+
+@12
+{name:9}>Femme 20 ans{ind}8
+{1107}{clr}{wait}{end}
+
+@13
+{name:9}>Femme 30 ans{ind}9
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}>Présentatrice{ind}10
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}>Homme 30 ans{ind}11
+{1107}{clr}{wait}{end}
+
+@16
+>Père Suou
+{1107}{clr}{wait}{end}
+
+@17
+>Randolph Carter({0091}{0095}{00a5}{0083})
+{1107}{clr}{wait}{end}
+
+@18
+>Randolph Carter({015f}{0240})
+{1107}{clr}{wait}{end}
+
+@19
+>Shiori Miyashiro
+{1107}{clr}{wait}{end}
+
+@20
+>Vigile vaincu
+{1107}{clr}{wait}{end}
+
+@21
+>Zula
+{1107}{clr}{wait}{end}
+
+@22
+>{0261}{0487}{0162}{00c6}{001a}({0092}{0239}{0083}{00aa}{0144})
+{1107}{clr}{wait}{end}
+
+@23
+>Wendigo
+{1107}{clr}{wait}{end}
+
+@24
+>Objet bloquant
+{1107}{clr}{wait}{end}

@@ -1,0 +1,87 @@
+# M004D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Tiens...
+{ind}L'affiche est toute ramollie au niveau de la bouche...
+{end}
+
+@1
+{ind}......Bon... tant pis.
+{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}La clé de la tour de l'horloge a disparu d'ici.
+{ind}Un vol, très probablement...
+{ind}Je vais d'abord prévenir la police scientifique...
+{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Ceux qui savaient que la clé était ici :
+{ind}le gardien, les profs... et les élèves.
+{ind}Cette fille aurait-elle pris la clé...
+{clr}{wait}{end}
+
+@4
+{name:11}Gardien{name:1}
+{ind}Haa...
+{ind}À mon âge, entretenir la grande horloge, c'est dur...
+{ind}...Au fait... on mange quand ?
+{clr}{wait}{end}
+
+@5
+{name:11}Infirmière{name:1}
+{ind}Enfin, grand-père,
+{ind}vous venez juste de manger.
+{ind}Vous êtes impossible.
+{clr}{wait}{end}
+
+@6
+{name:11}Gardien{name:1}
+{ind}Je ne trouve plus la clé de la tour.
+{ind}Où est-ce que je l'ai rangée...
+{clr}{wait}{end}
+
+@7
+{name:11}Infirmière{name:1}
+{ind}Vous la laissez toujours
+{ind}sur le bureau, voyons.
+{clr}{wait}{end}
+
+@8
+{name:11}Gardien{name:1}
+{ind}Justement, elle n'y est plus.
+{ind}Quelqu'un l'aurait emportée...
+{clr}{wait}{end}
+
+@9
+{name:11}Gardien{name:1}
+{ind}Sans cette clé, impossible d'entrer dans la tour...
+{ind}Me voilà bien embêté...
+{clr}{wait}{end}
+
+@10
+{name:11}Infirmière{name:1}
+{ind}Il me semble qu'il y a un double en salle des profs.
+{ind}Demandez donc à un professeur.
+{clr}{wait}{end}
+
+@11
+{name:11}Infirmière{name:1}
+{ind}Oh là là ?
+{ind}Vous êtes blessés, on dirait.
+{ind}Montrez-moi un peu ça.
+{clr}{wait}{end}
+
+@12
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@13
+{name:11}Infirmière{name:1}
+{ind}Voilà, tout va bien.
+{ind}C'est plus fort que moi, les blessés...
+{ind}Revenez quand vous voulez, si besoin.
+{clr}{wait}{end}

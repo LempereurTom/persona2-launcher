@@ -1,0 +1,55 @@
+# E00aa - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Il respire encore... !!
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Soldat de l'armée Tenchû{name:1}
+{ind}Au... secours...
+{ind}Je veux pas... mourir...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}...Ça va aller... tu ne vas pas mourir...
+{ind}Que s'est-il passé...?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Soldat de l'armée Tenchû{name:1}
+{ind}...Le général... un monstre... ils sont tous... morts...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Soldat de l'armée Tenchû{name:1}
+{ind}Dites à... ma fille... son rêve...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Maya/Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Voix rampante{name:1}
+{ind}J'AI... MAAAAAAAL...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Q-quoi... !?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}.........!?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ce qui fut Sugawara{name:1}
+{ind}J'AI... MAAAAAL~ !!
+{ind}MAAAAL~ !!{1205}{00c8}
+{1107}{wait}{end}

@@ -1,0 +1,79 @@
+# E00a1 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}C-c'est inutile...!
+{ind}La porte ne s'ouvre pas !?
+{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Ça brûle ! Ça brûle !
+{ind}Qu'est-ce qui se passe !?
+{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Serizawa !
+{ind}T'as pensé à un truc idiot, hein !?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ça brûle ! Ça brûle !
+{ind}C-c'est pas moi !!
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}...Désolé.
+{ind}Comme je savais à quoi m'attendre... j'y ai pensé...
+{clr}{wait}{end}
+
+@5
+{name:11}Baofu/Ulala{name:1}
+{ind}Q-quoiiii !?
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Inutile de se plaindre de ce qui a été pensé !
+{ind}Qu'as-tu fait de "l'autre côté", {1121} !?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}...J'ai couru.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu/Katsuya/Ulala{name:1}
+{ind}Hein !?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}"Esprit serein, même le four devient frais !"
+{end}
+
+@10
+{ind}...C'est ce que disait Maya.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}C'est complètement absurde...
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Tu rigoles... Ça brûle !
+{ind}C'est pas mon genre, ça... Ça brûle !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu/Katsuya{name:1}
+{ind}Ouaaaah !?
+{ind}L-la monture de mes lunettes est brûlante !!
+{clr}{wait}{end}

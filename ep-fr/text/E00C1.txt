@@ -1,0 +1,109 @@
+# E00C1 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}C'est ça... le destin que porte un gamin de 18 ans...?
+{ind}C'est trop cruel...
+{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Toi... relève la tête...
+{ind}Celui qui te protégeait, c'est le roi des hommes...
+{ind}Un vrai, sans aucun doute...
+{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}.........Allons-y.
+{ind}Je suis... prêt.
+{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}.........
+{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}.........
+{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Dis, {1121}...
+{ind}Tu sais qu'il y a deux sortes d'hommes...?
+{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Les hommes ordinaires... et les vrais.
+{ind}Un vrai homme sait tuer son chagrin...
+{ind}T'en es un, sans aucun doute... Tiens bon...
+{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Philémon...
+{ind}Je t'en prie...
+{clr}{wait}{end}
+
+@9
+{name:11}Philémon{name:1}
+{ind}Entendu...
+{ind}Je la renverrai dans votre monde, j'en réponds...
+{ind}Il ne reste plus grand-chose... vous y arriverez...
+{clr}{wait}{end}
+
+@10
+{name:11}Lisa{name:1}
+{ind}Hic... Chinyan... Chinyan, Chinyan...
+{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}Pardon...
+{ind}Je ne voulais pas... que tu t'en souviennes...
+{clr}{wait}{end}
+
+@12
+{name:11}Lisa{name:1}
+{ind}{1121}... tu as pleuré tout ce temps...
+{ind}Moi, je le sais...
+{ind}Je n'ai jamais... regardé que toi !
+{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}.........
+{clr}{wait}{end}
+
+@14
+{name:11}Lisa{name:1}
+{ind}Il y a... des raisons, hein...?
+{ind}Alors... je ne demande rien...
+{clr}{wait}{end}
+
+@15
+{name:11}Lisa{name:1}
+{ind}Mais... mais... emmène-moi avec toi !
+{ind}Je ferai n'importe quoi... !
+{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Philémon... Pardon...
+{clr}{wait}{end}
+
+@17
+{name:11}Philémon{name:1}
+{ind}Je la renverrai dans votre monde, j'en réponds...
+{ind}Rester avec elle, en cet état, te serait pénible...
+{ind}Il ne reste plus grand-chose... vous y arriverez...
+{clr}{wait}{end}

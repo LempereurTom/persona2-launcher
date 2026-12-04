@@ -1,0 +1,401 @@
+# M0015 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Au premier coup d'œil, ça fait sale, ici,
+{ind}mais en regardant bien, c'est plutôt propre, non ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Moi aussi, j'aimerais une chambre comme ça~
+{ind}Qu'en pensez-vous, hmm ?
+{ind}{1205}{001e}Hein,{1205}{000f} Ma{1205}{000f}-ya ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}C'est chouette, les amis du lycée, hein.
+{ind}Paraît que c'est les amitiés qui durent... hm !
+{ind}Ma-ya et moi, ça fait un bail aussi, non !?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}{1121}, il est encore au lycée, hein ?
+{ind}Mais regarde-moi ce regard triste.
+{ind}Même un adulte serait pas capable d'un air pareil !
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Eikichi aussi était concerné, alors.
+{ind}...Mais il faut le laisser tranquille.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Ooh, Miyabi, c'est une fille en or~
+{ind}Il a de la chance, Eikichi.
+{end}
+
+@7
+{ind}...Si j'étais un homme, je la lui piquerais !
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Haa... Avec Ma-ya, je me retrouve
+{ind}toujours mêlée à plein d'histoires...
+{ind}Mais là, c'est le top ! Le pire ! Le meilleur !!
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}La propreté, c'est la base du commerce.
+{ind}Mais votre chambre n'est pas une boutique,
+{ind}alors un minimum d'ordre suffit, non ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}La confiance, l'amitié...
+{ind}{1121} doit bien avoir des amis, lui aussi,
+{ind}alors pourquoi choisit-il la solitude... ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}...Je n'ai rien dit de {1121} à nos parents.
+{ind}Impossible ! Une situation pareille,
+{ind}comment pourrais-je l'expliquer ?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Même si je leur disais la vérité,
+{ind}ils n'y comprendraient rien.
+{ind}...Nous-mêmes avons du mal à la comprendre.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Je les prenais pour des gamins peu fiables...
+{ind}La crise fait grandir un homme... hein.
+{ind}Ce que disait mon aîné était donc vrai.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}{1121} !
+{ind}As-tu le temps d'avoir des regrets !?
+{ind}...Allons-y !
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Hé hé hé.
+{ind}Amano, ça te fait mal aux oreilles, hein ?
+{ind}C'est vrai que votre appart... il est bien trop sale.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}...Faut pas trop s'attacher aux autres.
+{ind}Plus on s'attache, plus ça fait mal de les perdre.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}...Amano, toi,
+{ind}t'as pas envie d'entendre ce que {1121} a à dire ?
+{ind}On n'a rien à faire ici !
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Ces gamins aussi...
+{ind}ils ont leur double de « l'autre côté », hein.
+{ind}Ça doit pas être bien différent, cela dit.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Pour l'homme qui bosse dehors, c'est rassurant...
+{ind}mais c'est aussi la femme qui l'arrange, quoi.
+{ind}...Et toi, Amano, tu seras comment ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}On y va, Amano !
+{ind}On va pas faire souffrir {1121} davantage, non ?
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Même si c'est propre,
+{ind}avoir l'air sale pose problème, non ?
+{ind}...Enfin, c'est mieux que d'être vraiment sale.
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}...Mon rêve ? Je n'ai pas de rêve.
+{ind}Devenir le plus grand homme du Japon,
+{ind}c'est un objectif à atteindre.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}...{tatsuya} semble très attaché à cet endroit.
+{ind}Il s'est passé quelque chose ici, autrefois ?
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Au fait, Ms. Amano...
+{ind}Votre bureau à la rédaction serait en désordre ?
+{ind}Hi hi, c'est Yukino qui me l'a dit.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Vous avez tous un dream, n'est-ce pas ?
+{ind}Est-ce justement dans cette situation inquiétante
+{ind}qu'on réexamine soi-même et son dream ?
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Pour ce cool boy,
+{ind}cet endroit semble chargé de souvenirs.
+{ind}...Il s'est passé quelque chose ici ?
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}...C-Cet endroit !?
+{ind}Ah, quel endroit plein de souvenirs.
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}C'est ici... notre première rencontre avec Joker.
+{ind}Pas le Joker de « ce côté-ci »...
+{ind}Je parle de mon... de notre ami.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Heh, ces types...
+{ind}Je pensais ce monde proche de « l'autre côté »...
+{ind}mais il est en fait bien différent.
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}...C'est ma faute.
+{ind}...Pardon... Eikichi.
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}Une salle de concert...
+{ind}Ça fait longtemps que je n'ai pas touché une guitare.
+{clr}{wait}{end}
+
+@32
+{name:11}Ken{name:1}
+{ind}{tatsuya} de Seven Sisters a disparu,
+{ind}notre chef est pas là non plus,
+{ind}je fais quoi, moi ?
+{clr}{wait}{end}
+
+@33
+{name:11}Ken{name:1}
+{ind}Moi, je veux devenir boxeur !
+{ind}Et champion du monde, même !! Pff, pff.
+{ind}Ceux qui se moquaient de moi verront !
+{clr}{wait}{end}
+
+@34
+{name:11}Ken{name:1}
+{ind}...Enfin, c'est qu'un rêve.
+{ind}Je sais que ça se réalisera pas, mais si ça arrivait,
+{ind}Michel serait content, vous croyez ?
+{clr}{wait}{end}
+
+@35
+{name:11}Ken{name:1}
+{ind}Qu'est-ce qui arrive à Michel !?
+{ind}Là, avec tout ça, je m'inquiète vraiment !
+{ind}Mais celle qui s'inquiète le plus, c'est Miyabi.
+{clr}{wait}{end}
+
+@36
+{name:11}Shogo{name:1}
+{ind}Le resto de la famille du patron... ça a l'air dur.
+{ind}Ça doit sentir le poisson... juste galère.
+{ind}Le mieux, c'est de manger !
+{clr}{wait}{end}
+
+@37
+{name:11}Shogo{name:1}
+{ind}Le plan du Nouvel Ordre, c'est du sérieux ?
+{ind}Je comprends pas pourquoi ils font ça.
+{ind}Aaah, je suis trop angoissé !!
+{clr}{wait}{end}
+
+@38
+{name:11}Shogo{name:1}
+{ind}Ç-Ça devient f... flippant, mais
+{ind}jusqu'au retour de Michel... ah là là...
+{ind}on protégera Miyabi... -ger Miyabi... !
+{clr}{wait}{end}
+
+@39
+{name:11}Takeshi{name:1}
+{ind}Michel est rentré chez lui, vous croyez~
+{ind}Son père doit sûrement s'inquiéter.
+{ind}Il en a pas l'air, mais il est inquiet de nature...
+{clr}{wait}{end}
+
+@40
+{name:11}Takeshi{name:1}
+{ind}Boxeur, sushiman... l'avenir, hein.
+{ind}Moi, je voulais devenir médecin.
+{ind}Chez moi, on est pauvres...
+{clr}{wait}{end}
+
+@41
+{name:11}Takeshi{name:1}
+{ind}Mais j'en veux pas à mes parents, hein !
+{ind}Je veux soulager ma mère qui se tue au travail.
+{ind}Lui offrir de beaux habits, du maquillage.
+{clr}{wait}{end}
+
+@42
+{name:11}Takeshi{name:1}
+{ind}Médecin pour devenir riche...
+{ind}C'est pas très noble comme motivation ?
+{clr}{wait}{end}
+
+@43
+{name:11}Takeshi{name:1}
+{ind}Je m'inquiète pour ma mère, mais je dois
+{ind}d'abord rendre ce que je dois à Michel.{1205}{001e}
+{ind}...Miyabi-nee, soyez tranquille !
+{clr}{wait}{end}
+
+@44
+{name:11}Miyabi{name:1}
+{ind}Eikichi est parti sans
+{ind}rien dire de précis.
+{clr}{wait}{end}
+
+@45
+{name:11}Miyabi{name:1}
+{ind}...Je ne sais pas ce qui s'est passé, mais
+{ind}il dit avoir l'impression d'oublier un truc important.
+{clr}{wait}{end}
+
+@46
+{name:11}Miyabi{name:1}
+{ind}Vous avez tous de beaux rêves.
+{ind}Certains disent qu'un rêve ne se réalise jamais,
+{ind}mais ce n'est pas vrai, n'est-ce pas ?
+{clr}{wait}{end}
+
+@47
+{name:11}Miyabi{name:1}
+{ind}Eikichi a de la chance, non ?
+{ind}Il est soutenu par des amis formidables.
+{ind}Moi aussi, je crois en son retour et j'attends.
+{clr}{wait}{end}
+
+@48
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée
+Bit On !!
+{clr}{wait}{end}
+
+@49
+MBIT AIS 29
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@50
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@51
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@52
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@53
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@54
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@55
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@56
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@57
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@58
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@59
+{name:11}Miyabi Hanakouji{name:9}
+{ind}Élève de Seven Sisters, chef du club de journalisme.
+{ind}Elle semble sortir avec Eikichi Mishina,
+{ind}fils du chef du Gatten Sushi...
+{clr}{wait}{end}
+
+@60
+{name:11}Miyabi Hanakouji{name:9}
+{ind}Élève du lycée Seven Sisters, petite amie d'Eikichi.
+{ind}Elle dirige aussi le club de journalisme.
+{clr}{wait}{end}

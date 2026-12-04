@@ -1,0 +1,199 @@
+# E00b8 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ombre de Katsuya{name:1}
+{ind}Hmph...
+{ind}Le comble du regret, hein...
+{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Ne te moque pas de moi !
+{ind}Je ne regrette rien !
+{clr}{wait}{end}
+
+@2
+{name:11}Ombre de Katsuya{name:1}
+{ind}Hmph... Qui ment vole, tu sais ?
+{ind}Au fond, ton père et ton frère te pèsent.
+{ind}Sans eux, tu aurais pu choisir une autre voie.
+{clr}{wait}{end}
+
+@3
+{name:11}Ombre de Katsuya{name:1}
+{ind}Jouer le bon fils aîné t'a épuisé...
+{ind}Ton amour pour ta famille n'est qu'un rôle.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}C'est... faux...
+{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce que t'as, {tatsuya} !?
+{ind}Secoue-toi... !
+{clr}{wait}{end}
+
+@6
+{name:11}Ombre de Katsuya{name:1}
+{ind}Et puis... tu es amoureux de cette femme.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Maya/{1121}{name:1}
+{ind}.........!?
+{clr}{wait}{end}
+
+@8
+{name:11}Ombre de Katsuya{name:1}
+{ind}Devant ton frère, tu caches ce que tu ressens.
+{ind}Ce que tu veux, prends-le.
+{end}
+
+@9
+{ind}Qu'as-tu encore à céder à un frère pareil ?
+{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}H-hé, {tatsuya} !?
+{ind}Reprends tes esprits !!
+{end}
+
+@11
+{ind}Maya, arrête-le !!
+{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}.........
+{clr}{wait}{end}
+
+@13
+{ind}.........
+{1208}{0002}Arrêtez... Katsuya-san !!
+J'ai confiance... Katsuya-san...
+{1109}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Ah... !?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ombre de Katsuya{name:1}
+{ind}Hmph... Il te reste de l'attachement.
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Tu n'es pas blessé, {1121} !?
+{clr}{wait}{end}
+
+@17
+{name:11}{1121}{name:1}
+{ind}Frangin... moi, je...
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Pardonne-moi...
+{ind}C'est vrai, comme il l'a dit, il m'est arrivé
+{ind}de trouver papa et toi pesants...
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Mais crois au moins ceci...
+{ind}Mon amour pour toi...
+{ind}n'a jamais été un rôle !
+{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}Oui... je te crois...
+{ind}C'est à moi... de m'excuser...
+{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}{1121}... je vais te dire...
+{ind}Ce que raconte ce type...
+{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}c'est à moitié vrai et à moitié faux !!
+{clr}{wait}{end}
+
+@23
+{name:11}Katsuya{name:1}
+{ind}Tu as commis une erreur...
+{ind}Avec ce visage, nier le lien entre deux frères !!
+{end}
+
+@24
+{ind}Tu m'insupportes... Disparais.
+{clr}{wait}{end}
+
+@25
+{name:11}Ombre de Katsuya{name:1}
+{ind}Hmph... Dommage.
+{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Frangin... moi, je...
+{clr}{wait}{end}
+
+@27
+{name:11}Katsuya{name:1}
+{ind}Ne fais pas cette tête...
+{ind}Tu es mon frère, après tout...
+{clr}{wait}{end}
+
+@28
+{name:11}Katsuya{name:1}
+{ind}Désolé de vous avoir inquiétés... Ça va, maintenant.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Mon frère... protégera toujours Maya...
+{ind}Je peux... être tranquille...
+{clr}{wait}{end}
+
+@30
+{name:11}Baofu{name:1}
+{ind}Le grand frère gaga allait pas tuer son petit chéri...
+{ind}Franchement... ça fait honte rien qu'à regarder...
+{clr}{wait}{end}
+
+@31
+{name:11}Katsuya{name:1}
+{ind}Amano-kun... euh...
+{ind}C'était à moitié vrai... et à moitié faux, mais...
+{ind}enfin... euh...
+{clr}{wait}{end}
+
+@32
+{name:11}Katsuya{name:1}
+{ind}Merci. C'est grâce à toi...
+{ind}Prends soin... de {1121}.
+{clr}{wait}{end}
+
+@33
+{name:11}Katsuya{name:1}
+{ind}Amano-kun... euh... ce qu'il a dit...
+{ind}Aimer, ne pas aimer... c'est compliqué, tu vois...
+{ind}Euh... n'y fais pas attention... voilà...
+{clr}{wait}{end}
+
+@34
+{name:11}Ulala{name:1}
+{ind}Alors, Maya, tu fais quoi ?
+{ind}L'aîné ou le cadet, dur dilemme~
+{clr}{wait}{end}

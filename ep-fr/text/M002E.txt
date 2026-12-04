@@ -1,0 +1,640 @@
+# M002E - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Yukino{name:1}
+{ind}Ah, Maya !
+{ind}T'as été prise dans l'incident de Seven Sisters !?
+{ind}Et Mme Saeko ? Mme Saeko va bien !?
+{clr}{wait}{end}
+
+@1
+{name:11}Yukino{name:1}
+{ind}...Je vois, tant mieux.
+{ind}Vraiment, tant mieux.
+{clr}{wait}{end}
+
+@2
+{name:11}Yukino{name:1}
+{ind}En ce moment, à la rédaction, la rumeur du magasin
+{ind}d'armes nous occupe. Je dois suivre le reportage,
+{ind}on se laisse tous mener par une rumeur idiote.
+{clr}{wait}{end}
+
+@3
+{name:11}Yukino{name:1}
+{ind}Maya ! C'est dingue !
+{ind}Il y a vraiment une boutique qui vend des armes !
+{ind}...Tiens... il y en avait déjà une... avant... ?
+{clr}{wait}{end}
+
+@4
+{name:11}Yukino{name:1}
+{ind}Depuis l'incident de Seven Sisters, la ville
+{ind}est bien agitée, hein ? Jamais j'aurais cru que
+{ind}l'affaire JOKER prendrait une telle ampleur.
+{clr}{wait}{end}
+
+@5
+{name:11}Yukino{name:1}
+{ind}Maya... tu me caches pas un truc grave, hein ?
+{ind}Si t'as un souci, dis-le. Moi et mes amis,
+{ind}on pourra sûrement t'aider.
+{clr}{wait}{end}
+
+@6
+{name:11}Yukino{name:1}
+{ind}À la télé, je me demandais comment ça finirait,
+{ind}mais tant mieux si tout le monde va bien.
+{ind}Mais quand même... Kandori était vivant...
+{clr}{wait}{end}
+
+@7
+{name:11}Yukino{name:1}
+{ind}Eriko m'a raconté !
+{ind}Toi aussi, Maya, tu manies une Persona.
+{clr}{wait}{end}
+
+@8
+{name:11}Yukino{name:1}
+{ind}Cette impression étrange, la première fois...
+{ind}c'était donc bien une résonance.
+{clr}{wait}{end}
+
+@9
+{name:11}Fujii{name:1}
+{ind}Oh, bon retour, Makki !
+{ind}Pas de chance d'être mêlée à cette affaire.
+{ind}Mais t'as de quoi écrire un reportage original.
+{clr}{wait}{end}
+
+@10
+{name:11}Fujii{name:1}
+{ind}Fais-en un bon article !
+{clr}{wait}{end}
+
+@11
+{name:11}Fujii{name:1}
+{ind}...La rumeur du magasin d'armes ? Bof.
+{ind}Je suis photographe : je photographie juste
+{ind}ce que je vois à travers le viseur.
+{clr}{wait}{end}
+
+@12
+{name:11}Fujii{name:1}
+{ind}Comme dit Yukki, c'est bizarrement agité ces temps-ci.
+{ind}On risque de me filer des boulots sanglants... je vais
+{ind}peut-être partir photographier la montagne.
+{clr}{wait}{end}
+
+@13
+{name:11}Fujii{name:1}
+{ind}Makki, Yukki a raison !
+{ind}Ta peau est abîmée... tu te surmènes, non ?
+{ind}On ne ment pas devant l'objectif... pas d'excès.
+{clr}{wait}{end}
+
+@14
+{name:11}Fujii{name:1}
+{ind}Que s'est-il passé à la chaîne de télé, ce jour-là ?
+{ind}Yukki ne veut rien m'expliquer non plus...
+{ind}Tu ne peux pas me le dire ?
+{clr}{wait}{end}
+
+@15
+{name:11}Fujii{name:1}
+{ind}Ce qui s'est passé à Sumaru TV...
+{ind}Tu le sais, Makki ?
+{clr}{wait}{end}
+
+@16
+{name:11}Fujii{name:1}
+{ind}Yukki et Brown, qui étaient avec moi,
+{ind}ont l'air de savoir quelque chose, mais
+{ind}aucun des deux ne veut m'expliquer.
+{clr}{wait}{end}
+
+@17
+{name:11}Nouvelle recrue{name:1}
+{ind}Chef, on m'a dit que vous aviez été mêlée
+{ind}à une affaire en reportage, mais ça a l'air d'aller ?
+{clr}{wait}{end}
+
+@18
+{name:11}Nouvelle recrue{name:1}
+{ind}Ouf~
+{ind}...Sans vous, chef, je suis un peu mal à l'aise.
+{clr}{wait}{end}
+
+@19
+{name:11}Nouvelle recrue{name:1}
+{ind}Ah, Mlle Amano !
+{ind}Pourquoi vous êtes toujours dehors ?
+{ind}...La rédac' chef vous mène la vie dure ?
+{clr}{wait}{end}
+
+@20
+{name:11}Nouvelle recrue{name:1}
+{ind}...C'est pas ça, vraiment ?
+{ind}Pff... Mme Tasaki aussi disait du mal de vous.
+{ind}Je vais peut-être démissionner.
+{clr}{wait}{end}
+
+@21
+{name:11}Nouvelle recrue{name:1}
+{ind}Vous rentrez si peu que je pensais
+{ind}que vous aviez été enlevée.
+{ind}...Ça arrive souvent en ce moment, faites attention.
+{clr}{wait}{end}
+
+@22
+{name:11}Nouvelle recrue{name:1}
+{ind}Ah, bon retour, chef.
+{ind}Un truc vient d'arriver pour vous.
+{clr}{wait}{end}
+
+@23
+{name:11}Nouvelle recrue{name:1}
+{ind}Je l'ai mis dans la boîte près de votre bureau,
+{ind}pensez à vérifier.
+{clr}{wait}{end}
+
+@24
+{name:11}Collègue{name:1}
+{ind}Pff~ que des lettres et des appels de plainte.
+{ind}Quoi, mon boulot, c'est le service réclamations ?
+{ind}...Oups, faut répondre correctement.
+{clr}{wait}{end}
+
+@25
+{name:11}Collègue{name:1}
+{ind}Un magasin qui vend de vraies armes à Sumaru !?
+{ind}Allez, on va faire monter la sauce avec cet article !
+{ind}...Sans s'attirer de plaintes.
+{clr}{wait}{end}
+
+@26
+{name:11}Collègue{name:1}
+{ind}En une : « JOKER, maître de la fin du siècle ! »
+{ind}Ça le fait ? ...Bon, encenser l'auteur de meurtres
+{ind}sordides, c'est sûrement pas une bonne idée.
+{clr}{wait}{end}
+
+@27
+{name:11}Collègue{name:1}
+{ind}Amano~ arrête d'être toujours dehors,
+{ind}fais un peu de tâches administratives, des fois~
+{clr}{wait}{end}
+
+@28
+{name:11}Collègue{name:1}
+{ind}Ah, mais pas besoin de faire le ménage.
+{ind}Quand tu nettoies, ça met encore plus de bazar.
+{clr}{wait}{end}
+
+@29
+{name:11}Consœur{name:1}
+{ind}Pff~ Wang Long, Wang Long, Wang Long, Wang Long !
+{ind}La mode du Wang Long me déborde~
+{ind}...Au fait, pourquoi on m'a mise sur la divination ?
+{clr}{wait}{end}
+
+@30
+{name:11}Consœur{name:1}
+{ind}« Les Dragon d'Or tentent tout »... ah,
+{ind}c'est à cause du Wang Long.
+{clr}{wait}{end}
+
+@31
+{name:11}Consœur{name:1}
+{ind}Lien inattendu entre JOKER et le Wang Long !
+{ind}Ça va encore faire du bruit !
+{ind}...Mais j'aurai encore plus de boulot~
+{clr}{wait}{end}
+
+@32
+{name:11}Consœur{name:1}
+{ind}Depuis cette émission télé, le Wang Long
+{ind}passe un peu pour un truc occulte.
+{ind}On dirait qu'il a gagné d'autres fans.
+{clr}{wait}{end}
+
+@33
+{name:11}Journaliste{name:1}
+{ind}Quoi, Amano, t'as été mêlée à l'incident
+{ind}du lycée Seven Sisters ? Hé, ça va ?
+{ind}Fais attention, t'es pas encore mariée.
+{clr}{wait}{end}
+
+@34
+{name:11}Journaliste{name:1}
+{ind}Amano, tu savais ?
+{ind}Wang Long Chizuru va passer à la rédaction !
+{ind}...Qui c'est ? Une voyante célèbre, enfin !!
+{clr}{wait}{end}
+
+@35
+{name:11}Journaliste{name:1}
+{ind}Dis, si on interdit la malédiction de JOKER,
+{ind}les lycéens vont la faire exprès, non ?
+{ind}Ils vont s'y mettre pour rigoler, c'est sûr.
+{clr}{wait}{end}
+
+@36
+{name:11}Journaliste{name:1}
+{ind}Quelle époque effrayante.
+{ind}Amano, tu vis chez tes parents ?
+{ind}...Quoi, non !
+{clr}{wait}{end}
+
+@37
+{name:11}Journaliste{name:1}
+{ind}C'est dangereux, une fille qui vit seule~ !
+{ind}...Vous êtes deux filles, alors ça va ?
+{ind}Pff~ si tu le dis...
+{clr}{wait}{end}
+
+@38
+{name:11}Tasaki{name:1}
+{ind}Oh, Mlle Amano, bon retour.
+{ind}Vous avez été mêlée à une affaire, paraît-il ?
+{ind}Une expérience précieuse pour une éditrice, non ?
+{clr}{wait}{end}
+
+@39
+{name:11}Tasaki{name:1}
+{ind}...Tant mieux pour vous.
+{clr}{wait}{end}
+
+@40
+{name:11}Tasaki{name:1}
+{ind}Mlle Amano, vous pourriez aller au magasin d'armes ?
+{ind}Ah, le patron serait un fou d'armes violent,
+{ind}alors... faites bien attention, hein ?
+{clr}{wait}{end}
+
+@41
+{name:11}Tasaki{name:1}
+{ind}...Dites, pourquoi vous souriez ?
+{ind}C'est désagréable.
+{ind}Laissez tomber, je ne vous demande plus rien.
+{clr}{wait}{end}
+
+@42
+{name:11}Tasaki{name:1}
+{ind}Vous avez de la chance, vous pouvez prendre l'air.
+{ind}Moi, je ne fais que de l'édition, vous voyez ?
+{ind}Pas de responsabilités, comme je vous envie.
+{clr}{wait}{end}
+
+@43
+{name:11}Tasaki{name:1}
+{ind}Dites, où est passé le manuscrit de l'autre jour ?
+{ind}Et les épreuves couleur du dernier numéro !?
+{ind}Franchement... oh, Mlle Amano ! ...Vous étiez là ?
+{clr}{wait}{end}
+
+@44
+{name:11}Journaliste chevronné{name:1}
+{ind}Tu savais ? Les meurtres en série sont un crime
+{ind}commis dans les pays développés, par des gens
+{ind}de classe moyenne ou plus. C'est statistique.
+{clr}{wait}{end}
+
+@45
+{name:11}Journaliste chevronné{name:1}
+{ind}Les meurtres sordides de JOKER, loin de baisser,
+{ind}augmentent, paraît-il. Les adultes, passe encore,
+{ind}mais que la police protège au moins les gamins.
+{clr}{wait}{end}
+
+@46
+{name:11}Journaliste chevronné{name:1}
+{ind}Après les meurtres, les enlèvements en plein jour...
+{ind}Sumaru fonce droit vers la ville du crime.
+{ind}...T'es pas au courant des enlèvements ?
+{clr}{wait}{end}
+
+@47
+{name:11}Journaliste chevronné{name:1}
+{ind}Lis au moins les journaux, toi !
+{ind}...Les jour-naux !!
+{clr}{wait}{end}
+
+@48
+{name:11}Journaliste senior{name:1}
+{ind}Moi, les magazines pour lycéens, je déteste ça.
+{ind}Je veux être journaliste, et
+{ind}je dois éditer Coolest, c'est insupportable.
+{clr}{wait}{end}
+
+@49
+{name:11}Journaliste senior{name:1}
+{ind}...Quoi, Amano ?
+{ind}Tu veux quelque chose ?
+{clr}{wait}{end}
+
+@50
+{ind}Tu veux quoi ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@51
+OSAMITSU TANAKA
+{end}
+
+@52
+{name:11}Journaliste senior{name:1}
+{ind}Amano~ ?
+{ind}Tu connais même pas le nom de tes aînés ?
+{ind}...Franchement, les jeunes d'aujourd'hui, c'est nul.
+{clr}{wait}{end}
+
+@53
+{name:11}Osamitsu Tanaka{name:1}
+{ind}Qu'est-ce qui te prend, si formelle tout à coup ?
+{ind}Quoi ? ...Un camarade de classe ? ...Du lycée ?
+{ind}Il me cherche ?
+{clr}{wait}{end}
+
+@54
+{name:11}Osamitsu Tanaka{name:1}
+{ind}...Tiens donc.
+{ind}Ça fait dix ans que je l'ai pas vu.
+{ind}Ah, que de souvenirs.
+{clr}{wait}{end}
+
+@55
+{name:11}Osamitsu Tanaka{name:1}
+{ind}D'accord, je vais l'appeler sur son portable...
+{ind}Au fait, Amano...{1205}{001e}
+{ind}...Pas de petits boulots à côté.
+{clr}{wait}{end}
+
+@56
+{name:11}Journaliste senior{name:1}
+{ind}Comme les ruines du métro, on déterre aussi
+{ind}plein de nouvelles ruines à l'étranger.
+{ind}...C'est une coïncidence ?
+{clr}{wait}{end}
+
+@57
+{name:11}Journaliste senior{name:1}
+{ind}Cette fois, on met des rumeurs en une ?
+{ind}C'est plus qu'un magazine à potins !!
+{ind}Ah là là, je voudrais passer aux faits de société.
+{clr}{wait}{end}
+
+@58
+{name:11}Journaliste senior{name:1}
+{end}
+
+@59
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@60
+{ind}Encore des sujets sur JOKER ?
+{ind}Ça suffit, non ?
+{ind}Mais... Wang Long Chizuru, quelle beauté, hein !?
+{clr}{wait}{end}
+
+@61
+{name:11}Journaliste senior{name:1}
+{end}
+
+@62
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@63
+{ind}Dénoncer la corruption du ministre en exercice...
+{ind}J'ai bu un verre avec l'auteur de l'article~
+{ind}Il avait l'air plein d'entrain~
+{clr}{wait}{end}
+
+@64
+{name:11}Journaliste senior{name:1}
+{end}
+
+@65
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@66
+{ind}Les faits de société, ça me fait envie~...
+{clr}{wait}{end}
+
+@67
+{name:11}Bureau de la rédactrice en chef{name:1}
+{ind}{name:9}...Une réunion semble en cours.{name:1}
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Bureau de la rédactrice en chef{name:1}
+{ind}{name:9}...La rédactrice en chef semble être en congé.{name:1}
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Escalier de secours{name:1}
+{ind}{name:9}Accès interdit.{name:1}
+{1107}{clr}{wait}{end}
+
+@70
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du mensuel
+{ind}Battle Master.{name:1}
+{1107}{clr}{wait}{end}
+
+@71
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@72
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du magazine
+{ind}Miracle.{name:1}
+{1107}{clr}{wait}{end}
+
+@73
+{name:11}Lettre de Miracle{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@74
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre de
+{ind}Fantasy World.{name:1}
+{1107}{clr}{wait}{end}
+
+@75
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@76
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du mensuel
+{ind}Battle Master.{name:1}
+{1107}{clr}{wait}{end}
+
+@77
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@78
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@79
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@80
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du magazine
+{ind}Miracle.{name:1}
+{1107}{clr}{wait}{end}
+
+@81
+{name:11}Lettre de Miracle{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@82
+{name:11}Lettre de Miracle{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@83
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@84
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre de
+{ind}Fantasy World.{name:1}
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@86
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind} {name:9}{120e}{0000}{name:1}.
+{ind} Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@87
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@88
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre.{name:1}
+{1107}{clr}{wait}{end}
+
+@89
+{name:11}Lettre anonyme{name:1}
+{ind}Es-tu digne de posséder ceci ?
+{clr}{wait}{end}
+
+@90
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{1107}{clr}{wait}{end}
+
+@91
+Concours - Battle/World
+Bit On !!
+{clr}{wait}{end}
+
+@92
+Concours - Miracle
+Bit On !!
+{clr}{wait}{end}
+
+@93
+Concours - Miracle
+Bit On !!
+{clr}{wait}{end}
+
+@94
+MBIT{ind}AIS{ind}32
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@95
+EBIT{ind}E0015
+Seven Sisters terminé
+Bit On !!
+{clr}{wait}{end}
+
+@96
+EBIT{ind}E0018
+Bar fini, 1re arrivée de Baofu
+Bit On !!
+{clr}{wait}{end}
+
+@97
+EBIT{ind}E0033
+{0000}Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@98
+EBIT E0037
+Fin de l'accueil du commissariat
+Bit On !!
+{clr}{wait}{end}
+
+@99
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@100
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@101
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@102
+EBIT{ind}E0044
+{0000}Parc Aoba terminé
+Bit On !!
+{clr}{wait}{end}
+
+@103
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@104
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}

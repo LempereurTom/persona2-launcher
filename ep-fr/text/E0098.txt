@@ -1,0 +1,128 @@
+# E0098 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Jun{name:1}
+{ind}Moi.........{1205}{003c}
+{ind}J'ai fait... un long cauchemar... ?
+{clr}{wait}{end}
+
+@1
+{name:11}Ginko{name:1}
+{ind}Ouf, quel soulagement...{1205}{001e}
+{ind}Je suis...{1205}{001e} je suis si contente... !
+{clr}{wait}{end}
+
+@2
+{name:11}Eikichi{name:1}
+{ind}Bon sang...{1205}{001e}
+{ind}Tu nous as fait une de ces peurs...
+{clr}{wait}{end}
+
+@3
+{name:11}Jun{name:1}
+{ind}{1121}...{1205}{001e}
+{ind}Tu l'as gardée...{1205}{001e} tout ce temps... ?
+{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Évidemment...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Jun{name:1}
+{ind}Elle marche...{1205}{001e}
+{ind}Depuis ce jour...{1205}{001e}
+{ind}elle devait être arrêtée...{1205}{001e}
+{clr}{wait}{end}
+
+@6
+{name:11}Jun{name:1}
+{ind}C'est vrai...{1205}{001e}
+{ind}On avait promis de protéger grande sœur...
+{ind}ensemble...{1205}{001e} Et moi... moi... !{1205}{001e}
+{clr}{wait}{end}
+
+@7
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Jun{name:1}
+{ind}Les fleurs de némophile...{1205}{003c}
+{ind}Pardon... grande sœur...{1205}{001e}
+{ind}Pardon... {1121}...
+{clr}{wait}{end}
+
+@9
+{name:11}Jun{name:1}
+{ind}Moi... moi...{1205}{001e} Waaaaaaah... !!
+{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}Quoi... !?
+{ind}Ma Persona... a peur... !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}???{name:1}
+{ind}Pitoyable.{1205}{001e}
+{ind}Le chef du Parti du Masque accepte
+{ind}la pitié de l'ennemi ?
+{clr}{wait}{end}
+
+@12
+{name:11}Voix de {1121}{name:1}
+{ind}Le Joker...
+{ind}c'était Jun, mon ancien meilleur ami,
+{ind}manipulé par de faux souvenirs...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Voix de {1121}{name:1}
+{ind}Non... pas seulement Jun...
+{ind}Eikichi... Lisa... Maya-nee... et moi...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Voix de {1121}{name:1}
+{ind}Nous tous...
+{ind}On jouait ensemble au « Parti du Masque »,
+{ind}séparés par l'incendie de Sudô, il y a 10 ans...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Voix de {1121}{name:1}
+{ind}Maya-nee nous a appris l'importance de rêver...
+{ind}Tous les cinq ensemble, pour toujours...
+{ind}C'est ce qu'on pensait tous...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Voix de {1121}{name:1}
+{ind}Mais Maya-nee devait quitter la ville pour raisons
+{ind}familiales... On ne l'a pas supporté,
+{ind}et on l'a enfermée dans le sanctuaire...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Voix de {1121}{name:1}
+{ind}Et Sudô y a mis le feu...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Voix de {1121}{name:1}
+{ind}Croyant Maya-nee morte, on a eu peur,
+{ind}chacun a enfoui ce souvenir au fond
+{ind}de son inconscient... et on s'est séparés...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Voix de {1121}{name:1}
+{ind}Et Jun, qui s'en souvenait de travers, est devenu
+{ind}le Joker, manipulé par « lui », pour détruire
+{ind}le monde en échange d'un idéal d'évolution...
+{1107}{clr}{wait}{end}

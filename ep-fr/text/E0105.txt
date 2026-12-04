@@ -1,0 +1,209 @@
+# E0105 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Au moment où la porte s'ouvrait du côté de Kandori,
+il y eut un bruit, comme une balle qui la heurtait.
+Kandori, caché par la porte, restait invisible.
+{clr}{wait}{end}
+
+@1
+L'adrénaline montait, et tout autour de moi
+semblait se dérouler au ralenti.
+{clr}{wait}{end}
+
+@2
+Tout mon corps devint un capteur, mes sens
+s'aiguisèrent : je voyais chaque mouvement
+et entendais chaque son avec netteté.
+{clr}{wait}{end}
+
+@3
+Juste à côté de moi, au coin de mon œil droit,
+il y avait Eikichi à moitié levé, et derrière lui,
+un vigile qui lui braquait une arme sur la tête.
+{clr}{wait}{end}
+
+@4
+Dans le vaste espace devant moi trônait une
+énorme machine en forme de barillet de revolver,
+entourée d'innombrables cuves, comme des éprouvettes,
+pleines d'un sinistre liquide visqueux et noir.
+{clr}{wait}{end}
+
+@5
+Devant la machine, Maya-nee, mon frère et
+les autres étaient encerclés par des vigiles
+qui les tenaient en joue depuis un palier.
+Qu'est-ce que je disais !
+{clr}{wait}{end}
+
+@6
+À voir la disposition, Maya-nee et les autres
+étaient au 3e. Eikichi, moi, Kandori et les
+vigiles étions sur le palier du 4e, qui
+surplombait la salle.
+{clr}{wait}{end}
+
+@7
+Mon corps bougea avant même que je réfléchisse.
+{1107}{clr}{wait}{end}
+
+@8
+En passant près d'Eikichi, je lui flanquai un
+grand coup de pied au derrière vers la porte. Il
+la heurta de plein fouet et roula dans le couloir
+d'où je venais.
+{clr}{wait}{end}
+
+@9
+Du coin de l'œil, je vis la porte se refermer
+sous le choc. Profitant de l'élan du coup de pied,
+je pivotai et tranchai de bas en haut le vigile
+derrière lui.
+{clr}{wait}{end}
+
+@10
+Il paraît que quand plusieurs cibles surgissent
+d'un coup, on hésite un instant sur laquelle
+tirer en premier.
+{clr}{wait}Ce type-là mourut avant d'avoir
+tranché la question.
+{clr}{wait}{end}
+
+@11
+Je me remis aussitôt en garde et me retournai
+vers l'autre côté de la porte : un homme à
+lunettes noires, une cicatrice voyante au visage,
+pointait sur moi un pistolet encore fumant.
+{clr}{wait}{end}
+
+@12
+Loin d'être troublé, il esquissait même un
+léger sourire.
+{clr}{wait}Mélangez cynisme et lassitude, élégance
+et extravagance, talent débordant
+et nihilisme, et vous obtiendrez sans
+doute un homme comme lui.
+{clr}{wait}{end}
+
+@13
+C'était lui, Kandori.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}{1121} !?
+{1107}{clr}{wait}{end}
+
+@15
+D'en bas, mon frère cria mon nom.
+Le temps de ce seul mot, j'aurais pu en abattre
+deux. Faute de mieux, je les poussai d'une
+réplique bien banale.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Fuyez, vite... !
+{1107}{clr}{wait}{end}
+
+@17
+Tous parurent se rappeler ce qu'ils avaient
+à faire. Maya-nee et les autres s'enfuirent
+en hâte, et les vigiles ouvrirent le feu
+tous ensemble.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Kandori{name:1}
+{ind}Hm...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Kandori{name:1}
+{ind}De toute façon, ni eux ni toi
+{ind}n'échapperez à votre destin.
+{ind}N'est-ce pas, garçon « singularité »...?
+{1107}{clr}{wait}{end}
+
+@20
+« Singularité. »
+À ce seul mot, je compris ce qui me liait à cet
+homme. J'avais moi aussi quelque chose à faire.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}{1121}{name:1}
+{ind}Je vois...
+{ind}Toi aussi, tu es sous l'emprise de « lui ».
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}{1121}{name:1}
+{ind}Alors dis-lui ceci...
+{ind}Maya-nee et les autres, je les protégerai !
+{1107}{clr}{wait}{end}
+
+@23
+Cet homme en savait plus que Sudô sur « lui »
+et moi. « Singularité. » Il savait aussi
+quelle fin annonçait ce mot maudit.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Kandori{name:1}
+{ind}Inutile de le lui dire.
+{ind}Il t'entend, comme tu vois.
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}!!
+{1107}{clr}{wait}{end}
+
+@26
+La Persona de Kandori était à l'évidence
+un avatar de « lui ».
+{clr}{wait}{end}
+
+@27
+Comme moi, il avait effacé au maximum la
+présence de sa Persona. Je ne l'avais pas
+remarquée avant de l'avoir sous les yeux.
+{clr}{wait}La colère me gonflait les veines,
+la haine me parcourait tout le corps.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Kandori{name:1}
+{ind}La lune que tu désires tant, sais-tu
+{ind}pourquoi elle brille d'un éclat
+{ind}si beau ?
+{1107}{clr}{wait}{end}
+
+@29
+J'avais chaud.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Kandori{name:1}
+{ind}Pas parce qu'elle reflète le soleil.
+{ind}Parce qu'elle est entourée de ténèbres.
+{ind}Plus elles sont épaisses, plus elle brille.
+{1107}{clr}{wait}{end}
+
+@31
+Ma vue se rétrécit.
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Kandori{name:1}
+{ind}Tôt ou tard, Maya Amano aussi sombrera.
+{ind}Deviens toi aussi un soleil noir.
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}{1121}{name:1}
+{ind}Ooooooooooooooh !
+{1107}{clr}{wait}{end}

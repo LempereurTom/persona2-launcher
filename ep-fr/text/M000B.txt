@@ -1,0 +1,787 @@
+# M000B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Si le Wang Long ne marche pas, je vais faire
+{ind}à l'ancienne : une pièce au tronc et un vœu...
+{ind}« Faites que je rencontre quelqu'un de bien... »
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Divulguer les infos sur le Nouvel Ordre, c'était raté ?
+{ind}Mais à ce moment-là, on n'avait pas le choix...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}T'as entendu la vieille dame ?
+{ind}Il s'est passé quelque chose, ici.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}« Les dieux, on y croit,
+{ind}mais on ne compte pas sur eux »... hein.
+{ind}Quelqu'un disait ça.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Hé, Maya, regarde le ciel, le ciel !
+{ind}On est arrivées, avec toute la ville,
+{ind}dans le monde de l'inconscient collectif ou quoi !?
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Autrefois, on voyait souvent des enfants jouer
+{ind}au sanctuaire... C'est triste, à présent.
+{ind}On ne chérit plus le bon vieux temps.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Divulguer ces infos était une erreur...
+{ind}Ils avaient un coup d'avance sur nous... !
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Cette fois, la caverne d'Araya...
+{ind}Mais que veut-il donc,
+{ind}{1121} ?
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Amano... rentrons vite.
+{ind}Je veux connaître la suite...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Il s'est battu tout seul jusqu'ici...
+{ind}Ça a dû être dur...
+{ind}......
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce qui pousse {1121} à ce point...
+{ind}La culpabilité d'avoir laissé mourir Amano...
+{ind}La rancœur envers l'auteur de cette tragédie...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Non, ce n'est pas ça...
+{ind}Ce qu'il veut vraiment accomplir...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Si possible, j'aimerais montrer à notre père
+{ind}ce que {1121} est devenu.
+{ind}Il serait sûrement rassuré...
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Une résonance... ?
+{ind}Elle a l'air endormie, mais...
+{ind}Ces deux-là auraient aussi une Persona ?
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Tant que j'ai pas réglé mes comptes avec Tatsuzô...
+{ind}mon boulot est pas fini.
+{ind}D'ici là, je reste avec vous.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qui t'arrive ?
+{ind}T'as mauvaise mine.
+{ind}Encore un déjà-vu ?
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Un vrai naïf...
+{ind}{tatsuya} craque devant les histoires émouvantes.
+{ind}Un adulte, comme ça... c'est pitoyable...
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Ce sanctuaire...
+{ind}il est pas un peu bizarre ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Dans un jeu, celui qui rit le premier
+{ind}finit toujours par pleurer.
+{ind}Et lui, il arrête pas de rire.
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}Kandori... et une affaire mystérieuse liée
+{ind}aux Personas... Que ce sanctuaire Araya
+{ind}soit ici n'est peut-être pas un hasard.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}En venant, j'ai aperçu
+{ind}ce qui ressemblait à une grotte...
+{ind}Serait-ce la caverne d'Araya...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Le but de {tatsuya} semble être
+{ind}de vous faire remarquer quelque chose, Amano...
+{ind}Non, de vous le rappeler.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Avez-vous une idée ?
+{ind}Maintenant que j'y suis mêlé,
+{ind}cela m'intéresse aussi un peu.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Mr. Kandori... et une affaire mystérieuse liée
+{ind}aux Personas... Que le sanctuaire Araya
+{ind}soit ici, est-ce un simple hasard ?
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Euh... en venant, j'ai aperçu
+{ind}quelque chose comme une grotte.
+{ind}Serait-ce ce qu'on appelle la caverne d'Araya...
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Ms. Amano, {1121} ne voudrait-il pas
+{ind}que vous vous souveniez de quelque chose ?
+{ind}C'est l'impression que j'ai...
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Dans la caverne d'Araya...
+{ind}on peut tout apprendre.
+{ind}En échange d'un présent précieux...
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}C'est ici que nous... avons rencontré Maya...
+{ind}Ici que tout a commencé, le point
+{ind}qui sépare l'autre côté de celui-ci.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Tatsuzô Sudô lui aussi
+{ind}n'est qu'une marionnette...
+{ind}Le véritable ennemi...
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Oui... tout a commencé dans ce sanctuaire...
+{ind}S'il veut que je passe par ici, j'irai !
+{ind}Je vais en finir avec tout ça !
+{clr}{wait}{end}
+
+@31
+{name:11}Vieille dame{name:1}
+{ind}Moi, je sais pas pourquoi, mais j'avais
+{ind}le sentiment qu'il fallait que je vienne ici.
+{ind}Comme si... quelqu'un avait été là...
+{clr}{wait}{name:11}Vieille dame{name:1}
+{ind}Je suis partie sans rien dire, alors ma fille
+{ind}et mon gendre doivent se faire du souci...
+{ind}Mais ça me travaillait, va savoir pourquoi.
+{clr}{wait}{end}
+
+@32
+{name:11}Vieille dame{name:1}
+{ind}Oui, oui.
+{ind}Je peux faire quelque chose pour toi ?
+{ind}Dis-moi donc.
+{clr}{wait}{end}
+
+@33
+{ind}Que veux-tu ?
+{1208}{0003}Deviner son nom
+Lui parler
+Rien
+{1109}{wait}{end}
+
+@34
+SETSU NISHITANI
+{end}
+
+@35
+{name:11}Vieille dame{name:1}
+{ind}Hein...
+{ind}Jamais entendu un nom pareil...
+{ind}Tu ferais mieux de demander à quelqu'un d'autre.
+{clr}{wait}{end}
+
+@36
+{name:11}Vieille dame{name:1}
+{ind}Oui, oui, c'est bien moi, Setsu Nishitani.
+{ind}Mais est-ce qu'on s'est déjà vues quelque part...
+{ind}Comment tu connais mon nom ?
+{clr}{wait}{end}
+
+@37
+{name:11}Setsu Nishitani{name:1}
+{ind}Ah... on t'a demandé de me retrouver... Je vois.
+{ind}Ma fille et son mari ont dû signaler ma disparition.
+{ind}Je leur ai fait du souci...
+{clr}{wait}{name:11}Setsu Nishitani{name:1}
+{ind}Entendu. Je vais prévenir moi-même ma fille
+{ind}et cette personne qui cherche les gens.
+{ind}Ne t'en fais pas.
+{clr}{wait}{name:11}Setsu Nishitani{name:1}
+{ind}J'en ai pas l'air, mais j'ai un portable, tu sais.
+{ind}Ça ira.
+{clr}{wait}{end}
+
+@38
+{name:11}Vieille dame{name:1}
+{end}
+
+@39
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@40
+{ind}Il paraît qu'il y a des conférences contre
+{ind}la souillure un peu partout, en ce moment.
+{ind}Ma fille m'en a parlé... j'hésite.
+{clr}{wait}{end}
+
+@41
+{name:11}Vieille dame{name:1}
+{end}
+
+@42
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@43
+{ind}Le Torifune, la fin du monde...
+{ind}Il n'y a que des histoires effrayantes en ville...
+{ind}Je suis plus tranquille ici.
+{clr}{wait}{end}
+
+@44
+{name:11}Vieille dame{name:1}
+{end}
+
+@45
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@46
+{ind}Q-qu'est-ce que c'était...
+{ind}U-un tourbillon noir est apparu d'un coup,
+{ind}et il a aspiré les enfants qui étaient là...
+{clr}{wait}{end}
+
+@47
+{name:11}Vieille dame{name:1}
+{end}
+
+@48
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@49
+{ind}C'est étrange...
+{ind}La ville vole dans le ciel,
+{ind}et j'ai l'impression que ce n'est pas la première fois...
+{clr}{wait}{end}
+
+@50
+{name:11}Vieille dame{name:1}
+{end}
+
+@51
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@52
+{ind}V-vous êtes entrés dans le sanctuaire quand ?
+{ind}Pourquoi vous sortez de là d'un coup...
+{ind}Ouh... avec tout ça, je vais avoir de la fièvre...
+{clr}{wait}{end}
+
+@53
+{name:11}Setsu Nishitani{name:1}
+{ind}Ah, c'est vous...
+{ind}Je repensais justement à une vieille histoire...
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Setsu Nishitani{name:1}
+{ind}L'histoire triste d'un samouraï qui châtia
+{ind}le méchant seigneur de cette terre, et d'une
+{ind}princesse... Vous voulez l'entendre ?
+{1107}{clr}{wait}{end}
+
+@55
+{ind}Vous voulez l'entendre ?
+{1208}{0002}Oui, volontiers...
+Non merci... on n'a pas le temps.
+{1109}{wait}{end}
+
+@56
+{name:11}Setsu Nishitani{name:1}
+{ind}Ah bon... dommage.
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}Setsu Nishitani{name:1}
+{ind}Enfin, à votre âge,
+{ind}c'est là que le temps file le plus vite.
+{ind}Vivez sans avoir de regrets.
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Setsu Nishitani{name:1}
+{ind}Il y a longtemps, cette terre était gouvernée
+{ind}par un méchant seigneur, Kiyotada Sumaru. Il
+{ind}tourmentait le peuple par toutes sortes de sorts.
+{1107}{clr}{wait}{end}
+
+@59
+{name:11}Setsu Nishitani{name:1}
+{ind}Son cousin, un jeune samouraï nommé
+{ind}Tatsunoshin, voulut le châtier.
+{1107}{clr}{wait}{end}
+
+@60
+{name:11}Setsu Nishitani{name:1}
+{ind}Mais le seigneur n'était pas un homme ordinaire...
+{ind}Le jeune samouraï, prêt à mourir, entra dans
+{ind}son château. Sans dire adieu à sa princesse...
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Setsu Nishitani{name:1}
+{ind}La princesse, prévenue par le serviteur
+{ind}du samouraï, en eut grand chagrin, et se hâta
+{ind}de rejoindre son bien-aimé.
+{1107}{clr}{wait}{end}
+
+@62
+{name:11}Setsu Nishitani{name:1}
+{ind}Au château, le samouraï et le seigneur se battaient.
+{ind}Et en protégeant le samouraï acculé...
+{ind}la princesse périt, transpercée d'une lance...
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Setsu Nishitani{name:1}
+{ind}Le samouraï châtia le seigneur, mais resta avec
+{ind}la princesse morte dans le château en flammes...
+{ind}Il confia à son fidèle serviteur ses funérailles...
+{1107}{clr}{wait}{end}
+
+@64
+{ind}Il confia à son serviteur ses funérailles...
+{1208}{0002}Euh... le nom de cette princesse...
+Je vois...
+{1109}{wait}{end}
+
+@65
+{name:11}Setsu Nishitani{name:1}
+{ind}{name:13}Maihime Amano{name:1}...
+{ind}On dit que c'était une très belle princesse...
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Setsu Nishitani{name:1}
+{ind}Puisque ce château est apparu,
+{ind}ce n'était donc pas qu'une vieille légende...
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Setsu Nishitani{name:1}
+{ind}Ensuite, le serviteur se fit moine
+{ind}et se retira au mont Katatsumuri...
+{ind}Il s'appelait... Junnosuke Kuroda, je crois...
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Setsu Nishitani{name:1}
+{ind}Puisque ce château est apparu,
+{ind}ce n'était donc pas qu'une vieille légende...
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Jun{name:1}
+{ind}Le Nouvel Ordre...
+{ind}L'homme qui a attaqué le musée des sciences
+{ind}en faisait partie, lui aussi ?
+{clr}{wait}{end}
+
+@70
+{name:11}Jun{name:1}
+{ind}La fin du monde...
+{ind}Pourquoi... j'ai le cœur serré...
+{ind}Quelque chose... d'important, nous...
+{clr}{wait}{end}
+
+@71
+{name:11}Eikichi{name:1}
+{ind}Tiens... toi... qu'est-ce que tu fais ici ?
+{ind}Hein ? Moi ? Moi, je... me baladais...
+{ind}...comme ça...
+{1107}{clr}{wait}{end}
+
+@72
+{name:11}Eikichi{name:1}
+{ind}N'empêche, c'est quoi, ici...
+{ind}Où que je regarde, j'ai l'impression de connaître...
+{ind}C'est ça, une impression de déjà-vu ?
+{clr}{wait}{end}
+
+@73
+{name:11}Eikichi{name:1}
+{ind}C'est quoi, ici...
+{ind}Où que je regarde, j'ai l'impression de connaître...
+{ind}C'est ça, une impression de déjà-vu ?
+{clr}{wait}{end}
+
+@74
+{name:11}Eikichi{name:1}
+{ind}Hein ?
+{clr}{wait}{end}
+
+@75
+{name:11}Eikichi{name:1}
+{ind}......!?
+{clr}{wait}{end}
+
+@76
+{name:11}Eikichi{name:1}
+{ind}Pourquoi ? Encore un déjà-vu ?
+{ind}On s'est jamais vus, pourtant ?
+{ind}Ressaisis-toi, Michel !!
+{clr}{wait}{end}
+
+@77
+{name:11}Eikichi{name:1}
+{ind}Q-quoi, baby ?
+{ind}Tu veux quelque chose au plus beau
+{ind}gosse de Sumaru, le grand Michel ?
+{clr}{wait}{end}
+
+@78
+{name:11}Eikichi Mishina{name:1}
+{ind}{name:9}Élève de 2e année et chef de bande
+{ind}du lycée Kasugayama.
+{ind}On a l'impression de l'avoir déjà vu...{name:1}
+{clr}{wait}{end}
+
+@79
+{name:11}Eikichi{name:1}
+{ind}Hein ? Amano... Maya... ?
+{ind}Ah, alors c'est toi, baby,
+{ind}la journaliste dont parlait Nanjo ?
+{clr}{wait}{end}
+
+@80
+{name:11}Eikichi{name:1}
+{ind}Hmm hmm, je vais pas te mentir, moi aussi,
+{ind}je me suis introduit dans ce labo de recherche.
+{ind}C'est là que j'ai rencontré Nanjo.
+{clr}{wait}{end}
+
+@81
+{name:11}Eikichi{name:1}
+{ind}Bon, si on a pu s'en échapper sains et saufs,
+{ind}c'est grâce à moi, évidemment.
+{ind}Oh, un autographe ? Tu veux un autographe ?
+{clr}{wait}{end}
+
+@82
+{name:11}Eikichi{name:1}
+{ind}Let's Positive Thinking... hein.
+{ind}Enfin, il y a plein de gens qui crient ça
+{ind}en ville, en ce moment, non ? Ça me travaille.
+{1107}{clr}{wait}{end}
+
+@83
+{name:11}Eikichi{name:1}
+{ind}J'ai l'impression que quelqu'un, avant,
+{ind}criait déjà des trucs comme ça...
+{ind}C'était qui, déjà...
+{1107}{clr}{wait}{end}
+
+@84
+{name:11}Eikichi{name:1}
+{ind}Le Torifune... Tori... fu ? ne ?
+{ind}Un bateau-oiseau ?
+{ind}...Non...
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Lisa{name:1}
+{ind}Mlle Amano... les déjà-vu,
+{ind}ça existe vraiment.
+{ind}Moi, j'en ai plein depuis tout à l'heure.
+{clr}{wait}{end}
+
+@86
+{name:11}Lisa{name:1}
+{ind}J'ai comme une grande nostalgie, ici.
+{ind}Ce sanctuaire, ce paysage...
+{ind}Mais pourquoi...
+{clr}{wait}{end}
+
+@87
+{name:11}Lisa{name:1}
+{ind}Le sanctuaire... Araya...
+{ind}A... raya...
+{ind}Pourquoi...
+{clr}{wait}{end}
+
+@88
+{name:11}Lisa{name:1}
+{ind}Hein ?
+{clr}{wait}{end}
+
+@89
+{name:11}Lisa{name:1}
+{ind}......
+{clr}{wait}{end}
+
+@90
+{name:11}Lisa{name:1}
+{ind}S-sorry ya...
+{ind}I-il ressemble à quelqu'un que je connais...
+{ind}Ça m'a surprise... hahaha...
+{clr}{wait}{end}
+
+@91
+{name:11}Lisa{name:1}
+{ind}M-moi, c'est Lisa.
+{ind}Lisa Silverman.
+{ind}Enchantée.
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Lisa Silverman
+{ind}{name:9}Élève de Seven Sisters, membre du
+{ind}groupe d'idoles les Muses. Blanche pure
+{ind}souche, mais née et élevée au Japon.
+{clr}{wait}{end}
+
+@93
+{name:11}Lisa{name:1}
+{ind}Hein ? C'est vous, Mlle Amano ?
+{ind}Ah oui, on m'a parlé de vous.
+{ind}Vous connaissez Elly, c'est ça ?
+{clr}{wait}{end}
+
+@94
+{name:11}Lisa{name:1}
+{ind}J'étais justement à Sumaru TV,
+{ind}et quand ça s'est mal passé,
+{ind}Elly m'a sauvée.
+{clr}{wait}{end}
+
+@95
+{name:11}Lisa{name:1}
+{ind}S'il y a quoi que ce soit, je vous aiderai.
+{ind}J'ai l'air de rien, mais je suis forte en kung-fu !
+{ind}Hiyaaa !! Comme ça.
+{clr}{wait}{end}
+
+@96
+{name:11}Lisa{name:1}
+{ind}Le Nouvel Ordre... le Nouvel Ordre...
+{ind}Le producteur aussi
+{ind}connaissait ce nom, je crois...
+{1107}{clr}{wait}{end}
+
+@97
+{name:11}Lisa{name:1}
+{ind}Un bateau géant sous la ville...
+{ind}C'est bizarre ! C'est pas déjà arrivé, ça ?
+{ind}Parce que... parce que j'en ai l'impression !
+{1107}{clr}{wait}{end}
+
+@98
+{name:11}Lisa{name:1}
+{ind}Mais j'arrive pas à m'en souvenir...
+{ind}Il y a un truc qui me traverse la tête...
+{ind}mais je m'en souviens pas... Pourquoi ?
+{1107}{clr}{wait}{end}
+
+@99
+{name:11}Dai-je-sais-tout{name:1}
+{ind}Grande sœur, tu sais quoi ?
+{ind}Il y a un forgeron légendaire en ville.
+{ind}Ah ! Tu me crois pas, hein !?
+{clr}{wait}{end}
+
+@100
+{name:11}Dai-je-sais-tout{name:1}
+{ind}Mon papa a dit qu'il existait !!
+{ind}Tant pis si tu me crois pas.
+{ind}Je demanderai à la dame de chez Shiraishi !
+{clr}{wait}{end}
+
+@101
+{name:11}Dai-je-sais-tout{name:1}
+{ind}Il va me faire une épée, à moi !
+{ind}...Mais un pistolet, ce serait bien aussi.
+{clr}{wait}{end}
+
+@102
+{name:11}Homme mal fagoté{name:1}
+{ind}Pfff~
+{ind}Le travail de bureau, c'est pas pour moi...
+{clr}{wait}{end}
+
+@103
+{name:11}Homme mal fagoté{name:1}
+{ind}...Oui, qui êtes-vous ?
+{ind}Vous me voulez quelque chose ?
+{clr}{wait}{end}
+
+@104
+{ind}Vous me voulez quelque chose ?
+{1208}{0003}Deviner son nom
+Lui parler
+Rien
+{1109}{wait}{end}
+
+@105
+TAKUMI ASANO
+{end}
+
+@106
+{name:11}Homme mal fagoté{name:1}
+{ind}...Hein ?
+{ind}C'est de moi que vous parlez ?
+{ind}Vous devez me confondre avec quelqu'un.
+{clr}{wait}{end}
+
+@107
+{name:11}Homme mal fagoté{name:1}
+{ind}...Euh, Takumi Asano, c'est bien moi.
+{ind}On s'est déjà rencontrés quelque part ?
+{clr}{wait}{end}
+
+@108
+{name:11}Takumi Asano{name:1}
+{ind}Ah... vous cherchez le forgeron légendaire.
+{ind}C'est vrai, ma famille fabriquait des armes
+{ind}et des armures depuis des générations.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}Mais ça s'est arrêté avec la génération d'avant.
+{ind}À la mort de mon père, j'ai arrêté... Pourquoi ?
+{ind}Parce que ça ne nourrit pas son homme.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}...Premier emploi de bureau, passé 35 ans.
+{ind}C'est dur, le commercial.
+{clr}{wait}{end}
+
+@109
+{name:11}Takumi Asano{name:1}
+{ind}...Désolé, mais je ne peux pas vous aider.
+{ind}Je me suis habitué à la vie de bureau...
+{ind}Regardez ! Ma main ne bouge plus.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}Il me faut du temps pour me rééduquer...
+{ind}Je vous prête ce {name:9}manuscrit secret{name:1}.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}...« Il n'est pas précieux pour vous ? »
+{ind}Ne vous en faites pas. Tout est dans ma tête.
+{ind}Et puis, je n'en ai plus besoin...
+{clr}{wait}{end}
+
+@110
+{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@111
+{name:11}Takumi Asano{name:1}
+{ind}...Ne vous souciez pas du manuscrit.
+{ind}Je n'en ai plus besoin.
+{ind}Montrez-le à un bon artisan, s'il y en a un.
+{clr}{wait}{end}
+
+@112
+{name:11}Takumi Asano{name:1}
+{ind}Tiens ? Il y a quelque chose de bizarre...
+{ind}Mon père était artisan, vraiment ?
+{ind}J'ai l'impression que c'était un employé ordinaire...?
+{clr}{wait}{end}
+
+@113
+{name:11}Homme mal fagoté{name:1}
+{ind}Vous voulez bien m'écouter ?
+{ind}J'ai eu mon premier emploi de bureau passé 35 ans.
+{ind}Eh bien, le commercial, c'est pas facile.
+{clr}{wait}{end}
+
+@114
+{name:11}Homme mal fagoté{name:1}
+{ind}Avant, je travaillais chez moi.
+{ind}En... free-lance, comme on dit ?
+{clr}{wait}{end}
+
+@115
+{name:11}Baofu{name:1}
+{ind}Bon sang, encore ici...
+{ind}Il se renouvelle pas, le type.
+{clr}{wait}{end}
+
+@116
+{name:11}Ulala{name:1}
+{ind}Mais en passant par ici,
+{ind}on peut rentrer en ville quand on veut.
+{ind}C'est pratique, non ?
+{clr}{wait}{end}
+
+@117
+{name:11}Katsuya{name:1}
+{ind}C'est encore son œuvre, non ?
+{ind}À présent, on dirait qu'il nous nargue.
+{ind}Ça m'agace.
+{clr}{wait}{end}
+
+@118
+{name:11}{1121}{name:1}
+{ind}Tout a commencé ici...
+{ind}et tout finira ici...
+{ind}C'est ce qu'il veut dire.
+{clr}{wait}{end}

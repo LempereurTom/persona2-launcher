@@ -1,0 +1,472 @@
+# M005C - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Waouh{067e} Regarde, Maya, une fée, une fée !!
+{ind}C'est la première fois que j'en vois une vraie !!
+{ind}Ça m'émeut. On prend une photo ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Att... elle fait payer ?
+{ind}Mignonne, mais une vraie fée rapace !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Toujours aussi cher, ici.
+{ind}Une petite remise, de temps en temps, non ?
+{ind}Je devrais l'obliger à faire une carte de fidélité.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Q-qu'est-ce que c'est que cette pièce ?
+{ind}Je sens une présence semblable à l'espace de
+{ind}Philémon... C'est aussi un autre monde ?
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Les lieux d'un crime ont toujours
+{ind}une atmosphère particulière.
+{ind}D'où, sans doute, tant d'histoires sinistres.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Sur les lieux du récent meurtre sordide aussi,
+{ind}il circulait ce genre d'histoire... Vraiment,
+{ind}même pour rire, j'aimerais qu'on arrête.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Nécessité fait loi... hein.
+{ind}Mais ce prix est exorbitant...
+{ind}On ne pourrait pas y remédier ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Si l'on puisait l'eau de cette fontaine...
+{ind}Non, impossible de l'avoir sans contrepartie.
+{ind}Elle risquerait de nous dépouiller de tout...
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Je connais pas bien cette pièce non plus.
+{ind}La bestiole qui voltige, c'est la patronne, non ?
+{ind}Va donc lui demander.
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Une fée radine, un démon bavard...
+{ind}À force de voir des énergumènes pareils,
+{ind}les histoires de fantômes paraissent bidon, non ?
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Mais y a une histoire qui fait vraiment peur.
+{ind}Quand je l'ai entendue, même moi, j'ai frissonné.
+{ind}Bah, je te la raconterai un jour, si ça me dit.
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Une fée obsédée par l'argent... hein.
+{ind}Hmph, ça fait pas rêver.
+{ind}Les légendes, c'est que des fantasmes, au fond...
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Elle apparaît vraiment partout, cette rapace.
+{ind}Si elle pouvait nous transporter avec
+{ind}ce pouvoir, ce serait pas mal.
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}Bah, ça coûterait sûrement
+{ind}plus cher qu'un taxi de nuit.
+{clr}{wait}{end}
+
+@14
+{name:11}Nanjo{name:1}
+{ind}...Encore elle...
+{ind}Comment fait-elle pour installer une fontaine
+{ind}partout où l'on va ? Plus mobile que nous...
+{clr}{wait}{end}
+
+@15
+{name:11}Nanjo{name:1}
+{ind}Nous avons eu bien du mal avec cette fée...
+{ind}Elle a un peu grandi, mais sa cupidité est intacte.
+{ind}Combien lui faut-il pour être satisfaite ?
+{clr}{wait}{end}
+
+@16
+{name:11}Nanjo{name:1}
+{ind}Jusqu'à quand vais-je la croiser...
+{ind}Si jamais elle me prend pour cible,
+{ind}elle pourrait ruiner tout le groupe Nanjo...
+{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}Il ne faut pas se fier aux apparences.
+{ind}Sous son joli minois, c'est une vraie rapace.
+{end}
+
+@18
+{ind}Jamais je n'aurais cru la revoir...
+{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Même si nous sommes gravement blessés,
+{ind}sans argent, elle ne nous soigne pas.
+{ind}Les démons sont plus compréhensifs.
+{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Quand pourra-t-elle donc rentrer chez elle...
+{ind}Si elle partait, une fée au cœur pur
+{ind}viendrait peut-être à sa place ?
+{clr}{wait}{end}
+
+@21
+{name:11}{1121}{name:1}
+{ind}La voilà...
+{ind}La fée rapace...
+{ind}Toujours la même de « ce côté »... hein.
+{clr}{wait}{end}
+
+@22
+{name:11}{1121}{name:1}
+{ind}La voilà...
+{ind}La fée rapace...
+{ind}Toujours la même de « ce côté »... hein.
+{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Le jour viendra-t-il où cette fée fera une vraie
+{ind}bonne action ? Peut-être qu'elle ne s'en rend pas
+{ind}compte, faute qu'on le lui ait dit ?
+{clr}{wait}{name:11}{1121}{name:1}
+{ind}...Faudrait-il le lui dire ?
+{clr}{wait}{end}
+
+@24
+{name:11}Makimura{name:1}
+{ind}Oh ? Elle est mignonne, cette fée...
+{ind}Rencontrer une fille pareille ici{067e}
+{ind}Je vais l'aborder tout à l'heure.
+{clr}{wait}{end}
+
+@25
+{name:11}Eikichi{name:1}
+{ind}Pourquoi...
+{ind}Cette fée... j'ai l'impression de l'avoir déjà vue...
+{ind}Comme si j'en avais drôlement bavé...
+{clr}{wait}{end}
+
+@26
+{name:11}Trish{name:1}
+{ind}Dans la vie, c'est give and take !
+{ind}...Oh ! T'es nouveau, peut-être ?{1107}{clr}{wait}{end}
+
+@27
+{name:11}Trish{name:1}
+{ind}Alors je me présente. Moi, c'est Trish.
+{ind}La fée qui garde cette fontaine de soins.
+{ind}Je soigne vos corps blessés.{1107}{clr}{wait}{end}
+
+@28
+{name:11}Trish{name:9}
+{ind}Une fée rapace, obsédée par l'argent.
+{ind}Bannie du monde des fées, elle ne peut
+{ind}y retourner qu'après une bonne action...{name:1}{1107}{clr}{wait}{end}
+
+@29
+{name:11}Trish{name:1}
+{ind}Pas gratuitement, bien sûr. Dans la vie,
+{ind}c'est give and take !
+{ind}Avec de l'argent, je recover tout !{1107}{clr}{wait}{end}
+
+@30
+{name:11}Trish{name:1}
+{ind}Hi ! Bienvenuuue !!
+{ind}T'arrives au nice timing !!
+{ind}En fait, j'ai lancé un nouveau business !
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Trish{name:1}
+{ind}Son nom : Trish Ice !!
+{ind}Super sweet !!
+{ind}Et delicious !!
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Trish{name:1}
+{ind}Une fois goûtée, impossible d'arrêter !
+{ind}C'est vrai !!
+{ind}Mange-en plein, jusqu'au mal de tête{067e}
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Trish{name:1}
+{ind}Fiou...
+{ind}En fait... j'ai des regrets.
+{ind}Et ce que je regrette, c'est les prix.
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Trish{name:1}
+{ind}Les prix d'ici sont bizarres, hein ?
+{ind}C'est pas normal, franchement.
+{ind}Pourquoi ils étaient si...
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Trish{name:1}
+{ind}Bas... !
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Trish{name:1}
+{ind}Amener la fontaine ici, c'était galère,
+{ind}et à ce prix-là, c'est carrément bradé.
+{ind}Je regrette à mort.
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Trish{name:1}
+{ind}Désormais, je vais vivre en vraie commerçante !
+{ind}C'est ça, l'esprit de Trish, non ?
+{ind}Moi aussi, je trouve{067e}
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Trish{name:1}
+{ind}Fiou...
+{ind}En fait... j'ai des regrets.
+{ind}Et ce que je regrette, c'est les prix.
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Trish{name:1}
+{ind}Les prix d'ici sont bizarres, hein ?
+{ind}C'est pas normal, franchement.
+{ind}Pourquoi ils étaient si...
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Trish{name:1}
+{ind}Hauts... !
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Trish{name:1}
+{ind}Sans bonne action, je rentre pas chez les fées...
+{ind}Oui... c'est plus le moment d'être rapace.
+{ind}Je vais baisser les prix.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Trish{name:1}
+{ind}...Mais...
+{ind}juste un petit peu.
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Trish{name:1}
+{ind}Dans la vie, c'est give and take !
+{ind}Avec de l'argent, je recover tout !
+{end}
+
+@44
+{name:11}Trish{name:1}
+{ind}Qu'est-ce qu'il te faut ?
+{1208}{0004}Se faire soigner
+Parler à Trish
+Rien
+Sortir
+{1109}{wait}{end}
+
+@45
+{name:11}Trish{name:1}
+{ind}Ouais, tu veux savoir quoi ?
+{1208}{0002}Bavarder
+La fontaine de soins
+{1109}{wait}{end}
+
+@46
+{name:11}Trish{name:1}
+{ind}Qu'est-ce qu'il te faut ?
+{1208}{0005}Se faire soigner
+Manger
+Parler à Trish
+Rien
+Sortir
+{1109}{wait}{end}
+
+@47
+{name:11}Trish{name:1}
+{ind}Ouais, tu veux savoir quoi ?
+{1208}{0002}Bavarder
+La fontaine de soins
+{1109}{wait}{end}
+
+@48
+{name:11}Trish{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi tout, tout{067e}
+{1208}{0007}Se faire soigner
+Parler à Trish
+Rien
+Sortir
+{1109}{wait}{end}
+
+@49
+{name:11}Trish{name:1}
+{ind}Ouais, tu veux savoir quoi ?
+{1208}{0002}Bavarder
+La fontaine de soins
+{1109}{wait}{end}
+
+@50
+{name:11}Trish{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi tout, tout{067e}
+{1208}{0007}Se faire soigner
+Manger
+Parler à Trish
+Rien
+Sortir
+{1109}{wait}{end}
+
+@51
+{name:11}Trish{name:1}
+{ind}Ouais, tu veux savoir quoi ?
+{1208}{0002}Bavarder
+La fontaine de soins
+{1109}{wait}{end}
+
+@52
+{name:11}Trish{name:1}
+{ind}Dehors, c'est dangerous !
+{ind}Une seconde d'inattention, une blessure à vie.
+{ind}Alors pas de radinerie : recover à fond !{1107}{clr}{wait}{end}
+
+@53
+{name:11}Trish{name:1}
+{ind}Allez, bobo, bobo, envole-toi~{067e}
+{ind}...Mais vous êtes tous en pleine forme !
+{ind}Je peux rien soigner, là~ !!{1107}{clr}{wait}{end}
+
+@54
+{name:11}Trish{name:1}
+{ind}OK !!
+{ind}Alors, au cours actuel des soins...
+{ind}Ça fera \{120e}{0005} !
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Trish{name:1}
+{ind}Tu te fais soigner, hein ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@56
+{name:11}Trish{name:1}
+{ind}Tch, tu joues les durs.
+{ind}Crève, si ça te chante.
+{ind}Ou plutôt, crève, radin !{1107}{clr}{wait}{end}
+
+@57
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@58
+{name:9}{1121} est soigné.{name:1}{clr}{wait}{end}
+
+@59
+{name:11}Trish{name:1}
+{ind}Allez, bobo, bobo, envole-toi~{067e}
+{ind}...Mais t'as pas assez d'argent !
+{ind}Reviens plus tard !!{1107}{clr}{wait}{end}
+
+@60
+{name:11}Trish{name:1}
+{ind}C'est parti~ !
+{ind}Bobo, bobo, envole-toi~ !
+{ind}Pirororo~{067e}{1107}{clr}{wait}{end}
+
+@61
+{name:11}Trish{name:1}
+{ind}Alors, reviens vite !
+{ind}Je t'attends.
+{ind}Bye-bye !{1107}{clr}{wait}{end}
+
+@62
+{name:11}Trish{name:1}
+{ind}Qu'est-ce que tu veux savoir ?
+{1208}{0003}Les soins
+{1428}{0001}{063f}{0000}Manger
+Rien
+{1109}{wait}{end}
+
+@63
+{name:11}Trish{name:1}
+{ind}OK ! Les soins, c'est ça ?
+{ind}Choisis « Se faire soigner » : je rends PV et PM,
+{ind}et je guéris les altérations comme le poison.
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Mes tarifs suivent le cours des soins, mais
+{ind}je soigne tout le monde d'un coup, alors à la
+{ind}longue, tu fais des économies.
+{clr}{wait}{end}
+
+@64
+{name:11}Trish{name:1}
+{ind}OK ! Je t'explique « Manger » !
+{ind}Choisis « Manger » ici, et je te
+{ind}régale d'une glace super delicious !
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Évidemment, c'est payant{08d5}{08d5}
+{ind}Et quand tu manges la glace...
+{ind}ta puissance augmente un moment !
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Génial, non ? T'as envie d'en manger
+{ind}tout le temps, hein ? Au fait,
+{ind}l'effet dépend de la glace,
+{clr}{wait}{name:11}Trish{name:1}
+{ind}alors goûte-les toutes. Mais pas de
+{ind}nouvelle glace tant que l'effet
+{ind}de la précédente n'est pas fini.
+{clr}{wait}{end}
+
+@65
+Erreur : je ne sais pas d'où je viens...
+{end}
+
+@66
+{name:11}Trish{name:1}
+{ind}Cette glace, je te la sers pour \{120e}{0000}
+{ind}Tu la manges ici ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

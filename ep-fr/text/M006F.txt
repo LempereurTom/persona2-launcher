@@ -1,0 +1,88 @@
+# M006F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{clr}{wait}{end}
+
+@1
+{name:11}Igor{name:1}
+{ind}Désirez-vous autre chose ?
+{clr}{wait}{end}
+
+@2
+{name:11}Igor{name:1}
+Données de conversation
+{clr}{wait}{end}
+
+@3
+{name:11}Igor{name:1}
+Message d'adieu{clr}{wait}{end}
+
+@4
+{name:11}Peintre démoniaque{name:1}
+{ind}Les cartes de tarot sont le reflet du cœur.
+{ind}Et le cœur gouverne le destin.
+{ind}Voulez-vous que je peigne quelque chose ?{clr}{wait}{end}
+
+@5
+{name:11}Peintre démoniaque{name:1}
+Données de conversation
+{clr}{wait}{end}
+
+@6
+{name:11}Peintre démoniaque{name:1}
+Message d'adieu{clr}{wait}{end}
+
+@7
+Quelle explication lire ?
+{1208}{0004}Bases de l'invocation
+Invoquer / Renvoyer
+{1428}{0001}{0a0c}{0000}Mutation
+Quitter
+{1109}{wait}{end}
+
+@8
+En construction
+{clr}{wait}{end}
+
+@9
+En construction
+{clr}{wait}{end}
+
+@10
+En construction
+{clr}{wait}{end}
+
+@11
+Quelle explication lire ?
+{1208}{0003}Commande
+Tarot gratuit
+Quitter
+{1109}{wait}{end}
+
+@12
+En construction
+{clr}{wait}{end}
+
+@13
+En construction
+{clr}{wait}{end}
+
+@14
+En construction
+{clr}{wait}{end}
+
+@15
+Activer/désactiver les BIT
+{1208}{0005}Toutes les rumeurs
+Certaines rumeurs
+{0785}{00a3}{00b3}{01cb}{01cc}
+Argent
+Quitter
+{1109}{wait}{end}
+
+@16
+Données de conversation
+{clr}{wait}{end}

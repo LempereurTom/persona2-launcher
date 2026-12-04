@@ -1,0 +1,137 @@
+# E00C8 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nanjô{name:1}
+{ind}Franchement...
+{end}
+
+@1
+{ind}Ils ne connaissent pas le mot "ponctualité" ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Elly{name:1}
+{ind}Hi hi... Ne vous en faites pas, ils arrivent bientôt.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Elly{name:1}
+{ind}D'ailleurs...
+{end}
+
+@4
+{ind}J'ai lu votre article d'économie, Kei.
+{ind}Il était remarquable.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Nanjô{name:1}
+{ind}Hmph, évidemment...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Nanjô{name:1}
+{ind}Mais... si nous pouvons être ainsi,
+{ind}c'est grâce à lui...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Elly{name:1}
+{ind}C'est... ironique...
+{end}
+
+@8
+{ind}Il est toujours le même... mais ne se rappelle rien...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Nanjô{name:1}
+{ind}Jun Kashihara et les autres... aussi...
+{end}
+
+@10
+{ind}Ne pas se souvenir, c'est ce qui protège ce monde...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Elly{name:1}
+{ind}Dites... Kei...
+{end}
+
+@12
+{ind}Lui... eux... ont-ils vraiment tout oublié...?
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Nanjô{name:1}
+{ind}Qui sait...
+{ind}Mais deux choses, au moins, sont certaines...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nanjô{name:1}
+{ind}Prier pour autrui n'a rien de mal.
+{ind}Et... nous avons le devoir de bien guider ce monde...
+{ind}Ce monde qu'il a protégé...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}C'est vrai...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Brown{name:1}
+{ind}Yo~ !
+{ind}J'ai vu la couverture, Elly !
+{end}
+
+@17
+{ind}Trop fort~
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Yukino{name:1}
+{ind}Shunsuke aussi a dit que tu avais un beau sourire.
+{end}
+
+@19
+{ind}Te voilà une vraie pro, Eriko !
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Maki{name:1}
+{ind}Encore une nouvelle~ !
+{end}
+
+@21
+{ind}Kido se marie, paraît-il !!
+{end}
+
+@22
+{ind}Et elle est super belle ! Félicitations~ !!
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Reiji{name:1}
+{ind}B-bah, sa famille à lui s'est éteinte...
+{end}
+
+@24
+{ind}E-et puis, l'enfant... j'ai déjà choisi son nom... !
+{end}
+
+@25
+{ind}Si c'est un garçon, Takatsukasa... Beau nom, hein !?
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Nanjô{name:1}
+{ind}Oui... c'est un beau nom...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Elly/Maki{name:1}
+{ind}Bon retour...
+{1107}{clr}{wait}{end}

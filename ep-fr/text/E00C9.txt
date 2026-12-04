@@ -1,0 +1,196 @@
+# E00C9 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Jun{name:1}
+{ind}Que fait le Chef ici...?
+{clr}{wait}{end}
+
+@1
+{name:11}Eikichi{name:1}
+{ind}J'en sais rien...
+{ind}J'ai juste l'impression d'avoir laissé ici
+{ind}un souvenir très précieux...
+{clr}{wait}{end}
+
+@2
+{name:11}Jun{name:1}
+{ind}Moi aussi...
+{clr}{wait}{end}
+
+@3
+{name:11}Lisa{name:1}
+{ind}Vous aussi...
+{clr}{wait}{end}
+
+@4
+{name:11}Lisa{name:1}
+{ind}C'est... drôlement triste...
+{clr}{wait}{end}
+
+@5
+{name:11}Eikichi{name:1}
+{ind}Ouais...
+{clr}{wait}{end}
+
+@6
+{name:11}Jun{name:1}
+{ind}C'est... vraiment triste...
+{clr}{wait}{end}
+
+@7
+{name:11}Eikichi{name:1}
+{ind}C'était... c'était vraiment ce qu'il fallait faire !?
+{ind}Jouer les héros tout seul... c'est trop facile...
+{end}
+
+@8
+{ind}Hgn... {1122}...
+{clr}{wait}{end}
+
+@9
+{name:11}Jun{name:1}
+{ind}Qu'y a-t-il, Chef...?
+{ind}Tu... pleures...?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Eikichi{name:1}
+{ind}C-c'est rien...
+{ind}J'ai juste... oublié un truc ici...
+{end}
+
+@11
+{ind}Ju... senpai... qu'est-ce que vous faites là...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Jun{name:1}
+{ind}Moi aussi...
+{ind}J'ai l'impression d'avoir oublié ici
+{ind}quelque chose d'important...
+{clr}{wait}{end}
+
+@13
+{name:11}Lisa{name:1}
+{ind}Vous aussi...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Lisa{name:1}
+{ind}C'est... drôlement triste...
+{clr}{wait}{end}
+
+@15
+{name:11}Eikichi{name:1}
+{ind}Ou... ais...
+{clr}{wait}{end}
+
+@16
+{name:11}Jun{name:1}
+{ind}C'est... vraiment triste...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Eikichi{name:1}
+{ind}...Eux, je les protégerai, {1122}...
+{ind}Alors... alors... sois... tranquille...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Lisa{name:1}
+{ind}Snif... {1121}...
+{ind}C'était vraiment... ce qu'il fallait faire...?
+{ind}Jouer les héros tout seul... c'est trop facile...
+{clr}{wait}{end}
+
+@19
+{name:11}Jun{name:1}
+{ind}Qu'y a-t-il...?
+{ind}Tu... pleures...?
+{clr}{wait}{end}
+
+@20
+{name:11}Lisa{name:1}
+{ind}C-c'est rien...
+{ind}J'ai juste... oublié un truc ici...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Jun{name:1}
+{ind}Moi aussi...
+{ind}J'ai l'impression d'avoir oublié ici
+{ind}quelque chose d'important...
+{clr}{wait}{end}
+
+@22
+{name:11}Eikichi{name:1}
+{ind}Vous aussi...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Eikichi{name:1}
+{ind}C'est... sacrément triste...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Jun{name:1}
+{ind}Oui... c'est triste...
+{clr}{wait}{end}
+
+@25
+{name:11}Lisa{name:1}
+{ind}Snif... !
+{ind}Je... vais m'accrocher... !
+{ind}Je pleurerai... pas...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Eikichi{name:1}
+{ind}C'était... c'était vraiment ce qu'il fallait faire !?
+{ind}Hgn... {1122}...
+{clr}{wait}{end}
+
+@27
+{name:11}Lisa{name:1}
+{ind}Snif... {1121}...
+{ind}Jouer les héros tout seul... c'est trop facile...
+{clr}{wait}{end}
+
+@28
+{name:11}Jun{name:1}
+{ind}Qu'y a-t-il, vous deux...?
+{ind}Vous pleurez...?
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Eikichi{name:1}
+{ind}C-c'est rien...
+{ind}J'ai juste... oublié un truc ici...
+{ind}Ju... senpai... qu'est-ce que vous faites là...
+{clr}{wait}{end}
+
+@30
+{name:11}Jun{name:1}
+{ind}Moi aussi...
+{ind}J'ai l'impression d'avoir oublié ici
+{ind}quelque chose d'important...
+{clr}{wait}{end}
+
+@31
+{name:11}Jun{name:1}
+{ind}C'est... vraiment triste...
+{clr}{wait}{end}
+
+@32
+{name:11}Eikichi{name:1}
+{ind}O-ouais...
+{ind}Hgn...
+{clr}{wait}{end}
+
+@33
+{name:11}Lisa{name:1}
+{ind}Snif... !
+{ind}Je... vais m'accrocher... !
+{ind}Je pleurerai... pas...
+{1107}{clr}{wait}{end}

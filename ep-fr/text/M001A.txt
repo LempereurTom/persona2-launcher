@@ -1,0 +1,421 @@
+# M001A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Il t'a pas dit qu'il avait une villa à l'étranger ?
+{ind}Le crois pas, c'est que des bobards.
+{ind}Il se faisait juste bronzer ici pour faire illusion.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Le secret pour juger un homme ! Ses chaussures !
+{end}
+
+@3
+{ind}Chaussures sales ou bon marché : même si le reste
+{ind}est bien, c'est un nul. Faites gaffe, hein !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Ce gars-là, on doit pouvoir
+{ind}lui pomper un paquet de souillures.
+{ind}Je l'emmène à la conférence, tiens ?
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Au fait, on m'avait parlé d'un salon de bronzage
+{ind}qui guérirait blessures et maladies...
+{ind}C'était donc ici.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Enfin... quelle qu'en soit la raison,
+{ind}si la rumeur a couru, c'est que c'est vrai.
+{ind}Même si tout ça reste absurde...
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}La fille au teint pâle... elle est lycéenne, non ?
+{ind}Elle a le droit d'être ici à une heure pareille ?
+{ind}Ce n'est pas mon secteur, mais je vais prévenir.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Mais... même s'il est possible de récolter les souillures,
+{ind}à quoi comptent-ils les utiliser...
+{ind}Quel pouvoir ont donc les souillures ?
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Ce Makimura et le patron d'ici...
+{ind}Ils se ressemblent, tu trouves pas ?
+{ind}Celui-là aussi, des femmes doivent lui en vouloir.
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}On parie ?
+{ind}Serizawa va encore se faire avoir par un homme ?
+{ind}Moi, je parie que oui.
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Les rumeurs deviennent bien réalité.
+{ind}Que les souillures humaines aient un pouvoir spécial,
+{ind}ça m'étonnerait pas. Pour quoi faire, je sais pas.
+{clr}{wait}{end}
+
+@12
+{name:11}Nanjo{name:1}
+{ind}Jadis, on disait qu'un teint clair efface les défauts,
+{ind}on préférait les femmes à la peau blanche...
+{ind}Mais plus maintenant, semble-t-il.
+{clr}{wait}{end}
+
+@13
+{name:11}Nanjo{name:1}
+{ind}Ils savent que nous existons.
+{ind}Ces conférences trahissent-elles leur nervosité...
+{ind}ou bien ne nous ont-ils jamais prêté attention...
+{clr}{wait}{end}
+
+@14
+{name:11}Elly{name:1}
+{ind}Un peu de soleil, c'est très bon pour le corps.
+{ind}À l'étranger, beaucoup d'hôpitaux
+{ind}utilisent le bain de soleil comme traitement.
+{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}La machine à séparer les souillures vue par Kei...
+{ind}Serait-ce donc un appareil qui arrache
+{ind}leur PERSONA aux humains...
+{clr}{wait}{end}
+
+@16
+{name:11}Makimura{name:1}
+{ind}Ah... au fait.
+{ind}Les voyages à l'étranger, ça te tente ?
+{ind}Si tu veux, je t'invite dans ma villa.
+{clr}{wait}{end}
+
+@17
+{name:11}Makimura{name:1}
+{ind}...Alors... alors aide-moi, s'il te plaît !
+{ind}Ulala va me tuer~
+{clr}{wait}{end}
+
+@18
+{name:11}Frérot{name:1}
+{ind}Hello, ça gaze ? Je suis canon, hein ?
+{ind}Bienvenue au Bikini Line{067e}
+{clr}{wait}{end}
+
+@19
+{name:11}Frérot{name:1}
+{ind}Oh là... qu'est-ce que c'est que ce cœur qui bat~
+{ind}On est peut-être faits l'un pour l'autre~
+{ind}Faut que je te fasse un prix, alors~
+{clr}{wait}{end}
+
+@20
+{name:11}Frérot{name:1}
+{ind}Alors, quelle formule aujourd'hui~ ?
+{1208}{0004}Recevoir des soins
+Parler au Frérot
+Rien
+Sortir
+{1109}{wait}{end}
+
+@21
+{name:11}Frérot{name:1}
+{ind}Ah ouais ? On parle de quoi~ ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@22
+{name:11}Frérot{name:1}
+{ind}Alors, autre chose ?
+{ind}Dis-moi, dis-moi, vas-y !
+{ind}Je suis du genre très attentionné.
+{clr}{wait}{end}
+
+@23
+{name:11}Frérot{name:1}
+{ind}On dit que les UV, c'est mauvais pour
+{ind}la peau, mais nous, on utilise une lumière
+{ind}spéciale. Aucun problème.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Non seulement ça bronze, mais en plus
+{ind}ça rend vraiment en forme. Blessure
+{ind}ou maladie, hop, envolée...
+{clr}{wait}{end}
+
+@24
+{name:11}Frérot{name:1}
+{ind}Hein ? Pourquoi je vais pas à la conférence ?
+{ind}Tout va bien... !
+{ind}Parce que j'ai pas de souillures.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Si honnête, si innocent !
+{ind}Pur, timide et délicat... Quelle
+{ind}souillure je pourrais bien avoir ?
+{clr}{wait}{end}
+
+@25
+{name:11}Frérot{name:1}
+{ind}Ooh~ tu pars déjà ?
+{ind}Je suis triste... tout triste, moi.
+{ind}Alors reviens, hein~
+{clr}{wait}{end}
+
+@26
+{name:11}Frérot{name:1}
+{ind}Ben ? Vous avez tous l'air en forme~
+{ind}Avec notre lumière, vous seriez trop en forme,
+{ind}la cata. Vaut mieux laisser tomber, non ?
+{clr}{wait}{end}
+
+@27
+{name:11}Frérot{name:1}
+{ind}Alors... tarif spécial rien que pour toi.
+{ind}3000 yens, ça ira.
+{clr}{wait}{end}
+
+@28
+{name:11}Frérot{name:1}
+{ind}Hmm, toi qui es faite pour moi,
+{ind}je peux pas te faire payer.
+{ind}Alors moitié prix, 1500 yens.
+{clr}{wait}{end}
+
+@29
+{name:11}Frérot{name:1}
+{ind}Tu te fais soigner, évidemment ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@30
+{name:11}Frérot{name:1}
+{ind}Quoi~ ? T'es sûre ? Les soins,
+{ind}ce serait vraiment mieux d'en profiter~
+{ind}Je suis triste~
+{clr}{wait}{end}
+
+@31
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@32
+{name:11}Frérot{name:1}
+{ind}Oh là là là ?
+{ind}T'as pas assez d'argent, on dirait.
+{ind}Dommage~
+{clr}{wait}{end}
+
+@33
+{name:11}Frérot{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi, dis-moi, vas-y !
+{ind}Je suis à ton service.
+{1208}{0004}Recevoir des soins
+Parler au Frérot
+Rien
+Sortir
+{1109}{wait}{end}
+
+@34
+{name:11}Frérot{name:1}
+{ind}Ah ouais ? On parle de quoi~ ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@35
+{name:11}Frérot{name:1}
+{ind}Youhou !! Guidez nos petites chattes...
+{ind}euh, nos {120e}{0001}clients !
+{ind}Faites dorer le corps et l'âme !
+{clr}{wait}{end}
+
+@36
+{name:11}Frérot{name:1}
+{ind}Guidez nos {120e}{0001} petites chattes et nos {120e}{0002} gars.
+{ind}Faites dorer le corps et l'âme !
+{clr}{wait}{end}
+
+@37
+{name:11}Fille au teint pâle{name:1}
+{ind}Le Zodiac, genre, y a la mafia,
+{ind}c'est une rumeur, mais trop chaud, quoi.
+{ind}Mais un casino secret, genre, ça me branche trop.
+{clr}{wait}{end}
+
+@38
+{name:11}Fille au teint pâle{name:1}
+{ind}Moi aussi, genre, je veux un mec comme les autres,
+{ind}et puis, genre, j'ai le teint trop pâle,
+{ind}alors je viens ici, quoi.
+{clr}{wait}{end}
+
+@39
+{name:11}Fille au teint pâle{name:1}
+{ind}Les souillures, c'est chaud, mais
+{ind}à la conférence, on voit Ginji, non ?
+{ind}Ça, ça me branche plus.
+{clr}{wait}{end}
+
+@40
+{name:11}Femme impassible{name:1}
+{ind}Grrr... franchement, celui-là !
+{ind}Dès qu'une cliente arrive, il fait le joli cœur !
+{ind}Alors qu'il disait que j'étais la meilleure, grrr...
+{clr}{wait}{end}
+
+@41
+{name:11}Femme impassible{name:1}
+{ind}Hé, ça fait un moment que vous me fixez !
+{ind}Quoi ! Qu'est-ce qu'il y a !?
+{ind}Vous me voulez quelque chose ?
+{clr}{wait}{end}
+
+@42
+{ind}Si vous voulez quelque chose, dites-le vite !
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@43
+JUNKO IKEDA
+{end}
+
+@44
+{name:11}Femme impassible{name:1}
+{ind}Hein ? C'est qui, ça ?
+{ind}Si vous cherchez quelqu'un, demandez à d'autres.
+{ind}J'ai pas que ça à faire.
+{clr}{wait}{end}
+
+@45
+{name:11}Femme impassible{name:1}
+{ind}Hein ? Comment vous connaissez mon nom ?
+{ind}At... attendez, c'est flippant...
+{ind}Vous êtes qui, vous ?
+{clr}{wait}{end}
+
+@46
+{name:11}Junko Ikeda{name:1}
+{ind}Chercher quelqu'un... mais...
+{ind}Ça veut dire qu'on me recherche ?
+{ind}Mais... pourquoi ?
+{clr}{wait}{name:11}Junko Ikeda{name:1}
+{ind}B-Bon, d'accord.
+{ind}Je n'ai qu'à demander au Man Searcher.
+{ind}Je lui parlerai de vous aussi.
+{clr}{wait}{name:11}Junko Ikeda{name:1}
+{ind}Mais comment vous avez su que j'étais ici...
+{ind}C'était dur de me trouver ?
+{ind}Bon, merci quand même.
+{clr}{wait}{end}
+
+@47
+{name:11}Femme impassible{name:1}
+{end}
+
+@48
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@49
+{ind}Le patron dit qu'il était joueur de tennis
+{ind}et qu'il a même fait les championnats lycéens,
+{ind}mais vu sa carrure ? Encore des salades.
+{clr}{wait}{end}
+
+@50
+{name:11}Femme impassible{name:1}
+{end}
+
+@51
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@52
+{ind}L'autre jour aussi, il racontait qu'ici, une lumière
+{ind}spéciale guérissait maladies et blessures.
+{ind}Et les lycéennes qui gobent ça, franchement...
+{clr}{wait}{end}
+
+@53
+{name:11}Femme impassible{name:1}
+{end}
+
+@54
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@55
+{ind}Au fait, la fille au teint pâle là-bas
+{ind}est folle du patron.
+{ind}Pourvu qu'il la mène pas en bateau, encore.
+{clr}{wait}{end}
+
+@56
+{name:11}Femme impassible{name:1}
+{end}
+
+@57
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@58
+{ind}Au fond, le monde n'est qu'une suite de tromperies.
+{ind}L'homme trompe la femme, la femme trompe l'homme...
+{ind}L'amour, c'est pas aussi beau que le mot.
+{clr}{wait}{end}
+
+@59
+{name:11}Femme impassible{name:1}
+{end}
+
+@60
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@61
+{ind}Il a du culot, le patron...
+{ind}Après tous les bobards qu'il a racontés,
+{ind}il dit qu'il a pas de souillures !
+{clr}{wait}{end}
+
+@62
+{name:11}Frérot{name:1}
+{ind}Ouais, je t'explique comment ça marche.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Choisis « Recevoir des soins », et nos cabines
+{ind}te rendent tes PV et tes SP, et soignent
+{ind}en prime les altérations comme le poison.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Ouais, c'est un peu cher, mais comme ça
+{ind}soigne tout le groupe, au final, c'est moins cher.
+{clr}{wait}{end}

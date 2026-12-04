@@ -1,0 +1,63 @@
+# E0087 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Kandori{name:1}
+{ind}Superbe...
+{ind}Mais pour qui l'ombre a séduit,
+{ind}échapper à ses tentacules... n'est pas facile...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Kandori{name:1}
+{ind}Saurez-vous... briser la chaîne du destin ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}C'est pour ça que je suis venu...
+{end}
+
+@3
+{ind}Pour que pareille tristesse n'arrive plus jamais...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Kandori{name:1}
+{ind}Hm...{1205}{001e}
+{end}
+
+@5
+{ind}Partez vite... !
+{ind}Ici aussi, tout va s'effondrer...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Elly{name:1}
+{ind}Venez avec nous... !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nanjô{name:1}
+{ind}Viens avec nous... !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Kandori{name:1}
+{ind}Ne me fais pas... vivre davantage dans la honte...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Chizuru{name:1}
+{ind}Vous vouliez entendre... ces mots du garçon... ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Kandori{name:1}
+{ind}Pardon de t'avoir entraînée là-dedans...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Chizuru{name:1}
+{ind}Non... J'ai connu l'amour, cela me suffit...
+{1107}{clr}{wait}{end}

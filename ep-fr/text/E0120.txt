@@ -1,0 +1,321 @@
+# E0120 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour était assis un puissant
+messager sans visage, abominable et terrifiant.{name:1}
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Kyaaaaaah !!
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Dans un temple antique dressé au seuil d'un
+{ind}abîme cosmique, grouillant et rampant en cercles
+{ind}sous une forme effroyable...
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}lançant sans fin un rire terrible dans le
+{ind}vide, un dieu monstrueux à la forme
+{ind}innommable...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}C'est d'une horreur blasphématoiiiiiiiiire !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Maya{name:1}
+{ind}......!
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}C'est lui... !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Maya Amano, {1121} {tatsuya}.
+{ind}Vous deux, vous devez savoir
+{ind}ce qu'est cet être.
+{clr}{wait}{end}
+
+@7
+{name:11}Lieutenant-général Zula{name:1}
+{ind}« Le Chaos rampant », « l'Aveugle sans visage »,
+{ind}« Celui qui hante les ténèbres »,
+{ind}« le Dieu aux mille visages »...
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Oui, c'est l'avatar de ce dieu
+{ind}abominable et moqueur !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Dieu sans visage{name:1}
+{ind}Fwahahahahaha !
+{clr}{wait}{end}
+
+@9
+{name:11}Dieu sans visage{name:1}
+{ind}Pendant que tu perds ton temps ici, ne vois-tu
+{ind}pas que le monde de l'éveil, que tu tiens tant
+{ind}à protéger, court à sa perte ?
+{clr}{wait}{end}
+
+@10
+{name:11}Dieu sans visage{name:1}
+{ind}Ou bien, tant que cette femme est à tes côtés,
+{ind}les autres te sont indifférents ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}Tais-toi !
+{ind}Rends-nous Shiori !
+{1107}{clr}{wait}{end}
+
+@12
+{name:9}Dans la main du puissant messager apparut le
+Trapézoèdre du Reflet, d'un éclat noirâtre.{name:1}
+{clr}{wait}{end}
+
+@13
+{name:11}Dieu sans visage{name:1}
+{ind}Qui court deux lièvres à la fois n'en prend
+{ind}aucun : je te l'ai déjà appris.
+{ind}Tu n'apprends donc rien.
+{clr}{wait}{end}
+
+@14
+{name:11}Dieu sans visage{name:1}
+{ind}Mais soit. Puisque tu y tiens tant,
+{ind}je vais te la rendre.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}{1121}, derrière toi !
+{1107}{clr}{wait}{end}
+
+@16
+{name:9}Shiori frappa Maya avec la lance de Longinus !{name:1}
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Maya{name:1}
+{ind}!?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{1121}{name:1}
+{ind}Maya-nee !
+{1107}{clr}{wait}{end}
+
+@19
+{name:9}{1121} poussa Maya juste à temps, et
+la Sainte Lance de Shiori lui frôla le visage.{name:1}
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}S-Shiori... !?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Shiori{name:1}
+{ind}Ne me gêne pas, Jinya.
+{ind}Tu m'as fait rater mon coup.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Jinya...?
+{ind}Miyashiro-kun, qu'est-ce que vous dites !?
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Shiori{name:1}
+{ind}C'est bien Jinya. Après tout,
+{ind}c'est à cause de cette femme et de toi
+{ind}que Jinya a été tué, non !?
+{clr}{wait}{end}
+
+@24
+{name:11}Shiori{name:1}
+{ind}Ta grande sœur, ça peut être moi, non ?
+{ind}Deviens-le, {1121}-kun... !
+{ind}Deviens Jinya !!
+{clr}{wait}{end}
+
+@25
+{name:11}Shiori{name:1}
+{ind}Rends-moi Jinya !!
+{1107}{clr}{wait}{end}
+
+@26
+{name:9}Shiori, la Sainte Lance en garde, avait les
+yeux grands ouverts et pleurait.{name:1}
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Ngh... !
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Dieu sans visage{name:1}
+{ind}Fwahahahahaha !
+{ind}Tu voulais qu'on te la rende, je te l'ai rendue.
+{ind}Pourquoi cette tristesse ?
+{clr}{wait}{end}
+
+@30
+{name:11}Dieu sans visage{name:1}
+{ind}Réjouis-toi, c'est contradictoire !
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Katsuya{name:1}
+{ind}Miyashiro-kun, vous êtes policière !
+{ind}Reprenez vos esprits !!
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Dieu sans visage{name:1}
+{ind}Inutile.
+{clr}{wait}{end}
+
+@33
+{name:11}Dieu sans visage{name:1}
+{ind}Ce que je viens de libérer du Trapézoèdre,
+{ind}c'est la moitié de cette femme qui n'a
+{ind}jamais pu vivre :
+{clr}{wait}{name:11}Dieu sans visage{name:1}
+{ind}ses complexes, son trauma,
+{ind}son ombre refoulée.
+{clr}{wait}{end}
+
+@34
+{name:11}Dieu sans visage{name:1}
+{ind}Et ce qui arrive quand on tue l'ombre d'un
+{ind}cœur, vous l'avez appris de l'autre côté ?
+{clr}{wait}{name:11}Dieu sans visage{name:1}
+{ind}Ironie : c'est vous qui l'avez mise
+{ind}dans cet état.
+{clr}{wait}{end}
+
+@35
+{name:11}Dieu sans visage{name:1}
+{ind}Bien, puisque tu n'as pas compris la première
+{ind}fois, je te le réapprends : qui court
+{ind}deux lièvres à la fois n'en prend aucun.
+{clr}{wait}{end}
+
+@36
+{name:11}Dieu sans visage{name:1}
+{ind}Allez, Maya Amano ou cette pauvre femme :
+{ind}choisis celle que tu préfères.
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Ulala{name:1}
+{ind}C'est horrible...
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Baofu{name:1}
+{ind}Quel coup tordu...
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}{1121}{name:1}
+{ind}Kuuuuuuuh.........!
+{1107}{clr}{wait}{end}
+
+@40
+{name:9}Tenant la marque de son bras droit, {1121}
+tomba à genoux, recroquevillé et tremblant.{name:1}
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Maya{name:1}
+{ind}...!?
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Ulala{name:1}
+{ind}{1121}-kun !?
+{1107}{clr}{wait}{end}
+
+@43
+{name:9}Shiori lâcha la Sainte Lance
+et courut vers {1121}.{name:1}
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Shiori{name:1}
+{ind}Jinya !?
+{ind}Qu'est-ce que tu as, Jinya !?
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Dieu sans visage{name:1}
+{ind}Je la sens.
+{clr}{wait}{end}
+
+@46
+{name:11}Dieu sans visage{name:1}
+{ind}Une colère à rendre fou.
+{ind}Une angoisse qui consume le corps !
+{ind}Une tristesse à s'arracher le cœur !!
+{clr}{wait}{end}
+
+@47
+{name:11}Dieu sans visage{name:1}
+{ind}Tout cela, c'est toi qui l'as voulu.
+{ind}Laisse-toi aller, tu seras soulagé.
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}{1121}{name:1}
+{ind}Hhh... !
+{ind}Guuuuuuuh... !
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Shiori{name:1}
+{ind}Pardon, Jinya...
+{ind}Pardon de ne pas avoir su te protéger...
+{1107}{clr}{wait}{end}
+
+@50
+{name:9}Recroquevillé, {1121} retenait désespérément
+de la main gauche sa main droite qui,
+tremblante, se tendait vers le cou de Shiori.{name:1}
+{clr}{wait}{end}
+
+@51
+{name:11}Dieu sans visage{name:1}
+{ind}Tombe jusqu'à moi.
+{ind}C'est ton destin.
+{1107}{clr}{wait}{end}
+
+@52
+{name:9}Maya protégea {1121} et Shiori, et se dressa
+face au puissant messager.{name:1}
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}Baofu{name:1}
+{ind}On y va, Serizawa, {tatsuya} !
+{ind}On va le crever !!
+{1107}{clr}{wait}{end}

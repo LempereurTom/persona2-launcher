@@ -1,0 +1,64 @@
+# E0077 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Je ne te laisserai pas...
+{end}
+
+@1
+{ind}mourir en serviteur de l'État...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Commissaire Shimazu{name:1}
+{ind}C'était pour créer... un monde sans péché...
+{ind}Je n'ai... pas eu tort...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Divisionnaire Togashi... !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Katsuya... pardonne-moi...
+{ind}J'ai été... stupide...
+{ind}Arrête-les...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Je vous le promets...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Divisionnaire Togashi{name:1}
+{ind}Leur... repaire... est...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Tu ne ris pas... ?
+{end}
+
+@8
+{ind}Quoi qu'il en soit... je suis tombé dans le piège...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Rire devant un homme mort ? J'suis pas si pourri...{1205}{001e}
+{end}
+
+@10
+{ind}Le vieux a expié ses fautes passées...
+{ind}Un homme, ça se respecte...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}On retourne à ma planque...
+{ind}Je m'inquiète de ce que trame Tatsuzô...
+{1107}{clr}{wait}{end}

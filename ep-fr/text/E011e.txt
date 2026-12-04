@@ -1,0 +1,85 @@
+# E011e - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour était assis un Grand
+Ancien, abominable et terrifiant.{name:1}
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Kyaaaaaah !!
+{ind}C'est innommable !!!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Cthulhu{name:1}
+{ind}Ph'nglui{ind}mglw'nafh
+{ind}Cthulhu{ind}R'lyeh
+{ind}mgah'nagl{ind}fhtagn{0003}{0003}{0003}
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Lieutenant-général Zula{name:1}
+{ind}« Dans sa demeure de R'lyeh,
+{ind}le défunt Cthulhu attend en rêvant. »
+{clr}{wait}{end}
+
+@4
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ce Grand Ancien disputa jadis la Terre aux
+{ind}Anciens, détruisit toutes leurs cités et régna
+{ind}sur tous les océans et le continent de Mu.
+{clr}{wait}{end}
+
+@5
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Il est encore scellé à R'lyeh, cité de folie
+{ind}engloutie dans le Pacifique,
+{ind}mais il n'est pas mort.
+{clr}{wait}{end}
+
+@6
+{name:11}Lieutenant-général Zula{name:1}
+{ind}« N'est pas mort ce qui à jamais dort,
+{ind}et au long des siècles peut mourir la mort. »
+{clr}{wait}{end}
+
+@7
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Du fond des abysses, il envoie des cauchemars
+{ind}aux humains, multiplie ses fidèles déments
+{ind}et dévore leur esprit.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Il attend le jour où il régnera de nouveau
+{ind}sur la surface. Ce jour viendra,
+{ind}inévitablement.
+{clr}{wait}{end}
+
+@8
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Quand les astres seront de nouveau propices,
+{ind}les Grands Anciens reviendront avec leurs
+{ind}innombrables serviteurs, et l'univers sera à eux.
+{1107}{clr}{wait}{end}
+
+@9
+{name:9}Dans les tentacules blasphématoires et
+gluants du Grand Ancien brillait
+le Trapézoèdre de la Volonté.{name:1}
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Dévorer les esprits...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Désolé, la Terre est déjà pleine d'humains pourris.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Tu vas te rendormir pour de bon !
+{1107}{clr}{wait}{end}

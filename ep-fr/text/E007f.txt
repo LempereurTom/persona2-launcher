@@ -1,0 +1,88 @@
+# E007f - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Voix d'un soldat{name:1}
+{ind}Gwah... !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Voix d'un soldat{name:1}
+{ind}Gyah... !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Ça chauffe, on dirait...
+{ind}C'est ton frangin.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Il n'en a pas l'air, mais il est très emporté...
+{ind}Quand il se déchaîne, rien ne l'arrête.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}C'est quoi ce bazar ?
+{ind}Pourquoi ça canarde avant même qu'on arrive !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}De toute façon, à ce rythme,
+{ind}il va nous doubler...
+{ind}On y va.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Il est fort, quand même, {1121}.
+{ind}Venir jusqu'ici tout seul...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}{1121}... qu'est-ce qui te pousse à faire ça ?
+{ind}Pourquoi tu ne me dis rien...
+{ind}Je suis un frère si pitoyable... ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}Un croiseur Aegis déguisé en paquebot... Ridicule.
+{ind}Ils ne savent pas dépenser leur argent.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Elly{name:1}
+{ind}Hum...
+{ind}Au port, je l'ai trouvé charmant, ce paquebot...
+{ind}Avec un intérieur pareil, quelle déception.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Vous avez vu le sous-marin descendre ?
+{ind}J'en ai aperçu un autre, identique...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Je sais pas si Tatsuzô était dedans,
+{ind}mais pour le suivre, faudra prendre celui-là...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce que tu reviens faire ici ?
+{ind}D'ici, on peut pas aller au fond de la mer.
+{ind}Trouve le sous-marin.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Cadavre de soldat{name:9}
+{ind}Un ancien membre des Forces d'autodéfense.
+{ind}Il est déjà mort.{name:1}
+{1107}{clr}{wait}{end}

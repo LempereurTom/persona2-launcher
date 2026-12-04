@@ -1,0 +1,81 @@
+# E00f4 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}04/XX{ind}{ind}22 h 24{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}Laboratoire de recherche scientifique
+{ind}{ind}{ind}{ind}{ind}{ind}Salle de contrôle de la sécurité{ind}{ind}
+{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Maya-nee, tu n'as toujours pas renoncé...?
+{1107}{clr}{wait}{end}
+
+@3
+J'ai sauté la clôture et rejoint ce qui semblait
+être la salle de sécurité du laboratoire. Les
+gardes étaient déjà à terre, les alarmes et
+les caméras de surveillance coupées.
+{clr}{wait}Pas étonnant que j'aie pu entrer si facilement.
+{clr}{wait}{end}
+
+@4
+Près du garde étendu devant la porte,
+il y avait trois pièces de monnaie tordues.
+{clr}{wait}{end}
+
+@5
+Je ne connais qu'une personne capable de
+battre des hommes armés avec ça :
+ce type louche qui se fait appeler Baofu.
+{clr}{wait}{end}
+
+@6
+Donc Maya-nee et mon frère sont là aussi.
+Ils ont dû flairer avant moi que les Joker
+enlevés étaient emmenés ici.
+Ça se compliquait.
+{clr}{wait}{end}
+
+@7
+Deux jours entiers s'étaient écoulés depuis que
+j'avais quitté la maison de Shiori et suivi
+les rumeurs jusqu'ici.
+{clr}{wait}Entre-temps, Shiori n'était rentrée
+ni chez elle ni au commissariat.
+Aucun doute : les sbires de « lui »
+l'avaient enlevée.
+{clr}{wait}{end}
+
+@8
+En ville, ceux qui avaient fait le sort du Joker
+devenaient Joker, et au même moment, quelqu'un
+les enlevait. C'était ce genre d'affaire
+qui se produisait.
+{clr}{wait}{end}
+
+@9
+Il fallait sauver à la fois Shiori, Maya-nee et
+les autres, et découvrir qui étaient ceux
+qui chassaient les Joker.
+{clr}{wait}C'étaient les pions de « lui », venus
+remplacer le Parti du Masque.
+{clr}{wait}{end}
+
+@10
+Trois choses à mener de front.
+{clr}{wait}Si possible, je voulais trouver les informations
+avant Maya-nee et les autres, puis effacer
+les traces pour qu'ils ne s'enfoncent pas
+davantage... En serais-je capable ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}J'y arriverai.
+{1107}{clr}{wait}{end}
+
+@12
+{name:9}Pas le temps de faire demi-tour.{name:1}
+{1107}{clr}{wait}{end}

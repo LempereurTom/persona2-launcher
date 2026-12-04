@@ -1,0 +1,893 @@
+# M0028 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Le proviseur de Seven Sisters qui a été tué,
+{ind}il était fan de divination Wang Long, non ?
+{ind}...Il avait vu ce qui l'attendait, tu crois ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Mon dragon gardien, c'est le mystique Dragon Nacré !
+{ind}Et le tien, Ma-ya ? Quoi, tu sais pas ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ma-ya, tu écris tes articles avec quoi ?
+{ind}Traitement de texte ? Ordinateur ?
+{ind}Moi, je sais pas taper sans regarder le clavier~
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}{tatsuya}, Pao...
+{ind}ils ont tous un but dans la vie.
+{ind}Hommes et femmes, c'est différent, faut croire~
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Je viens de m'en rendre compte, mais depuis le lycée,
+{ind}tu me mènes par le bout du nez, non ?
+{ind}Le double rencard en terminale, c'est Ma-ya qui...
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}La divination Wang Long voit juste, hein.
+{ind}Même dans une situation pareille, on y pense...
+{ind}On est des filles ! On n'y peut rien, hein ?
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}L'influence de la divination Wang Long est anormale.
+{ind}Cette Anna se laisse mener par un mauvais résultat...
+{ind}Y a-t-il un lien avec l'affaire des rumeurs ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Mon dragon gardien ? Ah, la divination Wang Long.
+{ind}D'après elle, je suis l'intuitif Dragon Pourpre,
+{ind}mais je n'y crois pas vraiment.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Cette voyante a parlé de JOKER par hasard ?
+{ind}Ou bien... est-elle liée à l'affaire ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Amano, tu pourrais le faire taire... Makimura ?
+{ind}C'est que, vois-tu, à le regarder faire,
+{ind}je ne vais plus pouvoir contenir ma colère !!
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}La police aussi se met en réseau.
+{ind}Pour gagner en efficacité administrative,
+{ind}mais surtout pour lutter contre la cybercriminalité.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Un but dans la vie, hein... Je n'y ai jamais pensé.
+{ind}Je vis simplement comme je l'entends.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Le secret d'une cuisson moelleuse et fine.
+{ind}Monter en neige ferme... mélanger vite et doucement.
+{ind}Ah, ne fais pas attention, je parle tout seul.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}La police de Sumaru prévoyait aussi d'utiliser
+{ind}la divination Wang Long dans ses enquêtes.
+{ind}Quand j'y repense maintenant...
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}La divination Wang Long ?
+{ind}Le truc dont Serizawa nous rebat les oreilles ?
+{ind}Elle parlait d'un Dragon Marine ouvert d'esprit.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Savoir se servir d'un ordi rend pas meilleur.
+{ind}Mais aujourd'hui, la société y attache de l'importance.
+{ind}...On lutte pas contre son époque.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Joka et JOKER, hein.
+{ind}C'est louche, c'est vrai...
+{ind}Ou juste un jeu de mots pour surfer sur le sujet.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Les escrocs au mariage se servent
+{ind}de tout pour piéger les femmes.
+{ind}Aucun scrupule... dans tous les sens du terme.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Ordis et alcool, c'est mon rayon. Quoi ?
+{ind}...Hein ? Je tape... en kana ? ...Sérieux ?
+{ind}Pff, moi, je tape en romaji.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Pour vivre, homme ou femme, ça change rien, non ?
+{ind}Mettre les autres à part pour se garder une porte
+{ind}de sortie, c'est naïf. ...Au fond, tu le sais, non ?
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Amano mène les gens par le bout du nez, hein.
+{ind}Hé hé, c'est pas faux, ça, si ?
+{ind}Alors moi, je me contenterai d'un léger mélange ?
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Hé ho, la divination Wang Long, maintenant ?
+{ind}...T'es vraiment insouciante, toi.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Mon dragon gardien est le modéré Dragon d'Argent.
+{ind}Je doute qu'on puisse classer les gens en 12 types,
+{ind}mais bon, il paraît que c'est le Dragon d'Argent.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Dragon gardien... vous dites ?
+{ind}Le mien serait l'intellectuel Black Dragon.
+{ind}...C'est juste ?
+{clr}{wait}{end}
+
+@25
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}J-Je comprends... je comprends enfin. Ouaaah !
+{ind}Je sais me servir d'un ordinateur, moi aussi !
+{ind}Voilà le fruit de mes efforts acharnés !
+{clr}{wait}{end}
+
+@26
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Ha ha ha, les blancs-becs du bureau ne me prendront
+{ind}plus de haut. Plus de « vieux dinosaure » !
+{ind}Moi aussi, je sais me servir d'un ordinateur !
+{clr}{wait}{end}
+
+@27
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Une boutique qui vend des armes, hein.
+{ind}L'ancien moi... aurait été dangereux.
+{ind}J'aurais tué ceux qui se moquaient de moi.
+{clr}{wait}{end}
+
+@28
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Ouf, je l'ai pas faite, la malédiction de JOKER !!
+{ind}Maudire les gens ne m'aurait pas appris l'informatique,
+{ind}alors j'ai renoncé... mais j'ai failli, plusieurs fois.
+{clr}{wait}{end}
+
+@29
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Il y a plein de forums sur Internet,
+{ind}mais en ce moment, ce sont les avis de recherche.
+{ind}...Tu savais que les disparitions se multiplient ?
+{clr}{wait}{end}
+
+@30
+{name:11}Gros garçon{name:1}
+{ind}Internet, c'est vraiment marrant.
+{ind}Je recommande surtout le site d'un certain Baofu.
+{ind}Il collectionne plein de rumeurs.
+{clr}{wait}{end}
+
+@31
+{name:11}Gros garçon{name:1}
+{ind}J'ai vu sur le Net qu'un bar quelque part
+{ind}vendrait de vraies armes.
+{ind}Mais on a le droit de vendre des armes ?
+{clr}{wait}{end}
+
+@32
+{name:11}Gros garçon{name:1}
+{ind}Ce Baofu, il vit comment, hors ligne ?
+{ind}Son site n'était plus mis à jour,
+{ind}et là, il l'a fermé. ...Il lui est arrivé un truc ?
+{clr}{wait}{end}
+
+@33
+{name:11}Gros garçon{name:1}
+{ind}Hé, me dérange pas !
+{ind}J'écris sur la page Internet
+{ind}des témoignages sur JOKER.
+{clr}{wait}{end}
+
+@34
+{name:11}Gros garçon{name:1}
+{ind}Alors...
+{ind}« Je l'ai vu à la télé{067e}Hi hi{067e} »
+{ind}...Et voilà. Hé hé... le mode fille interdit.
+{clr}{wait}{end}
+
+@35
+{name:11}Makimura{name:1}
+{ind}Les filles adorent la divination.
+{ind}Je m'en suis servi, évidemment.
+{clr}{wait}{end}
+
+@36
+{name:11}Ordinateur{name:1}
+{ind}Cette page est actuellement fermée
+{ind}suite à une erreur du serveur...
+{ind}Le forum des rumeurs reste ouvert.
+{clr}{wait}{end}
+
+@37
+{ind}Choisissez dans le menu.
+{1208}{0002}Voir le forum des rumeurs
+Quitter
+{1109}{wait}{end}
+
+@38
+{ind}Choisissez dans le menu.
+{1208}{0002}Voir le forum des rumeurs
+Quitter
+{1109}{wait}{end}
+
+@39
+{name:11}Posté par : Sumaru King{name:1}
+{ind}Le proviseur de Seven Sisters aurait été tué
+{ind}par JOKER. Mon cousin, élève là-bas, dit que
+{ind}c'était la pagaille, avec la police partout. Salut !
+{clr}{wait}{end}
+
+@40
+{name:11}Posté par : (anonyme){name:1}
+{ind}On vendait des armes au Parabellum.
+{ind}Le patron serait un fou d'armes réputé dans le milieu,
+{ind}la rumeur courait depuis longtemps.
+{clr}{wait}{end}
+
+@41
+{name:11}Posté par : C'est vrai !{name:1}
+{ind}> On vendait des armes au Parabellum.
+{ind}C'est vrai ! J'en ai tout de suite acheté une.
+{ind}...Le nom du bar était déjà suspect.
+{clr}{wait}{end}
+
+@42
+{name:11}Posté par : Sumaru King{name:1}
+{ind}Des ruines trouvées sur le chantier du métro ?
+{ind}Un bobard pour cacher le retard des travaux,
+{ind}d'après mon oncle. Salut !
+{clr}{wait}{end}
+
+@43
+{name:11}Posté par : Ça aussi, c'est vrai !{name:1}
+{ind}Cet automne, {name:13}de vraies armures{name:1} seront en vente chez
+{ind}{name:13}Rosa Candida{name:1}. Comme d'hab chez eux,
+{ind}des armures au style complètement déjanté.
+{clr}{wait}{end}
+
+@44
+{name:11}Posté par : (anonyme){name:1}
+{ind}Vous connaissez le mensuel {name:13}Battle Master{name:1} ?
+{ind}{name:13}De vraies armures{name:1} seraient à gagner au concours.
+{ind}Si quelqu'un en sait plus, merci de répondre.
+{clr}{wait}{end}
+
+@45
+{name:11}Posté par : Sumaru King{name:1}
+{ind}{name:13}Mu{name:1}, la salle d'arcade, serait en fait
+{ind}un vrai {name:13}casino{name:1} (d'après un correspondant).
+{ind}Il paraît que {name:13}les rouleaux s'alignent bien{name:1}. Salut !
+{clr}{wait}{end}
+
+@46
+{name:11}Posté par : KAY{name:1}
+{ind}Trouvé le mag qui offre des {name:13}objets
+{ind}spéciaux{name:1} ! C'est {name:13}Fantasy World{name:1}. Mais il
+{ind}faut participer au concours et gagner.
+{clr}{wait}{end}
+
+@47
+{name:11}Posté par : C'est vrai ?{name:1}
+{ind}La vendeuse de {name:13}Rosa Candida{name:1} aurait été
+{ind}{name:13}emportée par une vague{name:1} en voyage...
+{ind}Rien de sûr, mais il lui est arrivé quelque chose !
+{clr}{wait}{end}
+
+@48
+{name:11}Ordinateur{name:1}
+{ind}Arrêt en cours. Veuillez patienter.
+{ind}{1205}{000f}. . . {1205}{000f}. . . {1205}{000f}. . .{1205}{000f}
+{ind}Vous pouvez éteindre l'ordinateur.
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Fan de Wang Long{name:1}
+{ind}Dis, dis, t'es de quel dragon, toi ?
+{ind}...Quoi, tu sais pas !? C'est le Wang Long, enfin !
+{ind}T'es trop à la ramasse, trop dépassée !!
+{clr}{wait}{end}
+
+@50
+{name:11}Fan de Wang Long{name:1}
+{ind}Soit... Moi qui maîtrise le Wang Long et touche
+{ind}à sa source, le Feng shui, je vais te le prédire !
+{ind}Hum hum !! En quel mois es-tu née ?
+{clr}{wait}{end}
+
+@51
+{name:11}Fan de Wang Long{name:1}
+{ind}Ah, toi ! Quoi ? Tu veux une prédiction ?
+{ind}Hmm... Tout s'écoule, le Wang Long aussi !
+{ind}Le résultat peut changer. Ça te va quand même ?
+{clr}{wait}{end}
+
+@52
+{name:11}Fan de Wang Long{name:1}
+{ind}...Ah bon. Alors... moi qui maîtrise le Wang Long
+{ind}et touche à sa source, je vais te le prédire !
+{ind}Hum hum !! En quel mois es-tu née ?
+{1107}{clr}{wait}{end}
+
+@53
+1
+Jan
+JAN
+Janvier
+JANVIER
+2
+Fev
+FEV
+Fevrier
+FEVRIER
+3
+Mar
+MAR
+Mars
+MARS
+4
+Avr
+AVR
+Avril
+AVRIL
+avr
+avril
+5
+Mai
+MAI
+MAI
+mai
+6
+Juin
+JUIN
+Juin
+juin
+7
+Juil
+JUIL
+Juillet
+JUILLET
+juil
+juillet
+8
+Aout
+AOUT
+Août
+aout
+9
+Sep
+SEP
+Septembre
+SEPTEMBRE
+sep
+septembre
+10
+Oct
+OCT
+Octobre
+OCTOBRE
+11
+Nov
+NOV
+Novembre
+NOVEMBRE
+12
+Dec
+DEC
+Decembre
+DECEMBRE
+HASTURCOMEFORTH
+IAIAHASTUR
+{end}
+
+@54
+{name:11}Fan de Wang Long{name:1}
+{ind}Hein ? ...Quoi ?
+{ind}Si tu me dis pas, je peux rien prédire.
+{ind}Reprenons. ...En quel mois es-tu née ?
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en janvier, ton gardien parmi les douze est
+{ind}le Dragon Jaune, gardien de la stabilité.
+{clr}{wait}{end}
+
+@56
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es responsable et persévérante,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en février, ton gardien parmi les douze est
+{ind}le Dragon Bleu, ami du changement.
+{clr}{wait}{end}
+
+@58
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es réfléchie et calme,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@59
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en mars, ton gardien parmi les douze est
+{ind}le Dragon Blanc, maître des émotions.
+{clr}{wait}{end}
+
+@60
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es chaleureuse et sensible,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en avril, ton gardien parmi les douze est
+{ind}le Dragon Écarlate, guide des combats.
+{clr}{wait}{end}
+
+@62
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es téméraire, impatiente et têtue,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en mai, ton gardien parmi les douze est
+{ind}le Dragon d'Or, gardien du monde.
+{clr}{wait}{end}
+
+@64
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es réaliste et n'aimes pas forcer,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@65
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en juin, ton gardien parmi les douze est
+{ind}le Dragon Marine, source d'ouverture.
+{clr}{wait}{end}
+
+@66
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es active et vive d'esprit,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en juillet, ton gardien parmi les douze est
+{ind}le Dragon de Lumière, ami de la morale.
+{clr}{wait}{end}
+
+@68
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es sensible et compatissante,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en août, ton gardien parmi les douze est
+{ind}le Dragon Rouge, maître de la passion.
+{clr}{wait}{end}
+
+@70
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es sûre de toi et aventureuse,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@71
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en septembre, ton gardien parmi les douze est
+{ind}le Dragon Noir, donneur de savoir.
+{clr}{wait}{end}
+
+@72
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es sérieuse et zélée en tout,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@73
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en octobre, ton gardien parmi les douze est
+{ind}le Dragon d'Argent, gardien de la mesure.
+{clr}{wait}{end}
+
+@74
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es artiste et n'aimes pas le conflit,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@75
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en novembre, ton gardien parmi les douze est
+{ind}le Dragon Nacré, source de mystère.
+{clr}{wait}{end}
+
+@76
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui caches une passion en ton cœur,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@77
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en décembre, ton gardien parmi les douze est
+{ind}le Dragon Pourpre, ami de la justice.
+{clr}{wait}{end}
+
+@78
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es honnête et cherches toujours la liberté,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@79
+{name:11}Fan de Wang Long{name:1}
+{ind}...!!!!!!!
+{clr}{wait}{end}
+
+@80
+{name:11}Fan de Wang Long{name:1}
+{ind}Dragon vif et protection de Fukki : journée idéale.
+{ind}N'aie pas peur d'échouer, ose tout !
+{ind}Un homme Dragon Noir t'apportera la chance.
+{1107}{clr}{wait}{end}
+
+@81
+{name:11}Fan de Wang Long{name:1}
+{ind}Aimée du dragon vif, ta journée sera saine.
+{ind}Mais prends garde à ta santé !
+{ind}Pour études et travail, allie-toi à un Dragon Nacré.
+{1107}{clr}{wait}{end}
+
+@82
+{name:11}Fan de Wang Long{name:1}
+{ind}Soutenue par le dragon vif, tu goûteras au bonheur.
+{ind}Mais le vrai bonheur exige des efforts.
+{ind}Un dragon d'autre famille t'attaquera peut-être ?
+{1107}{clr}{wait}{end}
+
+@83
+{name:11}Fan de Wang Long{name:1}
+{ind}Trois dragons de ta famille font monter ta chance.
+{ind}Sois active, c'est le moment !
+{ind}Un porte-clés tête de mort t'amènera une rencontre.
+{1107}{clr}{wait}{end}
+
+@84
+{name:11}Fan de Wang Long{name:1}
+{ind}Bercée par le souffle du dragon vif, journée paisible.
+{ind}Mais méfie-toi de tes amis Dragon Bleu.
+{ind}Dire ce que tu aimes ou non : bon présage !
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Fan de Wang Long{name:1}
+{ind}Égarée par un dragon de ta famille, journée confuse.
+{ind}Sors peu, travaille chez toi avec patience.
+{ind}L'odeur de citronnelle sera la clé de ta sérénité.
+{1107}{clr}{wait}{end}
+
+@86
+{name:11}Fan de Wang Long{name:1}
+{ind}Mêlée aux intrigues d'un dragon opposé, journée bof.
+{ind}Attire le dragon vif par le sport et le jeu,
+{ind}et tout s'inversera ! Coupe-toi les ongles !
+{1107}{clr}{wait}{end}
+
+@87
+{name:11}Fan de Wang Long{name:1}
+{ind}L'ombre du dragon mort plane, journée pénible.
+{ind}L'aide d'un dragon d'autre famille l'adoucira.
+{ind}Prends garde près de l'école. Passe en courant !
+{1107}{clr}{wait}{end}
+
+@88
+{name:11}Fan de Wang Long{name:1}
+{ind}Un dragon opposé t'en veut : journée très risquée.
+{ind}Tout risque de rater, mais l'appel d'un Dragon d'Or
+{ind}de l'autre sexe pourrait retourner ta chance ?
+{1107}{clr}{wait}{end}
+
+@89
+{name:11}Fan de Wang Long{name:1}
+{ind}Le dragon mort est furieux : journée triste.
+{ind}Même l'aide d'un dragon opposé n'y fera rien.
+{ind}La jalousie aggravera la situation !
+{1107}{clr}{wait}{end}
+
+@90
+{name:11}Fan de Wang Long{name:1}
+{ind}Aimée du dragon mort, journée pénible.
+{ind}Tout ira à l'encontre de tes souhaits. Ne fais rien.
+{ind}Rien à faire, c'est presque une chance, non ?
+{1107}{clr}{wait}{end}
+
+@91
+{name:11}Fan de Wang Long{name:1}
+{ind}Maudite par Joka, dragon mort du Kegare : pire jour.
+{ind}Les douze dragons seront tous tes ennemis.
+{ind}Je ne dirai rien... reste couchée chez toi...
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Fan de Wang Long{name:1}
+{ind}...Voilà, en gros ?
+{1107}{clr}{wait}{end}
+
+@93
+{name:11}Fan de Wang Long{name:1}
+{ind}Hé hé hé...
+{ind}Tu regretteras d'avoir prononcé ce mot.
+{clr}{wait}{end}
+
+@94
+{name:11}Fan de Wang Long{name:1}
+{ind}Ne t'en mêle pas davantage.
+{ind}...Tu comprends ? C'est un avertissement !
+{clr}{wait}{end}
+
+@95
+{name:11}Fan de Wang Long{name:1}
+{ind}...Je t'avais prévenue...
+{ind}Ne te moque pas de moi !!
+{clr}{wait}{end}
+
+@96
+{name:11}Serveur blasé{name:1}
+{ind}Bienvenue, mais... Internet à cette heure-ci
+{ind}de la journée ? T'as rien d'autre à faire ?
+{ind}...Bon, c'est pas mes oignons.
+{1208}{0004}Manger
+Parler au serveur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@97
+{name:11}Serveur blasé{name:1}
+{ind}Ah, bienvenue.
+{ind}Franchement, t'as vraiment rien à faire, toi.
+{ind}...Ça me rend triste pour toi.
+{clr}{wait}{end}
+
+@98
+{name:11}Serveur blasé{name:1}
+{ind}Pourquoi t'installes pas Internet chez toi ?
+{ind}...Hein !? C'est facile ! ...Tiens, je te fais
+{ind}une remise, t'es trop pitoyable.
+{1208}{0004}Manger
+Parler au serveur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@99
+{name:11}Serveur blasé{name:1}
+{ind}Ouais, quoi ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@100
+{name:11}Serveur blasé{name:1}
+{ind}Bon... Autre chose ?
+{1208}{0004}Manger
+Parler au serveur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@101
+{name:11}Serveur blasé{name:1}
+{ind}Ouais, quoi ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@102
+{name:11}Serveur blasé{name:1}
+{ind}Le proviseur de Seven Sisters est mort. Tu savais ?
+{ind}Bah, vivre, ça a pas de sens de toute façon.
+{ind}Mourir quand ça, c'est pareil. Non ?
+{clr}{wait}{end}
+
+@103
+{name:11}Serveur blasé{name:1}
+{ind}J'ai vu ça sur un site, un truc genre :
+{ind}y aurait une boutique d'armes à Aoba.
+{ind}Le nom était pas donné, rumeur débile.
+{clr}{wait}{end}
+
+@104
+{name:11}Serveur blasé{name:1}
+{ind}Bon, ça faisait causer, mais c'est nul.
+{ind}...En fait, c'est tellement nul que je préfère mourir.
+{ind}Je suis plutôt positif, hein ?
+{clr}{wait}{end}
+
+@105
+{name:11}Serveur blasé{name:1}
+{ind}Ah~ si seulement JOKER passait ici.
+{ind}Ça serait reposant, non ? Je me ferais poignarder.
+{ind}...En fait, je suis positif, hein ?
+{clr}{wait}{end}
+
+@106
+{name:11}Serveur blasé{name:1}
+{ind}Et maintenant, c'est quoi, les MUSES ?
+{ind}Produites par Ginji Sasaki, donc populaires.
+{ind}Ce qui se vend, c'est que ses chansons à lui.
+{clr}{wait}{end}
+
+@107
+{name:11}Serveur blasé{name:1}
+{ind}De toute façon, je m'ennuie, alors repasse.
+{ind}Si tu veux, je t'offrirai à manger.
+{ind}Bon, je blague... laisse tomber.
+{clr}{wait}{end}
+
+@108
+MBIT{ind}AIS{ind}12
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@109
+EBIT{ind}E0015
+Seven Sisters terminé{0213}{03ee}{02ab}{03e3}{00c4}{00c1}{00dd}
+Bit On !!
+{clr}{wait}{end}
+
+@110
+EBIT{ind}E0018
+Bar fini, 1re arrivée de Baofu{0229}{04e4}{02e4}
+Bit On !!
+{clr}{wait}{end}
+
+@111
+EBIT{ind}E001F
+Hôpital terminé
+Bit On !!
+{clr}{wait}{end}
+
+@112
+EBIT{ind}E0033
+{0000}Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@113
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@114
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@115
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@116
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@117
+EBIT{ind}E0044
+{0000}Parc Aoba terminé
+Bit On !!
+{clr}{wait}{end}
+
+@118
+EBIT{ind}E0045
+{0000}Rumeur de l'homme/femme qui sait tout{0103}{00c7}{0334}{0085}{08dc}{054f}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@119
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@120
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@121
+{name:11}Serveur blasé{name:1}
+{ind}Tu veux savoir comment manger.
+{ind}Bon... choisis « Manger ».
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}La nourriture booste tes stats un moment.
+{ind}Chaque plat a un effet différent.
+{ind}Tu suis ?
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}Une fois que t'as mangé, tu peux plus
+{ind}remanger avant la fin de l'effet. Voilà.
+{clr}{wait}{end}
+
+@122
+{name:11}Serveur blasé{name:1}
+{ind}Ça fait, genre, \{120e}{0000}. Ouais ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

@@ -1,0 +1,380 @@
+# M0012 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Les pharmacies discount, c'est bien, hein.
+{ind}Pas cher, bien fourni. Mais ça m'inquiète un peu.
+{ind}Ils s'y connaissent vraiment, en médicaments ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}C'est bizarre, non ?
+{ind}Ces temps-ci, je file sur les chemins de traverse.
+{ind}J'étais une employée tout à fait normale !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Une chanson thème perso, ce serait cool, hein.
+{ind}On s'en fait une ? Avec nos noms dedans !
+{ind}Ulalaa, U-lala... ça vous dit ?{1205}{000a} ...Hé !!
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}B-Beaucoup d'hommes aiment le sucré, de nos jours !
+{ind}La plupart des pâtissiers sont des hommes, non ?
+{ind}Ah, Amano, tu aimes faire des gâteaux ?
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Des vrais jumeaux, les autres ne les distinguent pas,
+{ind}mais leurs proches... leur famille, si, paraît-il.
+{ind}Les sœurs Satomi aussi, on les distingue ?
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Ici, tous les employés ont-ils un diplôme
+{ind}de pharmacien, comme dans certaines chaînes ?
+{ind}Hein ?{1205}{000a}Pharmafieux ?{1205}{000a}... A-{1205}{0005}Amano...
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Je ne peux pas te dire de croire la police.
+{ind}Mais ne te méprends pas.
+{ind}Il y a aussi des policiers honnêtes et droits.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}La musique de Satomi Tadashi aurait un effet
+{ind}de lavage de cerveau... Il faudrait enquêter ?
+{ind}Mais ce n'est pas le moment.
+{clr}{wait}{end}
+
+@9
+{name:11}Kataoka{name:1}
+{ind}Ne devrait pas apparaître, supprimé
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Ouah, la quantité de produits minceur !
+{ind}Trop de médocs ! Tout le monde se ménage trop.
+{ind}Les femmes aiment le sucré, alors forcément ?
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Des parents identiques mais différents... comme le vin.
+{ind}Même cépage, mais le terroir et la date de
+{ind}vendange changent tout. L'étiquette dit pas tout.
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Face à la concurrence, quelle est la meilleure arme ?
+{ind}Le prix et la confiance. À prix égal,
+{ind}les clients vont là où ils ont confiance, non ?
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}À croire la police et les médias, on finit par
+{ind}plus voir ce qui crève les yeux. Renseigne-toi un peu.
+{ind}Tu verras qu'il se passe des trucs incroyables.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}L'alcool et la chanson, c'est inséparable...
+{ind}Mais le karaoké, j'ai jamais pu m'y faire.
+{clr}{wait}{end}
+
+@15
+{name:11}Nanjo{name:1}
+{ind}Des rumeurs qui deviennent réalité... incroyable.
+{ind}Mais à vivre dans une telle réalité,
+{ind}on ne s'en rendrait peut-être pas compte...
+{clr}{wait}{end}
+
+@16
+{name:11}Nanjo{name:1}
+{ind}Encore... encore la musique de cette chaîne... Aah !
+{ind}La chanson de Satomi Tadashi tourne en boucle !
+{ind}...Vous aussi, Mlle Amano, un air vous obsède ?
+{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}Pendant que Kei et moi n'en savions rien,
+{ind}il s'est produit bien des accidents.
+{ind}Merci pour tous vos efforts.
+{clr}{wait}{end}
+
+@18
+{name:11}Elly{name:1}
+{ind}À propos de SATOMI TADASHI...
+{ind}Kei aime beaucoup leur chanson, apparemment.
+{ind}Il la chante sans même s'en rendre compte.
+{clr}{wait}{end}
+
+@19
+{name:11}Employé de bureau{name:1}
+{ind}Chalalala{08d5}{08d5}{1205}{001e}
+{ind}Hein !? Cet air, je l'ai déjà entendu quelque part !?
+{ind}Chalalalala-lalan-lan-lan...{08d5}{08d5}
+{clr}{wait}{end}
+
+@20
+{name:11}Employé de bureau{name:1}
+{ind}Nooooon !! Cet air tourne dans mon cerveau !
+{ind}Si je sors du magasin, je serai libéré, mais...
+{ind}je ne peux paaas ! Et je dirai pas pourquoi !
+{clr}{wait}{end}
+
+@21
+{name:11}Employé de bureau{name:1}
+{ind}Ah ! {1205}{000f}Je ne supporte plus cette musique !{1205}{000f}
+{ind}Combien de temps vais-je devoir écouter
+{ind}cette chanson ?{1205}{000f}... Pour toujours !? Nooon !!
+{clr}{wait}{end}
+
+@22
+{name:11}Homme blême{name:1}
+{ind}Ah, toi aussi, t'es accro à la drogue ? Moi aussi...
+{ind}Mais ces temps-ci, je suis accro aux idoles...
+{ind}En ce moment, je suis à fond dans les MUSES.
+{clr}{wait}{end}
+
+@23
+{name:11}Homme blême{name:1}
+{ind}J'ai peut-être pris des trucs pas nets...
+{ind}Les médocs, faut bien s'en serv... Beurk. La nausée.
+{ind}...La malédiction du Joker ? Ça m'intéresse pas.
+{clr}{wait}{end}
+
+@24
+{name:11}Homme blême{name:1}
+{ind}Ah, j'ai le corps léger, le cœur léger~
+{ind}J'étais bien souillé, en fait~
+{ind}Adieu les médocs~ Let's, un avenir radieux~
+{clr}{wait}{end}
+
+@25
+{name:11}Makimura{name:1}
+{ind}Hé, tu sais quoi ?
+{ind}La dame d'ici, elles sont sept sœurs !
+{ind}Et elles ont toutes la même tête !
+{clr}{wait}{end}
+
+@26
+{name:11}Sœur Satomi 5{name:1}
+{ind}Oui oui, bienvenue !!
+{ind}Aujourd'hui encore, on conquiert le pays !
+{ind}Alors, qu'est-ce qu'il vous faut ?
+{clr}{wait}{end}
+
+@27
+{name:11}Sœur Satomi 5{name:1}
+{ind}Oui oui, bienvenue !!
+{ind}C'est votre première fois ? Ouhyohyohyo !!
+
+{clr}{wait}{end}
+
+@28
+{name:11}Sœur Satomi 5{name:1}
+{ind}Bienven... Oh !!
+{ind}Merci de votre fidélité ! Ouhyohyohyo !!
+
+{clr}{wait}{end}
+
+@29
+{name:11}Sœur Satomi 5{name:1}
+{ind}Je vous fais un prix, alors achetez beaucoup !
+{1208}{0006}Acheter
+Vendre
+Parler à la 5e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@30
+{name:11}Sœur Satomi 5{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@31
+{name:11}Sœur Satomi 5{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@32
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo !!{1205}{000a}
+{ind}Oui oui.
+{ind}Vous désirez autre chose ?
+{1208}{0006}Acheter
+Vendre
+Parler à la 5e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@33
+{name:11}Sœur Satomi 5{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@34
+{name:11}Sœur Satomi 5{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@35
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo ! La pharmacie Satomi Tadashi
+{ind}se lance enfin à la conquête du pays !!
+{ind}Et on commence par Sumaru !!
+{clr}{wait}{end}
+
+@36
+{name:11}Sœur Satomi 5{name:1}
+{ind}On ferait du lavage de cerveau ? Ouhyohyohyo !!
+{ind}C'est n'importe quoi !
+{ind}Ne vous moquez pas des sept sœurs Satomi~
+{clr}{wait}{end}
+
+@37
+{name:11}Sœur Satomi 5{name:1}
+{ind}Les conférences de purification ont un succès fou~
+{ind}Franchement, qu'est-ce qu'une star peut y faire !
+{ind}...Qu'elle me laisse des clients... Snif !
+{clr}{wait}{end}
+
+@38
+{name:11}Sœur Satomi 5{name:1}
+{ind}Satomi Tadashi est ouvert toute l'année !
+{ind}Revenez nous voir~ !
+{ind}Ouhyohyohyohyo !!
+{clr}{wait}{end}
+
+@39
+MBIT{ind}AIS{ind}67
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@40
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@41
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@42
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@43
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@44
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@45
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@46
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@47
+{name:11}Sœur Satomi 5{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@48
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@49
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

@@ -1,0 +1,485 @@
+# M0039 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Pff...
+{ind}Je viens à peine de sortir les poubelles...
+{end}
+
+@2
+{ind}Et le tri, c'est pas une partie de plaisir !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Au fait, Maya, ça fait combien d'années
+{ind}qu'on vit ensemble dans cet appart ?
+{ind}Franchement, une coloc' bien bordélique...
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}C'est pas important, mais
+{ind}les murs de cet appart sont trop fins.
+{ind}On entend tout chez les voisins.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Dis, Maya, tu as déjà fait entrer {1121} ici ?
+{ind}Jamais, hein ?
+{end}
+
+@6
+{ind}Comment il savait à quoi ressemble l'appart...
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Ce que {1121} connaissait...
+{ind}c'était cet appart de « l'autre côté »... ?
+{ind}Alors, c'est bien...
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Au fait, Maya,
+{ind}t'as pas fait le ménage de l'entrée, hein ?
+{ind}C'est toi qui as voulu des tours de ménage !
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Pff...
+{ind}Heureusement que l'appart n'a rien...
+{end}
+
+@10
+{ind}Résoudre l'affaire et finir à la rue, merci bien.
+{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}On reviendra dans cet appart, tu crois...
+{ind}...Hé hé... ça me ressemble pas.
+{ind}On part pas pour mourir, quand même.
+{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}Au fait, je te l'ai pas dit, Maya, mais
+{ind}je me suis mise au flamenco, récemment.
+{ind}Tu veux que je te montre ? Je suis douée {067e}
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Je comprends que tu sois dévouée à ton travail,
+{ind}mais sacrifier ta vie privée à ce point...
+{ind}On ne vit pas que pour travailler.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Pardon, j'ai lu le brouillon d'article, là...
+{ind}« Les rêves des lycéens de la rumeur »...
+{ind}Quels rêves pouvait-il bien avoir...
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce qu'il a, {1121} ?
+{ind}Il n'a rien dit depuis tout à l'heure...
+{ind}Il ne se sent pas bien ?
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}De « l'autre côté » aussi,
+{ind}cet appartement était dans cet état.
+{ind}Pas besoin de demander, il suffit de voir {1121}.
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Rien que l'émergence du Torifune
+{ind}a dû faire des dégâts inimaginables...
+{ind}...Pour qui prennent-ils la vie humaine !
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Je respectais mon père. J'admirais cet homme
+{ind}prêt à se sacrifier pour protéger
+{ind}la vie des gens.
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Je ne vous laisserai pas mourir.
+{ind}Personne, devant moi... plus jamais.
+{ind}Sur l'honneur de mon père et le mien...
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Bon, a priori, pas de micro dans cet appart...
+{end}
+
+@21
+{ind}...Hein ? Qu'est-ce que je fabrique ?
+{ind}Les vieilles habitudes du boulot...
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Si elle me voyait maintenant, elle dirait quoi...
+{ind}Hmph... que je me la coule douce, peut-être.
+{ind}...Sûrement...
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Serizawa dit
+{ind}qu'on fume pas dans cet appart ?
+{ind}Elle qui grille clope sur clope, elle se gêne pas.
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}C'est quoi, ces boîtes de crabe dans le frigo ?
+{ind}Tu comptes tout manger ?
+{ind}...Hein ? Je dois pas fouiller ?
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Si le rituel a lieu, les dégâts seront bien pires.
+{ind}Pour exaucer leur souhait,
+{ind}il faut que l'humanité disparaisse...
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Pourquoi la vie est limitée, à ton avis ?
+{ind}Parce que l'homme a le pouvoir de changer.
+{ind}Celui qui peut mourir est bien plus fort que l'autre.
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}Ms. Serizawa se plaignait
+{ind}que c'était toujours elle qui faisait le ménage.
+{ind}C'est vrai ?
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Le balcon est propre.
+{ind}Vous pourriez vous mettre au jardinage.
+{ind}Pour être un peu plus féminine...{end}
+
+@29
+{ind}Kof, kof.
+{clr}{wait}{end}
+
+@30
+{name:11}Nanjo{name:1}
+{ind}Ce garçon en reste sans voix.
+{ind}Cet appartement était peut-être
+{ind}un peu trop pour lui, non ?
+{clr}{wait}{end}
+
+@31
+{name:11}Nanjo{name:1}
+{ind}Il connaît une pièce où il n'est jamais entré...
+{ind}Ce monde qu'on appelle « l'autre côté »
+{ind}existe donc vraiment...
+{clr}{wait}{end}
+
+@32
+{name:11}Elly{name:1}
+{ind}Ms. Ulala m'a dit que c'était
+{ind}toujours elle qui faisait le ménage.
+{ind}C'est vrai ?
+{clr}{wait}{end}
+
+@33
+{name:11}Elly{name:1}
+{ind}Ms. Amano, pourquoi ne pas essayer
+{ind}l'aromathérapie ?
+{ind}L'ambiance de l'appartement changerait sûrement.
+{clr}{wait}{end}
+
+@34
+{name:11}Elly{name:1}
+{ind}{1121}... en reste sans voix.
+{ind}Cet appartement était peut-être
+{ind}un peu trop pour lui, non ?
+{clr}{wait}{end}
+
+@35
+{name:11}Elly{name:1}
+{ind}S'il connaît une pièce
+{ind}où il n'est jamais entré...
+{ind}c'est que « l'autre côté » existe vraiment... ?
+{clr}{wait}{end}
+
+@36
+{name:11}Elly{name:1}
+{ind}Ms. Ulala apprend
+{ind}le flamenco, paraît-il.
+{ind}À vrai dire, je m'y connais un peu, moi aussi.
+{clr}{wait}{end}
+
+@37
+{name:11}Elly{name:1}
+{ind}Laquelle de nous deux est la meilleure...
+{ind}Je vous montrerai un de ces jours.
+{ind}J'ai hâte.
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}C'est pareil dans ce monde aussi...
+{clr}{wait}{end}
+
+@39
+{name:11}{1121}{name:1}
+{ind}Je connais cet appartement...
+{ind}De « ce côté » aussi, rien n'a changé...
+{clr}{wait}{end}
+
+@40
+{name:11}{1121}{name:1}
+{ind}Je ne comptais plus jamais
+{ind}revenir ici...
+{ind}...En vérité...
+{clr}{wait}{end}
+
+@41
+{name:11}{1121}{name:1}
+{ind}Xibalba...
+{ind}L'Ame-no-Torifune...
+{ind}Revoir ces silhouettes encore une fois...
+{clr}{wait}{end}
+
+@42
+{name:11}{1121}{name:1}
+{ind}Cette fois,
+{ind}je tiendrai la promesse faite à tous...
+{ind}Et... cette fois...
+{clr}{wait}{end}
+
+@43
+{name:9}C'est fermé à clé.{name:1}
+{clr}{wait}{end}
+
+@44
+{name:11}Ulala{name:1}
+{ind}Hé, Maya !!
+{ind}On entre pas dans la chambre des autres !
+{ind}À partir d'ici, c'est mon sanctuaire.
+{clr}{wait}{end}
+
+@45
+{name:11}Chaîne hi-fi{name:1}
+{ind}{name:9}Une chaîne hi-fi dernier cri...
+{ind}C'est la seule chose encore propre.{name:1}
+{clr}{wait}{end}
+
+@46
+{name:9}Écouter un CD ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@47
+{name:9}Choisissez un groupe.{name:1}
+{1208}{0009}{182a}{0005}{046b}{046a}{0469}{0468}{0459}{0000}Erste
+{1828}{0000}{0005}{046b}{046a}{0469}{0468}{0459}{name:3}Non acheté{name:1}
+{182a}{0005}{0467}{0466}{0465}{0464}{0458}{0000}Zweit
+{1828}{0000}{0005}{0467}{0466}{0465}{0464}{0458}{name:3}Non acheté{name:1}
+{182a}{0005}{0463}{0462}{0461}{0460}{045f}{0000}Dritte
+{1828}{0000}{0005}{0463}{0462}{0461}{0460}{045f}{name:3}Non acheté{name:1}
+{182a}{0005}{045e}{045d}{045c}{045b}{045a}{0000}Vierter
+{1828}{0000}{0005}{045e}{045d}{045c}{045b}{045a}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@48
+{name:9}Vous n'avez encore acheté
+aucun CD de ce groupe.{name:1}
+{clr}{wait}{end}
+
+@49
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{046b}{0000}CD 1
+{1428}{0000}{0001}{046b}{name:3}Non acheté{name:1}
+{1428}{0001}{046a}{0000}CD 2
+{1428}{0000}{0001}{046a}{name:3}Non acheté{name:1}
+{1428}{0001}{0469}{0000}CD 3
+{1428}{0000}{0001}{0469}{name:3}Non acheté{name:1}
+{1428}{0001}{0468}{0000}CD 4
+{1428}{0000}{0001}{0468}{name:3}Non acheté{name:1}
+{1428}{0001}{0459}{0000}CD caché 1
+{1428}{0000}{0001}{0459}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@50
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@51
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{0467}{0000}CD 5
+{1428}{0000}{0001}{0467}{name:3}Non acheté{name:1}
+{1428}{0001}{0466}{0000}CD 6
+{1428}{0000}{0001}{0466}{name:3}Non acheté{name:1}
+{1428}{0001}{0465}{0000}CD 7
+{1428}{0000}{0001}{0465}{name:3}Non acheté{name:1}
+{1428}{0001}{0464}{0000}CD 8
+{1428}{0000}{0001}{0464}{name:3}Non acheté{name:1}
+{1428}{0001}{0458}{0000}CD caché 2
+{1428}{0000}{0001}{0458}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@52
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@53
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{0463}{0000}CD 9
+{1428}{0000}{0001}{0463}{name:3}Non acheté{name:1}
+{1428}{0001}{0462}{0000}CD 10
+{1428}{0000}{0001}{0462}{name:3}Non acheté{name:1}
+{1428}{0001}{0461}{0000}CD 11
+{1428}{0000}{0001}{0461}{name:3}Non acheté{name:1}
+{1428}{0001}{0460}{0000}CD 12
+{1428}{0000}{0001}{0460}{name:3}Non acheté{name:1}
+{1428}{0001}{045f}{0000}CD 13
+{1428}{0000}{0001}{045f}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@54
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@55
+{name:9}Choisissez un CD.{name:1}
+{1208}{000b}{1428}{0001}{045e}{0000}CD 14
+{1428}{0000}{0001}{045e}{name:3}Non acheté{name:1}
+{1428}{0001}{045d}{0000}CD 15
+{1428}{0000}{0001}{045d}{name:3}Non acheté{name:1}
+{1428}{0001}{045c}{0000}CD 16
+{1428}{0000}{0001}{045c}{name:3}Non acheté{name:1}
+{1428}{0001}{045b}{0000}CD 17
+{1428}{0000}{0001}{045b}{name:3}Non acheté{name:1}
+{1428}{0001}{045a}{0000}CD 18
+{1428}{0000}{0001}{045a}{name:3}Non acheté{name:1}
+Annuler
+{1109}{wait}{end}
+
+@56
+{name:9}Vous n'avez pas encore
+acheté ce CD.{name:1}
+{clr}{wait}{end}
+
+@57
+{name:9}Lecture : CD 1...{name:1}
+{end}
+
+@58
+{name:9}Lecture : CD 2...{name:1}
+{end}
+
+@59
+{name:9}Lecture : CD 3...{name:1}
+{end}
+
+@60
+{name:9}Lecture : CD 4...{name:1}
+{end}
+
+@61
+{name:9}Lecture : CD caché 1...{name:1}
+{end}
+
+@62
+{name:9}Lecture : CD 5...{name:1}
+{end}
+
+@63
+{name:9}Lecture : CD 6...{name:1}
+{end}
+
+@64
+{name:9}Lecture : CD 7...{name:1}
+{end}
+
+@65
+{name:9}Lecture : CD 8...{name:1}
+{end}
+
+@66
+{name:9}Lecture : CD caché 2...{name:1}
+{end}
+
+@67
+{name:9}Lecture : CD 9...{name:1}
+{end}
+
+@68
+{name:9}Lecture : CD 10...{name:1}
+{end}
+
+@69
+{name:9}Lecture : CD 11...{name:1}
+{end}
+
+@70
+{name:9}Lecture : CD 12...{name:1}
+{end}
+
+@71
+{name:9}Lecture : CD 13...{name:1}
+{end}
+
+@72
+{name:9}Lecture : CD 14...{name:1}
+{end}
+
+@73
+{name:9}Lecture : CD 15...{name:1}
+{end}
+
+@74
+{name:9}Lecture : CD 16...{name:1}
+{end}
+
+@75
+{name:9}Lecture : CD 17...{name:1}
+{end}
+
+@76
+{name:9}Lecture : CD 18...{name:1}
+{end}
+
+@77
+{name:9}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}
+{ind}Appuyez sur {01c0} ou {0343} pour arrêter.
+{ind}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{08d5}{name:1}
+{clr}{wait}{end}

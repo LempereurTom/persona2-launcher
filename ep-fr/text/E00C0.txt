@@ -1,0 +1,112 @@
+# E00C0 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}{1121}{name:1}
+{end}
+
+@1
+{ind}Lisa... !
+{end}
+
+@2
+{ind}Ginko... !
+{end}
+
+@4
+{name:11}Ombre de Maya{name:1}
+{ind}Rassuré, mon petit ?
+{ind}Mais on ne va pas te la rendre si facilement.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ombre de Baofu{name:1}
+{ind}Hé hé... c'est comme ça...
+{ind}Je vais bien m'occuper de lui,
+{ind}alors meurs tranquille.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Arrête de jouer avec les gamins et viens...
+{end}
+
+@8
+{ind}C'est moi, ton adversaire...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ombre de Maya{name:1}
+{ind}Hi hi hi...
+{ind}Laisse-moi rire~ ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ombre de Baofu{name:1}
+{ind}Ouais, il me fait marrer !!
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Lisa{name:1}
+{ind}Chinyan !?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{end}
+
+@13
+{ind}Lisa... ne bouge pas !
+{end}
+
+@14
+{ind}Ginko... ne bouge pas !
+{end}
+
+@15
+{ind}Je te descends de là...
+{clr}{wait}{end}
+
+@16
+{name:11}Ombre de Maya{name:1}
+{ind}Dommage...
+{ind}Elle s'est déjà souvenue.
+{clr}{wait}{end}
+
+@17
+{name:11}Ombre de Baofu{name:1}
+{ind}Laisse tomber, hein ?
+{ind}Ça sert à rien de vivre comme une mauviette !
+{ind}Crève donc.
+{clr}{wait}{end}
+
+@18
+{name:11}Maya{name:1}
+{ind}.........
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Peux pas...
+{ind}J'ai une chose de plus à faire...
+{end}
+
+@20
+{ind}Tant que j'aurai pas buté votre patron !
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ombre de Maya{name:1}
+{ind}Hi hi hi...
+{ind}Laisse-moi rire~ ?
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Ombre de Baofu{name:1}
+{ind}Ouais, il me fait marrer !!
+{1107}{clr}{wait}{end}

@@ -1,0 +1,83 @@
+# E007A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Dis...{1205}{001e}
+{end}
+
+@2
+{ind}Pourquoi tu le hais à ce point... ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Ah... !?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Waah... !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}On le suit.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Mais qu'est-ce qui se passe !?
+{end}
+
+@8
+{ind}C'est quoi, ce délire !?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}L'écoute avait été découverte.
+{end}
+
+@10
+{ind}Cet appel était un piège pour nous éliminer,
+{ind}nous et la mafia.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Ulala{name:1}
+{ind}Hein !?
+{ind}Alors Pao...
+{end}
+
+@12
+{ind}Ça craint, faut le prévenir !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Inquiète-toi plutôt pour toi.
+{end}
+
+@14
+{ind}Lui aussi, il le sait...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Hein... ?
+{end}
+
+@16
+{ind}Qu'est-ce que tu as dit ? Hein !?
+{1107}{clr}{wait}{end}

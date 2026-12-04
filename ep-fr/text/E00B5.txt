@@ -1,0 +1,12 @@
+# E00B5 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}On l'a eu... !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Impossible... Qu'est-ce que c'est... !?
+{1107}{clr}{wait}{end}

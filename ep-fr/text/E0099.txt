@@ -1,0 +1,85 @@
+# E0099 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Ça ressemble...
+{ind}Cette histoire, ça ressemble pas à notre combat
+{ind}contre le Nouvel Ordre... ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Ce « lui » qui manipulait Jun, qui est-ce... ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Il a l'apparence du père de Jun, mais rien à voir...
+{ind}Le Chaos rampant... Nyarlathotep...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Il forme une paire avec Philémon...
+{ind}Une ombre immense, tapie au fond de nos cœurs,
+{ind}qui se joue de nos destins...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Son but : provoquer « de ce côté-ci »
+{ind}la même chose que de « l'autre côté »...
+{ind}Le Nouvel Ordre n'est qu'un pion...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Provoquer la même chose que dans ton monde...
+{ind}Ça veut dire quoi... ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}.........
+{ind}Vous le saurez plus loin...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}La contrepartie de Philémon... ?
+{ind}Un archétype qui mène l'ego humain à sa perte... ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Si une telle chose existe...
+{ind}c'est une Ombre colossale...
+{ind}L'ombre de l'espèce humaine tout entière... ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Le Parti du Masque récoltait les rêves,
+{ind}le Nouvel Ordre récolte la souillure...
+{ind}Ça se ressemble, Serizawa a raison...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Il y a un gros boss derrière le Nouvel Ordre... ?
+{ind}Et en plus, dans nos cœurs !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Nanjô{name:1}
+{ind}Nyarlathotep... !?
+{ind}Ce ne serait pas une simple Persona de Kandori ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}Nyarlathotep...
+{ind}Le Chaos rampant... le dieu sans visage...
+{ind}Ce ne serait pas une simple PERSONA ?
+{1107}{clr}{wait}{end}

@@ -1,0 +1,511 @@
+# M002D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}On a bien diffusé l'info sur le Nouvel Ordre, mais
+{ind}les médias vont pas la manipuler, des fois ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}...Notre action s'est retournée contre nous.
+{ind}Ah là là, j'en ai marre.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Hmm, je le sens mal.
+{ind}Le Nouvel Ordre va laisser aux gens
+{ind}une chance de se calmer, tu crois ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}{tatsuya} s'est donné du mal, hein.
+{ind}Économiser pour son frère, c'est pas courant !?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Oh, Pao a mis le doigt sur un truc.
+{ind}Il comprend les jeunes, en fait.
+{ind}...Mais ce pauvre {tatsuya}, quand même.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Une fin du monde aussi tape-à-l'œil,
+{ind}j'aurais jamais imaginé.
+{ind}...Bon, on y va !
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Pff~ il reste encore ce type.
+{ind}Cette fois, on va peut-être y passer ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Le geste du commissaire, qui y a laissé la vie,
+{ind}a abouti à ça...
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Certains doutent sûrement de ces reportages,
+{ind}mais pour l'instant, peu les écoutent.
+{ind}...Il faut attendre que tout le monde se calme.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Qu'y a-t-il, Amano ?
+{ind}Toi aussi, tu as un avis sur mes économies ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Pourquoi ne m'as-tu pas tout dit ?
+{ind}......{1121}...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Des dragons du monde entier vont se rassembler...
+{ind}J'ai encore du mal à y croire, mais vu tout ce
+{ind}qui s'est passé, impossible de ne pas y croire.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Il ne faut pas faiblir.
+{ind}Abandonner, c'est la fin.
+{ind}Donnons tout jusqu'au bout.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Je m'attendais à ce qu'ils manipulent l'info.
+{ind}Bah, si un seul média dit la vérité,
+{ind}les gens goberont pas tout, non ? ...Sans doute.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Hmph, on s'est fait avoir.
+{ind}...Laisse tomber, pensons au coup suivant.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Tout le monde croit des infos aussi délirantes.
+{ind}Faut admettre que le Nouvel Ordre a été malin
+{ind}en préparant le terrain ? ...Ça me ronge, mais bon.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Plus personne économise pour sa famille.
+{ind}Franchement, il fait des trucs de vieux, lui,
+{ind}alors qu'il a l'air dans le coup. ...Hein ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Pour un ado, en pleine puberté,
+{ind}les amis et les copines comptent plus que la famille.
+{ind}Pourquoi il comprend pas ça ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Qu'on croie leur histoire ou pas,
+{ind}on a Tatsuzô Sudô comme ennemi en face.
+{ind}Maintenant, faut y aller, non ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'il t'arrive, Serizawa ?
+{ind}Ta grande résolution d'il y a 25 ans, c'est fini ?
+{ind}...Franchement, quelle mollesse.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Les mauvaises nouvelles vont vite, comme on dit.
+{ind}Les infos gênantes pour le Nouvel Ordre
+{ind}sont peut-être plus attrayantes pour les gens.
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Ils maîtrisaient donc la manipulation de l'info.
+{ind}...Nous avons complètement un temps de retard.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Sans rien vérifier, ils attisent l'angoisse.
+{ind}Les humains sont-ils donc si stupides !?
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Un excellent policier, mais aussi un homme
+{ind}bon, qui pense à sa famille, et qui agit.
+{ind}...Le brigadier {tatsuya} est un homme admirable.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Il est vrai que les gens aiment les Scandal.
+{ind}But... les infos gênantes pour le Nouvel Ordre
+{ind}nous seront-elles utiles ? Cela m'inquiète un peu.
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Le Nouvel Ordre maîtrisait donc
+{ind}la manipulation de l'information.
+{ind}Hmm... nous avons un temps de retard.
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Les reportages sur le Nouvel Ordre ont un tel effet
+{ind}sur les gens... c'est la pire Situation.
+{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}Il pense à son petit frère depuis toujours,
+{ind}et veille sur lui depuis l'enfance.
+{ind}...Quel grand frère admirable.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}...Laissez-moi tranquille.
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Maya-nee, mon frère... je ne voulais mêler personne.
+{ind}...Non, je ne pouvais mêler personne à ça.
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}Il faut arrêter Tatsuzô et le rituel !
+{ind}...C'est le seul moyen d'empêcher la fin du monde !
+{clr}{wait}{end}
+
+@32
+{name:11}{1121}{name:1}
+{ind}Nous en sommes capables.
+{ind}Nous pouvons le vaincre... vaincre Nyarlathotep !
+{ind}...Pour l'instant, je veux y croire.
+{clr}{wait}{end}
+
+@33
+{name:11}Compositeur{name:1}
+{ind}Un producteur de musique qui fait des conférences ?
+{ind}...Absurde ! Que compte-t-il donc raconter !?
+{ind}Un artiste s'exprime par ses œuvres, non ?
+{clr}{wait}{end}
+
+@34
+{name:11}Compositeur{name:1}
+{ind}Ce chaos stimule mon envie de créer !
+{ind}...L'adversité fait-elle grandir l'homme ?
+{ind}Mélodies et combativité me viennent !
+{clr}{wait}{end}
+
+@35
+{name:11}Compositeur{name:1}
+{ind}Prélude de l'effondrement... Aube de la destruction...{1205}{000f}
+{ind}Non, trop lugubre pour une œuvre posthume.
+{ind}N'y a-t-il pas un titre plus « grandiose » ?
+{clr}{wait}{end}
+
+@36
+{name:11}Compositeur{name:1}
+{ind}Sans se laisser ballotter par le cours du monde,
+{ind}tout recevoir, et le traduire en ondes sonores.
+{ind}...C'est peut-être ça, être compositeur.
+{clr}{wait}{end}
+
+@37
+{name:11}Homme désinvolte{name:1}
+{ind}JOKER ? Il y en a vraiment de plus en plus ?
+{ind}Je crois que c'est les médias qui s'amusent...
+{ind}Moi, j'en ai jamais vu, d'abord.
+{clr}{wait}{end}
+
+@38
+{name:11}Homme désinvolte{name:1}
+{ind}Grâce aux médias, la ville est en panique...
+{ind}Le Nouvel Ordre ? L'Antiquité ? La fin du monde ?
+{ind}Moi, j'aimerais qu'on s'interroge sur le journalisme.
+{clr}{wait}{end}
+
+@39
+{name:11}Homme désinvolte{name:1}
+{ind}S'agiter, ça servira à rien, pourtant...
+{ind}Oh, toi, t'es plutôt calme.
+{ind}Bravo, bravo.
+{clr}{wait}{end}
+
+@40
+{name:11}Homme désinvolte{name:1}
+{ind}Une cigarette et une tasse de café...
+{ind}Soyons déjà reconnaissants d'être en vie.
+{ind}S'affoler ici, ça sert à rien.
+{clr}{wait}{end}
+
+@41
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ouhyohyohyo.
+{ind}Bienvenue au Satomi Tadashi d'Aoba~
+{ind}Alors alors, il vous faut quoi ? Ouhyohyohyo.
+{clr}{wait}{end}
+
+@42
+{name:11}Sœur Satomi 1{name:1}
+{ind}Bienvenue au Satomi Tadashi d'Aoba~
+{ind}Oh ! Une nouvelle cliente~
+{ind}Pour l'occasion, je vous fais un prix~
+{clr}{wait}{end}
+
+@43
+{name:11}Sœur Satomi 1{name:1}
+{ind}Bienvenue au Satomi Tadashi d'Ao... oh !!
+{ind}Ouhyohyohyo !! Merci de votre fidélité~
+{ind}Pour l'occasion, je vous fais un prix~
+{clr}{wait}{end}
+
+@44
+{name:11}Sœur Satomi 1{name:1}
+{ind}Bienvenuuuuue...
+{ind}Ouhyohyohyo.
+{1208}{0006}Acheter
+Vendre
+Parler à la 1re sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@45
+{name:11}Sœur Satomi 1{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@46
+{name:11}Sœur Satomi 1{name:1}
+{ind}De quoi voulez-vous parler~ ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@47
+{name:11}Sœur Satomi 1{name:1}
+{ind}Autre chose pour votre service~ ?
+{ind}...Ouhyohyohyo.
+{1208}{0006}Acheter
+Vendre
+Parler à la 1re sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@48
+{name:11}Sœur Satomi 1{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@49
+{name:11}Sœur Satomi 1{name:1}
+{ind}De quoi voulez-vous parler~ ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@50
+{name:11}Sœur Satomi 1{name:1}
+{ind}Vous savez ? Le Wang Long fait peur, maintenant~
+{ind}« Et si vos proches étaient JOKER ? », qu'ils disent.
+{ind}...C'était dans un magazine, chez le coiffeur~
+{clr}{wait}{end}
+
+@51
+{name:11}Sœur Satomi 1{name:1}
+{ind}Même entre nous, les sœurs Satomi, le Nouvel
+{ind}Ordre fait parler.{1205}{000f} ...C'est vrai qu'ils
+{ind}comptent détruire le monde ?
+{clr}{wait}{end}
+
+@52
+{name:11}Sœur Satomi 1{name:1}
+{ind}La fin du monde ! Snif !
+{ind}L'ambition des Satomi, la conquête du pays,
+{ind}va s'éteindre avec moi~ !?
+{clr}{wait}{end}
+
+@53
+{name:11}Sœur Satomi 1{name:1}
+{ind}Si le dragon disparaît, c'est gagné~ !
+{ind}Je veux sortir de cet endroit bizarre
+{ind}et redescendre vite sur terre~ !
+{clr}{wait}{end}
+
+@54
+{name:11}Sœur Satomi 1{name:1}
+{ind}Et là, une nouvelle boutique...
+{ind}non, un nouveau départ pour conquérir le pays~ !!
+{ind}Ouhyohyohyo !!
+{clr}{wait}{end}
+
+@55
+{name:11}Sœur Satomi 1{name:1}
+{ind}Merci bien~
+{ind}Revenez nous voir~
+{ind}Ouhyohyohyo.
+{clr}{wait}{end}
+
+@56
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@57
+MBIT{ind}AIS{ind}65
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@58
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@59
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@60
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@61
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@62
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@63
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@64
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@65
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@66
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@67
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 1{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@68
+{name:11}Sœur Satomi 1{name:1}
+{ind}Vous n'avez rien à vendre~{clr}{wait}{end}
+
+@69
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va~ ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@70
+{name:11}Sœur Satomi 1{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va~ ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

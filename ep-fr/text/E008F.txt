@@ -1,0 +1,92 @@
+# E008F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}Maki, Brown, Mark et les autres
+{ind}ne sont pas encore là ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Maki{name:1}
+{ind}Non, ils sont encore chez Saeko-sensei.
+{end}
+
+@2
+{ind}Yuka s'est mise à pleurer, c'est la panique.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Nanjô{name:1}
+{ind}Ne vous occupez pas de moi.
+{end}
+
+@4
+{ind}C'est le dernier jour...
+{ind}Le temps nous manquera toujours.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Elly{name:1}
+{ind}Ce bâtiment est plein de souvenirs...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Maki{name:1}
+{ind}Mais des études en Angleterre...
+{end}
+
+@7
+{ind}C'est loin...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}On ne pourra pas se voir souvent.
+{end}
+
+@9
+{ind}Mais... où qu'on soit, la distance entre nous reste.
+{end}
+
+@10
+{ind}N'est-ce pas ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Garçon au piercing{name:1}
+{ind}...Oui.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Matsuoka{name:1}
+{ind}Je viens vous chercher.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Maki{name:1}
+{ind}Dites, faisons une promesse, tous !
+{end}
+
+@14
+{ind}Nos rêves réalisés, on se retrouvera tous !
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nanjô{name:1}
+{ind}Hm... bonne idée...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Nanjô{name:1}
+{ind}Moi, je serai le premier homme du Japon.
+{end}
+
+@17
+{ind}Toi aussi, réalise un rêve digne de moi. C'est promis.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Garçon au piercing{name:1}
+{ind}Oui... c'est promis.
+{1107}{clr}{wait}{end}

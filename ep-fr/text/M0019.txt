@@ -1,0 +1,556 @@
+# M0019 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Cette fille qui parle en samouraï,
+{ind}ça lui irait de bosser dans un resto japonais.
+{ind}Par exemple... le Gatten Sushi.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Pourquoi tout ce qu'on fait tourne mal !?
+{ind}Grrr ! J'en ai ras le bol !
+{ind}Ma-ya, on se goinfre pour oublier ? Allez !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Tiens ?
+{ind}{1121} connaît cette fille ?
+{ind}Il a peut-être plus de relations qu'on croit.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}N'empêche, ça m'intrigue...
+{ind}La moi de « l'autre côté », elle est comment ?
+{ind}Peut-être une star, qui sait ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}De « l'autre côté » aussi, Makimura m'a eue...
+{ind}Vraiment, je sais pas choisir les hommes...
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Maintenant, faut se jeter à l'eau !
+{ind}On va pas laisser les plus jeunes jouer les héros !
+{ind}Résolution d'une femme de presque 25 ans !
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Cette fille aussi a subi un lavage de cerveau...
+{ind}Il faut agir au plus vite.
+{ind}Sinon, les victimes ne feront qu'augmenter.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Tout de même...
+{ind}pourquoi {1121} apparaît-il partout où nous allons...
+{ind}La prochaine fois, je l'attrape et je l'interroge.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Nous sommes frères, après tout.
+{ind}Rien qu'à son visage, je devine bien des choses...
+{ind}Mais que craint donc {1121}...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}À le voir, de « l'autre côté » non plus,
+{ind}{1121} et moi ne devons pas bien nous entendre...
+{ind}Enfin... ce n'est pas nouveau.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Toujours pareil, hein...
+{ind}Je suis devenu policier pour une seule raison...
+{ind}Le moi de « l'autre côté » aussi, sûrement...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Enfant, je croyais qu'une fois adulte,
+{ind}je pourrais tout faire.
+{ind}Devenir un justicier, ou un pâtissier...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}L'écart entre l'idéal et la réalité est inévitable.
+{ind}Mais laisser un monde où les enfants rêvent...
+{ind}c'est la responsabilité de ceux qui ont grandi !
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Bon... et maintenant, on fait quoi...
+{ind}Bah, si on savait seulement où est Tatsuzô,
+{ind}ça irait vite...
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}L'alcool le plus fort...
+{ind}parfois, on dirait de l'eau.
+{ind}Surtout... quand on est d'humeur comme ça...
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Drôle de gamin. Même avec la résonance,
+{ind}je pige rien à ce qu'il a en tête.
+{ind}Il se blinde sans même s'en rendre compte...
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Un autre monde...
+{ind}un autre moi, hein...
+{ind}Bah, ça doit être un bon à rien aussi.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Je m'étais dit qu'avec un autre monde, peut-être...
+{ind}mais le moi de « l'autre côté »
+{ind}a l'air d'être un sacré imbécile aussi...
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}De notre côté, on est prêts.
+{ind}Réglons ça une bonne fois pour toutes.
+{ind}Toute cette chaîne de causes.
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}Comme ça,
+{ind}on se rappelle le passé, qu'on le veuille ou non.
+{ind}Ce ne sont pas que de bons souvenirs, mais...
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Arrêtez Ms. Serizawa.
+{ind}Perdre son sang-froid en un moment pareil,
+{ind}c'est faire le jeu de nos ennemis.
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Le brigadier {tatsuya} me l'a dit :
+{ind}il a lui aussi été l'élève de Mme Saeko.
+{ind}...Quelle coïncidence...
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Hi hi. Comme ça,
+{ind}on se croirait revenus au bon vieux temps.
+{ind}Je me demande si Mark va bien...
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Euh...
+{ind}Ne faudrait-il pas arrêter Ms. Ulala ?
+{ind}Se goinfrer pour oublier, ce n'est pas bien...
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Mr. Katsuya me l'a dit :
+{ind}son professeur principal était Mme Saeko...
+{ind}Quelle coïncidence.
+{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Je vois...
+{ind}Chikarin fait aussi colporteuse, de ce côté-ci...
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Je vois...
+{ind}Ici aussi, elle parle en samouraï...
+{ind}Tant pis.
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Moi...
+{ind}cette fois, je tiendrai ma promesse...
+{ind}C'est pour ça que je suis venu ici.
+{clr}{wait}{end}
+
+@29
+{name:11}Serveuse{name:1}
+{ind}Q-Qu'est-ce donc !? Ce cœur qui s'emballe...
+{ind}...Je sens un lien hors du commun, messire.
+{ind}Je me dois donc de vous répondre avec loyauté !
+{clr}{wait}{end}
+
+@30
+{name:11}Serveuse{name:1}
+{ind}Soyez le bienvenu au Peace Diner.
+{ind}Or donc, que désirez-vous commander ?
+{1208}{0004}Manger
+Parler à la serveuse
+Rien
+Sortir
+{1109}{wait}{end}
+
+@31
+{name:11}Serveuse{name:1}
+{ind}De quoi désirez-vous deviser ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@32
+{name:11}Serveuse{name:1}
+{ind}Désirez-vous autre chose ?
+{1208}{0004}Manger
+Parler à la serveuse
+Rien
+Sortir
+{1109}{wait}{end}
+
+@33
+{name:11}Serveuse{name:1}
+{ind}De quoi désirez-vous deviser ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@34
+{name:11}Serveuse{name:1}
+{ind}Qu'arrive-t-il à la demoiselle là-bas ?
+{ind}Elle ne parle que de « positive »...
+{ind}Elle n'est point dans son état normal...
+{clr}{wait}{end}
+
+@35
+{name:11}Serveuse{name:1}
+{ind}Avez-vous vu l'émission télévisée ?
+{ind}Il paraît que le Nouvel Ordre
+{ind}projette de détruire le monde.
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}Si le monde doit périr, où fuir importe peu.
+{ind}Je suis donc résolue à me vouer
+{ind}à ce négoce...
+{clr}{wait}{end}
+
+@36
+{name:11}Serveuse{name:1}
+{ind}Les secousses se succèdent, et d'aucuns
+{ind}murmurent qu'elles annoncent le départ
+{ind}imminent de la Torifune.
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}Q... quoi qu'il en soit...
+{ind}je crains fort les séismes...
+{ind}Cela devrait bientôt cesser...
+{clr}{wait}{end}
+
+@37
+{name:11}Serveuse{name:1}
+{ind}La ville en un tel état...
+{ind}Et pourtant... je n'y puis rien...
+{ind}Je suis bien impuissante...
+{clr}{wait}{end}
+
+@38
+{name:11}Serveuse{name:1}
+{ind}Depuis que la ville est ainsi,
+{ind}la demoiselle là-bas va de mal en pis.
+{ind}Certes... je la comprends un peu...
+{clr}{wait}{end}
+
+@39
+{name:11}Serveuse{name:1}
+{ind}Grand merci à vous.{1205}{000f}
+{ind}J'attendrai votre prochaine
+{ind}venue, messire.
+{clr}{wait}{end}
+
+@40
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Enchantée, bonjour~
+{ind}Chika Ueda, du club de journalisme de Seven Sisters.
+{ind}Appelez-moi carrément Chikarin, je vous prie~
+{clr}{wait}{end}
+
+@41
+{name:11}Chika Ueda{name:1}
+{ind}{name:9}Club de journalisme de Seven Sisters, dite
+{ind}la Colporteuse. Elle est étourdie, mais
+{ind}ses infos sont les plus rapides de tous.{name:1}
+{clr}{wait}{end}
+
+@42
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Le reporter, ça court partout, c'est son devoir !
+{ind}Et Chikarin décroche toujours le scoop !
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Si vous avez des infos super géniales,
+{ind}dites-les-moi, s'il vous plaît. En échange,
+{ind}Chikarin vous en donnera aussi.
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Le plus tôt sera le mieux...
+{ind}Échangeons des rumeurs !
+{ind}Vous avez quoi ?
+{clr}{wait}{end}
+
+@43
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Bonne année, bonjour !
+{ind}Alors alors, qu'est-ce qui vous amène ?
+{clr}{wait}{end}
+
+@44
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Allez, crachez le morceau !
+{1208}{0003}Les rumeurs
+Parler à Chikarin
+Rien
+{1109}{wait}{end}
+
+@45
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous désirez autre chose ?
+{1208}{0003}Les rumeurs
+Parler à Chikarin
+Rien
+{1109}{wait}{end}
+
+@46
+{name:11}Colporteuse Chikarin{name:1}
+{ind}I'm sorry,
+{ind}pour l'instant, pas de nouvelle rumeur.
+{ind}La suite au prochain numéro !
+{clr}{wait}{end}
+
+@47
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Reçu cinq sur cinq !!
+{ind}Alors, donnez-moi
+{ind}votre info, s'il vous plaît !
+{clr}{wait}{end}
+
+@48
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Reçu cinq sur cinq !!
+{ind}Chikarin est en super forme aujourd'hui !!
+{ind}J'attends une info super géniale !
+{clr}{wait}{end}
+
+@49
+{name:11}Colporteuse Chikarin{name:1}
+{ind}......Je vois, je vois.
+{ind}Voilà une info fort intéressante, mambo.
+{ind}Alors Chikarin vous donne aussi la sienne !
+{clr}{wait}{end}
+
+@50
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Ça alors ! Vous savez ça, vous !
+{ind}Voilà une adversaire à ne pas sous-estimer !
+{ind}Chikarin aussi va vous balancer une rumeur !!
+{clr}{wait}{end}
+
+@51
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Génial ! Super génial !
+{ind}Ça, même Chikarin n'en savait rien !
+{ind}Alors je ne vais pas être en reste !
+{clr}{wait}{end}
+
+@52
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez {name:13}le stand de Tony{name:1} ?
+{ind}La rumeur dit qu'il vend des
+{ind}{name:13}accessoires de combat{name:1}. C'est la fin du monde !
+{clr}{wait}{end}
+
+@53
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Au {name:13}Mu{name:1}, il y aurait {name:13}un vrai casino{name:1}.
+{ind}Surtout {name:13}le blackjack, qui paie gros{name:1}.
+{ind}Ils seraient à deux doigts de la ruine !
+{clr}{wait}{end}
+
+@54
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez le magazine {name:13}Miracle{name:1} ?
+{ind}Il paraît qu'en participant à son concours,
+{ind}on gagne une étrange {name:13}carte de compétence{name:1} !
+{clr}{wait}{end}
+
+@55
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez le magazine {name:13}Fantasy World{name:1} ?
+{ind}D'après une info dénichée par Chikarin,
+{ind}son concours fait gagner des {name:13}accessoires{name:1} !
+{clr}{wait}{end}
+
+@56
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez le « Nouvel Ordre » ?
+{ind}Une organisation terrible qui prend
+{ind}leurs souillures aux gens et leur lave le cerveau.
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Chikarin se jure de faire bien attention.
+{ind}Et vous aussi, prenez bien garde.
+{clr}{wait}{end}
+
+@57
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Quelle journée vraiment étrange...
+{ind}La Torifune... la fin du monde...
+{ind}Il n'y a pas déjà eu une histoire comme ça ?
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Bien sûr que non...
+{ind}C'est impossible...
+{ind}Pourquoi j'ai cette impression ?
+{clr}{wait}{end}
+
+@58
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Euh...
+{ind}Vous connaissez l'homme en rouge ?
+{ind}Tiens, tiens... on s'est déjà affrontés, non...
+{clr}{wait}{end}
+
+@59
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Plus tard, Chikarin veut être reporter.
+{ind}C'est pour ça que je vais rester ici
+{ind}jusqu'au bout, pour tout voir...
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Je ne sais pas ce qui va arriver. Ni
+{ind}comment ça finira. Mais le découvrir,
+{ind}c'est le devoir d'une reporter...
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Pour Chikarin,
+{ind}c'est peut-être le premier et le dernier
+{ind}reportage, mais... je vais tout donner !!
+{clr}{wait}{end}
+
+@60
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Dire au revoir, c'est triste...
+{ind}Alors Chikarin vous dit « à bientôt » !
+{ind}Pschiiit !!
+{clr}{wait}{end}
+
+@61
+{name:11}Yukiko{name:1}
+{ind}Let's positive thinking !
+{ind}Que périssent les souillés !
+{ind}Let's positive thinking !
+{clr}{wait}{end}
+
+@62
+{name:11}Kazuya{name:1}
+{ind}H-Hé, Yukiko !!
+{ind}C'est moi, tu me reconnais pas !?
+{ind}Mais qu'est-ce qui t'arrive !!
+{clr}{wait}{end}
+
+@63
+{name:11}Yukiko{name:1}
+{ind}Let's positive thinking !
+{ind}Le monde va bientôt finir ! Nous allons renaître !
+{ind}Let's positive thinking !
+{clr}{wait}{end}
+
+@64
+{name:11}Kazuya{name:1}
+{ind}Yukiko...
+{ind}T'es allée à la conférence ?
+{ind}C'est pour ça qu'ils t'ont lavé le cerveau...
+{clr}{wait}{end}
+
+@65
+{name:11}Yukiko{name:1}
+{ind}Let's positive thinking !
+{ind}Vous l'entendez ? Le battement de la Torifune !
+{ind}La Torifune va bientôt s'éveiller !!
+{clr}{wait}{end}
+
+@66
+{name:11}Kazuya{name:1}
+{ind}Arrête, Yukiko !!
+{ind}C'est juste un tremblement de terre !
+{ind}Reviens à toi~ !
+{clr}{wait}{end}
+
+@67
+{name:11}Yukiko{name:1}
+{ind}Let's positive thinking !
+{ind}La Torifune s'est enfin montrée !!
+{ind}Un nouveau monde va bientôt naître !!
+{clr}{wait}{end}
+
+@68
+{name:11}Kazuya{name:1}
+{ind}...Mais c'est la cata, ça !
+{ind}Yukiko...
+{ind}Tu peux plus redevenir comme avant ?
+{clr}{wait}{end}
+
+@69
+{name:11}Yukiko{name:1}
+{ind}Grrr... Non...
+{ind}Ce n'est pas le nouveau monde promis...
+{ind}Qu'est-ce qui se passe !!
+{clr}{wait}{end}
+
+@70
+{name:11}Kazuya{name:1}
+{ind}Au final, le Nouvel Ordre comme l'armée Tenchû,
+{ind}c'étaient juste des terroristes qui cassent le monde...
+{ind}Ce qui se passe le prouve, non ?
+{clr}{wait}{end}
+
+@71
+{name:11}Serveuse{name:1}
+{ind}Messire désire-t-il que j'explique les repas ?
+{ind}Choisissez « Manger » céans, et ce sera fait.
+{ind}Burgers, frites, milk-shakes, et bien plus encore.
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}Chaque mets accroît vos forces pour un temps.
+{ind}La nature de ce gain diffère d'un mets
+{ind}à l'autre. Pourquoi ne pas tous les goûter ?
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}Mais après un repas, nul autre ne vous sera
+{ind}servi tant que son effet n'aura point cessé.
+{clr}{wait}{end}
+
+@72
+{name:11}Serveuse{name:1}
+{ind}En tout, cela fait \{120e}{0000}.
+{ind}Est-ce bien là votre choix ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

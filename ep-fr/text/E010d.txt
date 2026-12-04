@@ -1,0 +1,86 @@
+# E010d - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Bien.
+{ind}Affrontez donc dès à présent la première épreuve.
+{ind}Regardez ma queue.
+{1107}{clr}{wait}{end}
+
+@1
+{name:9}Les poils de la queue de Zula se hérissaient,
+gonflés comme une brosse.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Maya{name:1}
+{ind}...!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Maya-nee, recule... !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}C'est énorme...
+{ind}Il y a quelque chose qui arrive !
+{1107}{clr}{wait}{end}
+
+@5
+{name:9}D'en haut, je sentais une présence, comme si
+l'espace lui-même nous écrasait.{name:1}
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}C'est...!
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Le gardien de l'Ultime Portail, avatar
+{ind}de Celui qui est Tout-en-Un et Un-en-Tout,
+{ind}'Umr at-Tawil, nous a trouvés.
+{clr}{wait}{end}
+
+@8
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Il a laissé passer Carter, mais
+{ind}il ne compte pas vous épargner.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Aïe aïe aïe... !
+{ind}Ça s'annonce déjà super chaud, là !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Naturellement. Il est la frontière
+{ind}même des mondes.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Certains tentent de passer dans son dos,
+{ind}mais nul n'ose le défier.
+{clr}{wait}{end}
+
+@11
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ceux qui franchissent l'Ultime Portail vers
+{ind}l'inconscient sont souvent envoyés par lui
+{ind}dans une dimension inconnue, sans retour.
+{clr}{wait}{end}
+
+@12
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Certains d'entre vous mourront sans doute ici.
+{ind}Peut-être même tous.
+{ind}Sur ce, bonne chance.
+{1107}{clr}{wait}{end}
+
+@13
+{name:9}Zula bondit et disparut.{name:1}
+{1107}{clr}{wait}{end}

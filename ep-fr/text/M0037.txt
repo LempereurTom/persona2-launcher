@@ -1,0 +1,623 @@
+# M0037 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Le jeu va se bloquer !
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Franchement, les Satomi Tadashi se ressemblent tous.
+{ind}Même les patronnes sont pareilles...
+{ind}On sait plus dans quel quartier on est.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Baofu aussi, il est sacrément casse-cou.
+{ind}Je sais bien que c'était l'occasion, mais...
+{ind}Tout seul, il pouvait rien faire, si ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}J'étais la seule à pas voir que c'était un piège ?
+{ind}...Franchement, vous êtes pas sympas.
+{ind}Vous auriez pu me le dire !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Hmm...
+{ind}Quelles couleurs aiment les jeunes, de nos jours...
+{ind}Je devrais demander à {1121} ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}T'as entendu la patronne ?
+{ind}Elle va ouvrir une succursale sur le Torifune...
+{ind}Quel sens des affaires.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Celui qui changeait les rumeurs en réalité, c'était lui...
+{ind}Bah, pour mettre la ville dans cet état...
+{ind}Changer la réalité selon les rumeurs, c'était facile...
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Beaucoup de vols à l'étalage par des lycéennes.
+{ind}Ces boutiques pleines de petits articles sont visées.
+{end}
+
+@8
+{ind}...Franchement, où va le monde.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Même mineur, enfreindre la loi fait de vous un criminel.
+{ind}Une bêtise d'un instant peut gâcher toute une vie.
+{end}
+
+@10
+{ind}Après, il est trop tard...
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}......
+{end}
+
+@12
+{ind}Désolé, mais achète des médicaments en plus.
+{ind}Les choses risquent de se compliquer.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Mlle Serizawa m'a reproché de ne pas avoir dit
+{ind}que je savais que c'était un piège...
+{ind}B-bon... c'est comme ça que ça s'est passé...
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Beaucoup de femmes portent des lentilles
+{ind}plutôt que des lunettes, ces temps-ci...
+{ind}J'y ai pensé une fois, moi aussi...
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Attends...
+{ind}Les chefs du Nouvel Ordre ont purgé leur Kegare ?
+{ind}Ils n'avaient pas l'air endoctrinés...
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Sans Nyarlathotep,
+{ind}Tatsuzô ne se serait pas tant égaré.
+{ind}Avec le recul, lui aussi était à plaindre...
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Qu'ils vendent de tout, très bien,
+{ind}mais achète pas n'importe quoi.
+{ind}Je jouerai pas les porteurs.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Hmph...
+{ind}Faire enquêter le petit bourgeois sur moi...
+{ind}Cette fois, la naïve m'a bien eu...
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Évidemment, y a pas de remèdes chinois...
+{ind}Moi, c'est plutôt ça que j'utilise,
+{ind}en général.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Le château de Sumaru...
+{ind}D'ailleurs, le parc Honmaru,
+{ind}c'est Tatsuzô qui l'a fait construire...
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}L'homme porte en lui le bien et le mal.
+{ind}Vouloir le juger sur une seule face,
+{ind}c'est ça, l'erreur.
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Chantons avec... « La-la-la...
+{ind}Points de vie... pour récupérer...
+{ind}...un médicament... La-la-la... »
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}...!?
+{ind}K-kof, kof !
+{ind}Vous désirez ?
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}L-les pharmacies d'aujourd'hui
+{ind}ont vraiment un grand choix.
+{ind}N-non, vraiment, je suis impressionné.
+{clr}{wait}{end}
+
+@25
+{name:11}Nanjo{name:1}
+{ind}L-les pharmacies d'aujourd'hui
+{ind}ont vraiment un grand choix.
+{ind}N-non, vraiment, je suis impressionné.
+{clr}{wait}{end}
+
+@26
+{name:11}Nanjo{name:1}
+{ind}L'inspecteur l'a remarqué, évidemment...
+{ind}Mr. Baofu aussi, sans doute...
+{ind}...Peut-être que...
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}Tout le monde a un passé
+{ind}qu'il préfère garder secret.
+{ind}Enquêter dessus me met mal à l'aise.
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Hm...
+{ind}La version guitare n'est pas mal non plus.
+{ind}Digne de Satomi Tadashi...
+{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}Au fait, Ms. Amano, connaissez-vous la
+{ind}différence entre une pharmacie et une droguerie ?
+{ind}Je ne l'ai apprise que récemment...
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}Mr. Katsuya est bien prudent...
+{ind}Kei aussi m'a bien recommandé
+{ind}de faire attention.
+{clr}{wait}{end}
+
+@31
+{name:11}Elly{name:1}
+{ind}Ms. Ulala a l'air de mauvaise humeur.
+{ind}Enfin, tout le monde s'en est sorti,
+{ind}c'est l'essentiel, non ?
+{clr}{wait}{end}
+
+@32
+{name:11}Elly{name:1}
+{ind}Mon vrai métier, c'est mannequin,
+{ind}alors je fais attention à mes cosmétiques.
+{ind}Mais je choisis surtout selon la marque...
+{clr}{wait}{end}
+
+@33
+{name:11}{1121}{name:1}
+{ind}Des produits minceur... hein.
+{end}
+
+@34
+{ind}Au fait, Yukino...
+{ind}Ça la tracasse encore... ?
+{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Des produits minceur... hein.
+{end}
+
+@36
+{ind}Au fait, Yukino...
+{ind}Ça la tracasse encore... ?
+{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}Il veut infliger à ce monde aussi
+{ind}la même ruine que de « l'autre côté »...
+{ind}...La roue... du destin... hein.
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}Même si on sauve ce monde,
+{ind}tant qu'il sera là, le même malheur reviendra...
+{ind}Il faut que tout le monde change...
+{clr}{wait}{end}
+
+@39
+{name:11}Fan de divination{name:1}
+{ind}Ah... vivement qu'il arrive... la personne que j'attends.
+{ind}L'horoscope dit qu'elle viendra si je reste ici.
+{ind}Ça doit être quelqu'un de merveilleux...
+{clr}{wait}{end}
+
+@40
+{name:11}Fan de divination{name:1}
+{ind}Hein...
+{ind}Vous voulez encore quelque chose ?
+{clr}{wait}{end}
+
+@41
+{ind}Que voulez-vous ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@42
+SATOMI IIDA
+{end}
+
+@43
+{name:11}Fan de divination{name:1}
+{ind}Hein ?
+{ind}Je m'appelle pas comme ça.
+{ind}Vous vous trompez de personne, non ?
+{clr}{wait}{end}
+
+@44
+{name:11}Fan de divination{name:1}
+{ind}Hein !!
+{ind}Comment vous connaissez mon nom !?
+{ind}N-ne me dites pas... c'est vous que j'attendais...
+{clr}{wait}{end}
+
+@45
+{name:11}Satomi Iida{name:1}
+{ind}Hein ? Une demande de recherche pour moi ?
+{ind}...Je vois... c'est encore mon petit frère !!
+{ind}Franchement ! Un avis de recherche, carrément !
+{clr}{wait}{name:11}Satomi Iida{name:1}
+{ind}Ah... mais merci beaucoup.
+{ind}Je vais appeler Shiraishi.
+{ind}Désolée pour le dérangement.
+{clr}{wait}{end}
+
+@46
+{name:11}Fan de divination{name:1}
+{end}
+
+@47
+{name:11}Satomi Iida{name:1}
+{end}
+
+@48
+{ind}C'est vrai qu'on est endoctriné aux conférences ?
+{ind}Mais Wang Long Chizuru dit que sans purifier son
+{ind}Kegare, Nüwa nous possède... Je fais quoi...
+{clr}{wait}{end}
+
+@49
+{name:11}Fan de divination{name:1}
+{end}
+
+@50
+{name:11}Satomi Iida{name:1}
+{end}
+
+@51
+{ind}Le Bôryû-jutsu voit les veines de la terre en dragons
+{ind}et lit la vie et l'avenir dans leurs mouvements.
+{ind}Vouloir détruire le monde avec le Bôryû-jutsu...
+{clr}{wait}{end}
+
+@52
+{name:11}Fan de divination{name:1}
+{end}
+
+@53
+{name:11}Satomi Iida{name:1}
+{end}
+
+@54
+{ind}Selon le Bôryû-jutsu, si les 12 dragons se réunissent,
+{ind}une terrible catastrophe se produit.
+{ind}Ils voudraient provoquer ça... ?
+{clr}{wait}{end}
+
+@55
+{name:11}Fan de divination{name:1}
+{end}
+
+@56
+{name:11}Satomi Iida{name:1}
+{end}
+
+@57
+{ind}Les dragons du Bôryû-jutsu suivent tous
+{ind}un tracé fixe grâce aux pierres-clés.
+{ind}Normalement, ils ne peuvent pas se réunir...
+{clr}{wait}{end}
+
+@58
+{name:11}Fan de divination{name:1}
+{end}
+
+@59
+{name:11}Satomi Iida{name:1}
+{end}
+
+@60
+{ind}Les dragons ! Les dragons arrivent !!
+{ind}Les 12 dragons se rassemblent en un seul endroit !
+{ind}Le monde va être détruit !
+{clr}{wait}{end}
+
+@61
+{name:11}Fan de divination{name:1}
+{end}
+
+@62
+{name:11}Satomi Iida{name:1}
+{end}
+
+@63
+{ind}C'est quoi, ce truc...
+{ind}Rien à voir avec ce que disait le Nouvel Ordre !!
+{ind}Mais qu'est-ce qui se passe !?
+{clr}{wait}{end}
+
+@64
+{name:11}Satomi Iida{name:1}
+{ind}Tu sais, {name:13}l'Etheria{name:1} d'Aoba
+{ind}{name:13}va se refaire une beauté pour se démarquer{name:1}.
+{ind}...Dans l'esthétique, la concurrence est rude.
+{clr}{wait}{end}
+
+@65
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}Il paraît qu'en ville, il y a des gens dangereux
+{ind}qui se font appeler le Nouvel Ordre.
+{ind}L'incident du musée, c'est eux, vous croyez ?
+{clr}{wait}{end}
+
+@66
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}J'ai vu plusieurs voitures noires
+{ind}entrer dans l'usine abandonnée.
+{ind}Il se passe quelque chose là-dedans ?
+{clr}{wait}{end}
+
+@67
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}C-c'étaient bien des coups de feu, non ?
+{ind}Je les ai entendus dans l'usine abandonnée.
+{ind}Il s'est passé quelque chose là-bas ?
+{clr}{wait}{end}
+
+@68
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}Dites... c'est vrai qu'on fouille à Narumi
+{ind}pour trouver l'Ame-no-Torifune ?
+{ind}Sous couvert de travaux de métro, paraît-il...
+{clr}{wait}{end}
+
+@69
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}Je voulais rentrer à la campagne avec ma famille...
+{ind}La ville est devenue dangereuse...
+{ind}Mais là, impossible de partir.
+{clr}{wait}{end}
+
+@70
+{name:11}Monsieur d'âge mûr{name:1}
+{ind}C'était bien... la célébrité, M. Brown.
+{ind}Si, il combattait l'armée Tenchû.
+{ind}Lui qui a l'air si frivole, il est costaud, en fait.
+{clr}{wait}{end}
+
+@71
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouhyohyohyohyo... C'est moi, la 2e sœur...
+{ind}Avec les nouvelles 6e et 7e sœurs,
+{ind}on va bientôt conquérir Sumaru...
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Alors soutenez la boutique de la 2e sœur !
+{ind}Achetez plein d'articles funky
+{ind}en écoutant de la musique funky...
+{clr}{wait}{end}
+
+@72
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouhyohyohyohyo... C'est moi, la 2e sœur...
+{ind}Avec les nouvelles 6e et 7e sœurs,
+{ind}on va bientôt conquérir Sumaru...
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Alors soutenez la boutique de la 2e sœur !
+{ind}On a l'air de bien s'entendre,
+{ind}alors je vous fais une remise...
+{clr}{wait}{end}
+
+@73
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ooh, vous êtes venue~
+{ind}Je ne sais pas pourquoi, ça me fait plaisir~
+{ind}J'enfreins le règlement et je vous fais un rabais~
+{clr}{wait}{end}
+
+@74
+{name:11}Sœur Satomi 2{name:1}
+{ind}Bienvenue~
+{ind}Ouhyohyohyo.
+{ind}Bienvenue chez Satomi Tadashi, à Kounan~{08d5}
+{clr}{wait}{end}
+
+@75
+{name:11}Sœur Satomi 2{name:1}
+{ind}Bienvenue !
+{ind}Ouhyohyohyo...
+{1208}{0006}Acheter
+Vendre
+Parler à la 2e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@76
+{name:11}Sœur Satomi 2{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@77
+{name:11}Sœur Satomi 2{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@78
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouiii, ouiiii...
+{ind}Vous désirez autre chose... ?
+{1208}{0006}Acheter
+Vendre
+Parler à la 2e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@79
+{name:11}Sœur Satomi 2{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}{0696}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@80
+{name:11}Sœur Satomi 2{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@81
+{name:11}Sœur Satomi 2{name:1}
+{ind}Il paraît qu'aux conférences à la mode,
+{ind}tout le monde se fait endoctriner~
+{ind}Mais pour l'endoctrinement, je ne crains personne~
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Prenez ça... le Satomi Sound !!
+{ind}Ouhyohyohyo... !!
+{ind}Je vais tous vous captiveeeer...
+{clr}{wait}{end}
+
+@82
+{name:11}Sœur Satomi 2{name:1}
+{ind}Vous connaissez la légende du Torifune~ ?
+{ind}Je l'ai découverte à la télé récemment,
+{ind}mais il y a vraiment ça sous la ville ?
+{clr}{wait}{end}
+
+@83
+{name:11}Sœur Satomi 2{name:1}
+{ind}Il y a eu une fusillade dans l'usine abandonnée~
+{ind}Zuuut, cette ville était
+{ind}si dangereuse que ça~ ?
+{clr}{wait}{end}
+
+@84
+{name:11}Sœur Satomi 2{name:1}
+{ind}Satomi Tadashi va ouvrir une succursale
+{ind}sur le Torifune~ !!
+{ind}Faute du pays, on conquerra le Torifune~ !
+{clr}{wait}{end}
+
+@85
+{name:11}Sœur Satomi 2{name:1}
+{ind}La télé ne capte même plus~
+{ind}Aux dernières infos, la surface n'avait pas
+{ind}encore été détruite, mais maintenant~ ?
+{clr}{wait}{end}
+
+@86
+{name:11}Sœur Satomi 2{name:1}
+{ind}Merci bien~
+{ind}Revenez nous voir~
+{clr}{wait}{end}
+
+@87
+{name:11}Sœur Satomi 2{name:1}
+{ind}Ouhyohyohyo !
+{ind}Les achats ?
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}D'abord, les achats.
+{ind}Si vous choisissez « Acheter »,
+{ind}vous pouvez acheter des consommables.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Pour certains objets, on ne peut
+{ind}en acheter qu'un nombre limité.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Ensuite, la vente.
+{ind}Choisissez « Vendre », puis le type
+{ind}de l'objet que vous voulez vendre.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}On le reprend à moitié prix.
+{ind}Mais impossible de vendre
+{ind}un objet que vous avez équipé.
+{clr}{wait}{name:11}Sœur Satomi 2{name:1}
+{ind}Certains objets ne se vendent pas.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@88
+{name:11}Sœur Satomi 2{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@89
+{name:11}Sœur Satomi 2{name:1}
+{ind}En tout, ça fait \{120e}{0000}
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@90
+{name:11}Sœur Satomi 2{name:1}
+{ind}En tout, ça fait \{120e}{0000}
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

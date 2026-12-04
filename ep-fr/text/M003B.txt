@@ -1,0 +1,750 @@
+# M003B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre membres dans l'équipe.
+{ind}Ça va planter.
+{ind}Contactez Kaneda ou Kataoka.
+{ind}{clr}{wait}{end}
+
+@1
+{name:11}Policier débutant{name:1}
+{ind}Hé-ééééééé...!!
+{ind}Réservé au personnel !
+{ind}Vous ne pouvez pas entrer !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Mets \100, ouaf.
+{ind}Mets \100, ouaf.
+{ind}...Alors, Maya, je l'imite bien ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Baofu,
+{ind}ça va aller, tout seul ?
+{end}
+
+@4
+{ind}C-c'est pas que je m'inquiète, hein...
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}{tatsuya}, on lui fait
+{ind}drôlement confiance, au commissariat...
+{ind}Un inspecteur charismatique, quoi ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Dis, Maya,
+{ind}{1121} a jamais été recherché par la police ?
+{end}
+
+@7
+{ind}Pardon... évidemment que non... je débloque...
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}C'est bien des frères...
+{ind}{1121} a des points communs avec {tatsuya}.
+{ind}Ce côté entier...
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Les gens d'ici,
+{ind}ils sont tous fiables, hein.
+{ind}J'en suis presque amoureuse.
+{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Ce Nyar fait partie du cœur des gens, non ?
+{ind}Donc on se bat pas contre un démon
+{ind}ou un monstre, mais contre un être humain...
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}Quand j'y pense comme ça,
+{ind}ça me déprime...
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Depuis que ma Persona s'est éveillée,
+{ind}je tire beaucoup mieux qu'avant.
+{ind}Tu as remarqué quelque chose de ce genre ?
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Même sans les invoquer,
+{ind}nos Personas nous apportent peut-être
+{ind}des avantages dans certains domaines.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}J'ai signalé le commissaire et le superviseur.
+{ind}Il reste sûrement des gens du Nouvel Ordre
+{ind}dans la police... mais je devais le faire.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}J'ai demandé qu'on se tienne prêt à intervenir.
+{ind}La hiérarchie a ordonné d'attendre, paraît-il...
+{ind}Mais se préparer ne pose pas de problème.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Aujourd'hui comme demain,
+{ind}je compte rester un serviteur de l'État.
+{ind}C'est la voie que j'ai choisie.
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Le plus dangereux, maintenant, c'est la panique.
+{ind}Il vaudrait peut-être mieux que les gars
+{ind}du commissariat aillent en ville...
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Je ne peux pas rester à m'apitoyer.
+{ind}Si {1121} a raison, en ce moment même,
+{ind}ce monde est en train de disparaître.
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Je ne peux pas perdre.
+{ind}Pour dépasser mon père...
+{ind}Et pour répondre à la confiance des collègues...
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}{1121} n'est pas le seul dont il a brisé la vie.
+{ind}Moi aussi... et mon père aussi.
+{ind}C'est impardonnable...
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Tss, quitte à lancer un avis de recherche,
+{ind}ils pourraient choisir quelqu'un de plus intéressant.
+{end}
+
+@20
+{ind}Et si j'affichais une photo de Tatsuzô ici ?
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Hmph, on dirait que {tatsuya}
+{ind}est fait pour le métier d'inspecteur.
+{ind}Pas étonnant qu'on s'entende mal, lui et moi.
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Tu vas pas l'interroger ici, quand même ?
+{ind}Il dit qu'il va parler.
+{ind}Laissons-le faire.
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Faudrait régler ça avant que
+{ind}ce Torifune se mette en marche...
+{ind}On y arrivera à temps...
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Hmph...
+{ind}La police d'ici est pas si pourrie, finalement...
+{ind}Ça me rappelle moi, jeune. J'aime pas ça.
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Le cœur humain porte le bien et le mal. Même
+{ind}si on le bat, tant que l'homme restera homme,
+{ind}il pourra jamais disparaître...
+{clr}{wait}{name:11}Baofu{name:1}
+{ind}Mais ça vaut quand même le coup de se battre.
+{ind}C'est du moins ce que je pense...
+{ind}Sinon, j'aurais des regrets.
+{clr}{wait}{end}
+
+@26
+{name:11}Nanjo{name:1}
+{ind}Qu'a donc Mlle Serizawa ?
+{ind}Elle fixe cette statue de chien depuis tout à l'heure.
+{ind}Elle doit vraiment l'aimer...
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}La loi et la justice...
+{ind}Elles ne coïncident pas toujours.
+{ind}Laquelle l'inspecteur choisira-t-il, au final ?
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Celui qui s'efforce avec fierté et ambition
+{ind}acquiert naturellement le don de mener les autres.
+{ind}Comme l'inspecteur {tatsuya}.
+{clr}{wait}{end}
+
+@29
+{name:11}Nanjo{name:1}
+{ind}Au fait, ce commissariat
+{ind}n'a-t-il jamais brûlé par le passé ?
+{ind}Qu'est-ce que... ce malaise...
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}Qu'arrive-t-il à Ms. Ulala...
+{ind}Depuis tout à l'heure, elle regarde
+{ind}Coppy comme ça.
+{clr}{wait}{end}
+
+@31
+{name:11}Elly{name:1}
+{ind}Mr. Katsuya est un excellent inspecteur.
+{ind}Mais la loi et la justice ne coïncident pas toujours.
+{ind}Laquelle choisira-t-il alors ?
+{clr}{wait}{end}
+
+@32
+{name:11}Elly{name:1}
+{ind}Celui qui s'efforce avec fierté et ambition
+{ind}acquiert naturellement le don de mener les autres.
+{ind}Comme Mr. Katsuya.
+{clr}{wait}{end}
+
+@33
+{name:11}Elly{name:1}
+{ind}Dites... ce commissariat
+{ind}n'a-t-il jamais brûlé ?
+{ind}Je ne sais pas pourquoi... j'ai cette impression...
+{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}Je vois...
+{ind}Comme Tatsuya Sudô n'est pas là,
+{ind}ici aussi, rien n'est arrivé...
+{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Maintenant que la rumeur s'est autant répandue,
+{ind}le Torifune est déjà apparu sous la ville.
+{ind}Il en est capable.
+{clr}{wait}{end}
+
+@36
+{name:11}{1121}{name:1}
+{ind}Le Torifune va bientôt s'élever.
+{ind}Il ne reste plus beaucoup de temps.
+{ind}Dépêchons-nous.
+{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}Voilà donc les... collègues de mon frère...
+{ind}...Ses compagnons...
+{ind}C'est vrai... moi non plus, je ne suis pas seul.
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}L'homme, fait de bien et de mal, se contredit...
+{ind}Il veut savoir si ces humains peuvent
+{ind}devenir des êtres sans contradiction.
+{clr}{wait}{end}
+
+@39
+{name:11}Policière{name:1}
+{ind}Dis, dis, écoute !
+{ind}Katsuya, tu sais !
+{clr}{wait}{end}
+
+@40
+{name:11}Policière{name:1}
+{ind}At... attends, pas ici...
+{end}
+
+@41
+{ind}B-bon, d'accord...
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Policière{name:1}
+{ind}Tu me raconteras derrière, plus tard.
+{clr}{wait}{end}
+
+@43
+{name:11}Policière{name:1}
+{ind}OK {067e}{067e}
+{clr}{wait}{end}
+
+@44
+{name:11}Policière{name:1}
+{ind}Mmmh...
+{ind}J'ai trop envie de raconter !
+{clr}{wait}{end}
+
+@45
+{name:11}Policière{name:1}
+{ind}Mmmh...
+{ind}J'ai trop envie de savoir !
+{clr}{wait}{end}
+
+@46
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Dis, t'as fait quoi pour la Saint-Valentin ?
+{ind}Des chocolats pour Katsuya ? (chuchote)...
+{clr}{wait}{end}
+
+@47
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)... Oui.
+{ind}Je lui ai fait un gâteau au chocolat...
+{ind}(chuchote)...
+{clr}{wait}{end}
+
+@48
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)... Hein ? Un gâteau ? Fait maison ?
+{ind}T'es forte... les hommes craquent pour ça.
+{ind}Et alors ? Ça a donné quoi ? (chuchote)...
+{clr}{wait}{end}
+
+@49
+{name:11}Voix de policière{name:1}
+{ind}Eh bien...
+{ind}Il l'a mangé, mais...
+{clr}{wait}{end}
+
+@50
+{name:11}Voix de policière{name:1}
+{ind}Mais quoi ?
+{clr}{wait}{end}
+
+@51
+{name:11}Voix de policière{name:1}
+{ind}« Le beurre doit être doux, et il faut
+{ind}du chocolat noir pâtissier. Avec du cacao,
+{ind}le goût gagne en profondeur. »...
+{clr}{wait}{name:11}Voix de policière{name:1}
+{ind}« La prochaine fois, ajoute du rhum... Ça
+{ind}relève le goût... Et tu as mis trop de lait. »...
+{ind}Voilà ce qu'il m'a dit.
+{clr}{wait}{end}
+
+@52
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}...C'est quoi, ça ?
+{ind}Katsuya a vraiment dit ça ?
+{clr}{wait}{end}
+
+@53
+{name:11}Voix de policière{name:1}
+{ind}Et pour finir : « Un gâteau, alors que ce n'est
+{ind}pas mon anniversaire ? Tu es amusante... »
+{ind}Je m'en remettrai jamais...
+{clr}{wait}{end}
+
+@54
+{name:11}Voix de policière{name:1}
+{ind}......
+{ind}C... c'est dur de te consoler, là...
+{clr}{wait}{end}
+
+@55
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Dis, qu'est-ce qu'il aime, Katsuya ?
+{ind}(chuchote)...
+{clr}{wait}{end}
+
+@56
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)... Il supporte pas les plats épicés.
+{ind}Mais il aime le curry, paraît-il.
+{ind}(chuchote)...
+{clr}{wait}{end}
+
+@57
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Mais le curry, c'est épicé, non ?
+{clr}{wait}{end}
+
+@58
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}C'est pour ça qu'il le prend « doux ».
+{ind}Mais la dernière fois, ça a mal tourné...
+{clr}{wait}{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Après avoir mangé le curry,
+{ind}il a bu un café.
+{clr}{wait}{end}
+
+@59
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}...Et c'est grave ?
+{clr}{wait}{end}
+
+@60
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Si on boit du café après un curry,
+{ind}ça paraît encore plus épicé.
+{clr}{wait}{end}
+
+@61
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Ah bon... je savais pas...
+{ind}...Et ? Katsuya, alors ?
+{clr}{wait}{end}
+
+@62
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}C'était plutôt pathétique, paraît-il...
+{ind}(chuchote)...
+{clr}{wait}{end}
+
+@63
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Katsuya a du succès chez les policières, mais
+{ind}il a toujours l'air sévère. Un vrai masque de fer.
+{clr}{wait}{end}
+
+@64
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)...
+{ind}Hihi... Mais moi, je l'ai vu.
+{ind}Le moment où le masque est tombé {067e}...
+{clr}{wait}{name:11}Voix de policière{name:1}
+{ind}(chuchote)... Katsuya, oui, LUI, était au
+{ind}bord de la route, un chaton dans les bras,
+{ind}avec un grand sourire...!
+{clr}{wait}{end}
+
+@65
+{name:11}Voix de policière{name:1}
+{ind}Kyaaaa !! Sérieux ?
+{ind}Mais... Katsuya, il est pas
+{ind}allergique, au fait ?
+{clr}{wait}{end}
+
+@66
+{name:11}Voix de policière{name:1}
+{ind}(chuchote)... Si.
+{ind}Il a souffert, après, paraît-il.
+{ind}Avec son masque de fer, ça se voyait pas, mais...
+{clr}{wait}{end}
+
+@67
+{name:11}Voix de policière{name:1}
+{ind}Il aime les chats, mais il y est allergique...
+{ind}C'est pas facile, ça non plus...
+{clr}{wait}{end}
+
+@68
+{name:11}Voix de policière{name:1}
+{ind}Dis donc...
+{ind}La ville est sens dessus dessous, et nous,
+{ind}on papote ici, c'est bien raisonnable ?
+{clr}{wait}{end}
+
+@69
+{name:11}Voix de policière{name:1}
+{ind}...Pas vraiment... (chuchote)...
+{ind}Mais l'armée Tenchû est armée, non...
+{ind}Si on tombe sur eux dehors, on est mal...
+{clr}{wait}{end}
+
+@70
+{name:11}Voix de policière{name:1}
+{ind}Mais Katsuya-san, il paraît
+{ind}qu'il se bat contre l'armée Tenchû !
+{clr}{wait}{end}
+
+@71
+{name:11}Voix de policière{name:1}
+{ind}Un vrai justicier, hein~
+{ind}Mais... attends, Katsuya-san,
+{ind}il était pas suspendu pour deux semaines ?
+{clr}{wait}{end}
+
+@72
+{name:11}Voix de policière{name:1}
+{ind}......
+{ind}Ben, c'est un justicier.
+{ind}On y peut rien.
+{clr}{wait}{end}
+
+@73
+{name:11}Voix de policière{name:1}
+{ind}Ah oui~
+{ind}C'est vrai.
+{ind}...(chuchote)...
+{clr}{wait}{end}
+
+@74
+{name:11}Policier consciencieux{name:1}
+{ind}J'ai une information incroyable !
+{ind}Les conférences qui se tiennent en ce moment
+{ind}serviraient au Nouvel Ordre à endoctriner les gens.
+{clr}{wait}{end}
+
+@75
+{name:11}Policier consciencieux{name:1}
+{ind}K-Katsuya-san m'a fait son rapport...
+{ind}Le commissaire et le superviseur, au Nouvel Ordre...
+{ind}M-mais que faire ?
+{clr}{wait}{end}
+
+@76
+{name:11}Policier consciencieux{name:1}
+{ind}On nous a signalé des voitures suspectes
+{ind}entrant dans l'usine abandonnée.
+{ind}...J'aimerais bien aller voir, mais...
+{clr}{wait}{end}
+
+@77
+{name:11}Policier consciencieux{name:1}
+{ind}Il y a eu une fusillade dans l'usine abandonnée.
+{ind}Nous ne pouvons plus rester les bras croisés !
+{ind}J'ai envoyé quelques hommes enquêter.
+{clr}{wait}{end}
+
+@78
+{name:11}Policier consciencieux{name:1}
+{ind}Ces temps-ci, une rumeur sans fondement court :
+{ind}on déterrerait l'Ame-no-Torifune
+{ind}sur le chantier de Narumi...
+{clr}{wait}{name:11}Policier consciencieux{name:1}
+{ind}C'est impossible...
+{ind}Même quand on veut l'expliquer, la hiérarchie
+{ind}nous dit de laisser tomber... Hmmm...
+{clr}{wait}{end}
+
+@79
+{name:11}Policier consciencieux{name:1}
+{ind}Ce que fait Katsuya-san en ce moment,
+{ind}on ne m'en a rien dit en détail.
+{ind}Mais... je n'ai pas besoin de le savoir.
+{clr}{wait}{end}
+
+@80
+{name:11}Policier consciencieux{name:1}
+{ind}Il y a quelques dégâts, semble-t-il,
+{ind}mais la surface est encore intacte.
+{ind}Le plan du Nouvel Ordre a-t-il échoué ?
+{clr}{wait}{end}
+
+@81
+{name:11}Policier pâle{name:1}
+{ind}Qu'est-ce que c'est, ce Nouvel Ordre ?
+{ind}Il n'est même pas dans la base de données centrale.
+{ind}Et le superviseur qui n'est pas là...
+{clr}{wait}{end}
+
+@82
+{name:11}Policier pâle{name:1}
+{ind}Je suis dépassé...
+{ind}Avec la ville dans cette pagaille,
+{ind}le commissaire, le superviseur...
+{clr}{wait}{end}
+
+@83
+{name:11}Policier pâle{name:1}
+{ind}C'est bizarre...
+{ind}Les Forces d'autodéfense sont allées à l'usine.
+{ind}Mais pourquoi là-bas...
+{clr}{wait}{end}
+
+@84
+{name:11}Policier pâle{name:1}
+{ind}Katsuya-san me l'a dit :
+{ind}être fier de servir l'État,
+{ind}et agir sans trahir cette fierté.
+{clr}{wait}{end}
+
+@85
+{name:11}Policier pâle{name:1}
+{ind}Même sans Katsuya-san,
+{ind}nous protégerons la ville, c'est promis.
+{ind}C'est pour ça que nous sommes là !
+{clr}{wait}{end}
+
+@86
+{name:11}Policier pâle{name:1}
+{ind}Le séisme et le vent juste avant que le ciel rougisse
+{ind}ont fait des dégâts un peu partout en ville.
+{ind}Nous avons du mal à suivre...
+{clr}{wait}{end}
+
+@87
+{name:11}Policier vétéran{name:1}
+{ind}On dirait que ce Katsuya
+{ind}se fiche de sa suspension...
+{ind}Non... moi, je sais rien.
+{clr}{wait}{end}
+
+@88
+{name:11}Policier vétéran{name:1}
+{ind}Une organisation, c'est plus fragile qu'on croit.
+{ind}Sans chef, elle peut plus rien faire.
+{ind}Nous aussi, on attendra le remplaçant...
+{clr}{wait}{end}
+
+@89
+{name:11}Policier vétéran{name:1}
+{ind}On a reçu l'ordre d'attendre d'en haut,
+{ind}on peut pas bouger...
+{ind}La police, c'est pour ces moments-là... misère...
+{clr}{wait}{end}
+
+@90
+{name:11}Policier vétéran{name:1}
+{ind}Ce Katsuya, sans qu'on s'en rende compte,
+{ind}il s'est mis à parler comme un vrai flic...
+{ind}C'est peut-être grâce à vous.
+{clr}{wait}{end}
+
+@91
+{name:11}Policier vétéran{name:1}
+{ind}Franchement... à quelques mois de la retraite,
+{ind}cette ville me fait trimer...
+{ind}Bah... on est tous dans le même bateau.
+{clr}{wait}{end}
+
+@92
+{name:11}Policier vétéran{name:1}
+{ind}Mademoiselle, je vous confie ce Katsuya.
+{ind}Il est un peu soupe au lait, vous savez.
+{ind}Bah, c'est un brave gars au fond...
+{clr}{wait}{end}
+
+@93
+{name:11}Policier débutant{name:1}
+{ind}Où est passé le commissaire...
+{ind}Et le superviseur qui répond pas...
+{ind}Pff... je déteste ne pas pouvoir bouger !
+{clr}{wait}{end}
+
+@94
+{name:11}Policier débutant{name:1}
+{ind}Je sais plus quoi faire !
+{ind}La légende du Torifune, la fin du monde...
+{ind}Je suis tombé dans une ville de dingues !
+{clr}{wait}{end}
+
+@95
+{name:11}Policier débutant{name:1}
+{ind}Après les enlèvements, l'endoctrinement...
+{ind}Pff... on est censés faire quoi, nous ?
+{ind}Commissaire... revenez, s'il vous plaît !
+{clr}{wait}{end}
+
+@96
+{name:11}Policier débutant{name:1}
+{ind}Ouh... je fais quoi, moi ?
+{ind}Je crois que mes aînés ont raison.
+{ind}Mais c'est désobéir aux ordres... Je fais quoi...
+{clr}{wait}{end}
+
+@97
+{name:11}Policier débutant{name:1}
+{ind}Moi aussi, je suis décidé.
+{ind}Je vais protéger la ville avec mes aînés.
+{ind}Si je peux le faire, tant pis si je suis viré !
+{clr}{wait}{end}
+
+@98
+{name:11}Policier débutant{name:1}
+{ind}Il y a d'autres gens qui se battent
+{ind}contre l'armée Tenchû, paraît-il.
+{ind}Ils battraient l'ennemi sans même le toucher...
+{clr}{wait}{end}
+
+@99
+{name:11}Popi-kun{name:1}
+{ind}Mets 100 \, ouaf{067e}
+{ind}Mets 100 \, ouaf{067e}
+{ind}Mets 100 \, ouaf{067e}{clr}{wait}{end}
+
+@100
+{ind}Mets 100 \ là-dedans, ouaf{067e}
+{1208}{0002}Mettre
+Ne pas mettre
+{1109}{wait}{end}
+
+@101
+{name:11}Coppy{name:1}
+{ind}Tu n'as pas d'argent, ouaf {067e}{067e}
+{ind}Mentir, c'est le début du vol, ouaf {067e}{067e}
+{ind}Reviens une autre fois.{clr}{wait}{end}
+
+@102
+{name:11}Popi-kun{name:1}
+{ind}Ouaf !{1205}{000f}
+{ind}J'ai déjà 5000 \, ouaf !{1205}{000f}
+{ind}Ouaf-tastique !!{clr}{wait}{end}
+
+@103
+{name:11}Popi-kun{name:1}
+{ind}Ouaf !{1205}{000a}
+{ind}J'ai enfin récolté 10 000 \, ouaf !{1205}{000f}
+{ind}Tout ça grâce à toi, ouaf !!{clr}{wait}{end}
+
+@104
+{name:11}Popi-kun{name:1}
+{ind}Voilà pour te remercier, ouaf !
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Un cadeau qui a du chien, ouaf{067e}{clr}{wait}{end}
+
+@105
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@106
+{name:11}Popi-kun{name:1}
+{ind}Merci, ouaf{067e}{clr}{wait}{end}
+
+@107
+{name:11}Popi-kun{name:1}
+{ind}...{1205}{000f}Radine.{clr}{wait}{end}
+
+@108
+{name:11}Plan{name:1}
+{ind}SS Accueil général, aide aux étrangers
+{ind}RdC Objets trouvés, permis, accueil
+{ind}1er Victimes, catastrophes, circulation{clr}{wait}{end}
+
+@109
+{name:11}Plan{name:1}
+{ind}2e Enquêtes, prévention, affaires familiales
+{ind}3e Identification, mineurs
+{ind}4e Disparitions, enquêtes spéciales
+{clr}{wait}{end}

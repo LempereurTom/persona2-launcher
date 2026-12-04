@@ -22,13 +22,13 @@
 @3
 {name:11}Baofu{name:1}
 {ind}« Recherche fondamentale sur la séparation du
-{ind}JOKER et de son porteur »... « Greffe de nerfs
+{ind}Joker et de son porteur »... « Greffe de nerfs
 {ind}spinaux humains pour piloter un bipède »...
 {clr}{wait}{end}
 
 @4
 {name:11}Ulala{name:1}
-{ind}Séparer le JOKER de son porteur... ?
+{ind}Séparer le Joker de son porteur... ?
 {ind}Mais pour quoi faire !?
 {clr}{wait}{end}
 

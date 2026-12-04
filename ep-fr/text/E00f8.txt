@@ -1,0 +1,44 @@
+# E00f8 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}{1121}{name:1}
+{ind}Cachez-vous tous à l'intérieur, Eikichi.
+{ind}Ne ferme pas toutes les portes.
+{ind}Vous mourriez asphyxiés.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Eikichi{name:1}
+{ind}Ouais... Dis, {tatsuya}.
+{ind}On parle comme si de rien n'était depuis tout
+{ind}à l'heure, mais comment tu connais mon nom ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}...Qui ne connaît pas le Chef-culotte de Kasu ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Eikichi{name:1}
+{ind}Le Chef-culotte ? C'est quoi, ce truc ?
+{ind}Ça me rappelle un truc... et ça m'énerve...
+{1107}{clr}{wait}{end}
+
+@4
+Raté.
+De ce côté-ci, ce n'était visiblement pas son surnom.
+Je ne pouvais pas en dire plus.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Surveille-les, c'est tout.
+{ind}Maya... Amano-san et les autres vont revenir.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Eikichi{name:1}
+{ind}Hé, et toi, tu fais quoi !?
+{1107}{clr}{wait}{end}

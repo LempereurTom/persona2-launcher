@@ -1,0 +1,58 @@
+# M0049 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Maya, t'as entendu ? Des filles de cette classe
+{ind}vont débuter dans le show-biz.
+{ind}Débuter, tu te rends compte !!
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Haa... moi aussi, j'en ai rêvé, à une époque.
+{ind}C'est beau, la jeunesse, tout est possible.
+{ind}J'aimerais bien revenir à cet âge-là.
+{clr}{wait}{end}
+
+@2
+{name:11}Lycéenne surexcitée{name:1}
+{ind}T'as entendu ? Le groupe s'appelle MUSES.
+{ind}Lisa et les autres débutent pour de vrai.
+{ind}Elles sont si proches que j'y crois à peine...
+{clr}{wait}{end}
+
+@3
+{name:11}Lycéen surexcité{name:1}
+{ind}Moi, quand l'album sort, je l'achète !
+{ind}Ah... je devrais peut-être demander un autographe...
+{ind}Wouah, j'en ai le cœur qui bat.
+{clr}{wait}{end}
+
+@4
+{name:11}Lycéenne inquiète{name:1}
+{ind}Des camarades de classe vont débuter
+{ind}dans le show-biz.
+{ind}C'est... une bonne nouvelle, bien sûr, mais...
+{clr}{wait}{end}
+
+@5
+{name:11}Lycéenne inquiète{name:1}
+{ind}Leur producteur, ce Ginji, est connu pour avoir
+{ind}percé grâce à la divination.
+{ind}Est-ce prudent de suivre un homme pareil...
+{clr}{wait}{end}
+
+@6
+{name:11}Lycéenne énervée{name:1}
+{ind}En terminale, y a un certain {1121}, trop
+{ind}canon, genre, je le kiffe un peu, quoi.
+{ind}Mais Lisa le vise aussi, on dirait.
+{clr}{wait}{end}
+
+@7
+{name:11}Lycéenne énervée{name:1}
+{ind}Prendre de l'avance avec ses débuts, c'est trop
+{ind}pas réglo. C'est mesquin, nan ?
+{ind}Genre, ça m'énerve trop.
+{clr}{wait}{end}

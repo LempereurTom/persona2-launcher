@@ -1,0 +1,636 @@
+# M003E - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Waouh, le joli collier !! Regarde, là !
+{ind}...Il te plaît ? Alors achète-le !
+{ind}Tu le passeras en frais de reportage, non ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Cette fille... Lisa, c'est ça ?
+{ind}Elle aussi a un lien avec {1121}, on dirait.
+{ind}Mais ils se connaissent pas... Mystère, hein !?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ce garçon... Eikichi, c'est ça ?
+{ind}Lui aussi a un lien avec {1121}, on dirait.
+{ind}Mais ils se connaissent pas... Mystère, hein !?
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Mlle Serizawa, évite d'inciter à commettre
+{ind}un délit devant moi, s'il te plaît.
+{ind}...Tu ne t'en rends peut-être pas compte ?
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Lisa Silverman... idole populaire...
+{ind}...Jun Kashihara... élève du lycée Kasugayama...
+{ind}Quel est leur point commun... leur lien avec {1121} ?
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Eikichi Mishina et... Jun Kashihara...
+{ind}Tous deux élèves du lycée Kasugayama...
+{ind}Quel est leur point commun... leur lien avec {1121} ?
+{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Amano, déclarer de faux frais et se faire rembourser,
+{ind}c'est un vrai délit. Un abus de confiance.
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Pourquoi le frère de {tatsuya} combat le Nouvel Ordre ?
+{ind}Bah, même s'il a ses raisons,
+{ind}il a pas besoin de se battre seul, si ?
+{clr}{wait}{end}
+
+@9
+{name:11}Nanjo{name:1}
+{ind}Les articles de cette boutique sont de qualité.
+{ind}Mais il manque quelque chose...
+{ind}...Il faudrait mettre un « 1 » au centre.
+{clr}{wait}{end}
+
+@10
+{name:11}Nanjo{name:1}
+{ind}Ce garçon, {tatsuya}, c'est ça ?
+{ind}J'aurais peut-être dû faire comme lui.
+{ind}...Que je sois le seul à souffrir aurait suffi.
+{clr}{wait}{end}
+
+@11
+{name:11}Elly{name:1}
+{ind}Hihi, Ms. Ulala, alors.
+{ind}Mais je la comprends.
+{ind}C'est vrai que ce collier est superbe.
+{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}Vous souvenez-vous, Ms. Amano ?
+{ind}Ce cool boy était appelé « la singularité ».
+{ind}Pourquoi l'appelle-t-on ainsi ?
+{clr}{wait}{end}
+
+@13
+{name:11}Dame tape-à-l'œil{name:1}
+{ind}Ces temps-ci, tout me réussit.
+{ind}Je suis en forme, j'ai signé plein de contrats.
+{ind}C'est sûrement grâce à la divination Wang Long ?
+{clr}{wait}{end}
+
+@14
+{name:11}Dame tape-à-l'œil{name:1}
+{ind}...Quoi, quoi ?
+{ind}Il y a un problème avec moi ?
+{clr}{wait}{end}
+
+@15
+{ind}Il y a un problème ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@16
+YAYOI KIMURA
+{end}
+
+@17
+{name:11}Dame tape-à-l'œil{name:1}
+{ind}Oh, quelle impolitesse !
+{ind}Se tromper de nom, c'est très mal élevé !
+{ind}Comme vendeuse, vous êtes recalée !?
+{clr}{wait}{end}
+
+@18
+{name:11}Yayoi Kimura{name:1}
+{ind}Oh, comment connaissez-vous mon nom ?
+{ind}...Hein, j'aurais trompé des clients ?
+{ind}...Des contrats en échange de cadeaux MUSES !?
+{clr}{wait}{end}
+
+@19
+{name:11}Yayoi Kimura{name:1}
+{ind}M-mais sur quelle base ?
+{ind}Je ne les avais pas sous la main, c'est tout,
+{ind}alors je n'ai rien pu donner. Pas d'arnaque !
+{clr}{wait}{end}
+
+@20
+{name:11}Yayoi Kimura{name:1}
+{ind}De toute façon, une assurance pour des cadeaux...
+{ind}Ah, inutile de vous en parler, à vous.
+{ind}P-pff. Je vais leur apporter les cadeaux.
+{clr}{wait}{end}
+
+@21
+{name:11}Dame tape-à-l'œil{name:1}
+{end}
+
+@22
+{name:11}Yayoi Kimura{name:1}
+{end}
+
+@23
+{ind}L'objet porte-bonheur du Dragon Rouge, cette fois...
+{ind}Des boucles d'oreilles en rubis !!
+{ind}Jeune homme, montrez-moi la plus grosse !
+{clr}{wait}{end}
+
+@24
+{name:11}Dame tape-à-l'œil{name:1}
+{end}
+
+@25
+{name:11}Yayoi Kimura{name:1}
+{end}
+
+@26
+{ind}Vous avez croisé quelqu'un qui va aux conférences ?
+{ind}D'un coup, il crie « Let's positive thinking ! »
+{ind}à pleine voix... Et en pleine rue.
+{clr}{wait}{end}
+
+@27
+{name:11}Dame tape-à-l'œil{name:1}
+{end}
+
+@28
+{name:11}Yayoi Kimura{name:1}
+{end}
+
+@29
+{ind}Et ils insistent pour qu'on aille aux conférences.
+{ind}Ah oui, il paraît que des gens ont disparu
+{ind}après y être allés. ...Ça fait peur.
+{clr}{wait}{end}
+
+@30
+{name:11}Dame tape-à-l'œil{name:1}
+{end}
+
+@31
+{name:11}Yayoi Kimura{name:1}
+{end}
+
+@32
+{ind}Cette boutique ne marche pas bien ?
+{ind}Elle prend même des commandes d'armes, maintenant.
+{ind}...Bah, ça ne me regarde pas.
+{clr}{wait}{end}
+
+@33
+{name:11}Yayoi Kimura{name:1}
+{ind}Vous connaissez {name:13}Kaori{name:1}, à Rengedai ?
+{ind}La boutique {name:13}est fermée depuis plusieurs jours{name:1}.
+{ind}Et on ne sait pas pourquoi. ...Je m'inquiète.
+{clr}{wait}{end}
+
+@34
+{name:11}Femme aux yeux brillants{name:1}
+{ind}« Je peux tout fabriquer. » Il a dit ça !
+{ind}Le patron est trop classe ! Un vrai artisan !
+{ind}Dis, on se fait faire un truc ? Dis~ ?
+{clr}{wait}{end}
+
+@35
+{name:11}Homme embarrassé{name:1}
+{ind}P-paraît que le patron a un talent fou.
+{ind}Des bijoux à la mode aux répliques anciennes,
+{ind}il peut tout faire, paraît-il.
+{clr}{wait}{end}
+
+@36
+{name:11}Homme embarrassé{name:1}
+{ind}...Il pourrait me faire un pistolet en or ?
+{clr}{wait}{end}
+
+@37
+{name:11}Femme aux yeux brillants{name:1}
+{ind}Tu savais que les pierres ont des pouvoirs secrets ?
+{ind}Elles protègent ceux qui les portent, paraît-il.
+{ind}J'ai si peur, avec tous ces crimes...
+{clr}{wait}{end}
+
+@38
+{name:11}Homme embarrassé{name:1}
+{ind}...Bref, tu veux un bijou avec une jolie pierre.
+{ind}...Toi qui ne dis jamais que tu veux quelque chose.
+{ind}...Tu... tu me fais peur.
+{clr}{wait}{end}
+
+@39
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut, bienvenue.
+
+{clr}{wait}{end}
+
+@40
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut, bienvenue.
+{ind}Qu'est-ce qui t'amène... hein ? Des armes ?
+{ind}Des armures ? J'en vends pas, de ça.
+{clr}{wait}{end}
+
+@41
+{name:11}Créateur de bijoux{name:1}
+{ind}Les bijoux tout faits te suffisent pas ?
+{ind}Si tu veux, je peux faire du sur-mesure.
+{ind}...Mais c'est toi qui fournis les matériaux.
+{clr}{wait}{end}
+
+@42
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut, toi aussi, t'es sain et sauf !
+{ind}Je compte sur toi, comme à l'ancienne boutique.
+{ind}...L'ancienne ? Sous les décombres, en bas.{clr}{wait}{end}
+
+@43
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut, toi aussi, t'es sain et sauf !
+{ind}Je compte sur toi, comme à l'ancienne boutique.
+{ind}...L'ancienne ? Sous les décombres, en bas.{clr}{wait}{end}
+
+@44
+{name:11}Créateur de bijoux{name:1}
+{ind}Bon, qu'est-ce qui t'amène...
+{ind}Hein ? Des armes ? Des armures ?
+{ind}J'en vends pas, de ça.
+{clr}{wait}{end}
+
+@45
+{name:11}Créateur de bijoux{name:1}
+{ind}Les bijoux tout faits te suffisent pas ?
+{ind}Si tu veux, je peux faire du sur-mesure.
+{ind}...Mais c'est toi qui fournis les matériaux.
+{clr}{wait}{end}
+
+@46
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut. Alors, ils te plaisent, mes bijoux ?{1205}{001e}
+{ind}...Ah, on dirait que mes créations
+{ind}te vont bien.
+{clr}{wait}{end}
+
+@47
+{name:11}Créateur de bijoux{name:1}
+{ind}Oui ! Ce qui compte, c'est les affinités.
+{ind}Faut pas gâcher une rencontre pareille...
+{ind}Allez... aujourd'hui seulement, je te fais un prix.
+{clr}{wait}{end}
+
+@48
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut. Alors, ils te plaisent, mes bijoux ?{1205}{001e}
+{ind}...Ah, on dirait que mes créations
+{ind}te vont bien.
+{clr}{wait}{end}
+
+@49
+{name:11}Créateur de bijoux{name:1}
+{ind}Oui ! Ce qui compte, c'est les affinités.
+{ind}Faut pas gâcher une rencontre pareille...
+{ind}Allez... aujourd'hui seulement, je te fais un prix.
+{clr}{wait}{end}
+
+@50
+{name:11}Créateur de bijoux{name:1}
+{ind}Bon, qu'est-ce qui t'amène...
+{ind}Hein ? Des armes ? Des armures ?
+{ind}J'en vends pas, de ça.
+{clr}{wait}{end}
+
+@51
+{name:11}Créateur de bijoux{name:1}
+{ind}Les bijoux tout faits te suffisent pas ?
+{ind}Si tu veux, je peux faire du sur-mesure.
+{ind}...Mais c'est toi qui fournis les matériaux.
+{clr}{wait}{end}
+
+@52
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut, toi aussi, t'es sain et sauf !
+{ind}Je compte sur toi, comme à l'ancienne boutique.
+{ind}...L'ancienne ? Sous les décombres, en bas.{clr}{wait}{end}
+
+@53
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut. Alors, ils te plaisent, mes bijoux ?{1205}{001e}
+{ind}...Ah, on dirait que mes créations
+{ind}te vont bien.
+{clr}{wait}{end}
+
+@54
+{name:11}Créateur de bijoux{name:1}
+{ind}Oui ! Ce qui compte, c'est les affinités.
+{ind}Faut pas gâcher une rencontre pareille...
+{ind}Allez... aujourd'hui seulement, je te fais un prix.
+{clr}{wait}{end}
+
+@55
+{name:11}Créateur de bijoux{name:1}
+{ind}Salut, toi aussi, t'es sain et sauf !
+{ind}Je compte sur toi, comme à l'ancienne boutique.
+{ind}...L'ancienne ? Sous les décombres, en bas.{clr}{wait}{end}
+
+@56
+{name:11}Créateur de bijoux{name:1}
+{ind}Bon, qu'est-ce qui t'amène...
+{ind}Hein ? Des armes ? Des armures ?
+{ind}J'en vends pas, de ça.
+{clr}{wait}{end}
+
+@57
+{name:11}Créateur de bijoux{name:1}
+{ind}Les bijoux tout faits te suffisent pas ?
+{ind}Si tu veux, je peux faire du sur-mesure.
+{ind}...Mais c'est toi qui fournis les matériaux.
+{clr}{wait}{end}
+
+@58
+{name:11}Créateur de bijoux{name:1}
+{ind}...c'est ce que je dirais, mais
+{ind}on a l'air d'avoir les mêmes goûts.
+{ind}Allez... aujourd'hui seulement, je te fais un prix.
+{clr}{wait}{end}
+
+@59
+{name:11}Créateur de bijoux{name:1}
+{ind}Bienvenue...
+{ind}Qu'est-ce qui t'amène ? ...Hmm ?
+{1208}{0006}Acheter des bijoux
+Vendre
+Parler au créateur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@60
+{name:11}Créateur de bijoux{name:1}
+{ind}Qu'est-ce que tu veux vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@61
+{name:11}Créateur de bijoux{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@62
+{name:11}Créateur de bijoux{name:1}
+{ind}Qu'est-ce qui t'amène ? ...Hmm ?
+{1208}{0007}Commande
+Acheter des bijoux
+Vendre
+Parler au créateur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@63
+{name:11}Créateur de bijoux{name:1}
+{ind}Qu'est-ce que tu veux vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@64
+{name:11}Créateur de bijoux{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@65
+{name:11}Créateur de bijoux{name:1}
+{ind}Que des créations dont je suis fier !
+{ind}Regarde-les bien.
+{1208}{0006}Acheter des bijoux
+Vendre
+Parler au créateur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@66
+{name:11}Créateur de bijoux{name:1}
+{ind}Qu'est-ce que tu veux vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@67
+{name:11}Créateur de bijoux{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@68
+{name:11}Créateur de bijoux{name:1}
+{ind}Qu'est-ce qui t'amène ? ...Hmm ?
+{1208}{0007}Commande
+Acheter des bijoux
+Vendre
+Parler au créateur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@69
+{name:11}Créateur de bijoux{name:1}
+{ind}Qu'est-ce que tu veux vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@70
+{name:11}Créateur de bijoux{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@71
+{name:11}Créateur de bijoux{name:1}
+{ind}Cette mode de l'histoire ancienne me plaît.
+{ind}J'ai étudié l'archéologie, autrefois.
+{ind}Je ne faisais que restaurer des vestiges...
+{clr}{wait}{end}
+
+@72
+{name:11}Créateur de bijoux{name:1}
+{ind}Je trouve que les gens manquent de personnalité.
+{ind}Pas côté mode : dans leur façon de vivre
+{ind}et de penser. T'es pas d'accord... ?
+{clr}{wait}{end}
+
+@73
+{name:11}Créateur de bijoux{name:1}
+{ind}Les bijoux sur mesure, j'ai l'habitude,
+{ind}mais les armes et armures, c'est autre chose...
+{ind}Pourquoi j'ai accepté, au fait ?
+{clr}{wait}{end}
+
+@74
+{name:11}Créateur de bijoux{name:1}
+{ind}Même la plus belle pierre, pour moi, c'est un matériau.
+{ind}Si tu veux faire travailler quelque chose, dis-le-moi.
+{ind}...Je peux tout fabriquer.
+{clr}{wait}{end}
+
+@75
+Changement par rumeur
+Bit On !!
+{clr}{wait}{end}
+
+@76
+Changement par rumeur
+Bit On !!
+{clr}{wait}{end}
+
+@77
+MBIT{ind}AIS{ind}33
+Affinités
+Bit On !!
+{clr}{wait}{end}
+
+@78
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@79
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@80
+{name:11}Créateur de bijoux{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}{1428}{0001}{0634}{0000}Les commandes
+Les achats
+Rien
+{1109}{wait}{end}
+
+@81
+{name:11}Créateur de bijoux{name:1}
+{ind}Tu veux savoir pour les commandes ?
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}Choisis « Commande » ici, et tu peux
+{ind}me commander des armes et armures
+{ind}faites sur mesure.
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}Mais c'est toi qui fournis les matériaux.
+{ind}Aussi doué que je sois, sans les bons
+{ind}matériaux, je ne peux rien fabriquer.
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}La fabrication est payante, aussi.
+{ind}Les matériaux sont parfois durs à trouver,
+{ind}mais je te garantis du travail de qualité.
+{clr}{wait}{end}
+
+@82
+{name:11}Créateur de bijoux{name:1}
+{ind}Tu veux savoir pour les achats ?
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}Tu peux « Acheter des bijoux » ici.
+{ind}Je vends surtout des pierres précieuses, donc
+{ind}c'est pas donné. Regarde bien les prix.
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}Tu peux aussi « Vendre » ici. Choisis d'abord
+{ind}le type d'objet à vendre, puis
+{ind}l'objet lui-même.
+{clr}{wait}{name:11}Créateur de bijoux{name:1}
+{ind}Je le rachète à environ la moitié du prix.
+{ind}Je ne rachète pas ce que tu as
+{ind}sur toi.
+{clr}{wait}{end}
+
+@83
+{name:11}Créateur de bijoux{name:1}
+{ind}...Hmm ? Dommage, mais tu n'as rien
+{ind}que je puisse te racheter.
+{clr}{wait}{end}
+
+@84
+{name:11}Créateur de bijoux{name:1}
+{ind}Ça fera \{120e}{0000}, ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@85
+{name:11}Créateur de bijoux{name:1}
+{ind}Je peux te racheter ça \{120e}{0000}.
+{ind}Tu le vends ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@86
+{name:11}Créateur de bijoux{name:1}
+{ind}Bon, je peux te fabriquer ça.
+{ind}Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@87
+{name:11}Créateur de bijoux{name:1}
+{ind}...Hmm ? Dommage, mais tu n'as pas
+{ind}de quoi payer la fabrication.
+{1208}{0001}D'accord
+{1109}{wait}{end}

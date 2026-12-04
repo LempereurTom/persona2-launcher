@@ -1,0 +1,95 @@
+# E00ed - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Encore ce rêve... J'en avais assez.
+Ces derniers temps, après le travail, je passais
+mon temps à enquêter sur le 501 :
+je ne dormais presque plus.
+{clr}{wait}{end}
+
+@1
+Adossée au mur, à côté de l'entrée de l'espace VIP,
+je flottais, debout, entre rêve et réalité.
+{clr}{wait}{end}
+
+@2
+Dans une salle ronde cernée de colonnes, un papillon
+doré voletait. Son vol était plus faible que d'habitude,
+mais je savais ce qui allait suivre.
+{clr}{wait}{end}
+
+@3
+Le papillon deviendrait un être masqué qui me
+demanderait mon nom. Ce rêve date d'un drôle
+de sortilège fait jadis, à la demande de mon frère.
+{clr}{wait}{end}
+
+@4
+Comme prévu, le papillon disparut
+et l'homme masqué apparut.
+{clr}{wait}Seule différence : sa voix, ni d'homme ni de femme,
+était moins audible, et sa silhouette plus pâle.
+On voyait à travers.
+{clr}{wait}{end}
+
+@5
+D'ailleurs, l'espace entre les colonnes était
+plus rougeâtre et plus flou que d'habitude.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Shiori{name:1}
+{ind}Demande autant que tu veux, je te le dirai pas.
+{1107}{clr}{wait}{end}
+
+@7
+De toute façon, même si je disais la vérité,
+personne ne me croirait. Je l'avais vu.
+Celui qui dépeçait mon petit frère.
+{clr}{wait}{end}
+
+@8
+Ce que je veux savoir, c'est son nom à lui.
+Si tu veux mon nom, dis-moi d'abord le sien.
+{clr}{wait}{end}
+
+@9
+Non, maintenant que je suis adulte, c'est différent.
+Ce que je veux savoir, c'est si la rumeur dit vrai :
+le Joker, c'est lui... Tatsuya Sudô ?
+{clr}{wait}{end}
+
+@10
+Le tueur en série d'il y a dix ans,
+jamais arrêté. Le coupable était Tatsuya Sudô,
+fils du ministre des Affaires étrangères en
+exercice, Tatsuzô Sudô : en devenant policière,
+{clr}{wait}je l'avais découvert.
+Mais je n'avais aucune preuve.
+{clr}{wait}{end}
+
+@11
+Alors il me suffisait de prouver que le Joker
+était, comme on le dit en ville, le coupable
+d'il y a dix ans, et de le localiser.
+{clr}{wait}{end}
+
+@12
+Il m'avait fallu dix ans pour en arriver là.
+{1107}{clr}{wait}{end}
+
+@13
+Rêve et souvenirs se mélangeaient. J'entendis
+la serrure s'ouvrir et la poignée tourner.
+Je sortis mon P230JP de son holster dorsal,
+armai le chien et ôtai la sûreté manuelle.
+{1107}{clr}{wait}{end}
+
+@14
+Ainsi, la détente est plus légère qu'en
+tirant en double action.
+{clr}{wait}Depuis la création de la cellule sur le 501,
+le port d'arme a été ordonné jusqu'aux services
+des mineurs des commissariats qui y participent.
+{1107}{clr}{wait}{end}

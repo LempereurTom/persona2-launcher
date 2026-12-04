@@ -1,0 +1,71 @@
+# E00a5 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}{1121}... qu'est-ce que c'est ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}{1121}{name:1}
+{ind}Sûrement un téléporteur ou quelque chose du genre...
+{ind}De "l'autre côté", c'était une croix de fer...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}"Petit DEVA"... qu'ils disent.
+{ind}C'est écrit là.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Marque Kandori, hein...
+{ind}Avec ça, on pourrait peut-être retourner en ville.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Je te laisse décider, mais
+{ind}t'as vraiment le temps de faire des allers-retours ?
+{ind}Finissons-en vite.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}{1121} est adroit de ses mains.
+{ind}Mon vrai frère, lui, était maladroit...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Enfin, cette distinction n'a plus de sens...
+{ind}Ils sont tous les deux mes frères...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Il fonctionne par coordonnées, alors
+{ind}je l'ai réglé pour arriver au sanctuaire Alaya...
+{ind}On pourra vite revenir ici...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Si on peut revenir aussi vite,
+{ind}on retourne faire un tour en ville ?
+{ind}J'ai un petit creux~
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Système Petit DEVA{name:1}
+{ind}BIENVENUE.
+{ind}JE SUIS LE SYSTÈME PETIT DEVA.
+{ind}TRANSFÉRER AUX COORDONNÉES INDIQUÉES ?
+{1107}{clr}{wait}{end}
+
+@10
+{ind}TRANSFÉRER AUX COORDONNÉES INDIQUÉES ?
+{1208}{0002}Vas-y, s'il te plaît.
+Non, laisse tomber.
+{1109}{wait}{end}

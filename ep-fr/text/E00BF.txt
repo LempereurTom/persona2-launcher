@@ -1,0 +1,162 @@
+# E00BF - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nyarlathotep{name:1}
+{ind}Tu es arrivée jusqu'ici sans mourir.
+{ind}Remarque, mourir si vite n'aurait rien de drôle.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nyarlathotep{name:1}
+{ind}Alors, Maya Amano...
+{ind}Arrivée jusqu'ici, contre quoi es-tu en colère ?
+{1107}{clr}{wait}{end}
+
+@2
+{ind}Arrivée jusqu'ici, contre quoi es-tu en colère ?
+{1208}{0002}Contre toi... !
+Je suis juste... très triste...
+{1109}{wait}{end}
+
+@3
+{name:11}Nyarlathotep{name:1}
+{ind}Hé hé... Quel honneur. Avance donc.
+{ind}Je vais encore profiter un moment
+{ind}du spectacle de vos gesticulations.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Nyarlathotep{name:1}
+{ind}Hmph... quelle faiblesse.
+{ind}Qu'est-ce qui t'attriste tant ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Nyarlathotep{name:1}
+{ind}Allez, tire.
+{ind}Au fond, tu me hais à en crever.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Nyarlathotep{name:1}
+{ind}Alors je vais te dire ce que tu redoutes le plus.
+{ind}Ce garçon qui tient ton cœur prisonnier...
+{ind}est à moi.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nyarlathotep{name:1}
+{ind}Un jouet à forme humaine !
+{ind}Il ne sera jamais à toi ! Jamais !!
+{1107}{clr}{wait}{end}
+
+@8
+{ind}Il ne sera jamais à toi ! Jamais !!
+{1208}{0002}Tirer !!
+Ne pas tirer
+{1109}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Qu... quoi...?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}{1121} !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Nyarlathotep{name:1}
+{ind}Hé hé hé !
+{ind}Tu n'apprends rien, femme.
+{ind}Je t'ai dit que j'étais vous-mêmes, non ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Nyarlathotep{name:1}
+{ind}Ceux qui se croient forts sont souvent
+{ind}fragiles face à la douleur de ceux qu'ils aiment.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nyarlathotep{name:1}
+{ind}Oui, c'est bien...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nyarlathotep{name:1}
+{ind}Jette ta retenue aux orties !
+{ind}Abandonne-toi à tes pulsions !!
+{ind}C'est ça, être humain !! Ha ha ha !!
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Nyarlathotep{name:1}
+{ind}Hmph... Voyons combien de temps tu tiendras.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Après tout ça, on doit pas se fâcher !?
+{ind}Je suis ni bonzesse ni bonne sœur, moi !
+{ind}Ce que je supporte pas, je le supporte pas !!
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Amano-kun, je te comprends parfaitement...
+{ind}Mais calme-toi.
+{ind}J'ai enfin compris...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Colère, ignorance, attachement...
+{ind}Il compte attiser les ténèbres de nos cœurs pour
+{ind}accroître son pouvoir... N'écoute pas ce qu'il dit.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Amano-kun, tu as bien tenu...
+{ind}Il compte attiser les ténèbres de nos cœurs pour
+{ind}accroître son pouvoir... J'ai enfin compris...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}C'est sûr, c'est un humain, ça...
+{ind}Regarder les autres de haut à ce point,
+{ind}y a qu'un humain pour faire ça...
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Hé hé... d'accord... je vais m'occuper de toi.
+{ind}D'humain à humain...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Ne t'en fais pas...
+{ind}Je te l'ai déjà dit...
+{ind}Une douleur pareille... je peux l'endurer...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}{1121}{name:1}
+{ind}Un visage aussi furieux... pas vu depuis ce jour-là...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}Ça va aller...
+{ind}Ce chagrin... va bientôt finir...
+{1107}{clr}{wait}{end}

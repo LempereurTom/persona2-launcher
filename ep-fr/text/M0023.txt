@@ -1,0 +1,1104 @@
+# M0023 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}M. Matsuoka... il ne change jamais d'expression.
+{ind}Il doit être fort au poker, non ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}M. Matsuoka dit ça, mais en vrai, il a juste
+{ind}diffusé l'info en suivant nos instructions.
+{ind}Ah là là, on doit faire notre mea culpa.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Quoi !?
+{ind}Il sait qu'on a fait du bar une armurerie par rumeur !
+{ind}Il sait que les rumeurs se réalisent.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Pourquoi Pao s'emballe comme ça~ ?
+{ind}On aurait touché un point sensible ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Vous êtes prêts côté armes~ ?
+{ind}Bon ben, on y va.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Je vous ralentis pas trop, hein ?
+{ind}Je fais de mon mieux, soyez indulgents.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}La décision de Nanjo... après ce qui s'est passé.
+{ind}Vouloir éloigner les gens, ne pas vouloir
+{ind}impliquer les autres... je le comprends bien.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}La conclusion de Nanjo, hein...
+{ind}Porter la vie des autres à son âge,
+{ind}peu d'hommes en seraient capables.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Blâmer M. Matsuoka serait injuste.
+{ind}Le commissaire, nous, et le monde entier,
+{ind}sommes manipulés par le Nouvel Ordre...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}...C'est toi qui as dit de répandre la rumeur
+{ind}de l'emblème anti-JOKER, {1121}.
+{ind}Mlle Serizawa l'a déjà oublié ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Pourquoi {1121} a-t-il dit ça à Baofu ?
+{ind}Hmm, je ne comprends pas.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Les armes ne décident pas de l'issue,
+{ind}mais une bonne arme facilite le combat.
+{ind}...Tu es prête ?
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Des défauts, hein...
+{ind}J'en ai sûrement, moi aussi.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Ce Matsuoka a l'air
+{ind}plutôt dur avec Nanjo.
+{ind}...Il a une raison particulière ?
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Ce Matsuoka veut faire de Nanjo
+{ind}un seigneur de guerre, ou quoi ?
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Employer la vie de ses hommes à bon escient...
+{ind}Les patrons d'aujourd'hui en sont incapables.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Ce chaos, c'est la faute de personne.
+{ind}Même si on avait rien dit,
+{ind}quelqu'un d'autre aurait diffusé la même info.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}C'est sûrement écrit
+{ind}dans leur plan, tiens.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}C'est vrai, un gamin a rien à faire ici.
+{ind}Mais ! S'il veut devenir un homme classe
+{ind}comme moi, c'est autre chose. ...Sans alcool !
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'il a, {1121} ?
+{ind}Il parle comme s'il connaissait le monde adulte.
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Une arme puissante, encore faut-il la manier.
+{ind}Tu sais pas te servir d'une épée, toi, si ?
+{ind}Le mieux, c'est de choisir une arme qui te va.
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Si Serizawa a des défauts,
+{ind}il suffit que quelqu'un l'épaule.
+{ind}...Tu connais pas le mot « esprit d'équipe » ?
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Ne vous souciez pas de Matsuoka.
+{ind}C'est moi qui ai pris cette décision.
+{ind}...Pour ne plus jamais commettre d'erreur.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Matsuoka n'est pas une simple marionnette.
+{ind}Lui qui recevait les ordres devait réfléchir aussi.
+{ind}...Il a sa part de torts.
+{clr}{wait}{end}
+
+@25
+{name:11}Nanjo{name:1}
+{ind}Ms. Amano, ce garçon est mineur.
+{ind}Est-il sage de l'amener dans
+{ind}ce genre d'endroit ?{1205}{001e}NON, je ne suis pas rigide !
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Kei a beaucoup souffert d'avoir
+{ind}causé la mort de ses hommes.
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Éloigner Mr. Matsuoka de lui,
+{ind}c'était sans doute la décision de Kei.
+{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}Mr. Matsuoka n'est pas un simple subordonné.
+{ind}Il a le droit de donner son avis.
+{ind}...Kei reconnaît ses torts et les siens.
+{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}Ms. Amano... il est teenager.
+{ind}L'amener ici est inapproprié, je trouve.
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Ici... c'est le bar devenu armurerie par une rumeur.
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}Baofu... tu bois
+{ind}pour oublier tes rêves ?
+{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'il a, {1121},
+{ind}à parler comme s'il connaissait le monde adulte ?
+{clr}{wait}{end}
+
+@33
+{name:11}Baofu{name:1}
+{ind}Écoute. Un rêve qu'on peut oublier en buvant,
+{ind}c'est pas un grand rêve.
+{ind}...Tu piges, petit !?
+{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}...Pff.
+{clr}{wait}{end}
+
+@35
+{name:11}Baofu{name:1}
+{ind}C'est quoi, ce sourire !!
+{clr}{wait}{end}
+
+@36
+{name:11}Baofu{name:1}
+{ind}Hé, {tatsuya}, arrête ton frère !
+{ind}...Pour quel crime ? Outrage à adulte !
+{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}Armes, armures, Personas.
+{ind}Pour les vaincre, il ne faut rien négliger.
+{ind}...Maya-nee, tu es prête ?
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}...L'esprit d'équipe. Ça me rappelle des choses.
+{ind}J'ai longtemps combattu seul.
+{clr}{wait}{end}
+
+@39
+{name:11}Femme mystérieuse{name:1}
+{ind}Il y a des choses qu'on n'oublie jamais, non ?
+{ind}Je sais bien que je m'accroche.
+{ind}...Mais je reviens toujours dans ce bar.
+{clr}{wait}{end}
+
+@40
+{name:11}Femme mystérieuse{name:1}
+{ind}Je n'avais jamais pensé que le monde finirait.
+{ind}Hmph... lui, même maintenant, il dirait :
+{ind}« Ça ne me concerne pas »... voilà.
+{clr}{wait}{end}
+
+@41
+{name:11}Femme mystérieuse{name:1}
+{ind}Si l'Amenotorifune existait vraiment,
+{ind}la fin du monde n'est pas un mensonge non plus.
+{ind}...Dis, tu viendras dans ce bar demain ?
+{clr}{wait}{end}
+
+@42
+{name:11}Femme mystérieuse{name:1}
+{ind}La fin du monde m'était bien égale.
+{ind}Mourir dans ce bar, ça m'allait.
+{ind}...Je voulais juste y rester un peu plus.
+{clr}{wait}{end}
+
+@43
+{name:11}Femme mystérieuse{name:1}
+{ind}Être dans ce bar, comme jusqu'à hier.
+{ind}C'était mon seul souhait.
+{ind}...Je sais qu'on ne redeviendra plus comme avant.
+{clr}{wait}{end}
+
+@44
+{name:11}Femme mystérieuse{name:1}
+{ind}Les armes du patron n'ont rien pu contre la crise.
+{ind}Prix exorbitants... un garde du corps en coulisses...
+{ind}Un si bel endroit devenu un bar à racket...
+{clr}{wait}{end}
+
+@45
+{name:11}Femme mystérieuse{name:1}
+{ind}Le patron adore vraiment les armes.
+{ind}Des armes si dangereuses qu'il faut un garde...
+{ind}Il voulait en vendre, quitte à prendre des risques.
+{clr}{wait}{end}
+
+@46
+{name:11}Homme taciturne{name:1}
+{ind}Deux êtres qui s'aiment veulent s'enchaîner.
+{ind}Est-ce le véritable amour... nul ne le sait,
+{ind}mais dire d'un célibataire qu'il est libre, c'est juste.
+{clr}{wait}{end}
+
+@47
+{name:11}Homme taciturne{name:1}
+{ind}Bah, ça ne concerne pas un homme comme moi.
+{clr}{wait}{end}
+
+@48
+{name:11}Homme taciturne{name:1}
+{ind}...Qu'y a-t-il ?
+{ind}Ça me concerne ?
+{clr}{wait}{end}
+
+@49
+{ind}Ça me concerne ?
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@50
+HUMPHREY
+{end}
+
+@51
+{name:11}Homme taciturne{name:1}
+{ind}Je ne sais pas de qui tu parles,
+{ind}mais si c'est de moi qu'il s'agit...
+{ind}...tu te trompes.
+{clr}{wait}{end}
+
+@52
+{name:11}Homme qui se dit Humphrey{name:1}
+{ind}T-Tiens, mon surnom est devenu célèbre.
+{ind}...Une ancienne copine me cherche ?
+{clr}{wait}{end}
+
+@53
+{name:11}Homme qui se dit Humphrey{name:1}
+{ind}...J'ai déjà compté les étoiles,
+{ind}mais jamais mes anciennes conquêtes.
+{ind}Je ne vois pas comme ça qui ça peut être.
+{clr}{wait}{end}
+
+@54
+{name:11}Homme qui se dit Humphrey{name:1}
+{ind}Moi, je suis toujours ici.
+{ind}Dis-le-lui.
+{ind}...Demain ? Je ne vois pas si loin.
+{clr}{wait}{end}
+
+@55
+{name:11}Homme taciturne{name:1}
+{end}
+
+@56
+{name:11}Homme qui se dit Humphrey{name:1}
+{end}
+
+@57
+{ind}Un lieu où savourer le temps qui passe.
+{ind}Juste ce qu'il faut pour un homme comme moi.
+{ind}...Pour une jeunette comme toi, c'est ennuyeux ?
+{clr}{wait}{end}
+
+@58
+{name:11}Homme taciturne{name:1}
+{end}
+
+@59
+{name:11}Homme qui se dit Humphrey{name:1}
+{end}
+
+@60
+{ind}Une secte qui profite de la mode de l'histoire antique.
+{ind}Le Nouvel Ordre, c'est rien de plus.
+{ind}Bah, ça ne concerne pas un homme comme moi.
+{clr}{wait}{end}
+
+@61
+{name:11}Homme taciturne{name:1}
+{end}
+
+@62
+{name:11}Homme qui se dit Humphrey{name:1}
+{end}
+
+@63
+{ind}Drôle de tournure. Adieu rêves et espoirs.
+{ind}Bah, peu importe à un homme comme moi.
+{ind}...Demain ? Je ne vois pas si loin.
+{clr}{wait}{end}
+
+@64
+{name:11}Homme taciturne{name:1}
+{end}
+
+@65
+{name:11}Homme qui se dit Humphrey{name:1}
+{end}
+
+@66
+{ind}Si la ville retrouve son calme, ça me suffit.
+{ind}Je n'en demande pas plus, et n'en dirai pas plus.
+{ind}...Hier ? Je ne me souviens pas d'aussi loin.
+{clr}{wait}{end}
+
+@67
+{name:11}Homme qui se dit Humphrey{name:1}
+{ind}{name:13}Parabellum{name:1}, le salon des adultes...
+{ind}Un bar paisible, mais il paraît
+{ind}que le patron a pris {name:13}un garde du corps{name:1}.
+{clr}{wait}{end}
+
+@68
+{name:11}Homme qui se dit Humphrey{name:1}
+{ind}Une rumeur bien inquiétante,
+{ind}mais bah, ça ne me concerne... si, en fait.
+{ind}J'aimerais au moins boire tranquille.
+{clr}{wait}{end}
+
+@69
+{name:11}Matsuoka{name:1}
+{ind}Comme vous le voyez, j'agis désormais seul.
+{ind}...Je vous confie Mlle Kirishima.
+{clr}{wait}{end}
+
+@70
+{name:11}Matsuoka{name:1}
+{ind}Comme vous le voyez, j'agis désormais seul.
+{ind}...Je vous confie Monsieur Kei.
+{clr}{wait}{end}
+
+@71
+{name:11}Matsuoka{name:1}
+{ind}Un piège du Nouvel Ordre... donc.
+{ind}J'ai mis tout mon soin à diffuser l'information,
+{ind}mais cela s'est retourné contre nous.
+{clr}{wait}{end}
+
+@72
+{name:11}Matsuoka{name:1}
+{ind}...Je vous présente mes excuses.
+{clr}{wait}{end}
+
+@73
+{name:11}Matsuoka{name:1}
+{ind}Voici donc M. {1121} {tatsuya}.
+{ind}Je le rencontre pour la première fois, mais...
+{ind}il a l'air d'avoir un cœur solide, comme on le dit.
+{clr}{wait}{end}
+
+@74
+{name:11}Matsuoka{name:1}
+{ind}Vous le savez sans doute déjà, mais pour
+{ind}l'Amenotorifune, il faut passer par le chantier
+{ind}du métro du quartier Narumi.
+{clr}{wait}{end}
+
+@75
+{name:11}Matsuoka{name:1}
+{ind}Le Nouvel Ordre y va et vient beaucoup.
+{ind}...Mlle Amano, soyez prudente.
+{clr}{wait}{end}
+
+@76
+{name:11}Matsuoka{name:1}
+{ind}Est-ce en vue de l'émergence de l'Amenotorifune ?
+{ind}Le Nouvel Ordre semble très actif.
+{ind}...Mlle Amano, soyez prudente.
+{clr}{wait}{end}
+
+@77
+{name:11}Matsuoka{name:1}
+{ind}L'émergence de l'Amenotorifune et l'armée Tenchû
+{ind}plongent la ville dans un chaos encore pire.
+{ind}...Mais ne vous inquiétez pas.
+{clr}{wait}{end}
+
+@78
+{name:11}Matsuoka{name:1}
+{ind}Confiez-nous la sécurité des gens.
+{ind}Monsieur Kei combat l'armée Tenchû avec ses amis.
+{clr}{wait}{end}
+
+@79
+{name:11}Matsuoka{name:1}
+{ind}Mlle Amano, vous avez un devoir à accomplir.
+{ind}Allez, hâtez-vous au château de Sumaru.
+{clr}{wait}{end}
+
+@80
+{name:11}Matsuoka{name:1}
+{ind}Le dragon a disparu,
+{ind}mais le combat n'est pas encore fini.
+{clr}{wait}{end}
+
+@81
+{name:11}Matsuoka{name:1}
+{ind}Les purifiés qui sévissent, la ville en panique...
+{ind}Nous nous en occupons. Soyez rassurée.
+{ind}...Mlle Amano, soyez prudente.
+{clr}{wait}{end}
+
+@82
+{name:11}Barmaid commère{name:1}
+{ind}Oh, bienvenue !
+{ind}Ouf, vous êtes sains et saufs vous aussi~
+{ind}...Hein, moi ?
+{clr}{wait}{end}
+
+@83
+{name:11}Barmaid commère{name:1}
+{ind}Depuis un moment, chez les habitués,
+{ind}on disait que le quartier Narumi était dangereux.
+{ind}...Ce serait affreux s'il s'y passait un truc.
+{clr}{wait}{end}
+
+@84
+{name:11}Barmaid commère{name:1}
+{ind}Et à peine j'ai déménagé... soupir...
+{ind}Le monde va finir pour de bon ?
+{ind}Ah, mais tant mieux, on est tous sains et saufs.
+{clr}{wait}{end}
+
+@85
+{name:11}Barmaid commère{name:1}
+{ind}Bienvenue.
+{ind}Vous voulez bien me dire votre humeur du jour ?
+{ind}...Je vous raconterai ce qui vous convient.
+{clr}{wait}{end}
+
+@86
+{name:11}Barmaid{name:9}
+{ind}Barmaid qui seconde le patron.
+{ind}Elle maniait autrefois le shaker à Narumi.
+{ind}Au fait des rumeurs, elle en raconte beaucoup.{name:1}
+{clr}{wait}{end}
+
+@87
+{name:11}Barmaid commère{name:1}
+{ind}Quelle histoire voulez-vous, aujourd'hui ?
+{clr}{wait}{end}
+
+@88
+{name:11}Barmaid commère{name:1}
+{ind}Quelle histoire voulez-vous ?
+{1208}{0003}Une rumeur
+Une histoire
+Rien
+{1109}{wait}{end}
+
+@89
+{name:11}Barmaid commère{name:1}
+{ind}Une rumeur ? Hmm, désolée !
+{ind}Je suis à court d'anecdotes.
+{ind}Je vous en trouverai de nouvelles.
+{clr}{wait}{end}
+
+@90
+{name:11}Barmaid commère{name:1}
+{ind}Une rumeur ? D'accord, mais...
+{ind}en échange, vous m'en racontez une ?
+{clr}{wait}{end}
+
+@91
+{name:11}Barmaid commère{name:1}
+{ind}Hi hi.
+{ind}J'ai une super rumeur gardée pour aujourd'hui.
+{ind}Oups, mais d'abord, racontez-moi la vôtre.
+{clr}{wait}{end}
+
+@92
+{name:11}Barmaid commère{name:1}
+{ind}Les potins de la télé et des magazines, c'est daté.
+{ind}Moi, je veux des rumeurs toutes fraîches.
+{ind}...Vous avez du bon ?
+{clr}{wait}{end}
+
+@93
+{name:11}Barmaid commère{name:1}
+{ind}Hmm, je vois~
+{ind}Merci pour cette rumeur amusante.
+{ind}Bon, à mon tour de vous raconter la mienne.
+{clr}{wait}{end}
+
+@94
+{name:11}Barmaid commère{name:1}
+{ind}Oh, vraiment !?
+{ind}Je n'en savais absolument rien.
+{ind}Hmm, alors ma rumeur à moi...
+{clr}{wait}{end}
+
+@95
+{name:11}Barmaid commère{name:1}
+{ind}Oh ?
+{ind}J'ai déjà entendu une rumeur du même genre.
+{ind}C'est un peu dommage. Bon...
+{clr}{wait}{end}
+
+@96
+{name:11}Barmaid commère{name:1}
+{ind}Vous connaissez le restaurant {name:13}Clair de Lune{name:1} ?
+{ind}Il paraît qu'il {name:13}vend des armes{name:1}.
+{ind}Des {name:13}armes mystérieuses{name:1}, dit-on.
+{clr}{wait}{end}
+
+@97
+{name:11}Barmaid commère{name:1}
+{ind}Vous connaissez la bijouterie {name:13}Padparadscha{name:1} ?
+{ind}Son créateur ferait aussi, dit-on, des
+{ind}{name:13}armes et armures sur mesure{name:1}.
+{clr}{wait}{end}
+
+@98
+{name:11}Barmaid commère{name:1}
+{ind}L'étranger du Satomi Tadashi d'Hirasaka,
+{ind}vous le connaissez ?
+{ind}...Oui, celui qui venait souvent à mon ancien bar.
+{clr}{wait}{end}
+
+@99
+{name:11}Barmaid commère{name:1}
+{ind}Ce monsieur... il s'appelle {name:13}Salam{name:1},
+{ind}c'est un milliardaire qui {name:13}collectionne les plans{name:1}.
+{ind}Pour un plan, il pactiserait même avec le diable !
+{clr}{wait}{end}
+
+@100
+{name:11}Barmaid commère{name:1}
+{ind}Vous connaissez la purge de l'armée Tenchû ?
+{ind}On tue ceux qui refusent le Nouvel Ordre en
+{ind}les disant « souillés ». Faites attention à vous.
+{clr}{wait}{end}
+
+@101
+{name:11}Barmaid commère{name:1}
+{ind}Vous avez vu ce qui se passe dehors ?
+{ind}Ça aussi, ça serait lié au Feng shui.
+{ind}Le dragon a disparu, mais pas l'angoisse...
+{clr}{wait}{end}
+
+@102
+{name:11}Barmaid commère{name:1}
+{ind}Revenez nous voir.
+{ind}Même un jour où tout va mal.
+{ind}Je secouerai vos idées noires au shaker.
+{clr}{wait}{end}
+
+@103
+{name:11}Patron{name:1}
+{ind}...Madame, je suis navré, mais
+{ind}pourriez-vous ne pas entrer ici ?
+{clr}{wait}{end}
+
+@104
+{name:11}Patron{name:1}
+{ind}...Bienvenue.
+
+{clr}{wait}{end}
+
+@105
+{name:11}Patron{name:1}
+{ind}...Bienvenue.
+{ind}Vous recevoir en ce jour si spécial,
+{ind}c'est... une véritable joie...
+{clr}{wait}{end}
+
+@106
+{name:11}Patron{name:1}
+{ind}...Bienvenue.
+{ind}Vous recevoir en ce jour si spécial,
+{ind}quelle joie.
+{clr}{wait}{end}
+
+@107
+{name:11}Patron{name:1}
+{ind}Je vends désormais des armes de haute qualité.
+{ind}Ce n'est que ma passion qui s'est emballée,
+{ind}mais je voulais partager cette joie avec vous...
+{clr}{wait}{end}
+
+@108
+{name:11}Patron{name:1}
+{ind}...Bienvenue.
+{ind}Quel plaisir... je peux encore vous voir.
+{ind}Aujourd'hui, c'est la maison qui offre.
+{clr}{wait}{end}
+
+@109
+{name:11}Patron{name:1}
+{ind}...Bienvenue.
+{ind}Vous recevoir en ce jour si spécial...
+{ind}Aujourd'hui... je ferai tout mon possible...
+{clr}{wait}{end}
+
+@110
+{name:11}Patron{name:1}
+{ind}...Bienvenue.
+{ind}Vous voir en ce jour si spécial...
+{ind}quel plaisir.
+{clr}{wait}{end}
+
+@111
+{name:11}Patron{name:1}
+{ind}Je vends désormais des armes de haute qualité.
+{ind}Ce n'est que ma passion qui s'est emballée,
+{ind}mais je voulais partager cette joie avec vous...
+{clr}{wait}{end}
+
+@112
+{name:11}Patron{name:1}
+{ind}Aujourd'hui, je vous servirai de mon mieux.
+{clr}{wait}{end}
+
+@113
+{name:11}Patron{name:1}
+{ind}Que vous sers-je ?
+{1208}{0004}Manger
+Parler au patron
+Rien
+Sortir
+{1109}{wait}{end}
+
+@114
+{name:11}Patron{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@115
+{name:11}Patron{name:1}
+{ind}Que vous sers-je ?
+{1208}{0006}Acheter des armes
+Vendre
+Manger
+Parler au patron
+Rien
+Sortir
+{1109}{wait}{end}
+
+@116
+{name:11}Patron{name:1}
+{ind}Que voulez-vous vendre ?
+{1208}{0007}{1428}{0001}{02ac}{0000}Objets cachés
+Consommables
+Armes
+{1428}{0001}{02ac}{0000}Casques
+Armures
+{1428}{0001}{02ac}{0000}Jambières
+Accessoires
+{1109}{wait}{end}
+
+@117
+{name:11}Patron{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@118
+{name:11}Patron{name:1}
+{ind}Désirez-vous...
+{ind}autre chose ?
+{1208}{0004}Manger
+Parler au patron
+Rien
+Sortir
+{1109}{wait}{end}
+
+@119
+{name:11}Patron{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@120
+{name:11}Patron{name:1}
+{ind}Désirez-vous...
+{ind}autre chose ?
+{1208}{0006}Acheter des armes
+Vendre
+Manger
+Parler au patron
+Rien
+Sortir
+{1109}{wait}{end}
+
+@121
+{name:11}Patron{name:1}
+{ind}Que voulez-vous vendre ?
+{1208}{0007}{1428}{0001}{02ac}{0000}Objets cachés
+Consommables
+Armes
+{1428}{0001}{02ac}{0000}Casques
+Armures
+{1428}{0001}{02ac}{0000}Jambières
+Accessoires
+{1109}{wait}{end}
+
+@122
+{name:11}Patron{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@123
+{name:11}Patron{name:1}
+{ind}...Un bar paisible pour adultes, en ville.
+{ind}Voilà le bar dont je rêve.
+{ind}Qu'en dites-vous ? Est-ce que j'y parviens ?
+{clr}{wait}{end}
+
+@124
+{name:11}Patron{name:1}
+{ind}Le Nouvel Ordre ? Le temps se gâte, on dirait.
+{ind}Qu'on laisse au moins mes chères armes en paix.
+{ind}...Je ne veux pas les imaginer tachées de sang...
+{clr}{wait}{end}
+
+@125
+{name:11}Patron{name:1}
+{ind}...La fin du monde ? Je croyais à un mensonge.
+{ind}Enfin, mourir ici, entouré de mes chères armes,
+{ind}ce serait une belle fin.
+{clr}{wait}{end}
+
+@126
+{name:11}Patron{name:1}
+{ind}Que va-t-il advenir de nous, désormais ?
+{ind}...Si j'ai peur ? Oui, j'ai peur, moi aussi.
+{ind}À mon âge, on s'est un peu résigné, mais...
+{clr}{wait}{end}
+
+@127
+{name:11}Patron{name:1}
+{ind}Hélas, la ville a beaucoup changé.
+{ind}Mais ce bar, je veux qu'il reste tel quel.
+{ind}...Pour toujours.
+{clr}{wait}{end}
+
+@128
+{name:11}Patron{name:1}
+{ind}...Trop cher ? La crise me touche aussi.
+{ind}Il faut bien survivre. ...Vous comprenez, n'est-ce pas ?
+{ind}Si vous ne comprenez pas, cela m'ennuierait.
+{clr}{wait}{end}
+
+@129
+{name:11}Patron{name:1}
+{ind}Derrière le bar, il y a un homme du milieu.
+{ind}Je n'aimerais pas brusquer mes clients,
+{ind}...mais qu'en pensez-vous ?
+{clr}{wait}{end}
+
+@130
+{name:11}Patron{name:1}
+{ind}Il existe des armes puissantes partout,
+{ind}mais elles ne visent que les hommes ou les bêtes.
+{ind}...Voilà la différence.
+{clr}{wait}{end}
+
+@131
+{name:11}Patron{name:1}
+{ind}L'arme que je vends désormais est différente.
+{ind}Une conception folle, une puissance sans cible.
+{ind}...Et en plus, elle scelle même les démons.
+{clr}{wait}{end}
+
+@132
+{name:11}Patron{name:1}
+{ind}Superbe, n'est-ce pas ?
+{ind}Avec ça, on pourrait abattre un démon.
+{ind}...Enfin, si les démons existaient.
+{clr}{wait}{end}
+
+@133
+{name:11}Patron{name:1}
+{ind}Vendre un tel objet m'inquiétait un peu.
+{ind}J'ai prié un ami robuste de veiller au fond.
+{ind}Un bar avec garde du corps, quelle tristesse...
+{clr}{wait}{end}
+
+@134
+{name:11}Patron{name:1}
+{ind}Je vous en prie, regardez.
+{ind}Voici le {name:9}{120e}{0001}{name:1}.
+{ind}Ce sera \220000... Qu'en dites-vous ?
+{clr}{wait}{end}
+
+@135
+{name:11}Patron{name:1}
+{ind}Je vous en prie, regardez.
+{ind}Voici le {name:9}{120e}{0001}{name:1}.
+{ind}Ce sera \176000... Qu'en dites-vous ?
+{clr}{wait}{end}
+
+@136
+{ind}...Qu'en dites-vous ?
+{1208}{0002}Acheter
+Refuser
+{1109}{wait}{end}
+
+@137
+{name:11}Patron{name:1}
+{ind}Hélas, vous n'avez pas assez sur vous.
+{ind}Mieux vaut revenir un autre jour.
+{ind}...Le stock est limité, ne tardez pas.
+{clr}{wait}{end}
+
+@138
+{name:11}Patron{name:1}
+{ind}Vous ne saisissez pas sa splendeur.
+{ind}...Je vois, c'est bien dommage.
+{ind}...Je la proposerai à quelqu'un d'autre.
+{clr}{wait}{end}
+
+@139
+{name:11}Patron{name:1}
+{ind}...Une belle femme et une arme brute...
+{ind}Hmm, superbe. Comme je l'avais deviné.
+{ind}Cette arme vous va à ravir.
+{clr}{wait}{end}
+
+@140
+{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@141
+{name:11}Patron{name:1}
+{ind}Merci beaucoup.
+{ind}...Rentrez bien.
+{clr}{wait}{end}
+
+@142
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@143
+MBIT{ind}KE{ind}BARARM
+EBIT{ind}E0018 (forcé)
+Rumeur vente d'armes : fixée
+Bit On !!
+{clr}{wait}{end}
+
+@144
+MBIT{ind}KE{ind}BARHENNI
+Rumeur mutation : fixée
+Bit On !!
+{clr}{wait}{end}
+
+@145
+MBIT{ind}AIS{ind}17
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@146
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@147
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@148
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@149
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@150
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@151
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@152
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@153
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@154
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@155
+{name:11}Patron{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}{1428}{0001}{0238}{0000}Les achats
+Les repas
+Rien
+{1109}{wait}{end}
+
+@156
+{name:11}Patron{name:1}
+{ind}Vous voulez savoir comment acheter ?
+{ind}D'abord, l'achat.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Choisissez « Acheter des armes » ici et
+{ind}vous pourrez voir mes armes.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Mais tout le monde ne manie pas les mêmes
+{ind}armes : vérifiez bien avant
+{ind}d'acheter.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Et soyez discrets sur vos achats, je vous prie.
+{ind}Ensuite, la vente.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Choisissez « Vendre », puis le type d'objet
+{ind}à vendre. Je le rachète environ
+{ind}à la moitié de son prix d'origine.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Mais je ne rachète rien de ce que vous avez
+{ind}équipé, ni rien de trop spécial.
+{clr}{wait}{end}
+
+@157
+{name:11}Patron{name:1}
+{ind}Vous voulez savoir comment se servir ?
+{ind}Choisissez « Manger » ici, au bar,
+{ind}et choisissez parmi nos cocktails.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Chaque boisson accroît temporairement
+{ind}vos capacités. L'effet diffère selon
+{ind}la boisson, alors goûtez-les toutes.
+{clr}{wait}{name:11}Patron{name:1}
+{ind}Ah, et vous ne pouvez pas en reprendre
+{ind}avant que l'effet de la dernière soit dissipé.
+{clr}{wait}{end}
+
+@158
+{name:11}Patron{name:1}
+{ind}Ce sera \{120e}{0000}.
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@159
+{name:11}Patron{name:1}
+{ind}Vous ne semblez rien avoir
+{ind}que je puisse racheter.
+{clr}{wait}{end}
+
+@160
+{name:11}Patron{name:1}
+{ind}Ce sera \{120e}{0000}.
+{ind}Vous le prenez ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@161
+{name:11}Patron{name:1}
+{ind}Je peux vous le racheter \{120e}{0000}.
+{ind}Vous le vendez ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@162
+{name:9}Interdit aux mineurs de boire !
+{clr}{wait}{end}

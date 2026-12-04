@@ -1,0 +1,217 @@
+# E0119 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour siégeait un Dieu
+Très Ancien, empreint de majesté.{name:1}
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Section, rassemblement ! En rang !
+{ind}Garde-à-vous !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Nodens{name:1}
+{ind}Laisse, Zula.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Repos !
+{clr}{wait}{end}
+
+@4
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Voici Nodens, seigneur du Grand Abîme,
+{ind}avatar de Philémon, qui siège plus loin
+{ind}encore, au plus profond de l'abîme.
+{clr}{wait}{end}
+
+@5
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Il vous aidera dans votre combat
+{ind}contre le Chaos rampant.
+{1107}{clr}{wait}{end}
+
+@6
+{name:9}Dans la main du Dieu Très Ancien apparut
+le Trapézoèdre de la Mémoire, étincelant.{name:1}
+{clr}{wait}{end}
+
+@7
+{name:11}Nodens{name:1}
+{ind}Voici la mémoire de l'égarée que vous cherchez.
+{clr}{wait}{end}
+
+@8
+{name:11}Nodens{name:1}
+{ind}La mémoire apporte souvent bien des peines,
+{ind}mais elle est indispensable pour se distinguer
+{ind}des autres et façonner son propre cœur.
+{clr}{wait}{end}
+
+@9
+{name:11}Nodens{name:1}
+{ind}Depuis la naissance de la vie, la mémoire du
+{ind}vivant s'accumule sans relâche, par l'expérience
+{ind}de chacun, au fil des générations.
+{clr}{wait}{name:11}Nodens{name:1}
+{ind}Elle a donné forme à Kadath et à
+{ind}l'inconscient collectif, et sert de
+{ind}fondement à la génération suivante.
+{clr}{wait}{end}
+
+@10
+{name:11}Nodens{name:1}
+{ind}Même si la source du monde est dominée par
+{ind}la peur et l'angoisse, n'oubliez pas que
+{ind}la vie est, par essence, pleine de joie.
+{clr}{wait}{end}
+
+@11
+{name:11}Nodens{name:1}
+{ind}Ne cessez jamais de chercher pourquoi la vie
+{ind}est née dans un univers qui va vers
+{ind}l'absurde et le chaos.
+{clr}{wait}{end}
+
+@12
+{name:11}Nodens{name:1}
+{ind}C'est la vie, pleine de joie, qui apporte
+{ind}l'équilibre à cet univers voué à la mort
+{ind}thermique, et qui le fait durer.
+{clr}{wait}{end}
+
+@13
+{name:9}Le Dieu Très Ancien disparut, laissant
+le Trapézoèdre de la Mémoire.{name:1}
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}...J'ai pas tout compris, mais en gros,
+{ind}c'est « courage » ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Toi et moi, plongés jusqu'au cou dans
+{ind}le monde d'ici-bas, ça nous concerne pas.
+{ind}Laisse couler.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}J'ai déjà entendu dire que la vie est un
+{ind}système particulier qui réduit l'entropie.
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}En thermodynamique, la quantité totale
+{ind}d'énergie de l'univers est constante :
+{ind}seule sa forme change.
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Dans une pièce fermée, l'eau chaude finit par
+{ind}refroidir, mais la chaleur ne disparaît pas :
+{ind}elle se diffuse simplement autour...
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}La quantité de chaleur de la pièce,
+{ind}au total, ne change pas.
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}C'est pareil si on l'applique à l'univers.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}On dit que l'univers va de l'ordre vers
+{ind}le désordre, et qu'il finira par
+{ind}mourir de mort thermique.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}Sudô disait quelque chose comme ça...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}Mais seule la vie absorbe de l'entropie
+{ind}négative, la néguentropie, paraît-il.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Elle compense l'entropie qui augmente
+{ind}dans un système, et tend à
+{ind}maintenir l'ordre.
+{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Si la Terre déborde aujourd'hui de vie,
+{ind}c'est parce que la vie elle-même a mis de
+{ind}l'ordre dans la nature,
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}qui tend d'ordinaire vers le chaos,
+{ind}et a transformé son environnement...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Ulala{name:1}
+{ind}...Mettre de l'ordre pour que l'univers
+{ind}ne meure pas. C'est ça, le rôle du cœur
+{ind}humain, c'est ça ?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Ou peut-être que c'est nous-mêmes qui
+{ind}pensons qu'on pourrait voir ça comme ça.
+{ind}Rappelle-toi où on est.
+{1107}{clr}{wait}{end}
+
+@25
+{ind}Rappelle-toi où on est.
+{1208}{0002}La vie a un sens, voilà !
+La vie n'a aucun sens, voilà !
+{1109}{wait}{end}
+
+@26
+{name:11}Katsuya{name:1}
+{ind}J'aimerais le croire.
+{ind}C'est plus positif, en tout cas.
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Ulala{name:1}
+{ind}Let's positive thinking, comme on dit !
+{1107}{clr}{wait}{end}
+
+@28
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}Ça aussi, c'est vrai, comme on dit.
+{ind}Personne sait ce qui est vrai.
+{ind}On peut que choisir soi-même sa foi et sa vie.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}...C'est vrai.
+{1107}{clr}{wait}{end}
+
+@31
+{name:9}Maya et les autres obtinrent 50 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@32
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de la Mémoire de Shiori, et quittèrent
+la tour de la Mémoire.{name:1}
+{1107}{clr}{wait}{end}

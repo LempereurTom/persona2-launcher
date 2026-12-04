@@ -1,0 +1,1376 @@
+# M0054 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Igor{name:1}
+{ind}Avez-vous compris ?
+{ind}Ce labyrinthe est le monde que vous connaissez,
+{ind}et pourtant un autre monde qui n'existe pas.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Igor{name:1}
+{ind}Un monde imaginaire où se mêlent réel et fiction.
+{ind}Mais vous connaissez sûrement
+{ind}un autre monde qui lui ressemble beaucoup.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Igor{name:1}
+{ind}Un monde que vous ne vivez
+{ind}que dans le sommeil.
+{ind}Oui... le « rêve ».
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Igor{name:1}
+{ind}Ce monde créé par maître Philémon est
+{ind}le fruit même de l'inconscient collectif.
+{ind}Qu'il ressemble tant à vos rêves...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Igor{name:1}
+{ind}Ce que cela signifie,
+{ind}je vous laisse en juger.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Igor{name:1}
+{ind}Mais comme tout rêve a une fin,
+{ind}ce monde a lui aussi un but.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Igor{name:1}
+{ind}Allons, courage.
+{ind}Vous êtes à mi-chemin du labyrinthe.
+{ind}Plus que la moitié.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Igor{name:1}
+{ind}Ah, un dernier avertissement. Une fois sorti,
+{ind}cette pièce sera inutilisable un certain temps.
+{ind}Partez en connaissance de cause.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Igor{name:1}
+{ind}Cette pièce mène à présent à un labyrinthe
+{ind}inexploré, créé par notre maître,
+{ind}Philémon.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Igor{name:1}
+{ind}Par ce labyrinthe, maître Philémon
+{ind}souhaite éprouver une fois encore
+{ind}vos capacités.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Igor{name:1}
+{ind}Cherchez d'abord les tourbillons
+{ind}de lumière cachés dans le labyrinthe.
+{ind}Ils sont la clé pour le conquérir.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Igor{name:1}
+{ind}Avec qui vous ferez route, c'est à vous de voir.
+{ind}Allez, partez.
+{ind}Je vous soutiens dans l'ombre.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Igor{name:1}
+{ind}Ah, au fait... J'ai pour vous
+{ind}un modeste cadeau.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Igor{name:1}
+{ind}Ce lieu est un monde à part, loin du vôtre.
+{ind}Il vous arrivera de vouloir parler
+{ind}à vos amis du monde d'origine.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Igor{name:1}
+{ind}Il vous suffira de me le demander : j'appellerai
+{ind}ces personnes avec l'Evil Phone.
+{ind}N'hésitez pas à vous en servir.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Igor{name:1}
+{ind}Sur ce...
+{ind}bonne chance.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Oh ! Enfin mon tour, peut-être{067e}
+{clr}{wait}{end}
+
+@18
+{ind}Enfin mon tour, peut-être{067e}
+{1208}{0002}Allons-y ensemble.
+Garde la maison.
+{1109}{wait}{end}
+
+@19
+{ind}Alors, je remplace qui ?
+{1208}{0006}{1428}{0001}{0001}{0000}Katsuya
+{1428}{0001}{0002}{0000}Baofu
+{1428}{0001}{0003}{0000}Nanjo
+{1428}{0001}{0004}{0000}Elly
+{1428}{0001}{0005}{0000}{1121}
+Annuler
+{1109}{wait}{end}
+
+@20
+{name:11}Ulala{name:1}
+{ind}Ohoh, ça fait plaisir à entendre{067e}
+{ind}Avec moi, c'est comme avoir cent alliés.
+{ind}Compte sur moi !
+{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}Pfff.
+{ind}À rester dans un coin pareil,
+{ind}je vais m'ennuyer à mourir !
+{clr}{wait}{end}
+
+@22
+{name:11}Ulala{name:1}
+{ind}Aïe... j'ai un mauvais pressentiment...
+{clr}{wait}{end}
+
+@23
+{ind}J'ai un mauvais pressentiment...
+{1208}{0002}Garde la maison.
+Rien.
+{1109}{wait}{end}
+
+@24
+{name:11}Ulala{name:1}
+{ind}Ouf...{clr}{wait}{end}
+
+@25
+{name:11}Katsuya{name:1}
+{ind}Veux-tu que je vienne aussi ?
+{clr}{wait}{end}
+
+@26
+{ind}Veux-tu que je vienne aussi ?
+{1208}{0002}Allons-y ensemble.
+Garde la maison.
+{1109}{wait}{end}
+
+@27
+{ind}Mais l'équipe est complète. Qui dois-je remplacer ?
+{1208}{0006}{1428}{0001}{0000}{0000}Ulala
+{1428}{0001}{0002}{0000}Baofu
+{1428}{0001}{0003}{0000}Nanjo
+{1428}{0001}{0004}{0000}Elly
+{1428}{0001}{0005}{0000}{1121}
+Annuler
+{1109}{wait}{end}
+
+@28
+{name:11}Katsuya{name:1}
+{ind}Protéger les citoyens, c'est mon devoir !
+{ind}Compte sur moi.
+{clr}{wait}{end}
+
+@29
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{ind}Alors j'attendrai ici.
+{ind}Ne prends pas de risques.
+{clr}{wait}{end}
+
+@30
+{name:11}Katsuya{name:1}
+{ind}Hm ?
+{ind}Tu as besoin de quelque chose ?{clr}{wait}{end}
+
+@31
+{ind}Tu as besoin de quelque chose ?
+{1208}{0002}Garde la maison.
+Rien.
+{1109}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Vous m'avez pas l'air bien solides.
+{ind}Ça ira, sans moi ?
+{clr}{wait}{end}
+
+@33
+{ind}Ça ira, sans moi ?
+{1208}{0002}Allons-y ensemble.
+Garde la maison.
+{1109}{wait}{end}
+
+@34
+{ind}Alors, choisis qui garde la maison à ma place.
+{1208}{0006}{1428}{0001}{0000}{0000}Ulala
+{1428}{0001}{0001}{0000}Katsuya
+{1428}{0001}{0003}{0000}Nanjo
+{1428}{0001}{0004}{0000}Elly
+{1428}{0001}{0005}{0000}{1121}
+Annuler
+{1109}{wait}{end}
+
+@35
+{name:11}Baofu{name:1}
+{ind}Heh, fallait le dire tout de suite.
+{ind}Bah, compte sur moi.
+{ind}Mes pichenettes vont plus vite qu'un flingue.
+{clr}{wait}{end}
+
+@36
+{name:11}Baofu{name:1}
+{ind}Tch... garder la maison...
+{ind}Je vais me rouiller à force de m'ennuyer.
+{clr}{wait}{end}
+
+@37
+{name:11}Baofu{name:1}
+{ind}Hein ? Qu'est-ce que tu veux ?
+{clr}{wait}{end}
+
+@38
+{ind}Qu'est-ce que tu veux ?
+{1208}{0002}Garde la maison.
+Rien.
+{1109}{wait}{end}
+
+@39
+{name:11}Nanjo{name:1}
+{ind}L'harmonie est ce qu'il y a de plus précieux.
+{ind}Je viens aussi.
+{clr}{wait}{end}
+
+@40
+{ind}Je viens aussi.
+{1208}{0002}Allons-y ensemble.
+Garde la maison.
+{1109}{wait}{end}
+
+@41
+{ind}Bien. Qui dois-je remplacer ?
+{1208}{0006}{1428}{0001}{0000}{0000}Ulala
+{1428}{0001}{0001}{0000}Katsuya
+{1428}{0001}{0002}{0000}Baofu
+{1428}{0001}{0004}{0000}Elly
+{1428}{0001}{0005}{0000}{1121}
+Annuler
+{1109}{wait}{end}
+
+@42
+{name:11}Nanjo{name:1}
+{ind}Entendu.{clr}{wait}{end}
+
+@43
+{name:11}Nanjo{name:1}
+{ind}En...tendu...
+{clr}{wait}{end}
+
+@44
+{name:11}Nanjo{name:1}
+{ind}Le pur-sang rêve de longues courses.
+{ind}Bien... qu'y a-t-il ?
+{clr}{wait}{end}
+
+@45
+{ind}Qu'y a-t-il ?
+{1208}{0002}Garde la maison.
+Rien.
+{1109}{wait}{end}
+
+@46
+{name:11}Elly{name:1}
+{ind}Hi !
+{ind}C'est mon tour ?
+{clr}{wait}{end}
+
+@47
+{ind}C'est mon tour ?
+{1208}{0002}Allons-y ensemble.
+Garde la maison.
+{1109}{wait}{end}
+
+@48
+{ind}Alors, avec qui dois-je changer ?
+{1208}{0006}{1428}{0001}{0000}{0000}Ulala
+{1428}{0001}{0001}{0000}Katsuya
+{1428}{0001}{0002}{0000}Baofu
+{1428}{0001}{0003}{0000}Nanjo
+{1428}{0001}{0005}{0000}{1121}
+Annuler
+{1109}{wait}{end}
+
+@49
+{name:11}Elly{name:1}
+{ind}Yes !
+{ind}Je m'ennuyais, j'en trépignais.
+{ind}Je vais faire de mon mieux !
+{clr}{wait}{end}
+
+@50
+{name:11}Elly{name:1}
+{ind}Oh...
+{ind}Quel dommage.
+{ind}Alors je vous attends ici.
+{clr}{wait}{end}
+
+@51
+{name:11}Elly{name:1}
+{ind}Hello.
+{ind}Vous désirez quelque chose ?{clr}{wait}{end}
+
+@52
+{ind}Vous désirez quelque chose ?
+{1208}{0002}Garde la maison.
+Rien.
+{1109}{wait}{end}
+
+@53
+{name:11}{1121}{name:1}
+{ind}Je m'inquiète, quand même.
+{ind}Je viens aussi.
+{clr}{wait}{end}
+
+@54
+{ind}Je viens aussi.
+{1208}{0002}Allons-y ensemble.
+Garde la maison.
+{1109}{wait}{end}
+
+@55
+{ind}Qui dois-je remplacer ?
+{1208}{0006}{1428}{0001}{0000}{0000}Ulala
+{1428}{0001}{0001}{0000}Katsuya
+{1428}{0001}{0002}{0000}Baofu
+{1428}{0001}{0003}{0000}Nanjo
+{1428}{0001}{0004}{0000}Elly
+Annuler
+{1109}{wait}{end}
+
+@56
+{name:11}{1121}{name:1}
+{ind}Merci.
+{ind}J'ai promis à mes amis
+{ind}de protéger Maya-nee...
+{clr}{wait}{end}
+
+@57
+{name:11}{1121}{name:1}
+{ind}......
+{ind}D'accord.
+{ind}J'attendrai ici.
+{clr}{wait}{end}
+
+@58
+{name:11}{1121}{name:1}
+{ind}Qu'est-ce qu'il y a... ?
+{clr}{wait}{end}
+
+@59
+{ind}Qu'est-ce qu'il y a... ?
+{1208}{0002}Garde la maison.
+Rien.
+{1109}{wait}{end}
+
+@60
+{name:11}Igor{name:1}
+{ind}Oh ?
+{ind}On dirait qu'une Persona s'apprête
+{ind}à renaître sous une forme nouvelle.
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Igor{name:1}
+{ind}Ah, j'ai oublié de vous expliquer...
+{1107}{clr}{wait}{end}
+
+@62
+{name:11}Igor{name:1}
+{ind}Connaissez-vous les sorts Fusion ?
+{ind}En les utilisant, il arrive qu'une Persona
+{ind}subisse une mutation soudaine.
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Igor{name:1}
+{ind}Ses capacités de base peuvent augmenter, elle
+{ind}peut apprendre un nouveau sort, ou parfois
+{ind}même renaître en une autre Persona.
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Igor{name:1}
+{ind}Mais dans ce cas, mon aide est nécessaire.
+{ind}Si une Persona connaît un tel changement,
+{ind}venez donc me voir.
+{1107}{clr}{wait}{end}
+
+@65
+{name:11}Igor{name:1}
+{ind}Bien entendu,
+{ind}vous n'êtes pas obligés
+{ind}de la faire muter.
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Igor{name:1}
+{ind}La Persona mutée revient au rang 1 :
+{ind}c'est donc à vous de décider
+{ind}s'il faut la faire muter ou non.
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Igor{name:1}
+{ind}Ah, et {1205}{000f}si vous avez déjà la Persona
+{ind}qui résulterait de la mutation, celle-ci
+{ind}peut être impossible. Prenez-y garde.
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Igor{name:1}
+{ind}Bienvenue dans la Velvet Room.
+{ind}Qu'est-ce qui vous amène aujourd'hui ?
+{1208}{0008}Invoquer une Persona
+Incarner une Persona
+Renvoyer une Persona
+{1428}{0001}{0a0c}{0000}Faire muter une Persona
+Parler à Igor
+{1428}{0001}{02ac}{0000}Scénario supplémentaire
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@69
+{name:11}Igor{name:1}
+{ind}Désirez-vous autre chose ?
+{1208}{0008}Invoquer une Persona
+Incarner une Persona
+Renvoyer une Persona
+{1428}{0001}{0a0c}{0000}Faire muter une Persona
+Parler à Igor
+{1428}{0001}{02ac}{0000}Scénario supplémentaire
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@70
+{name:11}Igor{name:1}
+{ind}De quoi souhaitez-vous converser ?
+{1208}{0003}Bavarder
+Explications
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@71
+{name:11}Igor{name:1}
+{ind}Maître Philémon a peut-être vu en vous le
+{ind}potentiel infini que seuls les humains possèdent.
+{ind}Sans doute est-ce le but de ce divertissement...
+{1107}{clr}{wait}{end}
+
+@72
+{name:11}Igor{name:1}
+{ind}Alors, à qui souhaitez-vous parler ?
+{1107}{clr}{wait}{end}
+
+@73
+{ind}À qui souhaitez-vous parler ?
+{1208}{0005}Répertoire 1
+Répertoire 2
+Répertoire 3
+Répertoire 4
+Annuler
+{1109}{wait}{end}
+
+@74
+{name:11}Répertoire 4{name:1}
+{1208}{0007}{1428}{0001}{0421}{0000}Sudô
+{1428}{0000}{0001}{0421}{name:5}? ? ? ?{name:1}
+{1428}{0001}{0421}{0000}Apollo
+{1428}{0000}{0001}{0421}{name:5}? ? ? ?{name:1}
+{1428}{0001}{0421}{0000}Commissaire Shimazu
+{1428}{0000}{0001}{0421}{name:5}? ? ? ?{name:1}
+Retour
+{1109}{wait}{end}
+
+@75
+{name:11}Igor{name:1}
+{ind}Hmm... qui est donc cette personne ?
+{1107}{clr}{wait}{end}
+
+@76
+{name:11}Répertoire 3{name:1}
+{1208}{000b}{1428}{0001}{041f}{0000}Ginji
+{1428}{0000}{0001}{041f}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041f}{0000}Chizuru
+{1428}{0000}{0001}{041f}{name:5}? ? ? ?{name:1}
+{1428}{0001}{0420}{0000}Nyarlathotep
+{1428}{0000}{0001}{0420}{name:5}? ? ? ?{name:1}
+{1428}{0001}{0420}{0000}Nanjo
+{1428}{0000}{0001}{0420}{name:5}? ? ? ?{name:1}
+{1428}{0001}{0420}{0000}Philémon
+{1428}{0000}{0001}{0420}{name:5}? ? ? ?{name:1}
+Retour
+{1109}{wait}{end}
+
+@77
+{name:11}Igor{name:1}
+{ind}Hmm... qui est donc cette personne ?
+{1107}{clr}{wait}{end}
+
+@78
+{name:11}Répertoire 2{name:1}
+{1208}{000b}{1428}{0001}{041d}{0000}Maya
+{1428}{0000}{0001}{041d}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041e}{0000}Jun
+{1428}{0000}{0001}{041e}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041e}{0000}Elly
+{1428}{0000}{0001}{041e}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041e}{0000}{1121}
+{1428}{0000}{0001}{041e}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041f}{0000}Kandori
+{1428}{0000}{0001}{041f}{name:5}? ? ? ?{name:1}
+Retour
+{1109}{wait}{end}
+
+@79
+{name:11}Igor{name:1}
+{ind}Hmm... qui est donc cette personne ?
+{1107}{clr}{wait}{end}
+
+@80
+{name:11}Répertoire 1{name:1}
+{1208}{000b}{1428}{0001}{041c}{0000}Katsuya
+{1428}{0000}{0001}{041c}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041c}{0000}Ulala
+{1428}{0000}{0001}{041c}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041c}{0000}Eikichi
+{1428}{0000}{0001}{041c}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041d}{0000}Lisa
+{1428}{0000}{0001}{041d}{name:5}? ? ? ?{name:1}
+{1428}{0001}{041d}{0000}Baofu
+{1428}{0000}{0001}{041d}{name:5}? ? ? ?{name:1}
+Retour
+{1109}{wait}{end}
+
+@81
+{name:11}Igor{name:1}
+{ind}Hmm... qui est donc cette personne ?
+{1107}{clr}{wait}{end}
+
+@82
+{name:11}Jun{name:1}
+{ind}Je suis absent pour le moment. Désolé.
+{ind}Laissez un message, si vous voulez.
+{1107}{clr}{wait}{end}
+
+@83
+{name:11}Nyarlathotep{name:1}
+{ind}Fuhahahahahaha !
+{ind}Si tu as quelque chose à dire, je t'écoute !!
+{ind}Parle donc, de ta bouche maladroite !!
+{1107}{clr}{wait}{end}
+
+@84
+{name:11}Kandori{name:1}
+{ind}Je suis las de parler... Laissez un message...
+{ind}Et ne me décevez pas...
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Eikichi{name:1}
+{ind}Hoooow !
+{ind}Un appel d'amour pour moi~ ?
+{ind}Je suis occupé, là~ Sorry, baby~
+{1107}{clr}{wait}{end}
+
+@86
+{name:11}Ginji{name:1}
+{ind}Pour me joindre, passez par mon agence.
+{ind}Sauf si vous êtes une femme.
+{1107}{clr}{wait}{end}
+
+@87
+{name:11}Commissaire Shimazu{name:1}
+{ind}Yo~ Salut, salut, saucisson !
+{ind}Je suis absent, alors les sales types qui
+{ind}ont un truc à dire, laissez un message ! Merci !
+{1107}{clr}{wait}{end}
+
+@88
+{name:11}Chizuru{name:1}
+{ind}Hito, futa, mi, yo, itsu, mu, nana, ya, kokono, tari...
+{ind}Parle, parle en ondoyant...
+{1107}{clr}{wait}{end}
+
+@89
+{name:11}Lisa{name:1}
+{ind}Aiyah, je peux pas répondre, là.
+{ind}Laisse un message.
+{ind}Sorry~
+{1107}{clr}{wait}{end}
+
+@90
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyaahahahahaa !!
+{ind}Téléphone téléphone téléphone téléphooone !!
+{ind}Moi, c'est les ondes ! Pas le téléphone !
+{1107}{clr}{wait}{end}
+
+@91
+{name:11}Maya{name:1}
+{ind}Let's positive speaking !
+{ind}Un message positif, hein{067e}
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Ulala{name:1}
+{ind}Ciao{067e} T'es un homme ? Dis, dis, dis ?
+{ind}Si t'es un beau gosse, laisse{067e}
+{ind}un message~{067e}
+{1107}{clr}{wait}{end}
+
+@93
+{name:11}Katsuya{name:1}
+{ind}Je suis absent. Laissez un message.
+{ind}S'il est trop court, l'appel ne pourra pas
+{ind}être localisé : faites-le long, je vous prie.
+{1107}{clr}{wait}{end}
+
+@94
+{name:11}Baofu{name:1}
+{ind}Désolé, je suis pas là.
+{ind}Si ça me dit, j'écouterai,
+{ind}alors laisse donc un message...
+{1107}{clr}{wait}{end}
+
+@95
+{name:11}{1121}{name:1}
+{ind}Je ne peux pas répondre...
+{ind}Laisse un message, si tu veux...
+{1107}{clr}{wait}{end}
+
+@96
+{name:11}Apollo{name:1}
+{ind}Je suis toi, tu es moi !
+{ind}Je suis issu de l'océan numérique !
+{ind}Indispensable à la société moderne : le répondeur !
+{1107}{clr}{wait}{end}
+
+@97
+{name:11}Elly{name:1}
+{ind}Hallo ! Je suis désolée,
+{ind}je ne peux pas répondre.
+{ind}Un message, s'il vous plaît{067e}
+{1107}{clr}{wait}{end}
+
+@98
+{name:11}Nanjo{name:1}
+{ind}Qu'y a-t-il ? « La jeunesse passe vite, le
+{ind}savoir vient lentement ; chaque instant compte. »
+{ind}Si tu as un message, sois bref.
+{1107}{clr}{wait}{end}
+
+@99
+{name:11}Philémon{name:1}
+{ind}Je suis celui qui demeure entre les lignes...
+{ind}Peux-tu dire ton nom ?
+{1107}{clr}{wait}{end}
+
+@100
+{name:11}Igor{name:1}
+{ind}Posez donc vos questions.
+{1208}{0007}Les Personas
+Incarner et activer
+Les arcanes
+Évolution des Personas
+Affinités avec les Personas
+Page suivante
+{1226}{02ac}Objets cachés Retour
+{1109}{wait}{end}
+
+@101
+{name:11}Igor{name:1}
+{ind}Posez donc vos questions.
+{1208}{0008}Cartes Tarot
+Cartes matière
+Cartes de compétence
+Cartes Encens
+Cartes Persona
+Page suivante
+Page précédente
+{1226}{02ac}Objets cachés Retour
+{1109}{wait}{end}
+
+@102
+{name:11}Igor{name:1}
+{ind}Posez donc vos questions.
+{1208}{0007}Bases de l'invocation
+Changement mystique
+Mutation
+Contact
+Personnalité des démons
+Page précédente
+{1226}{02ac}Objets cachés Retour
+{1109}{wait}{end}
+
+@103
+{name:11}Igor{name:1}
+{ind}Le moi plein d'un amour divin. Le moi
+{ind}capable d'une cruauté démoniaque. L'homme vit
+{ind}en portant bien des masques.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Votre visage actuel n'est qu'un de ces masques
+{ind}innombrables. Une Persona est un autre aspect
+{ind}de vous, tapi au plus profond de votre cœur.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ceux qui invoquent les Personas sous une forme
+{ind}matérielle et usent de leur pouvoir sont appelés
+{ind}utilisateurs de Persona.
+{clr}{wait}{end}
+
+@104
+{name:11}Igor{name:1}
+{ind}Pour activer une Persona, autrement dit
+{ind}pour user de son pouvoir, il faut d'abord
+{ind}l'« incarner ».
+{clr}{wait}{name:11}Igor{name:1}
+{ind}« Incarner » une Persona, c'est l'accueillir
+{ind}en vous, utilisateur de Persona.
+{ind}Posséder sa carte ne suffit pas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais vous ne pouvez incarner une Persona dont
+{ind}le niveau dépasse le vôtre de cinq ou plus.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Incarner une Persona modifie aussi
+{ind}les caractéristiques de son utilisateur.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas sont une face cachée de vous...
+{ind}Vous changez donc en conséquence.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}On ne peut incarner qu'une Persona à la fois,
+{ind}mais si vous avez d'autres cartes Persona,
+{ind}vous pouvez les incarner à tout moment.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La Persona incarnée jusque-là
+{ind}redevient alors une carte Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les capacités d'une Persona varient selon
+{ind}son type. Chacune a ses forces
+{ind}et ses faiblesses.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Comprendre les capacités de chaque Persona
+{ind}et en changer selon la situation est la clé
+{ind}pour survivre et vaincre.
+{clr}{wait}{end}
+
+@105
+{name:11}Igor{name:1}
+{ind}Les Personas ont des types, comme les démons.{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur type est représenté par un arcane du Tarot,
+{ind}comme le Magicien, l'Empereur, le Chariot,
+{ind}etc. Il en existe 26.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certains arcanes échappent à mes invocations...
+{ind}Il vous faudra expérimenter par vous-mêmes
+{ind}pour les rencontrer.
+{clr}{wait}{end}
+
+@106
+{name:11}Igor{name:1}
+{ind}Les Personas ont beau être une part cachée de
+{ind}vous, toucher cet autre vous-même inconscient
+{ind}doit vous surprendre.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Personne ne maîtrise pleinement le pouvoir
+{ind}d'une Persona dès le départ.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}C'est surtout vrai des nouvelles Personas...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une Persona ne déploie donc au début
+{ind}qu'une petite part de son vrai pouvoir.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais plus vous activez une Persona, plus vous
+{ind}la maîtrisez. Elle gagnera des capacités
+{ind}et des attaques plus puissantes.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Bien sûr, ce n'est que le fruit de votre
+{ind}maîtrise : les SP nécessaires pour l'activer
+{ind}ne changent pas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La nuance est un peu différente de votre
+{ind}propre évolution, mais on peut voir cela
+{ind}comme l'évolution de la Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}L'évolution d'une Persona compte huit paliers.
+{ind}À chacun, la Persona change.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas influent aussi un peu
+{ind}sur votre propre évolution.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur influence dépend du type de Persona
+{ind}incarnée. Gardez-le à l'esprit.
+{clr}{wait}{end}
+
+@107
+{name:11}Igor{name:1}
+{ind}Une Persona est votre autre moitié...
+{ind}Toutes les Personas sont liées à vous...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines vous sont pourtant proches,
+{ind}d'autres très éloignées.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Si votre lien est faible, vous risquez de ne pas
+{ind}maîtriser la Persona. Il se peut même
+{ind}que vous ne puissiez pas l'incarner.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}À l'inverse, plus elle vous est proche, plus
+{ind}elle est facile à utiliser. Cela se voit
+{ind}surtout dans la consommation de SP.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Un sort peut parfois coûter moins de SP
+{ind}que d'ordinaire, ou davantage. Ces conditions
+{ind}ne sont pas les mêmes pour tout le monde.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Essayez et voyez par vous-mêmes.
+{clr}{wait}{end}
+
+@108
+{name:11}Igor{name:1}
+{ind}Les cartes Tarot sont le support dont j'ai
+{ind}besoin pour invoquer de nouvelles Personas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas sont classées selon les arcanes
+{ind}du Tarot, comme le Magicien
+{ind}ou l'Empereur...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Pour invoquer une Persona du Soleil, il vous
+{ind}faut des cartes de cet arcane.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le nombre de cartes Tarot nécessaires
+{ind}dépend du niveau de la Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Plus son niveau est élevé, plus il faut
+{ind}de cartes Tarot pour l'invoquer.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ce sont les démons qui détiennent les cartes
+{ind}Tarot... Leurs cartes sont du même arcane
+{ind}que le démon lui-même.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il vous faut donc obtenir des cartes Tarot
+{ind}auprès de démons du même arcane que
+{ind}la Persona à invoquer.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais contacter toujours les mêmes démons
+{ind}ne vous servira guère. Plus un démon est fort,
+{ind}plus il détient de cartes Tarot.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Pour invoquer une Persona de haut niveau, mieux
+{ind}vaut négocier avec des démons de haut niveau.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines cartes Tarot, cependant,
+{ind}ne sont détenues par aucun démon.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Si vous trouvez des cartes Tarot libres,
+{ind}consultez le Demon Painter, là-bas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ah, une dernière chose : même avec les cartes
+{ind}requises, impossible d'invoquer une Persona
+{ind}de plus de cinq niveaux au-dessus du vôtre.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ne l'oubliez pas...
+{clr}{wait}{end}
+
+@109
+{name:11}Igor{name:1}
+{ind}Lors d'une invocation, vous pouvez
+{ind}ajouter une carte matière.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une seule carte matière par invocation.
+{ind}En les ajoutant, je peux invoquer
+{ind}des Personas spéciales.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas correspondant à vos cartes matière
+{ind}apparaissent en bleu dans la liste
+{ind}des invocations.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les cartes matière sont indispensables
+{ind}pour créer des Personas puissantes...
+{clr}{wait}{end}
+
+@110
+{name:11}Igor{name:1}
+{ind}Lors d'une invocation, je peux ajouter
+{ind}une carte de compétence, si vous le souhaitez.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une seule carte de compétence par invocation.
+{ind}La Persona invoquée apprendra le sort
+{ind}scellé dans la carte.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Par exemple, ajoutez une carte Agi lors d'une
+{ind}invocation, et la Persona apprendra Agi.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Même des sorts qu'elle n'apprendrait pas
+{ind}normalement peuvent s'acquérir ainsi.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Attention, il y a des affinités entre cartes
+{ind}de compétence et Personas. Si elle est faible,
+{ind}je ne peux pas ajouter la carte.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les démons détiennent beaucoup de cartes de
+{ind}compétence. Le mieux est de les obtenir
+{ind}en négociant avec eux...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il existe aussi des cartes rares, qui s'obtiennent
+{ind}autrement. Je vous suggère d'expérimenter
+{ind}par vous-mêmes.
+{clr}{wait}{end}
+
+@111
+{name:11}Igor{name:1}
+{ind}Si vous le souhaitez, je peux ajouter une carte
+{ind}Encens lors d'une invocation.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Une seule carte Encens par invocation.
+{ind}Elle augmente les caractéristiques
+{ind}de la Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Elle ne sert qu'au moment de l'invocation :
+{ind}réfléchissez donc bien avant
+{ind}d'en ajouter une...
+{clr}{wait}{end}
+
+@112
+{name:11}Igor{name:1}
+{ind}Les Personas invoquées mais non incarnées
+{ind}restent sous forme de cartes Persona.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Vous pouvez avoir plusieurs cartes Persona
+{ind}à la fois, mais leur nombre est limité.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Et n'oubliez pas que la Persona incarnée
+{ind}compte dans cette limite.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le pouvoir des Personas est essentiel à votre
+{ind}périple. Je vous conseille de changer
+{ind}de Persona selon la situation.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je garde précieusement ici
+{ind}les Personas nouvellement invoquées.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ma réserve est limitée aussi, mais je peux garder
+{ind}les Personas que vous possédez en plus de
+{ind}celles que j'invoque.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais si ma réserve est pleine, je ne pourrai
+{ind}plus invoquer de nouvelle Persona.
+{ind}Ne l'oubliez pas...
+{clr}{wait}{end}
+
+@113
+{name:11}Igor{name:1}
+{ind}Mon rôle est d'invoquer de nouvelles Personas.
+{ind}Vos cartes Tarot me servent de support pour
+{ind}invoquer celles qui dorment au fond de vous.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Plus vous me fournissez de cartes Tarot,
+{ind}plus la Persona invoquée sera de haut niveau.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Toutefois... réunir des cartes Tarot ne suffit
+{ind}pas pour invoquer toutes les Personas.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines exigent des conditions particulières.
+{ind}Elles dorment au fond de l'inconscient...
+{ind}Il vous faut un moyen de les éveiller.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}L'un de ces moyens est de les invoquer
+{ind}à l'aide de cartes matière.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}L'évolution des Personas peut en être
+{ind}un autre... Je vous conseille d'expérimenter
+{ind}pour voir ce qui fonctionne.
+{clr}{wait}{end}
+
+@114
+{name:11}Igor{name:1}
+{ind}Une Persona parvenue au rang maximal,
+{ind}le rang 8, n'évolue plus.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Elle est extrêmement puissante, mais si vous
+{ind}la renvoyez à la mer de l'inconscient,
+{ind}ici, dans la Velvet Room...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}son pouvoir sera libéré. En échange, elle vous
+{ind}laissera un souvenir de vos combats
+{ind}communs.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ce peut être une arme, une armure, un objet...
+{ind}Certains, très rares, ne s'obtiennent
+{ind}que de cette façon.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Essayez et voyez quelles merveilles
+{ind}vous pouvez obtenir...
+{clr}{wait}{end}
+
+@115
+{name:11}Igor{name:1}
+{ind}Si vous utilisez souvent les sorts Fusion, il arrive
+{ind}rarement qu'une Persona subisse une mutation.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La probabilité de mutation dépend
+{ind}beaucoup de vos affinités avec
+{ind}la Persona...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Meilleure est l'affinité, plus
+{ind}la mutation est probable.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La mutation dépend du rang de la Persona.
+{ind}À bas rang, elle peut gagner deux rangs
+{ind}ou quelques points de caractéristiques.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais une Persona de rang élevé peut apprendre
+{ind}de nouveaux sorts... Selon la Persona, elle peut
+{ind}devenir une Persona entièrement différente.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Certaines peuvent même devenir une Persona
+{ind}d'un arcane que je ne peux pas invoquer.
+{ind}Expérimentez donc !{clr}{wait}{end}
+
+@116
+{name:11}Igor{name:1}
+{ind}Les démons ne sont pas si différents de vous.
+{ind}Ils ont joie, colère et d'autres émotions...
+{ind}Vous pouvez leur parler en les contactant.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leurs sentiments se lisent à leurs paroles,
+{ind}leurs blessures, leurs gestes, et une jauge.
+{ind}Voici comment lire la jauge d'émotions...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}La joie est représentée en vert. À son
+{ind}maximum, vous pouvez conclure un pacte
+{ind}avec le démon.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Un pacte avec un démon
+{ind}présente plusieurs avantages.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il peut vous donner des cartes Tarot rares
+{ind}ou vous raconter des histoires intéressantes.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais même liés par un pacte, les démons ne vous
+{ind}donneront rien d'eux-mêmes. Vous devrez
+{ind}les contacter à nouveau.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ensuite, la colère est représentée en rouge.
+{ind}À son maximum, les négociations avec
+{ind}le démon sont aussitôt rompues.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le démon n'écoute alors plus rien.
+{ind}Au pire, il vous attaquera.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Cela vaut aussi pour les démons liés
+{ind}par un pacte. C'est très fâcheux.
+{ind}Évitez de les mettre en colère.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ensuite, la peur est représentée en bleu.
+{ind}À son maximum, le démon prend peur
+{ind}et s'enfuit.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Enfin, l'intérêt est représenté en jaune.
+{ind}Porter cette émotion à son maximum
+{ind}a une importance particulière.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Car c'est alors que vous obtenez des cartes
+{ind}Tarot, nécessaires à mes invocations.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les Personas puissantes exigent beaucoup de
+{ind}cartes Tarot : contactez souvent les démons
+{ind}pour les réunir...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Notez que la joie, la colère et la peur peuvent
+{ind}monter en même temps que l'intérêt.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Si la joie et l'intérêt atteignent leur maximum
+{ind}en même temps, par exemple, vous ne pourrez
+{ind}pas conclure de pacte.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Et si la colère ou la peur atteignent leur
+{ind}maximum en même temps que l'intérêt,
+{ind}un autre résultat inhabituel se produira.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Chaque émotion compte normalement trois
+{ind}paliers. Mon conseil : concentrez-vous
+{ind}sur une seule émotion.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Voilà pour l'essentiel. Il arrivera que des
+{ind}démons vous posent des questions ou ouvrent
+{ind}le combat en vous contactant.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais vous découvrirez tout cela
+{ind}par vous-mêmes au fil de vos combats...
+{clr}{wait}{end}
+
+@117
+{name:11}Igor{name:1}
+{ind}Eh bien, laissez-moi vous expliquer
+{ind}la personnalité des démons.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il en va des démons comme des humains :
+il en existe de toutes sortes.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Sages, irascibles, timides...
+{ind}Chacun a ses goûts et ses aversions.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Il vous faut en tenir compte
+{ind}pour contacter les démons.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur personnalité se divise en huit catégories :
+{ind}sage, sot, gai, timide, énergique,
+{ind}sombre, irascible et hautain...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Chaque démon en a une ou plusieurs.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Leur combinaison modifie du tout au tout
+{ind}leurs réactions quand vous
+{ind}les contactez.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Impossible de connaître la personnalité d'un
+{ind}démon jamais contacté, mais après un premier
+{ind}contact, elle vous apparaîtra.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je vous recommande d'essayer
+{ind}et de le constater par vous-mêmes...
+{clr}{wait}{end}
+
+@118
+{name:11}Igor{name:1}
+{ind}Eh bien, à bientôt, quand vous aurez
+{ind}obtenu d'autres cartes Tarot.{clr}{wait}{end}
+
+@119
+{name:11}Belladonna{name:1}
+{ind}Les tourbillons de lumière~
+{ind}Sont les traces laissées par maître Philémon~
+{ind}Touchez-les, un nouveau chemin s'ouvrira~
+{clr}{wait}{end}
+
+@120
+{name:11}Nameless{name:1}
+{ind}Nul n'a encore conquis ce labyrinthe.
+{ind}Parviendras-tu jusqu'à maître Philémon,
+{ind}qui t'attend tout au bout... ?
+{clr}{wait}{end}
+
+@121
+{name:11}Demon Painter{name:1}
+{ind}Je suis le Demon Painter.
+{ind}Le peintre des dieux et démons qui habitent l'homme.
+{ind}Enchanté.
+{1107}{clr}{wait}{end}
+
+@122
+{name:11}Demon Painter{name:1}
+{ind}Le Tarot est le modèle du cœur.
+{ind}C'est le cœur qui mène le destin des hommes.
+{ind}Voulez-vous que je peigne quelque chose ?
+{1208}{0004}Demander une carte
+Parler
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@123
+{name:11}Demon Painter{name:1}
+{ind}Autre chose ?
+{1208}{0004}Demander une carte
+Parler
+Annuler
+Sortir
+{1109}{wait}{end}
+
+@124
+{name:11}Demon Painter{name:1}
+{ind}Bien. De quoi parlons-nous ?
+{1208}{0003}Bavarder
+La création de cartes
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@125
+{name:11}Demon Painter{name:1}
+{ind}On dirait que maître Philémon
+{ind}vous apprécie beaucoup.
+{ind}Bonne chance.
+{1107}{clr}{wait}{end}
+
+@126
+{name:11}Demon Painter{name:1}
+{ind}Que vouliez-vous savoir ?
+{1208}{0003}Cartes Tarot libres
+Comment les obtenir
+Comment les utiliser
+{1109}{wait}{end}
+
+@127
+{name:11}Demon Painter{name:1}
+{ind}Les cartes Tarot libres sont des cartes
+{ind}spéciales sur lesquelles rien n'est dessiné.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Des cartes mystérieuses qui peuvent devenir
+{ind}n'importe quelle carte Tarot.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Je peux dessiner sur les cartes Tarot libres
+{ind}pour en faire des cartes utilisables.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Si vous trouvez des cartes Tarot libres,
+{ind}apportez-les-moi.
+{clr}{wait}{end}
+
+@128
+{name:11}Demon Painter{name:1}
+{ind}Tout démon, quel que soit son type, peut
+{ind}avoir des cartes Tarot libres.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Mais une négociation ordinaire ne suffit pas.
+{ind}Les cartes Tarot libres sont précieuses
+{ind}pour les démons aussi.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Pour en obtenir, il faut gagner la confiance
+{ind}des démons. Sur ce point, humains et démons
+{ind}se ressemblent.
+{clr}{wait}{end}
+
+@129
+{name:11}Demon Painter{name:1}
+{ind}Pour invoquer une Persona, il suffit
+{ind}de réunir des cartes Tarot auprès de démons
+{ind}du même arcane...
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Le hic, c'est que certains arcanes de Persona
+{ind}n'ont pas de démons correspondants.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Comment invoquer une Persona de cet
+{ind}arcane, alors ? Simple : c'est là
+{ind}qu'interviennent les cartes Tarot libres.
+{clr}{wait}{name:11}Demon Painter{name:1}
+{ind}Elles peuvent compléter les cartes requises
+{ind}pour une invocation normale, mais
+{ind}réfléchissez bien avant de les utiliser ainsi.
+{clr}{wait}{end}
+
+@130
+{name:11}Demon Painter{name:1}
+{ind}Je suis toujours là.
+{ind}Repassez quand l'envie vous prend.
+{ind}Ici, le temps n'a aucun sens.{1107}{clr}{wait}{end}
+
+@131
+{name:11}Demon Painter{name:1}
+{ind}Est-ce bien ce que vous voulez ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@132
+{name:11}Igor{name:1}
+{ind}Cette Persona vous convient-elle ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@133
+{name:11}Igor{name:1}
+{ind}Impossible de faire muter une Persona incarnée.
+{clr}{wait}{end}
+
+@134
+{name:11}Igor{name:1}
+{ind}Cette Persona vous convient-elle ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@135
+{name:11}Igor{name:1}
+{ind}Oh, vous avez déjà la même Persona, semble-t-il.
+{clr}{wait}{end}
+
+@136
+{name:11}Igor{name:1}
+{ind}Voulez-vous vraiment vous défaire de cette Persona ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@137
+{name:11}Igor{name:1}
+{ind}Le moment est donc venu de libérer
+{ind}{name:5}{120e}{0000}{name:1}, une part ancienne
+{ind}de l'âme qui s'était éveillée...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je vais donc changer cet aspect qui a combattu
+{ind}à vos côtés en {name:9}{120e}{0001}{name:1}
+{ind}et vous le rendre...
+{clr}{wait}{end}
+
+@138
+{name:9}Maya et les autres obtiennent {120e}{0001}{120e}{0002}
+{clr}{wait}{end}
+
+@139
+{name:11}Igor{name:1}
+{ind}Votre niveau est encore insuffisant
+{ind}pour invoquer cette Persona...
+{clr}{wait}{end}
+
+@140
+{name:11}Igor{name:1}
+{ind}Vous possédez déjà cette Persona.
+{clr}{wait}{end}
+
+@141
+{name:11}Igor{name:1}
+{ind}Je garde déjà cette Persona pour vous.
+{clr}{wait}{end}
+
+@142
+{name:11}Igor{name:1}
+{ind}Je ne peux pas garder davantage de Personas.
+{clr}{wait}{end}
+
+@143
+{name:11}Igor{name:1}
+{ind}Il vous manque des « cartes Tarot »
+{ind}pour invoquer cette Persona.
+{clr}{wait}{end}
+
+@144
+{name:11}Igor{name:1}
+{ind}Il vous manque des « cartes matière »
+{ind}pour invoquer cette Persona.
+{clr}{wait}{end}
+
+@145
+{name:11}Igor{name:1}
+{ind}Un compagnon absent de l'équipe a déjà
+{ind}incarné cette même Persona.
+{clr}{wait}{end}

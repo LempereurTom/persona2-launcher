@@ -1,0 +1,710 @@
+# M0047 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Brown est vraiment aussi léger que ça, hein.
+{ind}Je croyais que c'était juste son rôle à la télé...
+{ind}Eh ben non.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Hé, c'est Brown, là-bas !?
+{ind}Quoi, l'Uesugi qui a aidé Elly,
+{ind}c'est Brown, la star de la télé ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ah ouais~
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Les infos que le directeur a payées de sa vie
+{ind}vont servir le Shinsei-juku, hein ?
+{ind}...C'est un peu triste.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Maya, {1121} s'est enfin décidé à parler...
+{ind}On peut vraiment traîner ici ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Tout le monde est positif, ou plutôt s'adapte vite.
+{ind}Moi, j'ai déjà du mal à suivre.
+{ind}...Je me demande encore si c'est pas un rêve.
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Allez, Maya, on y va à fond !
+{ind}Le sort du monde repose sur nos épaules !
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}À toujours dire des trucs angoissants,
+{ind}ce Nyarl, quel sale type.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Juger les qualités de quelqu'un sur ses paroles,
+{ind}ça ne te ressemble pas, Baofu.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Serait-ce que...
+{ind}tu te croyais seul à être spécial ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}La direction de cette chaîne était liée au
+{ind}Shinsei-juku. La mort du directeur sera déformée !?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Moi aussi, je pense que ce n'est
+{ind}pas le moment de flâner...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Ça ne me semble toujours pas réel.
+{ind}Mais {1121} ne me mentirait jamais.
+{ind}...Même le {1121} de « l'autre côté » !
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}On peut abandonner n'importe quand.
+{ind}Pour l'instant, misons sur la moindre chance !
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Colère, ignorance, attachement... Tout naît des
+{ind}émotions. Nos émotions engendrent les ombres...
+{ind}et c'est cette ombre qui nous rend humains.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Même un type comme ça manie une Persona.
+{ind}Je croyais qu'il fallait des qualités
+{ind}vraiment spéciales pour ça.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Pas qu'ici : tous les médias vont forcément
+{ind}pencher en faveur du Shinsei-juku.
+{ind}...Y a plus de vrais journalistes ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Pour une fois, je suis d'accord avec {tatsuya}...
+{ind}Regarde la tête du gamin...
+{ind}Abrège ses souffrances...
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Ce monde cachait donc un tel secret.
+{ind}Pas étonnant qu'on appelle {1121} la singularité.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Si c'est pas encore trop tard, c'est trop tôt
+{ind}pour abandonner, non ? Même si c'est vain,
+{ind}tant qu'on peut avancer, avançons !
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}L'angoisse fait naître l'ombre dans les cœurs...
+{ind}C'est ça qu'il vise, sûrement.
+{ind}Et sur quelqu'un comme Serizawa, ça marche.
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Les qualités d'un manieur de Persona...
+{ind}On ne le dirait pas à l'entendre, mais lui aussi
+{ind}a su dire son nom devant Philémon.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}La manipulation du Shinsei-juku dépasse ce pays.
+{ind}Ils ont déjà étendu leurs griffes au monde entier.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Pour l'instant, on a confirmé 11 pays.
+{ind}Le Shinsei-juku intervient d'une façon ou d'une
+{ind}autre dans leurs médias, surtout publics.
+{clr}{wait}{end}
+
+@25
+{name:11}Nanjo{name:1}
+{ind}Amano-san, nous devrions nous presser, non... ?
+{clr}{wait}{end}
+
+@26
+{name:11}Nanjo{name:1}
+{ind}...Hmm !!
+{ind}Les Yomebai Giants sont les meilleurs du Japon !
+{ind}Joueurs, coach, patron : tous de premier ordre.
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Les qualités d'un manieur de Persona...
+{ind}On ne le dirait pas à l'entendre, mais lui aussi
+{ind}a su dire son nom devant Philémon.
+{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}La manipulation du Shinsei-juku dépasse ce pays.
+{ind}Ils ont déjà étendu leurs griffes au monde entier.
+{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}Pour l'instant, on a confirmé 11 pays.
+{ind}Le Shinsei-juku intervient d'une façon ou d'une
+{ind}autre dans leurs médias, surtout publics.
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}Ms. Amano...
+{ind}Ce n'est pas le moment de flâner, il me semble...
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}.........
+{clr}{wait}{end}
+
+@32
+{name:11}{1121}{name:1}
+{ind}Comme ils disent, je suis la singularité.
+{ind}C'est pourquoi... je ne peux pas me lier
+{ind}aux gens de « ce côté »...
+{clr}{wait}{end}
+
+@33
+{name:11}{1121}{name:1}
+{ind}Il est encore temps.
+{ind}Il suffit d'arrêter Tatsuzô et le rituel du Sôryû-jutsu...
+{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}Nyarlathotep est l'ombre tapie en nous...
+{ind}Mais il ne faut pas la craindre aveuglément.
+{ind}L'ombre fait partie de nous... ne l'oublie pas.
+{clr}{wait}{end}
+
+@35
+{name:11}Mami{name:1}
+{ind}...Hein, Lisa ?
+{ind}Après ça, elle était très pensive.
+{clr}{wait}{end}
+
+@36
+{name:11}Mami{name:1}
+{ind}Se faire attaquer par le Joker,
+{ind}ça a dû lui faire un choc...
+{clr}{wait}{end}
+
+@37
+{name:11}Mami Shibata{name:1}
+{ind}{name:9}Membre des MUSES, trio de lycéennes produit
+{ind}par Ginji Sasaki. Surnommée Asacchi.
+{ind}Élève du lycée Seven.{name:1}
+{clr}{wait}{end}
+
+@38
+{name:11}Mami{name:1}
+{ind}...Ah, vous êtes des amis d'Elly ?
+{ind}Merci pour l'autre jour.
+{ind}Si on va bien, c'est grâce à vous.
+{clr}{wait}{end}
+
+@39
+{name:11}Mami Shibata{name:1}
+{ind}{name:9}Membre des MUSES, trio de lycéennes produit
+{ind}par Ginji Sasaki. Surnommée Asacchi.
+{ind}Élève du lycée Seven.{name:1}
+{clr}{wait}{end}
+
+@40
+{name:11}Mami{name:1}
+{ind}Après Lisa, c'est M. Sasaki qui a disparu.
+{ind}On s'était tellement battues à trois...
+{ind}Les MUSES vont peut-être se séparer ?
+{clr}{wait}{end}
+
+@41
+{name:11}Mami{name:1}
+{ind}Lisa ne rentre même plus chez elle,
+{ind}on dirait.
+{ind}Où peut-elle être, dans une situation pareille...
+{clr}{wait}{end}
+
+@42
+{name:11}Mami{name:1}
+{ind}Même ici, sans Brown, on aurait été
+{ind}en danger...
+{ind}...Son père doit s'inquiéter, je pense.
+{clr}{wait}{end}
+
+@43
+{name:11}Miho{name:1}
+{ind}Lisa, elle est partie on sait pas où.
+{ind}Mipo et Asacchi l'ont cherchée partout,
+{ind}mais on l'a pas trouvée du tout...
+{clr}{wait}{end}
+
+@44
+{name:11}Miho Ogishima{name:1}
+{ind}{name:9}Membre des MUSES, trio de lycéennes produit
+{ind}par Ginji Sasaki. Surnommée Mipo.
+{ind}Élève du lycée Seven.{name:1}
+{clr}{wait}{end}
+
+@45
+{name:11}Miho{name:1}
+{ind}...Hein, vous connaissez Elly ?
+{ind}Mipo et les autres, on a été sauvées
+{ind}par Brown et Elly.
+{clr}{wait}{end}
+
+@46
+{name:11}Miho{name:1}
+{ind}Dites-leur merci de ma part, hein !
+{clr}{wait}{end}
+
+@47
+{name:11}Miho Ogishima{name:1}
+{ind}{name:9}Membre des MUSES, trio de lycéennes produit
+{ind}par Ginji Sasaki. Surnommée Mipo.
+{ind}Élève du lycée Seven.{name:1}
+{clr}{wait}{end}
+
+@48
+{name:11}Miho{name:1}
+{ind}Lisa complexait sur son physique, on dirait.
+{ind}Elle est trop classe, mais elle dit
+{ind}qu'elle est bizarre, vous vous rendez compte ?
+{clr}{wait}{end}
+
+@49
+{name:11}Miho{name:1}
+{ind}Elle se remarque, et elle est canon, non~ ?
+{clr}{wait}{end}
+
+@50
+{name:11}Miho{name:1}
+{ind}Vous savez quoi ? Brown, il est
+{ind}super fort !
+{ind}...Peut-être autant que le père de Lisa ?
+{clr}{wait}{end}
+
+@51
+{name:11}Miho{name:1}
+{ind}Mais pour l'intimidation, le père de Lisa gagne !
+{ind}Il fait trop peur en colère. Et sans un mot !
+{ind}Le vrai père du silence, quoi.
+{clr}{wait}{end}
+
+@52
+{name:11}Brown{name:1}
+{ind}Oh, vous voilà. Comme vous voyez, c'est calmé ici.
+{ind}Sans ma pomme, rien ne marche, hein.
+{ind}...Déhahaha !
+{clr}{wait}{end}
+
+@53
+{name:11}Brown{name:1}
+{ind}Yo ! Ça fait un bail ! ...Ah, non, c'est la première...
+{ind}Yo ! Ça fait pas un bail ! {1205}{000f}Déhahaha !{1205}{000f}
+{ind}...Ah, je me suis pas encore présenté ?
+{clr}{wait}{end}
+
+@54
+{name:11}Hidehiko Uesugi{name:1}
+{ind}{name:9}Animateur touche-à-tout surnommé Brown.
+{ind}Manieur de Persona sorti du lycée St. Hermelin,
+{ind}comme Elly et Yukino.{name:1}
+{clr}{wait}{end}
+
+@55
+{name:11}Brown{name:1}
+{ind}Bref, moi c'est Uesugi. Appelez-moi Brown.
+{ind}Un vieux pote de Nanjo et d'Elly.
+{ind}Et suivez mon émission régulière, hein !
+{clr}{wait}{end}
+
+@56
+{name:11}Brown{name:1}
+{ind}Oh, vous voilà. Comme vous voyez, c'est calmé ici.
+{ind}Sans ma pomme, rien ne marche, hein.
+{ind}Déhahaha !
+{clr}{wait}{end}
+
+@57
+{name:11}Brown{name:1}
+{ind}Déhahaha, qu'est-ce qu'il y a ?
+{ind}Vous en faites une tête.{1205}{000f}
+{ind}Mes exploits vous ont scotchés, hein ?
+{clr}{wait}{end}
+
+@58
+{name:11}Brown{name:1}
+{ind}Déhahaha !
+{ind}Bref, vous pouvez partir tranquilles
+{ind}pour ce Château de Sumaru.
+{clr}{wait}{end}
+
+@59
+{name:11}Brown{name:1}
+{ind}Moi, je vais montrer aux gens
+{ind}à quel point je suis classe.
+{clr}{wait}{end}
+
+@60
+{name:11}Brown{name:1}
+{ind}Qu'est-ce que vous fichez là ?
+{ind}Vous avez encore plein de choses à faire, non ?
+{ind}On fait de notre mieux sans y passer, hein.
+{clr}{wait}{end}
+
+@61
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Haa~ Qu'est-ce que je suis aimable.
+{ind}Debout toute la journée, et je souris
+{ind}et cède ma place... Trop gentille, vraiment.
+{clr}{wait}{end}
+
+@62
+{name:11}Hôtesse d'accueil{name:1}
+{ind}...Ah, oui ! Que puis-je pour vous ?
+{ind}Vous m'auriez entendue parler toute seule ?
+{ind}Aaah~ Quelle idiote je fais !
+{clr}{wait}{end}
+
+@63
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Bonjour.
+{ind}Bienvenue à Sumaru TV.
+{ind}Que puis-je pour vous ?
+{clr}{wait}{end}
+
+@64
+{ind}Que puis-je pour vous ?
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@65
+SAORI KUDO
+{end}
+
+@66
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Pardon ?
+{ind}Personne de ce nom ne travaille ici...
+{ind}...Vous êtes sûr du nom ?
+{clr}{wait}{end}
+
+@67
+{name:11}Saori Kudô{name:1}
+{ind}Oh, comment connaissez-vous mon nom ?
+{ind}...Quelqu'un me cherche !?
+{ind}...Ah, c'est le grand-père de l'autre fois.
+{clr}{wait}{end}
+
+@68
+{name:11}Saori Kudô{name:1}
+{ind}Mais pourquoi moi ?
+{ind}...Quoi !? Un mariage arrangé avec son petit-fils !?
+{ind}C'est, c'est gênant, d-d'un coup comme ça~
+{clr}{wait}{end}
+
+@69
+{name:11}Saori Kudô{name:1}
+{ind}M-merci. Je, je le contacterai, quand même.
+{ind}C'est gênant~ Vraiment gênant~
+{ind}Moi, je veux épouser une célébrité...
+{clr}{wait}{end}
+
+@70
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@71
+{name:11}Saori Kudô{name:1}
+{end}
+
+@72
+{ind}Oui, que puis-je pour vous ?
+{ind}...Je le répète depuis si longtemps,
+{ind}mais j'ai envie de quitter cette boîte.
+{clr}{wait}{end}
+
+@73
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@74
+{name:11}Saori Kudô{name:1}
+{end}
+
+@75
+{ind}Parce qu'on ne sait jamais quand ça
+{ind}peut recommencer, pas vrai !?
+{ind}Et puis je deviens une vieille de la boîte...
+{clr}{wait}{end}
+
+@76
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@77
+{name:11}Saori Kudô{name:1}
+{end}
+
+@78
+{ind}C'est nous qui avons sorti le Shinsei-juku en
+{ind}premier. Vous saviez ? Et la divination Wang Long,
+{ind}c'est nous aussi qui en avons parlé les premiers...
+{clr}{wait}{end}
+
+@79
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@80
+{name:11}Saori Kudô{name:1}
+{end}
+
+@81
+{ind}Maintenant, dans le milieu, on dit « SX, la chaîne
+{ind}des scoops ».
+{ind}...Ah, SX, c'est Sumaru TV.
+{clr}{wait}{end}
+
+@82
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@83
+{name:11}Saori Kudô{name:1}
+{end}
+
+@84
+{ind}J-je suis contente que nos infos soient
+{ind}exactes, mais j-jamais j'aurais cru...
+{ind}J'aurais dû démissionner plus tôt...
+{clr}{wait}{end}
+
+@85
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@86
+{name:11}Saori Kudô{name:1}
+{end}
+
+@87
+{ind}Qu'est-ce qu'on va devenir ?
+{ind}Aah ! Une fois en bas, je démissionne !
+{ind}...Mais avant, je veux sortir avec une star.
+{clr}{wait}{end}
+
+@88
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@89
+{name:11}Saori Kudô{name:1}
+{end}
+
+@90
+{ind}Une star et une hôtesse d'accueil...
+{ind}On devrait bien se croiser, pourtant...
+{ind}Pourquoi c'est toujours les présentatrices !?
+{clr}{wait}{end}
+
+@91
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée
+Bit On !!
+{clr}{wait}{end}
+
+@92
+MBIT{ind}AIS{ind}32
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@93
+EBIT E006F
+Labo et chaîne de télé terminés
+Bit on
+{clr}{wait}{end}
+
+@94
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@95
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@96
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@97
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@98
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@99
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@100
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@101
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@102
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@103
+{name:11}Saori Kudô{name:1}
+{end}
+
+@104
+{ind}Je suis vraiment désolée.
+{ind}L'étage est interdit d'accès.
+{ind}...La raison ?
+{clr}{wait}{end}
+
+@105
+{name:11}Hôtesse d'accueil{name:1}
+{end}
+
+@106
+{name:11}Saori Kudô{name:1}
+{end}
+
+@107
+{ind}...Vous savez bien, non ?
+{clr}{wait}{end}
+
+@108
+{name:11}Vigile effrayé{name:1}
+{ind}Je peux plus surveiller cet endroit !!
+{ind}Si ça recommence,
+{ind}je vais y laisser ma peau !
+{1107}{clr}{wait}{end}
+
+@109
+{name:11}Vigile effrayé{name:1}
+{ind}Aucun doute ! C'était Reiko Kashima !!
+{ind}C'était pas qu'une rumeur.
+{ind}Toute cette agitation, sûrement...
+{1107}{clr}{wait}{end}
+
+@110
+{name:11}Vigile apeuré{name:1}
+{ind}Ce parapluie que tu tiens...
+{ind}c'est celui de Reiko Kashima, non !?
+{1107}{clr}{wait}{end}
+
+@111
+{name:11}Vigile effrayé{name:1}
+{ind}Vaincre Reiko Kashima dans ce chaos...
+{ind}T'es, t'es formidable ! Mieux qu'un vigile !
+{ind}Je tiens à ce que tu prennes ceci.
+{1107}{clr}{wait}{end}
+
+@112
+{name:9}Maya obtient un set de cartes d'encens.{name:1}
+{clr}{wait}{end}
+
+@113
+{name:11}Vigile apeuré{name:1}
+{ind}...Tu ne peux pas accepter ? Mais si, mais si.
+{ind}C'était notre boulot, normalement.
+{ind}C'est bien le moins... non ?
+{1107}{clr}{wait}{end}
+
+@114
+{name:11}Vigile apeuré{name:1}
+{ind}Hein !?
+{ind}Il est passé où, l'autre ?
+{ind}...Un vrai abandon de poste !
+{1107}{clr}{wait}{end}
+
+@115
+{name:11}Vigile effrayé{name:1}
+{ind}C'était bien Reiko Kashima !!
+{ind}Comme je pensais, c'était pas qu'une rumeur.
+{ind}Toute cette agitation, c'était elle.
+{1107}{clr}{wait}{end}
+
+@116
+{name:11}Cadavre de soldat Tenchû{name:9}
+{ind}Un ancien membre des Forces d'autodéfense.
+{ind}Il est déjà mort.{name:1}
+{1107}{clr}{wait}{end}

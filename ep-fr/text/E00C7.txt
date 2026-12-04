@@ -1,0 +1,49 @@
+# E00C7 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Kaoru{name:1}
+{ind}Désolé... Miki...
+{ind}Ces temps-ci, tout le monde cherche quelqu'un...
+{ind}J'ai fini par être en retard...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Kaoru{name:1}
+{ind}J'ai décroché l'enseigne de chasseur de micros...
+{ind}Fini aussi de fouiller les rumeurs.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Kaoru{name:1}
+{ind}Maintenant, je fais dans la recherche de personnes...
+{ind}Après ce qui s'est passé... ça marche plutôt bien.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Kaoru{name:1}
+{ind}Bon, je repars de zéro.
+{ind}Ne serait-ce que pour qu'elle se moque pas de moi...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Kaoru{name:1}
+{ind}Ma partenaire est une vraie pipelette...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Faut y aller, sinon
+{ind}la cliente va s'énerver et partir !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Kaoru{name:1}
+{ind}Ouais, je sais.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Miki-san...
+{ind}Je m'occupe de lui... sois tranquille...
+{1107}{clr}{wait}{end}

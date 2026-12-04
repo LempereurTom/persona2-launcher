@@ -1,0 +1,859 @@
+# M0052 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}C-c'est quoi, ce gamin !?
+{ind}Il fait trop peur...{1205}{001e}
+{ind}...!! {1205}{001e}...Ce serait... !?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Il est drôlement nonchalant, lui.
+{ind}Un membre du comité de discipline, normalement,
+{ind}c'est plus du genre strict, rigide, non ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}...Les élèves d'ici aussi faisaient
+{ind}la malédiction du Joker, tu crois ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Il est drôlement nonchalant, lui.
+{ind}Un membre du comité de discipline, normalement,
+{ind}c'est plus du genre strict, rigide, non ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ohoh, le gars du comité de discipline
+{ind}sort de grandes phrases.
+{ind}...Un vrai premier de la classe, quoi.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Maya, c'est pas ici, si ?
+{ind}On va ailleurs, je te signale~
+{ind}Tu suis, ou pas~ ?
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Maya avec un passé pareil...
+{ind}J'en savais rien... hein ? C'est pas le passé ?
+{ind}C'est le passé... de « l'autre côté » ?
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Le gars du comité n'est jamais sorti, tu crois ?
+{ind}Non... c'est pas possible... hein ?
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Ça s'anime, on dirait.
+{ind}Je vais assurer...{1205}{001e}Laissez-moi en être !!
+{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Qu'est-ce qu'ils ont,
+{ind}ces gamins, à trembler comme ça ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Ce garçon tient des propos dangereux.
+{ind}Ce sont quelques élèves comme lui
+{ind}qui ternissent la réputation de ce lycée.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}L'abri maudit, ou la rancune des femmes...
+{ind}Moi, c'est la rancune des femmes qui me fait peur...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Hmm, il a l'air dangereux, c'est vrai, mais
+{ind}il faut d'abord penser à Noriko-kun.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Hmm, il a l'air dangereux, c'est vrai, mais
+{ind}il faut d'abord faire la lumière sur l'affaire.
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Beaucoup de gens sont sans doute déjà devenus
+{ind}des Jokers...
+{ind}...Même des mineurs, si sensibles aux modes...
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Un acte indigne d'un lycéen, qu'est-ce que c'est...
+{ind}Une affaire ! ...Ça sent l'affaire !
+{ind}...À ton avis, Amano-kun, c'était quoi ?
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Si chaque membre d'une organisation connaissait
+{ind}son rôle et agissait, personne n'aurait de peine.
+{ind}Mais en réalité, ça n'arrive presque jamais.
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Euh... Amano-kun ?
+{ind}C'est ici, l'endroit dont parlait {1121} ?
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Ce qui s'est passé de « l'autre côté » ne me
+{ind}concerne pas vraiment. Pour moi, Amano-kun,
+{ind}c'est l'Amano-kun de « ce côté ».
+{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Zèle au travail, ou absence de sens du danger...
+{ind}C'est un peu tard, mais faut-il lui dire
+{ind}ce qui se passe dehors ?
+{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}Je ne veux plus voir les gens s'assombrir.
+{ind}...Ce qui t'inclut, bien sûr, Amano-kun.
+{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Je ne sais pas ce qui les effraie, mais
+{ind}ça ne nous concerne pas pour l'instant, si ?
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Hmph, un psychopathe...
+{ind}Il paraît que peu passent à l'acte,
+{ind}mais lui, qu'est-ce qu'il en est ?
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}...La femme qu'on a fait souffrir revient hanter.
+{ind}La pire situation qui soit.
+{ind}De quoi dessoûler d'un coup.
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}...Bah, un type qui pourrait commettre un crime
+{ind}et un qui l'a commis, ça se compare pas.
+{ind}L'enlèvement de Noriko passe avant.
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}...Bah, un type qui pourrait commettre un crime
+{ind}et un qui l'a commis, ça se compare pas.
+{ind}Trouver des indices sur l'affaire, d'abord.
+{clr}{wait}{end}
+
+@27
+{name:11}Baofu{name:1}
+{ind}Ils ont maudit quelqu'un.
+{ind}C'est normal qu'ils en paient le prix, non ?
+{ind}...Enfin, pas si simple, dans le monde d'aujourd'hui.
+{clr}{wait}{end}
+
+@28
+{name:11}Baofu{name:1}
+{ind}Un scandale à la fête de Kasuga, hein. Une fête,
+{ind}c'est un jour spécial, fait pour se lâcher.
+{ind}...Vous connaissez pas le sacré et le profane ?
+{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}Avec les gens qui parlent comme ça,
+{ind}j'ai les épaules qui se crispent.
+{ind}...Comme avec {tatsuya}, tiens.
+{clr}{wait}{end}
+
+@30
+{name:11}Baofu{name:1}
+{ind}On est venus faire quoi, ici ?
+{ind}On n'a rien à faire dans un abri antiaérien.
+{clr}{wait}{end}
+
+@31
+{name:11}Baofu{name:1}
+{ind}Haa~ Serizawa est vraiment idiote.
+{ind}Ça se mesure pas avec le temps normal, ce truc.
+{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Mieux vaut laisser le gamin ici sans rien dire.
+{ind}Dehors, c'est bien plus dangereux.
+{ind}...Et on peut pas s'occuper de lui.
+{clr}{wait}{end}
+
+@33
+{name:11}Baofu{name:1}
+{ind}Héhé, qu'est-ce qui t'arrive, {1121} ?
+{ind}T'as la trouille ? C'est minable.
+{ind}Ta Maya-nee va plus t'aimer, à ce rythme.
+{clr}{wait}{end}
+
+@34
+{name:11}Baofu{name:1}
+{ind}...Le Kudan ? Le yôkai au corps de bœuf et
+{ind}au visage humain ? Hmph, encore une rumeur
+{ind}qui en appelle une autre, sûrement.
+{clr}{wait}{end}
+
+@35
+{name:11}Nanjo{name:1}
+{ind}On ne peut pas dire simplement
+{ind}« on récolte ce qu'on sème ».
+{ind}Tout le monde croyait à une simple rumeur.
+{clr}{wait}{end}
+
+@36
+{name:11}Nanjo{name:1}
+{ind}Nos années de lycée à nous...
+{ind}N'était-ce pas une vie indigne de lycéens ?
+{ind}...Hmm.
+{clr}{wait}{end}
+
+@37
+{name:11}Nanjo{name:1}
+{ind}Plus les membres d'un groupe sont sérieux,
+{ind}plus les capacités du chef comptent.
+{ind}D'où le sens spécial de la 1re place.
+{clr}{wait}{end}
+
+@38
+{name:11}Nanjo{name:1}
+{ind}Mais c'est... le lycée Kasugayama !?
+{ind}Ne me faites pas regretter de vous avoir cru.
+{clr}{wait}{end}
+
+@39
+{name:11}Elly{name:1}
+{ind}Ce n'était pas imprévisible, mais que la
+{ind}banalisation de la divination aboutisse
+{ind}à une telle situation...
+{clr}{wait}{end}
+
+@40
+{name:11}Elly{name:1}
+{ind}Notre vie de lycéens à nous...
+{ind}N'était-ce pas une vie indigne de lycéens ?
+{ind}Hmm...
+{clr}{wait}{end}
+
+@41
+{name:11}Elly{name:1}
+{ind}Avoir le sens des responsabilités, c'est bien,
+{ind}mais rester tendu en permanence nuit à la santé.
+{clr}{wait}{end}
+
+@42
+{name:11}Elly{name:1}
+{ind}Pour se détendre, je recommande
+{ind}l'aromathérapie.
+{ind}...Qu'en dites-vous ?
+{clr}{wait}{end}
+
+@43
+{name:11}Elly{name:1}
+{ind}Mais c'est...
+{ind}le lycée Kasugayama,
+{ind}n'est-ce pas, Ms. Amano ?
+{clr}{wait}{end}
+
+@44
+{name:11}Elly{name:1}
+{ind}...Pourquoi ici ?
+{clr}{wait}{end}
+
+@45
+{name:11}{1121}{name:1}
+{ind}...Je ne peux pas en parler ici.
+{ind}Toi, tu devrais comprendre, non ?
+{clr}{wait}{end}
+
+@46
+{name:11}{1121}{name:1}
+{ind}Si l'on suppose un même axe temporel,
+{ind}tout ce qu'on a vu là-bas est du passé.
+{ind}...Des faits antérieurs à la Grand Cross.
+{clr}{wait}{end}
+
+@47
+{name:11}{1121}{name:1}
+{ind}Baofu a raison.
+{ind}Maya-nee, il est plus en sécurité ici.
+{clr}{wait}{end}
+
+@48
+{name:11}{1121}{name:1}
+{ind}Tatsuzô a disparu, l'armée Tenchû est en déroute.
+{ind}Ici, on n'a plus... à s'inquiéter pour lui.
+{ind}...Si on parvient à vaincre Nyarlathotep...
+{clr}{wait}{end}
+
+@49
+{name:11}{1121}{name:1}
+{ind}...Le Kudan ?
+{ind}Ça me dit quelque chose... ou pas ?
+{clr}{wait}{end}
+
+@50
+{name:11}Makimura{name:1}
+{ind}C'est ici, non ? Là où il y a l'abri
+{ind}qu'on dit maudit ? Q-qu'est-ce qu'on vient faire ici ?
+{ind}M-moi, j'aime pas trop ces trucs-là.
+{clr}{wait}{end}
+
+@51
+{name:11}Sugimoto{name:1}
+{ind}Héhéhé, je vais le buter !
+{ind}Je vais me venger de mes années de collège !!
+{ind}Hyaaahahaha !
+{clr}{wait}{end}
+
+@52
+{name:11}Hiroki Sugimoto{name:9}
+{ind}Délinquant notoire du lycée Kasugayama.
+{ind}Battu par le caïd au collège, il est devenu
+{ind}son sbire, mais attend son heure pour se venger.{name:1}
+{clr}{wait}{end}
+
+@53
+{name:11}Hiroki Sugimoto{name:9}
+{ind}Délinquant notoire du lycée Kasugayama.
+{ind}Battu par Eikichi au collège, il est devenu
+{ind}son sbire, mais attend son heure pour se venger.{name:1}
+{clr}{wait}{end}
+
+@54
+{name:11}Sugimoto{name:1}
+{ind}Haaan ? Vous êtes qui, vous !?
+{ind}Me parlez pas sans permission !!
+{clr}{wait}{end}
+
+@55
+{name:11}Sugimoto{name:1}
+{ind}Haaan ? Vous êtes qui !?
+{ind}Je vous ai dit de pas
+{ind}me parler sans permission !?
+{clr}{wait}{end}
+
+@56
+{name:11}Sugimoto{name:1}
+{ind}La malédiction du Joker ? J'en sais rien, moi.
+{ind}...J'ai dit que j'en savais rien !?
+{ind}Dégagez en vitesse !
+{clr}{wait}{end}
+
+@57
+{name:11}Sugimoto{name:1}
+{ind}...Hyaaahahaha !
+{clr}{wait}{end}
+
+@58
+{name:11}Lycéen{name:1}
+{ind}Ouf, la journée va finir sans incident.
+{ind}S'il se passe un truc, ma garde ne sert à rien,
+{ind}mais s'il ne se passe rien... je m'ennuie.
+{clr}{wait}{end}
+
+@59
+{name:11}Lycéen{name:1}
+{ind}Oups, accès interdit au-delà.
+{ind}Tant que je suis au comité de discipline, je ne
+{ind}vous laisserai pas passer si... euh, quoi ?
+{clr}{wait}{end}
+
+@60
+{ind}Euh, quoi ?
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@61
+JUNJI KINOSHITA
+{end}
+
+@62
+{name:11}Lycéen{name:1}
+{ind}C'est qui, ça ?
+{ind}Il a fait quelque chose ?
+{clr}{wait}{end}
+
+@63
+{name:11}Junji Kinoshita{name:1}
+{ind}Hein, comment vous savez mon nom ?
+{ind}...Quoi ? Ma mère me cherche !?
+{clr}{wait}{end}
+
+@64
+{name:11}Junji Kinoshita{name:1}
+{ind}Pourquoi ? Je suis juste au lycée, moi.
+{ind}Je le lui ai pourtant dit...
+{ind}D'accord. Je vais l'appeler.
+{clr}{wait}{end}
+
+@65
+{name:11}Junji Kinoshita{name:1}
+{ind}Pff, elle s'inquiète toujours pour rien, maman.
+{clr}{wait}{end}
+
+@66
+{name:11}Lycéen{name:1}
+{ind}...Hein, lui ?
+{ind}Chut ! ...Parlez moins fort.
+{clr}{wait}{end}
+
+@67
+{name:11}Lycéen{name:1}
+{ind}...Il a toujours été brutal, mais ces temps-ci,
+{ind}il est devenu encore plus violent.
+{ind}...Chut ! ...Hein ? À qui il en veut ?
+{clr}{wait}{end}
+
+@68
+{name:11}Lycéen{name:1}
+{ind}...J'en sais rien, moi.
+{clr}{wait}{end}
+
+@69
+{name:11}Lycéen{name:1}
+{ind}...Chut !
+{ind}...Aah, ne l'énervez plus, s'il vous plaît.
+{clr}{wait}{end}
+
+@70
+{name:11}Lycéen{name:1}
+{ind}Mettez-vous à ma place.
+{ind}...Pourquoi je reste avec lui ?
+{ind}Je suis du comité de discipline, je surveille ici.
+{clr}{wait}{end}
+
+@71
+{name:11}Lycéen{name:1}
+{ind}Je sais pas pourquoi il est ici, moi !
+{ind}...Aah... chut !
+{clr}{wait}{end}
+
+@72
+{name:11}Lycéen{name:1}
+{ind}Haa~ que je m'ennuie~
+{ind}...Hein, pourquoi je suis ici... ?
+{ind}Le comité de discipline m'a chargé de surveiller.
+{clr}{wait}{end}
+
+@73
+{name:11}Lycéen{name:1}
+{ind}Haa~ c'est tranquille~
+{ind}...Hein, Sugimoto ? J'en sais rien, moi.
+{ind}Il en a eu marre de rester ici, sûrement.
+{clr}{wait}{end}
+
+@74
+{name:11}Lycéen{name:1}
+{ind}...Hein, pourquoi je suis ici... ?
+{ind}Le comité de discipline m'a chargé de surveiller.
+{clr}{wait}{end}
+
+@75
+{name:11}Lycéen{name:1}
+{ind}En fait... à la fête de Kasuga, quelqu'un a fait
+{ind}ici une chose indigne d'un lycéen. Depuis,
+{ind}le comité de discipline surveille en permanence.
+{clr}{wait}{end}
+
+@76
+{name:11}Lycéen{name:1}
+{end}
+
+@77
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@78
+{ind}Quoi qu'il se passe dehors,
+{ind}je remplirai mon rôle au comité de discipline.
+{ind}C'est le devoir de tout membre d'un groupe.
+{clr}{wait}{end}
+
+@79
+{name:11}Lycéen{name:1}
+{end}
+
+@80
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@81
+{ind}E-excusez-moi ! Que se passe-t-il dehors ?
+{ind}Depuis l'autre jour, j'ai comme une impression
+{ind}de flotter... Pourquoi, à votre avis ?
+{clr}{wait}{end}
+
+@82
+{name:11}Lycéen{name:1}
+{end}
+
+@83
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@84
+{ind}À force de rester ici,
+{ind}je ne sais plus du tout ce qui se passe dehors.
+{ind}Vivement que la relève arrive~
+{clr}{wait}{end}
+
+@85
+{name:11}Lycéen{name:1}
+{end}
+
+@86
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@87
+{ind}Yasuo l'a vu, paraît-il.
+{ind}...Quoi ? Le Kudan, le monstre, enfin !
+{ind}Tout le monde en parlait, non ?
+{clr}{wait}{end}
+
+@88
+{name:11}Lycéen{name:1}
+{end}
+
+@89
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@90
+{ind}Oups, n'allez pas plus loin.
+{ind}...Ici ? C'est un ancien abri antiaérien...
+{ind}On l'appelle l'abri maudit.
+{clr}{wait}{end}
+
+@91
+{name:11}Lycéen{name:1}
+{end}
+
+@92
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@93
+{ind}Il est vieux et dangereux, et on dit qu'un monstre
+{ind}y rôde. Remarquez, ces temps-ci, c'est notre lycée
+{ind}tout entier qu'on traite de maison hantée...
+{clr}{wait}{end}
+
+@94
+{name:11}Lycéen{name:1}
+{end}
+
+@95
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@96
+{ind}En tout cas, c'est dangereux : accès interdit.
+{ind}...Sérieux, une fois dans cet abri,
+{ind}on ne sait plus où on se trouve !
+{clr}{wait}{end}
+
+@97
+{name:11}Lycéen{name:1}
+{end}
+
+@98
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@99
+{ind}Sans carte, on s'y perd et on n'en sort plus.
+{ind}En tant que membre du comité... hein, une carte ?
+{ind}Vous voulez y aller quand même !?
+{clr}{wait}{end}
+
+@100
+{name:11}Lycéen{name:1}
+{end}
+
+@101
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@102
+{ind}Bon, vous êtes des adultes, ça devrait aller.
+{ind}Au fait... il n'y a pas de carte.
+{ind}Le dernier qui est entré l'a perdue dedans.
+{clr}{wait}{end}
+
+@103
+{name:11}Lycéen{name:1}
+{end}
+
+@104
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@105
+{ind}Elle doit traîner quelque part dans l'abri...
+{ind}Mais s'il vous arrive quelque chose, tant pis !?
+{ind}...Moi, je vous ai prévenus !!
+{clr}{wait}{end}
+
+@106
+{name:11}Lycéen{name:1}
+{end}
+
+@107
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@108
+{ind}Hein, le Kudan ? Ah, l'histoire du monstre !!
+{ind}C'était juste pour me moquer de Yasuo.
+{ind}On s'ennuie, ces temps-ci.
+{clr}{wait}{end}
+
+@109
+{name:11}Lycéen{name:1}
+{ind}...Y... Ya... Yasuo-san... ?
+{ind}C-ce qu'on a vu...
+{ind}C'était q-q-quoi, ce truc ?
+{clr}{wait}{end}
+
+@110
+{name:11}Yasuo{name:1}
+{ind}I-il y avait bien quelque chose... je crois...
+{clr}{wait}{end}
+
+@111
+{name:11}Yasuo Inoue{name:9}
+{ind}Élève tout à fait ordinaire du lycée Kasugayama.
+{ind}Il rêve de devenir président du conseil des élèves
+{ind}et d'être sous les projecteurs, sans rien faire.{name:1}
+{clr}{wait}{end}
+
+@112
+{name:11}Yasuo{name:1}
+{ind}Un truc genre bœuf... ah !!
+{ind}Mon g-grand-père m'en a parlé.
+{clr}{wait}{end}
+
+@113
+{name:11}Yasuo{name:1}
+{ind}A-au fond de l'{name:13}abri{name:1}... il y avait... le Kudan...
+{ind}Oui, c'était le {name:13}Kudan !!{name:1} ...Aah... terrifiant !!
+{ind}Non, je veux plus rien imaginer.
+{clr}{wait}{end}
+
+@114
+{name:11}Yasuo{name:1}
+{ind}A-au fond de l'abri... ce qu'il y avait... le Kudan...
+{ind}Oui, c'était le Kudan !! ...Aah... terrifiant !!
+{ind}Non, je veux plus rien imaginer.
+{clr}{wait}{end}
+
+@115
+EBIT E0037
+« Retour de Katsuya »
+Bit on!!
+{clr}{wait}{end}
+
+@116
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@117
+EBIT E003E
+« Ulala rejoint »
+Bit on!!
+{clr}{wait}{end}
+
+@118
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@119
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@120
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@121
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@122
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@123
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@124
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@125
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@126
+EBIT E009F
+Mont Iwato terminé : Nanjo/Elly partent, {1121} rejoint
+Bit on!!
+{clr}{wait}{end}
+
+@127
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@128
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@129
+{name:11}Lycéen{name:1}
+{end}
+
+@130
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@131
+{ind}Oups, n'allez pas plus loin.
+{ind}...Ici ? C'est un ancien abri antiaérien...
+{ind}On l'appelle l'abri maudit.
+{clr}{wait}{end}
+
+@132
+{name:11}Lycéen{name:1}
+{end}
+
+@133
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@134
+{ind}Il est vieux et dangereux, et on dit qu'un monstre
+{ind}y rôde. Remarquez, ces temps-ci, c'est notre lycée
+{ind}tout entier qu'on traite de maison hantée...
+{clr}{wait}{end}
+
+@135
+{name:11}Lycéen{name:1}
+{end}
+
+@136
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@137
+{ind}En tout cas, c'est dangereux : accès interdit.
+{ind}...Sérieux, une fois dans cet abri,
+{ind}on ne sait plus où on se trouve !
+{clr}{wait}{end}
+
+@138
+{name:11}Lycéen{name:1}
+{end}
+
+@139
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@140
+{ind}Sans carte, on s'y perd et on n'en sort plus.
+{ind}En tant que membre du comité... hein, une carte ?
+{ind}Vous voulez y aller quand même !?
+{clr}{wait}{end}
+
+@141
+{name:11}Lycéen{name:1}
+{end}
+
+@142
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@143
+{ind}Bon, vous êtes des adultes, ça devrait aller.
+{ind}Au fait... il n'y a pas de carte.
+{ind}Le dernier qui est entré l'a perdue dedans.
+{clr}{wait}{end}
+
+@144
+{name:11}Lycéen{name:1}
+{end}
+
+@145
+{name:11}Junji Kinoshita{name:1}
+{end}
+
+@146
+{ind}Elle doit traîner quelque part dans l'abri...
+{ind}Mais s'il vous arrive quelque chose, tant pis !?
+{ind}...Moi, je vous ai prévenus !!
+{clr}{wait}{end}

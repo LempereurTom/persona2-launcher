@@ -1,0 +1,472 @@
+# E00f2 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}Persona 2 : Eternal Punishment{0088}Lone Shadow{0088}{0088}
+{end}
+
+@3
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}02/XX{ind}13 h 08{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}Parc Aoba{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}
+{end}
+
+@5
+{name:11}Vigile d'âge mûr{name:1}
+{ind}C'est bien la voix de {1121}, mais...
+{ind}C'est incroyable.
+{ind}Comment...
+{1107}{clr}{wait}{end}
+
+@6
+L'ancien inspecteur {tatsuya} ôta l'écouteur,
+secoua la tête et leva les yeux vers moi.
+{clr}{wait}{end}
+
+@7
+Il se souleva du banc et me rendit l'enregistreur,
+sans perdre son air hébété.
+Normal.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Shiori{name:1}
+{ind}Si je n'avais pas vu les Personas de {1121}-kun
+{ind}et de Sudô, je n'y aurais pas cru non plus.
+{1107}{clr}{wait}{end}
+
+@9
+Sur l'enregistreur, il y avait ce que {1121}-kun
+m'avait raconté : ce qui s'était passé de l'autre
+côté, et ce qui risquait d'arriver de ce côté-ci,
+selon lui.
+{clr}{wait}{end}
+
+@10
+Je n'avais pu le faire parler qu'en promettant de
+n'en rien dire à personne, et je l'avais enregistré
+en cachette. Pardon, {1121}-kun.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Père de {1121}{name:1}
+{ind}Les Personas...
+{ind}Mais que les rumeurs deviennent réalité...?
+{1107}{clr}{wait}{end}
+
+@12
+Je sortis l'amulette glissée dans ma carte de police.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Shiori{name:1}
+{ind}C'est la carte d'étudiant que {1121}-kun m'a prêtée.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Si on porte l'emblème du lycée Seven Sisters,
+{ind}on est à l'abri, même si le Joker nous vise.
+{clr}{wait}{end}
+
+@14
+{name:11}Shiori{name:1}
+{ind}C'est une rumeur qui court chez les jeunes.
+{ind}Et de fait, Sudô ne s'est plus montré devant moi.
+{1107}{clr}{wait}{end}
+
+@15
+Il ne pouvait pas croire une chose pareille.
+Les adultes ont besoin d'arguments d'adulte.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Shiori{name:1}
+{ind}Si vous voulez vérifier, allez dans un bar
+{ind}près de ce parc, le Parabellum.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Comme le dit la rumeur, on y vend
+{ind}même ce genre de choses.
+{1107}{clr}{wait}{end}
+
+@17
+J'ouvris ma veste et dégainai le G33 suspendu
+sous mon aisselle gauche dans un holster
+d'épaule ; par précaution, je retirai le chargeur
+et lui tendis l'arme et le chargeur séparément.
+{clr}{wait}{end}
+
+@18
+Un pistolet ultracompact qui tient dans la main,
+mais chambré en .357 SIG, aussi puissant
+que le .357 Magnum :
+
+{clr}{wait}près de cinq fois la puissance du calibre 32
+prêté par le commissariat. "Pocket rocket",
+le surnom est bien trouvé.
+{clr}{wait}{end}
+
+@19
+Bien sûr, ce n'est pas une arme qu'on fournit
+à la police japonaise.
+{clr}{wait}Celle qu'on nous prête pour le travail doit être
+rendue au poste chaque soir : celle-ci, je l'avais
+achetée pour me défendre.
+{clr}{wait}{end}
+
+@20
+Contre des criminels qui manient Personas et démons,
+respecter seule les règles, c'est ne pas
+pouvoir se protéger.
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Père de {1121}{name:1}
+{ind}Une vraie...
+{1107}{clr}{wait}{end}
+
+@22
+Après avoir soupesé l'arme et regardé les balles
+du chargeur, l'ancien inspecteur grogna.
+{clr}{wait}Ce n'étaient pas des balles blindées, celles
+autorisées pour le P230JP ou le New Nambu.
+{clr}{wait}{end}
+
+@23
+Plomb à nu à la pointe, creusée au centre :
+des balles à pointe creuse.
+Faites pour stopper et tuer à coup sûr.
+{clr}{wait}{end}
+
+@24
+Moins perforantes qu'une balle blindée,
+elles font bien plus de dégâts sur une cible
+molle comme un corps humain.
+
+{clr}{wait}À l'impact, le plomb s'épanouit en champignon,
+transmet efficacement le choc
+et provoque une forte hémorragie.
+{clr}{wait}{end}
+
+@25
+C'est pourquoi la convention de La Haye
+les interdit aux armées : elles infligeraient
+des souffrances inutiles, ce qui serait inhumain.
+Il existerait donc des guerres humaines.
+{clr}{wait}Les choses sont ainsi faites.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Shiori{name:1}
+{ind}Un Black Star ou un Makarov, passe encore, mais
+{ind}ça, même par les filières de Chine, des Philippines
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}ou de Russie, on ne se le procure
+{ind}pas facilement.
+{clr}{wait}{end}
+
+@27
+{name:11}Shiori{name:1}
+{ind}Je ne sais pas comment, mais on dirait bien
+{ind}que la rumeur est devenue réalité.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Père de {1121}{name:1}
+{ind}Rangez ça.
+{1107}{clr}{wait}{end}
+
+@29
+{tatsuya}-san me rendit l'arme et le chargeur,
+posa le menton sur ses mains jointes et grogna
+de nouveau. À côté de lui, le sachet des petits
+pains aux haricots rouges mangés côte à côte
+{clr}{wait}frémissait sous une brique de lait,
+dans la brise d'automne.
+{clr}{wait}{end}
+
+@30
+Il avait pris sur sa pause de midi pour me voir :
+nous déjeunions donc ici en parlant.
+{clr}{wait}Un menu cruel pour un vigile qui reste
+debout toute la journée, mais impossible
+de parler de ça dans un restaurant.
+{clr}{wait}{end}
+
+@31
+La pause dont il m'avait parlé était finie depuis
+longtemps. Je ne voulais pas le retenir trop.
+Il était temps d'en venir au fait.
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Shiori{name:1}
+{ind}{1121}-kun traque toujours Sudô.
+{ind}Il est le seul à pouvoir faire face à ça.
+{ind}Non...
+{clr}{wait}{end}
+
+@33
+{name:11}Shiori{name:1}
+{ind}Il pense que lui, le seul à avoir gardé
+{ind}la mémoire, doit s'en charger seul.
+{ind}C'est pour ça...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Père de {1121}{name:1}
+{ind}Katsuya est au courant ?
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Shiori{name:1}
+{ind}Non... sans doute pas encore. Le brigadier {tatsuya}
+{ind}semble accompagner Maya Amano,
+{ind}la femme que {1121}-kun veut protéger.
+{clr}{wait}{end}
+
+@36
+{name:11}Shiori{name:1}
+{ind}{1121}-kun ne veut pas mêler à ça ses amis
+{ind}de l'autre côté, ni sa famille.
+{ind}C'est pour ça qu'il a quitté la maison.
+{clr}{wait}{end}
+
+@37
+{name:11}Shiori{name:1}
+{ind}Ce n'est pas le rôle d'un enfant.
+{ind}C'est notre travail, à nous, la police.
+{ind}Mais on ne peut pas compter sur elle.
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Père de {1121}{name:1}
+{ind}Togashi est toujours...
+{1107}{clr}{wait}{end}
+
+@39
+Soucieux de son ancien ami, {tatsuya}-san
+me regarda d'un air suppliant. Je n'avais rien
+à lui dire qui puisse lui faire plaisir.
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Shiori{name:1}
+{ind}Il est lié à Tatsuzô Sudô.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Il est clair qu'avec le commissaire Shimazu,
+{ind}il entrave l'enquête pour que Tatsuya Sudô
+{ind}ne soit pas arrêté.
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Père de {1121}{name:1}
+{ind}Togashi...
+{1107}{clr}{wait}{end}
+
+@42
+La main sur le front, tête basse, il paraissait
+dix ans de plus que son âge.
+{clr}{wait}Apprendre que son meilleur ami l'avait trahi,
+et trempait encore dans le crime qu'il aurait
+dû combattre, devait être dur.
+{clr}{wait}{end}
+
+@43
+Quelque part, il croyait encore en Togashi.
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Shiori{name:1}
+{ind}...Aujourd'hui, seul {1121}-kun peut vaincre
+{ind}Sudô et protéger ce monde.
+{ind}Je sais que c'est beaucoup demander.
+{clr}{wait}{end}
+
+@45
+{name:11}Shiori{name:1}
+{ind}Mais il ne portera pas ce fardeau seul.
+{ind}Je l'aiderai autant que je pourrai.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}{1121}-kun a besoin de l'aide
+{ind}d'un adulte au courant de tout.
+{1107}{clr}{wait}{end}
+
+@46
+Après notre rencontre au Zodiac en travaux,
+après avoir appris pourquoi Jinya devait mourir
+et le secret du monde, j'avais imposé un pacte
+à {1121}-kun.
+{clr}{wait}{end}
+
+@47
+Je lui fournirais un toit et les informations
+de la police sur Sudô. En échange, il mettrait
+Sudô hors d'état de nuire, ou le tuerait.
+{clr}{wait}{end}
+
+@48
+De toute façon, quoi qu'il arrive, {1121}-kun
+devrait tôt ou tard régler ses comptes
+avec Sudô.
+{clr}{wait}{end}
+
+@49
+La légitime défense pourrait peut-être
+être retenue. Mais il blesserait ou tuerait
+quand même quelqu'un.
+{clr}{wait}Si mauvais que soit l'autre, avoir pris une vie
+resterait à jamais gravé dans le cœur de {1121}-kun.
+{clr}{wait}{end}
+
+@50
+Mais il ne l'aurait pas fait seul.
+C'est moi qui lui aurais demandé de tuer.
+Une maigre consolation, peut-être.
+De quoi l'aider, un jour, à se pardonner.
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Shiori{name:1}
+{ind}Pourriez-vous le laisser... laisser {1121}-kun
+{ind}faire comme il l'entend ?
+{1107}{clr}{wait}{end}
+
+@52
+Quand {tatsuya}-san se leva, toute souffrance
+avait quitté ses yeux. Il avait décidé de veiller
+sur ce fils qui luttait contre un destin cruel.
+{1107}{clr}{wait}{end}
+
+@53
+{name:11}Père de {1121}{name:1}
+{ind}...Entendu.
+{ind}Je suis rassuré de le savoir chez vous.
+{ind}Je retirerai l'avis de disparition.
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Shiori{name:1}
+{ind}Merci beaucoup.
+{1107}{clr}{wait}{end}
+
+@55
+Je m'inclinai du fond du cœur.
+C'était comme lui demander la vie de son fils.
+Il aurait pu me gifler sans que j'aie à redire.
+{clr}{wait}{end}
+
+@56
+Mais ainsi, {1121}-kun aurait un peu plus
+de liberté d'action.
+{clr}{wait}Il se faisait déjà assez remarquer. Pour circuler
+dans cette ville, mieux valait lui ôter
+toutes les entraves possibles.
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}Père de {1121}{name:1}
+{ind}Je n'aurais jamais cru qu'il serait mêlé
+{ind}à une telle affaire...
+{ind}C'est ce qu'on appelle le destin, sans doute.
+{clr}{wait}{end}
+
+@58
+{name:11}Père de {1121}{name:1}
+{ind}Je l'ai fait pour mes enfants, mais au final,
+{ind}j'ai laissé à mes fils le soin de réparer
+{ind}mes propres fautes...
+{clr}{wait}{end}
+
+@59
+{name:11}Père de {1121}{name:1}
+{ind}Shiori-san, je vous dois aussi des excuses.
+{clr}{wait}{name:11}Père de {1121}{name:1}
+{ind}Pour protéger ma famille,
+{ind}j'ai cédé au chantage de Tatsuzô.
+{ind}Et à cause de ça, vous voilà...
+{1107}{clr}{wait}{end}
+
+@60
+Moi, {tatsuya}-san, le commissaire Togashi, les Sudô,
+père et fils, le brigadier, les enfants qui ont créé
+ce côté-ci, et la femme qui tient le destin du monde,
+Maya Amano...
+{clr}{wait}{end}
+
+@61
+Le réseau de liens qui s'étend autour de {1121}-kun
+ressemble à un mandala dément, peint par un artiste
+sombre et cynique pour se moquer
+de ses modèles et du public.
+{clr}{wait}{end}
+
+@62
+Chacun semble sans rapport avec les autres,
+mais à travers quelqu'un d'autre,
+dessine un schéma de relations semblable.
+{clr}{wait}Pour nous, qui y figurons sans le savoir,
+dix ans n'avaient rien résolu.
+{clr}{wait}{end}
+
+@63
+Pertes insupportables, désespoir, chagrins
+et colères accumulés : tout cela n'était
+qu'une préparation.
+{clr}{wait}Mais nous avions eu le temps de nous relever.
+Qu'on ne sous-estime pas les humains.
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Shiori{name:1}
+{ind}À votre place, j'aurais sûrement fait pareil.
+{ind}Et puis, aujourd'hui, je suis contente
+{ind}d'être entrée dans la police.
+{clr}{wait}{end}
+
+@65
+{name:11}Shiori{name:1}
+{ind}J'ai rencontré {1121}-kun, et je peux aider les jeunes
+{ind}qui tombent dans la délinquance, perdus dans
+{ind}la société tordue des adultes.
+{1107}{clr}{wait}{end}
+
+@66
+Ce n'est peut-être pas encore possible, mais un jour,
+je veux une société où des enfants comme {1121}-kun
+pourront vivre en souriant.
+C'est le travail des adultes.
+{clr}{wait}{end}
+
+@67
+Jamais les enfants ne devraient avoir à choisir
+un monde qui naît en échange de quelque chose.
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Voix de fillette{name:1}
+{ind}Le dirigeable du musée de l'aérospatiale s'est envolé !
+{ind}Viens, on va voir !
+{1107}{clr}{wait}{end}
+
+@69
+{name:11}Voix de garçon{name:1}
+{ind}La rumeur qui disait qu'il volait, c'était vrai !
+{ind}Allez, on y va !
+{1107}{clr}{wait}{end}
+
+@70
+Aux voix des enfants qui passaient en courant,
+{tatsuya}-san et moi échangeâmes un regard, puis
+levâmes les yeux. On ne voyait pas le dirigeable,
+mais il volait sûrement pour de bon.
+{clr}{wait}{end}
+
+@71
+D'ailleurs, depuis un moment, les sirènes
+des pompiers résonnaient. Je ne sais pourquoi,
+mais j'eus l'impression que {1121}-kun
+était à bord de ce dirigeable.
+{1107}{clr}{wait}{end}
+
+@72
+{name:11}Shiori{name:1}
+{ind}Va jusqu'au bout, {1121}-kun...
+{ind}Pour n'avoir aucun regret.
+{1107}{clr}{wait}{end}

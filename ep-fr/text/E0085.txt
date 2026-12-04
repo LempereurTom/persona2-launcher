@@ -1,0 +1,50 @@
+# E0085 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Dis... ces ruines aussi, c'est la rumeur ?
+{ind}Ou elles étaient déjà là ?
+{ind}J'arrive plus à savoir ce qui est réel.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Il n'y a plus personne là-dedans...
+{ind}Il est allé plus loin... {1121}...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Ces débris, c'est son œuvre.
+{ind}Quel garnement...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Et en plus, il a de la jugeote.
+{ind}Leur couper toutes les retraites,
+{ind}faut du cran, vraiment...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Elly{name:1}
+{ind}Cette sensation ténue... je la connais...
+{ind}Mr. Kandori... il est là...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Nanjô{name:1}
+{ind}Je le sens à peine... Kandori est là...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Nanjô{name:1}
+{ind}Petit... cet homme est dangereux...
+{ind}Ne fonce pas tête baissée...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}X-2{name:9}
+{ind}{1121} n'est plus à bord, apparemment.{name:1}
+{1107}{clr}{wait}{end}

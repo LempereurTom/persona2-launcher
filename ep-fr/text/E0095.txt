@@ -1,0 +1,26 @@
+# E0095 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyaaahahahaaa !!
+{ind}Ça fait mal... ça fait maaal !!{1205}{001e}
+{ind}Sale gamin... tu m'as encore eu !!{clr}{wait}{end}
+
+@1
+{name:11}Tatsuya Sudô{name:1}
+{ind}Toi ! Et toi ! Et cette fille !!
+{ind}Et mon père qui m'a enfermé dans ce trou paumé !!
+{ind}Je vais tous vous buter, jusqu'au dernier !!{clr}{wait}{end}
+
+@2
+{name:11}Voix de {1121}{name:1}
+{ind}Le Joker qui nous en voulait était le chef
+{ind}d'une société secrète, le Parti du Masque...
+{ind}Tatsuya Sudô en était un des cadres...{clr}{wait}{name:11}Voix de {1121}{name:1}
+{ind}Le Parti récoltait l'« Ideal Energy », la part
+{ind}de rêve des gens, pour accomplir l'Oracle de Maia,
+{ind}qui prédit l'évolution et la fin de l'humanité...{clr}{wait}{name:11}Voix de {1121}{name:1}
+{ind}On l'a appris en combattant les cadres
+{ind}du Parti du Masque : Sudô, Anna Yoshizaka,
+{ind}Ginji Sasaki...{clr}{wait}{end}

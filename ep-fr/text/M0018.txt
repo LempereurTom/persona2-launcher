@@ -1,0 +1,419 @@
+# M0018 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Bon... euh...
+{ind}Après ce qui s'est passé, c'est un peu gênant.
+{ind}Ma-ya, t'as envie de quoi ? Je t'invite ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Dis, Ma-ya,
+{ind}la fille là-bas, on devrait l'arrêter, non ?
+{ind}Hein ? Si elle va à cette conférence, c'est sûr...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}...Mais si elle y va pas, elle devient le Joker.
+{ind}Et on peut pas la laisser comme ça...
+{ind}On fait comment ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Cette fille-là,
+{ind}elle veut sûrement que son copain vienne aussi.
+{ind}Mais c'est dur à dire...
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Ça peut surprendre, mais
+{ind}je mange souvent dans ce genre d'endroit.
+{ind}Je n'ai jamais le temps de dîner tranquillement.
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Tu n'en veux pas à Mlle Serizawa, n'est-ce pas ?
+{ind}J'espère qu'elle ne va pas trop ruminer.
+{ind}...Enfin, il lui faudra peut-être un peu de temps.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Si nous traînons,
+{ind}nous allons devenir le Joker, nous aussi...
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Cette serveuse est aussi victime d'une rumeur.
+{ind}C'était une fille normale, mais
+{ind}on dit qu'elle parle en samouraï, et voilà.
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Bon, elle était déjà fan de films de samouraïs...
+{ind}La rumeur a dû partir de là et s'enjoliver.
+{ind}C'est la ville la plus dangereuse du monde...
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Cette Anna a pas l'air d'être de la mafia,
+{ind}alors je crois pas à un piège...
+{ind}Mais prudence est mère de sûreté.
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Tsk ! Sans cette gamine, Noriko,
+{ind}on l'aurait pas laissé filer !
+{ind}...Franchement, j'en ai ma claque !
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Ce salaud de Tatsuzô...
+{ind}Il veut voler les « souillures » de toute la ville ?
+{ind}Merde... ! Qu'est-ce qu'il mijote... Je pige pas...
+{clr}{wait}{end}
+
+@13
+{name:11}Nanjo{name:1}
+{ind}J'ai découvert les Personas au lycée : des camarades
+{ind}ont joué au jeu de Persona avec un buffet
+{ind}du Peace Diner en jeu. Tout est parti de là.
+{clr}{wait}{end}
+
+@14
+{name:11}Nanjo{name:1}
+{ind}Il n'y a pas d'homme plus orgueilleux que Kandori.
+{ind}Il n'est sûrement pas du genre à n'être
+{ind}qu'un rouage d'une organisation. Que manigance-t-il...
+{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}Je me demande si Mark va bien...
+{ind}Hi hi, chaque fois que je viens ici, je repense
+{ind}au jour où nous avons joué au jeu de PERSONA.
+{clr}{wait}{end}
+
+@16
+{name:11}Elly{name:1}
+{ind}Wang Long Chizuru
+{ind}connaissait Mr. Kandori...
+{ind}Il est donc bien mêlé à cette affaire...
+{clr}{wait}{end}
+
+@17
+{name:11}Serveuse{name:1}
+{ind}Q-Qu'est-ce donc !? Ce cœur qui s'emballe...
+{ind}...Je sens un lien hors du commun, messire.
+{ind}Je me dois donc de vous répondre avec loyauté !
+{clr}{wait}{end}
+
+@18
+{name:11}Serveuse{name:1}
+{ind}Soyez le bienvenu au Peace Diner.
+{ind}Or donc, que désirez-vous commander ?
+{1208}{0004}Manger
+Parler à la serveuse
+Rien
+Sortir
+{1109}{wait}{end}
+
+@19
+{name:11}Serveuse{name:1}
+{ind}De quoi désirez-vous deviser ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@20
+{name:11}Serveuse{name:1}
+{ind}Désirez-vous autre chose ?
+{1208}{0004}Manger
+Parler à la serveuse
+Rien
+Sortir
+{1109}{wait}{end}
+
+@21
+{name:11}Serveuse{name:1}
+{ind}De quoi désirez-vous deviser ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@22
+{name:11}Serveuse{name:1}
+{ind}Céans, nous proposons le menu Valeur
+{ind}et bien d'autres mets.
+{ind}Allons, commandez ce qui vous sied.
+{clr}{wait}{end}
+
+@23
+{name:11}Serveuse{name:1}
+{ind}J'aimais certes les films de samouraïs,
+{ind}mais il me semble que point je ne parlais
+{ind}de la sorte... Hmm...
+{clr}{wait}{end}
+
+@24
+{name:11}Serveuse{name:1}
+{ind}À mon poste, ce parler est fort malcommode.
+{ind}Le gérant me tance, et je ne puis lire la carte.
+{ind}Le « milk-shake », comment diantre le nommer...
+{clr}{wait}{end}
+
+@25
+{name:11}Serveuse{name:1}
+{ind}Être purifié à la conférence ne sert de rien
+{ind}si le Joker vous attaque ensuite.
+{ind}Mieux vaudrait s'enfuir en terre étrangère.
+{clr}{wait}{end}
+
+@26
+{name:11}Serveuse{name:1}
+{ind}Hélas... encore faut-il en avoir les moyens.
+{ind}Je n'ai d'autre choix que d'amasser des économies.
+{ind}Ouhhh... j'en ai le cœur déchiré !
+{clr}{wait}{end}
+
+@27
+{name:11}Serveuse{name:1}
+{ind}Grand merci à vous.{1205}{000f}
+{ind}J'attendrai votre prochaine
+{ind}venue, messire.
+{clr}{wait}{end}
+
+@28
+{name:11}Makimura{name:1}
+{ind}Hé hé... En fait, ici,
+{ind}c'est le meilleur coin pour draguer.
+{ind}Combien de filles j'ai invitées ici...
+{clr}{wait}{end}
+
+@29
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Enchantée, bonjour~
+{ind}Chika Ueda, du club de journalisme de Seven Sisters.
+{ind}Appelez-moi carrément Chikarin, je vous prie~
+{clr}{wait}{end}
+
+@30
+{name:11}Chika Ueda{name:1}
+{ind}{name:9}Club de journalisme de Seven Sisters, dite
+{ind}la Colporteuse. Elle est étourdie, mais
+{ind}ses infos sont les plus rapides de tous.{name:1}
+{clr}{wait}{end}
+
+@31
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Le reporter, ça court partout, c'est son devoir !
+{ind}Et Chikarin décroche toujours le scoop !
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Si vous avez des infos super géniales,
+{ind}dites-les-moi, s'il vous plaît. En échange,
+{ind}Chikarin vous en donnera aussi.
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}Le plus tôt sera le mieux...
+{ind}Échangeons des rumeurs !
+{ind}Vous avez quoi ?
+{clr}{wait}{end}
+
+@32
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Bonne année, bonjour !
+{ind}Alors alors, qu'est-ce qui vous amène ?
+{clr}{wait}{end}
+
+@33
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Allez, crachez le morceau !
+{1208}{0003}Les rumeurs
+Parler à Chikarin
+Rien
+{1109}{wait}{end}
+
+@34
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous désirez autre chose ?
+{1208}{0003}Les rumeurs
+Parler à Chikarin
+Rien
+{1109}{wait}{end}
+
+@35
+{name:11}Colporteuse Chikarin{name:1}
+{ind}I'm sorry,
+{ind}pour l'instant, pas de nouvelle rumeur.
+{ind}La suite au prochain numéro !
+{clr}{wait}{end}
+
+@36
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Reçu cinq sur cinq !!
+{ind}Alors, donnez-moi
+{ind}votre info, s'il vous plaît !
+{clr}{wait}{end}
+
+@37
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Reçu cinq sur cinq !!
+{ind}Chikarin est en super forme aujourd'hui !!
+{ind}J'attends une info super géniale !
+{clr}{wait}{end}
+
+@38
+{name:11}Colporteuse Chikarin{name:1}
+{ind}......Je vois, je vois.
+{ind}Voilà une info fort intéressante, mambo.
+{ind}Alors Chikarin vous donne aussi la sienne !
+{clr}{wait}{end}
+
+@39
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Ça alors ! Vous savez ça, vous !
+{ind}Voilà une adversaire à ne pas sous-estimer !
+{ind}Chikarin aussi va vous balancer une rumeur !!
+{clr}{wait}{end}
+
+@40
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Génial ! Super génial !
+{ind}Ça, même Chikarin n'en savait rien !
+{ind}Alors je ne vais pas être en reste !
+{clr}{wait}{end}
+
+@41
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez {name:13}le stand de Tony{name:1} ?
+{ind}La rumeur dit qu'il vend des
+{ind}{name:13}accessoires de combat{name:1}. C'est la fin du monde !
+{clr}{wait}{end}
+
+@42
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Au {name:13}Mu{name:1}, il y aurait {name:13}un vrai casino{name:1}.
+{ind}Surtout {name:13}le blackjack, qui paie gros{name:1}.
+{ind}Ils seraient à deux doigts de la ruine !
+{clr}{wait}{end}
+
+@43
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez le magazine {name:13}Miracle{name:1} ?
+{ind}Il paraît qu'en participant à son concours,
+{ind}on gagne une étrange {name:13}carte de compétence{name:1} !
+{clr}{wait}{end}
+
+@44
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Vous connaissez le magazine {name:13}Fantasy World{name:1} ?
+{ind}D'après une info dénichée par Chikarin,
+{ind}son concours fait gagner des {name:13}accessoires{name:1} !
+{clr}{wait}{end}
+
+@45
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Le Zodiac, dans ce quartier, cacherait
+{ind}un casino secret maléfique. On dit même
+{ind}qu'il finance la mafia.
+{clr}{wait}{name:11}Colporteuse Chikarin{name:1}
+{ind}J'ai voulu enquêter dessus, mais
+{ind}en fait, Chikarin avait une peur bleue.
+{ind}Mais, mais, mais... j'ai la frousse~
+{clr}{wait}{end}
+
+@46
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Le conseil de Chikarin,
+{ind}c'est le Peace Burger !
+{ind}Bon et pas cher, c'est fou !
+{clr}{wait}{end}
+
+@47
+{name:11}Colporteuse Chikarin{name:1}
+{ind}Dire au revoir, c'est triste...
+{ind}Alors Chikarin vous dit « à bientôt » !
+{ind}Pschiiit !!
+{clr}{wait}{end}
+
+@48
+{name:11}Yukiko{name:1}
+{ind}Kazuya, t'es né en octobre, Dragon d'Argent, non ?
+{ind}Moi, je suis de janvier... Dragon Jaune...
+{ind}C'est bon ! On est faits l'un pour l'autre !!
+{clr}{wait}{end}
+
+@49
+{name:11}Kazuya{name:1}
+{ind}Hein ?
+{ind}Mais ça...
+{ind}c'est pas incompatible ?
+{clr}{wait}{end}
+
+@50
+{name:11}Yukiko{name:1}
+{ind}Si Wang Long Chizuru le dit, c'est que c'est vrai !
+{ind}Faut vite se faire purifier,
+{ind}sinon Nuwa va nous posséder !!
+{clr}{wait}{end}
+
+@51
+{name:11}Kazuya{name:1}
+{ind}Calme-toi, Yukiko !!
+{ind}C'est forcément du bidon, à la télé.
+{ind}Y croire, c'est se faire avoir.
+{clr}{wait}{end}
+
+@52
+{name:11}Yukiko{name:1}
+{ind}D'accord ! Laisse tomber !
+{ind}J'irai toute seule à la conférence !
+{ind}Si tu deviens le Joker, tant pis pour toi !
+{clr}{wait}{end}
+
+@53
+{name:11}Kazuya{name:1}
+{ind}F... fais ce que tu veux !!
+{ind}Et toi, si tu te fais arnaquer
+{ind}d'une fortune, tant pis pour toi !!
+{clr}{wait}{end}
+
+@54
+{name:11}Serveuse{name:1}
+{ind}Messire désire-t-il que j'explique les repas ?
+{ind}Choisissez « Manger » céans, et ce sera fait.
+{ind}Burgers, frites, milk-shakes, et bien plus encore.
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}Chaque mets accroît vos forces pour un temps.
+{ind}La nature de ce gain diffère d'un mets
+{ind}à l'autre. Pourquoi ne pas tous les goûter ?
+{clr}{wait}{name:11}Serveuse{name:1}
+{ind}Mais après un repas, nul autre ne vous sera
+{ind}servi tant que son effet n'aura point cessé.
+{clr}{wait}{end}
+
+@55
+{name:11}Serveuse{name:1}
+{ind}En tout, cela fait \{120e}{0000}.
+{ind}Est-ce bien là votre choix ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

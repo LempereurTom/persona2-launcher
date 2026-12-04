@@ -1,0 +1,1116 @@
+# M006E - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+For TV station events
+{ind}is now included.
+{ind}Talk to the girl and miso. {clr}{wait}{end}
+
+@1
+... Turn on all shop features.
+{ind}I made that kind of control.
+{ind}I didn't make it yes, Kataoka did
+{clr}{wait}{end}
+
+@2
+{name:9}Additional debugging function {name:1}
+{1208}{0007}Go to the shop
+To the dungeon
+Appear on 2D map
+Nanjo route ending
+Ellie route ending
+Restart ending
+stop
+{1109}{wait}{end}
+
+@3
+{name:9}{ind}Shop debugging {name:1}
+{1208}{0008}Restaurant
+Esthetic, aroma, recovery
+Cards / Weapons Development / Jewels
+Weapons, armor and accessories
+Rumors, searching for people, fortune-telling
+Cartography
+Other shops
+stop
+{1109}{wait}{end}
+
+@4
+{name:9}{ind}Shop debugging {name:1}
+{1208}{000b}Gat10 Sushi
+Gat10 Sushi 2
+Peace diner
+Peace Diner 2
+Double slash
+Double slash 2
+Jolly Roger
+Jolly Roger 2
+Ebony
+Ebony 2
+stop
+{1109}{wait}{end}
+
+@5
+{name:9}{ind}Shop debugging {name:1}
+{1208}{000b}Kaori
+Kaori 2
+Etheria
+Etheria 2
+Bikini line
+Bikini line 2
+Hiiragi Psychotherapy
+Hiiragi Psychotherapy 2
+Tominaga Chiropractic
+Tominaga Chiropractic 2
+stop
+{1109}{wait}{end}
+
+@6
+{name:9}{ind}Shop debugging {name:1}
+{1208}{0005}Time Castle
+Time Castle 2
+Paparacha
+Paparacha 2
+stop
+{1109}{wait}{end}
+
+@7
+{name:9}{ind}Shop debugging {name:1}
+{1208}{000b}Barahelm
+Barahelm 2
+Claire de Lune
+Claire de Lune 2
+Rosa Candita
+Rosa Candita 2
+Toa Defense
+Toa Defense 2
+Tony's shop
+Tony's store 2
+stop
+{1109}{wait}{end}
+
+@8
+{name:9}{ind}Shop debugging {name:1}
+{1208}{0009}Detective agency
+Detective agency 2
+Detective agency 3
+Detective agency 4
+Red lantern
+Red lantern
+Genie
+Genie 2
+stop
+{1109}{wait}{end}
+
+@9
+{name:9}{ind}Shop debugging {name:1}
+{1208}{0005}Ebony
+Ebony 2
+Satomi Tadashi
+Map flag operation
+stop
+{1109}{wait}{end}
+
+@10
+{name:9}{ind}Shop debugging {name:1}
+{1208}{0009}Tama "Clear Rujo"
+Iwatoyama clear
+Clear the undersea ruins
+Clear abandoned factory
+Smile Hirasaka clear
+Research facility / TV station clear
+Ellie
+Nanjo
+stop
+{1109}{wait}{end}
+
+@11
+{name:9}{ind}Shop debugging {name:1}
+{1208}{000c}Luna Palace Kounan
+Luna Palace Kounan 2
+Trish Fountain
+Trish Fountain 2
+Trish Fountain EX
+Giga macho
+casino
+Casino 2
+Velvet room
+Velvet room 2
+Velvet room EX
+{1428}{0001}{02ac}{0000}Stop
+{1109}{wait}{end}
+
+@12
+{name:9}{ind}Dungeon debugging {name:1}
+{1208}{000b}Seven Sisters Academy 1
+Seven sisters school 2
+Cochlear mountain back road
+Morimoto Hospital
+Empty science museum
+GOLD
+Zodiac
+Aoba Park
+Sewage / A block
+to the next
+{1428}{0001}{02ac}{0000}Stop
+{1109}{wait}{end}
+
+@13
+{name:9}{ind}Dungeon debugging {name:1}
+{1208}{000b}RIKEN
+Tama "Ru TV
+Back pearl "Ru TV
+Smile Hirasaka
+Abandoned factory
+Hideout ship
+Undersea ruins
+Iwatoyama
+Subway construction site
+to the next
+{1428}{0001}{02ac}{0000}Stop
+{1109}{wait}{end}
+
+@14
+{name:9}{ind}Dungeon debugging {name:1}
+{1208}{000b}Ameno Trifune
+Pearl "Rujou"
+Nyaru world
+Kas school
+Air raid shelter
+Giga macho 1
+Giga macho 2
+Mu continent
+Hideout ship / hideout part
+to the next
+{1428}{0001}{02ac}{0000}Stop
+{1109}{wait}{end}
+
+@15
+Do you want to debug compatibility/fortune-telling?
+{1208}{0002}Yes
+No
+{1109}{wait}{end}
+
+@16
+{name:9}{ind}Shop debugging {name:1}
+Display unsupported fonts.
+Not implemented.
+{clr}{wait}{end}
+
+@17
+{name:9}Battle-related test {name:1}
+
+{1208}{0004}Please select the event battle number(decimal)
+Party organization
+Items / equipment, persona set
+end
+{1109}{wait}{end}
+
+@18
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+{end}
+
+@19
+{name:9}Party organization {name:1}
+{1208}{0008}Remove Maya
+Remove the back
+Remove Katsuya
+Remove Paofu
+Remove {1121}
+Insert Nanjo
+Put Ellie
+end
+{1109}{wait}{end}
+
+@20
+{name:9}Item / Equipment / Persona Set {name:1}
+{1208}{000b}Recovery / movement items
+Moving / incense items
+Battle items
+Rough / BOOK items
+Equip
+card
+Persona
+Persona 2
+Persona 3
+custom
+Stop
+{1109}{wait}{end}
+
+@21
+{name:9}{ind}Rumor manipulation event {name:1}
+{1208}{0005}{name:5}I heard all the rumors {name:1}
+{name:7}Rumor designation {name:1}
+{name:11}full of money {name:1}
+{name:9}Description {name:1}
+{name:3}Finished {name:1}
+{1109}{wait}{end}
+
+@22
+Please select a number
+{1208}{0002}Yes
+No
+{1109}{wait}{end}
+
+@23
+Exécution
+Comme à l'agence Kuzunoha,
+appelle la table boutique. {clr}{wait}{name:5}Toutes rumeurs {name:1}
+Toutes les rumeurs sont entendues.
+Même les rumeurs incompatibles
+s'affichent. {clr}{wait}{name:7}Rumeur précise {name:1}
+Saisir des caractères pour
+entendre une rumeur donnée.
+Numéros sur la page dédiée. {clr}{wait}{name:11}Plein d'argent {name:1}
+Un million de yens offert. {clr}{wait}{name:9}Description {name:1}
+Ceci. {clr}{wait}{name:3}Fin {name:1}
+Traitement terminé. {clr}{wait}{end}
+
+@24
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+{end}
+
+@25
+It is a number outside the range.
+Start over.
+{clr}{wait}{end}
+
+@26
+1
+Other Sevens coats of arms
+Rumors of excluding Joker
+{clr}{wait}{end}
+
+@27
+2
+Rumors of Time Castle Magic Card Sale
+{clr}{wait}{end}
+
+@28
+3
+Rumors of time castle card duplication
+{clr}{wait}{end}
+
+@29
+4
+Rumors of Kaori Aromatherapy
+{clr}{wait}{end}
+
+@30
+5
+Kaori mutation rumors
+{clr}{wait}{end}
+
+@31
+6
+Rumors of a red lantern search facility
+{clr}{wait}{end}
+
+@32
+7
+Red lantern rumors of mutation
+{clr}{wait}{end}
+
+@33
+8
+Rumors of Toa Defense special weapon sales
+{clr}{wait}{end}
+
+@34
+9
+Rumors of Toa Defense Special Armor Sale
+{clr}{wait}{end}
+
+@35
+10
+Rumors of Tony's store special item sale
+{clr}{wait}{end}
+
+@36
+11
+Rumors of Tony's store mysterious accessory sale
+{clr}{wait}{end}
+
+@37
+12
+Rumors of Mu Continent Casino / Slot Advantage
+{clr}{wait}{end}
+
+@38
+13
+Mu Continent Casino
+Rumors of blackjack advantage
+{clr}{wait}{end}
+
+@39
+14
+Mu Continent Casino
+Rumors of poker advantage
+{clr}{wait}{end}
+
+@40
+15
+Giga macho
+Rumors of Hidden CD1 Launch
+{clr}{wait}{end}
+
+@41
+16
+Giga macho
+Rumors of Hidden CD2 Launch
+{clr}{wait}{end}
+
+@42
+17
+Parabellum(bar)
+Rumors of weapon sales
+{clr}{wait}{end}
+
+@43
+18
+Parabellum(bar) mutation rumors
+{clr}{wait}{end}
+
+@44
+19
+Rumors of selling Rosa Candita armor
+{clr}{wait}{end}
+
+@45
+20
+Rosa Candita Mutation Rumors
+{clr}{wait}{end}
+
+@46
+21
+Rumors of Etelia Este
+{clr}{wait}{end}
+
+@47
+22
+Etheria Mutation Rumors
+{clr}{wait}{end}
+
+@48
+23
+Tama "Rumor of Rumors of compatibility fortune-telling
+{clr}{wait}{end}
+
+@49
+24
+Rumeur : divination Génie étendue
+{clr}{wait}{end}
+
+@50
+25
+Claire de Lune
+Rumors of selling magic weapons
+{clr}{wait}{end}
+
+@51
+26
+Claire de Lune
+Rumors of selling magical armor
+{clr}{wait}{end}
+
+@52
+27
+Claire de Lune
+Rumors of relocation to Aoba Ward
+{clr}{wait}{end}
+
+@53
+28
+Rumors of jeweler development
+{clr}{wait}{end}
+
+@54
+29
+Rumors of relocation to Jeweler Kounan Ward
+{clr}{wait}{end}
+
+@55
+30
+Rumors of Sky Lounge Map Shop
+{clr}{wait}{end}
+
+@56
+31
+Recovery Fountain Rumors of food sales
+{clr}{wait}{end}
+
+@57
+32
+Recovery Fountain Mutation Rumors
+{clr}{wait}{end}
+
+@58
+33
+Rumors of winning a monthly battle master weapon
+{clr}{wait}{end}
+
+@59
+34
+Rumors of winning monthly battle master armor
+{clr}{wait}{end}
+
+@60
+35
+Monthly Battle Master
+Rumors of winning accessories
+{clr}{wait}{end}
+
+@61
+36
+Separate volume Miracle
+Rumors of winning special items
+{clr}{wait}{end}
+
+@62
+37
+Separate volume Miracle
+Rumors of winning a magic card
+{clr}{wait}{end}
+
+@63
+38
+Fantasy world
+Rumors of hitting a weapon
+{clr}{wait}{end}
+
+@64
+39
+Fantasy world
+Rumors of hitting armor
+{clr}{wait}{end}
+
+@65
+40
+Fantasy world
+Rumors of winning accessories
+{clr}{wait}{end}
+
+@66
+41
+Fantasy world
+Rumors of winning special items
+{clr}{wait}{end}
+
+@67
+42
+Fantasy world
+Rumors of winning a magic card
+{clr}{wait}{end}
+
+@68
+43
+Lycée Kasu
+Rumeur : apparition de Teke Teke
+{clr}{wait}{end}
+
+@69
+44
+Égouts
+Rumeur : apparition de Tsuchinoko
+{clr}{wait}{end}
+
+@70
+45
+Chaîne TV
+Rumeur : apparition de Kashima Reiko
+{clr}{wait}{end}
+
+@71
+46
+Giga Macho
+Rumeur : apparition de Mémé 100 km
+{clr}{wait}{end}
+
+@72
+47
+Mu continent
+Rumors Rumors of the appearance of the devil Mussy
+{clr}{wait}{end}
+
+@73
+48
+Navire repaire
+Rumeur : apparition de Cape rouge
+{clr}{wait}{end}
+
+@74
+49
+Navire repaire : rumeur Cape bleue
+{clr}{wait}{end}
+
+@75
+50
+Giga Macho
+Rumeur : apparition de Pépé 200 km
+{clr}{wait}{end}
+
+@76
+51
+Continent de Mu
+Rumeur : taxi maudit
+{clr}{wait}{end}
+
+@77
+52
+Abri antiaérien : rumeur démon
+{clr}{wait}{end}
+
+@78
+53
+Rumors of other legendary weapon craftsmen
+{clr}{wait}{end}
+
+@79
+54
+Other Nanjo, Erie, appearance rumors
+{clr}{wait}{end}
+
+@80
+55
+Aoba Park Hana talks about the message
+{clr}{wait}{end}
+
+@81
+56
+Rumors of Tatsunoshin Rujou
+{clr}{wait}{end}
+
+@82
+57
+Rumors of Tamaki "Rushiro Amano Maihime"
+{clr}{wait}{end}
+
+@83
+58
+Club Zodiac Dungeon
+Rumors of structural change on the second floor
+{clr}{wait}{end}
+
+@84
+59
+Tama "Ru Genie
+Tama "Rumor of one-ron fortune-telling with Ru Genie
+{clr}{wait}{end}
+
+@85
+What are your requirements?
+{1208}{0004}Select the scenario number
+explanation
+Watch TV station event
+end
+{1109}{wait}{end}
+
+@86
+Select the {ind}event.
+{1208}{0005}E005B
+E005C
+E005E
+others
+Stop
+{1109}{wait}{end}
+
+@87
+Please select.
+{1208}{0005}E0060
+E0061
+E0063
+E0064
+Stop
+{1109}{wait}{end}
+
+@88
+{name:11}Kaneda {name:1}
+According to the progress of the event,
+Flag setting and party character setting
+Event data to be performed.
+{clr}{wait}{name:11}Kaneda {name:1}
+Find out the required number from HP,
+After entering characters
+Please exit with a soft reset.
+{clr}{wait}{name:11}Kaneda {name:1}
+If you start another event as it is,
+Party composition according to the situation and
+It should be a message.
+{clr}{wait}{end}
+
+@89
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+{end}
+
+@90
+There is no corresponding number. {clr}{wait}{end}
+
+@91
+Set after clearing Sevens.
+{clr}{wait}{end}
+
+@92
+Manipulation de rumeur à l'agence :
+réglée après la fin. {clr}{wait}{end}
+
+@93
+Meet Paofu at the bar.
+I set it after the end.
+{end}
+
+@94
+After the hospital event
+Set up. {clr}{wait}{end}
+
+@95
+After the airship event
+Set up. {clr}{wait}{end}
+
+@96
+Kismet Publishing Event
+I set it after the end. {clr}{wait}{end}
+
+@97
+After the police station event
+Set up. {clr}{wait}{end}
+
+@98
+The bar event is over.
+I set it after securing a scammer. {clr}{wait}{end}
+
+@99
+In the velvet room
+I set it after rescuing Urara. {clr}{wait}{end}
+
+@100
+In the velvet room
+It was set after Noriko was rescued. {clr}{wait}{end}
+
+@101
+After the Aoba Park event
+Set up. {clr}{wait}{end}
+
+@102
+At the detective agency
+I spread it as a "man" who holds the key.
+Set up. {clr}{wait}{end}
+
+@103
+At the detective agency
+I spread it as a "woman" who holds the key.
+Set up. {clr}{wait}{end}
+
+@104
+Set after the penthouse event is over.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@105
+Set after the Paofu Agit event is over.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@106
+Set after Smile Hirasaka ends.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@107
+Set after the outdoor concert hall is over.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@108
+Set after the end of Paofu Agit.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@109
+Set after the abandoned factory event.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@110
+Set after the end of the undersea ruins.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@111
+Set after the end of Alaya Shrine.
+Please choose a route.
+{1208}{0002}Nanjo route
+Erie route
+{1109}{wait}{end}
+
+@112
+Set after the Iwatoyama event.
+{clr}{wait}{end}
+
+@113
+Set after the truffle event ends. {clr}{wait}{end}
+
+@114
+Set after the end of Tamaki Rujo. {clr}{wait}{end}
+
+@115
+Conversation data {clr}{wait}{end}
+
+@116
+Farewell message {clr}{wait}{end}
+
+@117
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}{end}
+
+@118
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}{end}
+
+@119
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}
+{end}
+
+@120
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}{end}
+
+@121
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}{end}
+
+@122
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}
+{end}
+
+@123
+{120e}{0000}{120e}{0001}{120e}{0002}{120e}{0003}{120e}{0004}{120e}{0005}{120e}{0006}{120e}{0007}{end}
+
+@124
+{120e}{0000}{120e}{0001}{120e}{0002}
+{tatsuya}{ind}{1121}{ind}{1122}{ind}{clr}{wait}{end}
+
+@125
+Explanatory message {clr}{wait}{end}
+
+@126
+aside from that?
+{clr}{wait}{end}
+
+@127
+Search event
+{1208}{0005}All requests bit on
+Individual oooon
+All shop functions ON
+{name:13}NEXT(for Kataoka only) {name:1}
+end
+{1109}{wait}{end}
+
+@128
+All request display bit on
+{clr}{wait}{end}
+
+@129
+You should select a number(Kataoka HP for details)
+{1208}{0002}Yes
+No
+{1109}{wait}{end}
+
+@130
+Bits for shops related to rumors
+{ind}All on(excluding mutations)
+{ind}Bonus {ind}Nekomata Appears +
+{ind}{ind}Legendary Weapon Craftsman and Kiyotada Killer Biton
+{clr}{wait}{end}
+
+@131
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+{end}
+
+@132
+It is a number outside the range.
+Start over.
+Note: 1 to 5 are the default display.
+{clr}{wait}{end}
+
+@133
+6
+Suzuki Yuichi
+{clr}{wait}{end}
+
+@134
+7
+Ikenaka Yuta
+{clr}{wait}{end}
+
+@135
+8
+Humphrey
+{clr}{wait}{end}
+
+@136
+9
+Shimizu Showichi
+Tanaka Shizue
+{clr}{wait}{end}
+
+@137
+10
+Nagasetaichi
+{clr}{wait}{end}
+
+@138
+11
+Yokoyama Keiko
+{clr}{wait}{end}
+
+@139
+12
+Kudo Saori
+{clr}{wait}{end}
+
+@140
+13
+Satomi iida
+{clr}{wait}{end}
+
+@141
+14
+Kinoshita Junji
+{clr}{wait}{end}
+
+@142
+15
+Nekomata
+{clr}{wait}{end}
+
+@143
+16
+Nishitanisetsu
+{clr}{wait}{end}
+
+@144
+17
+Kenichi Nakatani
+{clr}{wait}{end}
+
+@145
+18
+Saito Jun
+{clr}{wait}{end}
+
+@146
+19
+Hiromi Matsushita
+{clr}{wait}{end}
+
+@147
+20
+Ikeda Junko
+{clr}{wait}{end}
+
+@148
+21
+Asano Takumi(provisional)
+{clr}{wait}{end}
+
+@149
+All shops and map shop events
+{1208}{0003}Trifune 1 traversed and completed
+Trifune 2 traversal / completion
+end
+{1109}{wait}{end}
+
+@150
+Trifune 1 breakthrough bit on
+{ind}Map completion bit on
+{clr}{wait}{end}
+
+@151
+Trifune 2 traversal bit on
+{ind}Map completion bit on
+{clr}{wait}{end}

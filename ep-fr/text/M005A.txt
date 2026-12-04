@@ -1,0 +1,23 @@
+# M005A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Animatrice{name:1}
+{ind}Taaaime ap, c'est fini-iii !!
+{ind}Ooh~ Dommage, chère cliente.
+{ind}Vous y étiez presque, pourtant...
+{clr}{wait}{end}
+
+@1
+{name:11}Animatrice{name:1}
+{ind}Mais le règlement, c'est le règlement-uh !!
+{ind}Tous les objets obtenus
+{ind}sont confisqués, voilà-aa !
+{clr}{wait}{end}
+
+@2
+{name:11}Animatrice{name:1}
+{ind}Mais la prochaine fois, vous y arriverez !
+{ind}Croyez en vous, et donnez tout-uh !!
+{ind}Allez, allez, chère cliente !!
+{clr}{wait}{end}

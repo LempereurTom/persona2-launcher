@@ -1,0 +1,418 @@
+# M000E - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Faut pas croire les hommes si facilement. Non.
+{ind}Fais gaffe aussi, Maya. L'homme est un loup.
+{ind}...Après s'être fait avoir, c'est trop tard.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Haa, il est fort, Nanjo.
+{ind}Plus jeune que nous, et il a tous ces employés.
+{ind}Et en plus, quelle énergie. ...Ça me sidère.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Il y a l'interprétation des rêves, non ?
+{ind}On y dit que nos désirs apparaissent à l'envers,
+{ind}un truc comme ça ? ...Je sais plus trop.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}...D-des extrémistes !?
+{ind}Non, j'ai jugé un honnête citoyen sur sa mine.
+{ind}Moi qui... Je suis indigne d'être policier.
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}...Tu me navres.
+{ind}Makimura, tu n'as aucun sentiment de culpabilité ?
+{ind}Ce que tu as fait est un crime caractérisé !!
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}...L'homme est un loup.
+{ind}Je ne peux le nier, mais qu'on prenne tous les
+{ind}hommes pour des loups à cause de certains, non.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Enlever les gens changés en Joker...
+{ind}Quel que soit leur but,
+{ind}on ne peut pas laisser faire.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}J'ai rêvé un jour d'une série de grandes affaires.
+{ind}J'ai cru à un rêve absurde, mais vu
+{ind}la réalité actuelle... était-il prémonitoire ?
+{clr}{wait}{end}
+
+@9
+{name:11}Kataoka{name:1}
+{ind}Ne devrait pas apparaître, supprimé
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}...{tatsuya}, les extrémistes, ça date un peu, non ?
+{ind}T'es plutôt vieux jeu, toi.
+{clr}{wait}{end}
+
+@11
+{name:11}Makimura{name:1}
+{ind}Là ! Monsieur l'inspecteur, regardez ce type !
+{ind}Vous voyez, les hommes sont tous comme ça.
+{ind}Vous êtes un homme, vous comprenez, non ?
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Hé, {tatsuya},
+{ind}cet escroc te cause.
+{ind}Tu le comprends, toi ?
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Hé, Serizawa, tu te trompes pas un peu ?
+{ind}Mets pas ta propre bêtise sur le dos des hommes.
+{ind}...Tu le sais bien, non ?
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}N'empêche...
+{ind}si une demoiselle et un fils à papa peuvent
+{ind}enquêter dessus, il vaut pas grand-chose.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}{tatsuya} a rêvé que le commissariat explosait.
+{ind}Il y a peut-être un chef qu'il peut pas voir ?
+{ind}Paraît que les rêves reflètent nos pensées.
+{clr}{wait}{end}
+
+@16
+{name:11}Nanjo{name:1}
+{ind}Mr. Baofu, sous-estimer l'ennemi est dangereux.
+{ind}Ou bien est-ce moi que vous sous-estimez ?
+{ind}...Si c'est le cas, révisez vite votre jugement.
+{clr}{wait}{end}
+
+@17
+{name:11}Nanjo{name:1}
+{ind}Les rêves exagèrent parfois la réalité.
+{ind}J'ai rêvé que le patron d'ici parlait en sifflant,
+{ind}et que l'air de Satomi Tadashi charmait le monde.
+{clr}{wait}{end}
+
+@18
+{name:11}Elly{name:1}
+{ind}Mr. Baofu...
+{ind}Pensez ce que vous voulez,
+{ind}mais envier la jeunesse est pitoyable.
+{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Les dreams reflètent en effet le cœur des gens.
+{ind}But, ce qui compte, c'est l'inconscient profond.
+{ind}Les rêves ne reflètent pas des désirs simples.
+{clr}{wait}{end}
+
+@20
+{name:11}Jeune homme{name:1}
+{ind}Ah ! Je vous connais, vous !
+{ind}Vous êtes d'un magazine, non ?
+{ind}Dites, présentez-moi une mannequin. ...Allez.
+{clr}{wait}{end}
+
+@21
+{name:11}Jeune homme{name:1}
+{ind}Quoi ! Vous m'ignorez !
+{ind}Tous les mêmes, ils se moquent de moi !
+{ind}...Je vais vous faire subir le même sort qu'eux !!
+{clr}{wait}{end}
+
+@22
+{name:11}Femme positive{name:1}
+{ind}Let's Positive Thinking !
+{ind}Haa, quels mots merveilleux ! Hein, hein !
+{ind}Ces mots vont changer le monde ! Hein, hein !
+{clr}{wait}{end}
+
+@23
+{name:11}Femme étrange{name:1}
+{ind}Beurk, quelle horreur !
+{ind}Pourquoi je me fais draguer par un type pareil ?
+{ind}Ah, j'aurais voulu naître homme...
+{clr}{wait}{end}
+
+@24
+{name:11}Femme étrange{name:1}
+{ind}Ce dragueur, il s'est mis à tout casser, j'ai eu peur.
+{ind}Heureusement que ces gens sont venus !
+{ind}Faut pas laisser courir des types pareils.
+{clr}{wait}{end}
+
+@25
+{name:11}Femme étrange{name:1}
+{ind}Mais c'était qui, ces gens ?
+{ind}Les tuteurs du dragueur ? ...Des policiers, sûrement !
+{ind}Oui, ils l'ont emmené parce que c'est un criminel !
+{clr}{wait}{end}
+
+@26
+{name:11}Femme étrange{name:1}
+{ind}Pourquoi les hommes sont si peu fiables ?
+{ind}Moi, je ferais un homme bien plus digne !
+{ind}...Les femmes qui craquent pour eux, franchement...
+{clr}{wait}{end}
+
+@27
+{name:11}Femme étrange{name:1}
+{ind}J'en avais entendu parler depuis longtemps,
+{ind}mais le patron a vraiment changé de goûts.
+{ind}Il vend des armures bizarres, maintenant.
+{clr}{wait}{end}
+
+@28
+{name:11}Femme étrange{name:1}
+{ind}J'en avais entendu parler depuis longtemps,
+{ind}mais le patron a vraiment changé de goûts.
+{ind}Il vend aussi des armes bizarres, maintenant.
+{clr}{wait}{end}
+
+@29
+{name:11}Le Siffleur{name:1}
+{ind}J'ai de la nouvelle marchandise.
+{ind}Du spécial... Si t'achètes pas, dégage...
+{clr}{wait}{end}
+
+@30
+{name:11}Le Siffleur{name:1}
+{ind}Un nouveau client...
+{ind}Tu veux du spécial... ?
+{clr}{wait}{end}
+
+@31
+{name:11}Le Siffleur{name:1}
+{ind}Si t'achètes, je te fais un prix.
+{ind}Mais aujourd'hui seulement...
+{ind}...Fiou, fiou fiouuu......
+{clr}{wait}{end}
+
+@32
+{name:11}Le Siffleur{name:1}
+{ind}Si t'achètes, je fais un prix. Aujourd'hui seulement...
+{ind}J'ai aussi du spécial...
+{ind}...Fiou, fiou fiouuu......
+{clr}{wait}{end}
+
+@33
+{name:11}Le Siffleur{name:1}
+{ind}Qu'est-ce que tu veux ?
+{1208}{0006}{1429}{0001}{0000}{0000}Acheter des armures
+{1428}{0001}{0000}{0000}Acheter des armes
+Vendre
+Parler au Siffleur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@34
+{name:11}Le Siffleur{name:1}
+{ind}Qu'est-ce que t'as pour moi ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@35
+{name:11}Le Siffleur{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@36
+{name:11}Le Siffleur{name:1}
+{ind}Tu veux encore quelque chose ?
+{1208}{0006}{1429}{0001}{0000}{0000}Acheter des armures
+{1428}{0001}{0000}{0000}Acheter des armes
+Vendre
+Parler au Siffleur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@37
+{name:11}Le Siffleur{name:1}
+{ind}Qu'est-ce que t'as pour moi ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@38
+{name:11}Le Siffleur{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@39
+{name:11}Le Siffleur{name:1}
+{ind}Si tu fais que regarder, dégage...
+{clr}{wait}{end}
+
+@40
+{name:11}Le Siffleur{name:1}
+{ind}...Des enlèvements ?
+{ind}Chacun se protège soi-même...
+{clr}{wait}{end}
+
+@41
+{name:11}Le Siffleur{name:1}
+{ind}Achète ou dégage, vite...
+{clr}{wait}{end}
+
+@42
+{name:11}Le Siffleur{name:1}
+{ind}Allez, dégage.
+{clr}{wait}{end}
+
+@43
+MBIT{ind}KE{ind}TOA
+Toa Defense : marchandise fixée
+(changement par rumeur)
+Bit On !!
+{clr}{wait}{end}
+
+@44
+MBIT{ind}AIS{ind}37
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@45
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@46
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@47
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@48
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@49
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@50
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@51
+{name:11}Le Siffleur{name:1}
+{ind}Faut vraiment t'expliquer comment acheter ?
+{ind}Pfff. Choisis « Acheter des armures » et t'achètes.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Certaines armures sont réservées à certains.
+{ind}Vérifie avant d'acheter, parce qu'ici,
+{ind}pas de reprise.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Ou choisis « Vendre » si t'as un truc
+{ind}dont tu veux te débarrasser. Choisis le type
+{ind}d'objet, puis ce que tu veux vendre.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Je paie à peu près la moitié du prix. C'est
+{ind}comme ça. Et j'achète rien de ce que t'as
+{ind}équipé, ni ce qui me sert à rien.
+{clr}{wait}{end}
+
+@52
+{name:11}Le Siffleur{name:1}
+{ind}Faut vraiment t'expliquer comment acheter ?
+{ind}Pfff. Choisis « Acheter des armes »
+{ind}et t'achètes des armes.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Certaines armes sont réservées à certains.
+{ind}Vérifie avant d'acheter, parce qu'ici,
+{ind}pas de reprise.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}...Un truc qui n'est pas une arme ?
+{ind}Y en a des tonnes dans l'entrepôt.
+{ind}...T'occupe pas des détails.
+{clr}{wait}{name:11}{name:1}
+{ind}Ou choisis « Vendre » si t'as un truc
+{ind}dont tu veux te débarrasser. Choisis le type
+{ind}d'objet, puis ce que tu veux vendre.
+{clr}{wait}{name:11}Le Siffleur{name:1}
+{ind}Je paie à peu près la moitié du prix. C'est
+{ind}comme ça. Et j'achète rien de ce que t'as
+{ind}équipé, ni ce qui me sert à rien.
+{clr}{wait}{end}
+
+@53
+{name:11}Le Siffleur{name:1}
+{ind}T'as rien à vendre, toi.{clr}{wait}{end}
+
+@54
+{name:11}Le Siffleur{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@55
+{name:11}Le Siffleur{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

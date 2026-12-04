@@ -1,0 +1,83 @@
+# E0122 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}Hôpital Nanjo{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}Quelques jours plus tard{ind}
+{end}
+
+@2
+Dans l'obscurité flottait un parfum de fleurs.
+Shiori, plongée dans un coma qui avait semblé
+durer une éternité, ouvrit les yeux.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Shiori{name:1}
+{ind}Où suis-je...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Anna{name:1}
+{ind}À l'hôpital.
+{ind}Le grand frère de {1121} et les autres
+{ind}t'ont amenée ici, apparemment.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Shiori{name:1}
+{ind}Je vois...
+{ind}Et toi, pourquoi tu es là ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Anna{name:1}
+{ind}Je rendais visite à Noriko, une camarade.
+{ind}Amano-san et {1121} nous ont aidées, nous aussi.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Shiori{name:1}
+{ind}{1121}-kun...
+{ind}Où est {1121}-kun ?
+{1107}{clr}{wait}{end}
+
+@8
+Anna baissa les yeux, puis
+tourna le regard vers la fenêtre.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Anna{name:1}
+{ind}Je crois qu'on ne reverra plus « ce {1121} ».
+{ind}Ni toi, ni moi...
+{1107}{clr}{wait}{end}
+
+@10
+Après un long silence, Shiori murmura :
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Shiori{name:1}
+{ind}Je vois...
+{ind}Ce n'était pas...
+{ind}un rêve, alors.
+{1107}{clr}{wait}{end}
+
+@12
+Shiori fixa le plafond, comme si elle s'en
+doutait un peu, et pleura en silence,
+sans pouvoir s'arrêter.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Shiori{name:1}
+{ind}Pardon...
+{ind}{1121}-kun...
+{ind}Merci...
+{1107}{clr}{wait}{end}
+
+@14
+Persona 2 : Sans laisser de trace
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}Fin
+{1107}{clr}{wait}{end}

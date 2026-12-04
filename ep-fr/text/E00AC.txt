@@ -1,0 +1,106 @@
+# E00AC - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ce qui fut Sugawara{name:1}
+{ind}MAAAAAAAL~ !!
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Immortel ou je ne sais quoi...
+{ind}Souffre pour l'éternité au fond de l'abîme...
+{ind}Ce sera ta prison !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Rien à faire, ça bouge pas d'un poil...
+{ind}Faire atterrir ce vaisseau, je vois pas comment...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}On fait quoi, alors !
+{ind}La ville est montée dans le ciel, et à ce rythme,
+{ind}les dragons vont sortir et l'axe terrestre basculer !
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Je ne le permettrai pas... !
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}{1121} a raison.
+{ind}Nous n'avons pas encore perdu...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}On fait descendre Sudô de son château,
+{ind}et on ramène ce vaisseau au sol.
+{ind}Peu importe qui se cache derrière lui !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}D'accord, mais vu l'état du téléporteur qu'il a pris,
+{ind}on peut pas traîner...
+{ind}C'est un détour, mais on remonte !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Rien à faire, ça bouge pas d'un poil...
+{ind}Faire atterrir ce vaisseau, je vois pas comment...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}On fait quoi, alors !
+{ind}La ville est montée dans le ciel, et à ce rythme,
+{ind}les dragons vont sortir et l'axe terrestre basculer !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Je ne le permettrai pas... !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}{1121} a raison.
+{ind}Nous n'avons pas encore perdu...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}On fait descendre Sudô de son château,
+{ind}et on ramène ce vaisseau au sol.
+{ind}Peu importe qui se cache derrière lui !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}D'accord, mais si on refait tout le chemin,
+{ind}on aura jamais assez de temps...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Je vais essayer de réparer ça...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Ce tas de ferraille...?
+{ind}C'est quoi, ce truc ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Sûrement un téléporteur.
+{ind}J'ai vu le même genre de chose de "l'autre côté"...
+{1107}{clr}{wait}{end}

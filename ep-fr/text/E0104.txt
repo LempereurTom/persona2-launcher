@@ -1,0 +1,206 @@
+# E0104 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Shiori démonisée{name:1}
+{ind}Hyoooooaaaaaa !
+{clr}{wait}{end}
+
+@1
+Je plaquai Shiori au sol, tranchai au sabre le gros
+tuyau d'anesthésiant qui courait par terre et
+l'aspergeai du gaz liquéfié qui en jaillissait.
+{clr}{wait}{end}
+
+@2
+{name:11}Shiori démonisée{name:1}
+{ind}Fshoooooaaaaaa !
+{clr}{wait}{end}
+
+@3
+Shiori montra les crocs pour se relever.
+Je lui enfonçai le tuyau de toutes mes forces
+dans sa bouche fendue jusqu'aux oreilles.
+{clr}{wait}{end}
+
+@4
+{name:11}Shiori démonisée{name:1}
+{ind}Goboooooaaaaaa.........
+{clr}{wait}{end}
+
+@5
+Gargouillant sous l'anesthésiant, le corps de
+Shiori finit peu à peu par se relâcher
+et se calmer.
+{clr}{wait}Je n'avais aucune idée de la dose à lui donner.
+À cause du gaz qui s'évaporait,
+la tête commençait à me tourner.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ozuki{name:1}
+{ind}Ç-ça suffit...
+{clr}{wait}{end}
+
+@7
+Ozuki, qui tremblait dans un coin de la pièce,
+ferma la vanne de la cuve.
+{clr}{wait}Je jetai un œil à l'homme d'âge mûr :
+il était mort gelé, les yeux écarquillés
+de joie.
+{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}...Combien de temps ça tiendra ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ozuki{name:1}
+{ind}Deux heures, sans doute.
+{ind}De quoi garder un éléphant d'Afrique immobile
+{ind}trois jours, pourtant...
+{clr}{wait}{end}
+
+@10
+Ozuki vint à côté de moi et baissa les yeux sur
+Shiori. Il regarda aussi le cadavre de l'homme
+d'âge mûr, mais détourna vite les yeux.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}...Désolé, pour tout à l'heure.
+{1107}{clr}{wait}{end}
+
+@12
+Si l'homme n'avait pas détaché Shiori,
+emporté par la haine, j'aurais peut-être
+tué Ozuki.
+{clr}{wait}{end}
+
+@13
+Il avait pris part à l'expérience qui avait fait
+ça à Shiori, mais c'est lui qui m'avait donné
+l'idée de l'endormir.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ozuki{name:1}
+{ind}...Non, ce n'est rien.
+{ind}Cette femme, tu la connais, n'est-ce pas ?
+{ind}Tu aurais pu me tuer, je n'aurais rien dit.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}Shinjô...
+{ind}Ce Kandori, tu as dit qu'il était
+{ind}plus loin, c'est ça ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ozuki{name:1}
+{ind}Oui.
+{ind}Il m'a dit de te retenir pendant
+{ind}qu'il accueillait les autres intrus.
+{clr}{wait}{end}
+
+@17
+{name:11}Ozuki{name:1}
+{ind}Le JSM... la machine qui sépare le Joker
+{ind}de ceux qui le portent, est au bout de ce couloir.
+{ind}Kandori est là-bas.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{1121}{name:1}
+{ind}Je reviens vite.
+{1107}{clr}{wait}{end}
+
+@19
+Je laissai Shiori et m'élançai vers la porte
+du fond qu'Ozuki m'avait montrée.
+{1107}{clr}{wait}{end}
+
+@20
+Takahisa Kandori. Je ne connaissais que son nom.
+{clr}{wait}{end}
+
+@21
+L'homme que Yukino-san et les autres avaient
+vaincu il y a trois ans, lors de l'affaire
+de Mikage-chô. Et il était ici.
+{clr}{wait}{end}
+
+@22
+Ce ne pouvait pas être un hasard.
+{clr}{wait}{end}
+
+@23
+Ce JSM devait être le cœur des recherches du
+labo. Sinon, ils n'auraient jamais manipulé les
+rumeurs à si grande échelle pour multiplier
+les Joker.
+{clr}{wait}{end}
+
+@24
+Pour ce Nouvel Ordre, ce qui comptait,
+c'était le nombre de Joker.
+{clr}{wait}{end}
+
+@25
+Passé la porte, un couloir se prolongeait,
+bordé de portes identiques qui devaient
+être d'autres labos, les unes en face
+des autres.
+{clr}{wait}Au bout du couloir, je trouvai une porte
+en acier, différente des autres.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Voix d'Eikichi{name:1}
+{ind}Pour un type comme moi... Non, arrêtez... !!
+{clr}{wait}{end}
+
+@27
+Devant la porte, j'entendis les cris étouffés
+d'Eikichi. On l'avait apparemment capturé
+et traîné jusqu'ici.
+{clr}{wait}Sans doute un otage pour faire chanter
+Maya-nee et les autres.
+{clr}{wait}{end}
+
+@28
+{name:11}Voix d'homme grave{name:1}
+{ind}Encore un enfant, finalement... Tu me déçois.
+{ind}Perdre son objectif pour une broutille,
+{ind}ce n'est pas digne d'un chef d'entreprise.
+{clr}{wait}{end}
+
+@29
+Cette voix devait être celle de Kandori.
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Voix d'homme grave{name:1}
+{ind}Je vais t'apprendre à faire des sacrifices.
+{clr}{wait}{end}
+
+@31
+D'après la conversation, Eikichi était en danger.
+D'après les voix, Eikichi était à ma droite,
+Kandori à ma gauche.
+{clr}{wait}{end}
+
+@32
+Pile entre eux deux, il devait y avoir cette porte.
+Les gonds n'étaient pas de mon côté :
+elle s'ouvrait vers eux.
+{clr}{wait}{end}
+
+@33
+Espérant que Kandori se la prenne de plein fouet,
+j'ouvris la porte de toutes mes forces et
+bondis de l'autre côté.
+{1107}{clr}{wait}{end}

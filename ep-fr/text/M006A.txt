@@ -1,0 +1,34 @@
+# M006A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Orientation 0{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@1
+Orientation 1{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@2
+Orientation 2{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@3
+Orientation 3{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@4
+Orientation 0{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@5
+Orientation 1{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@6
+Orientation 2{ind}Animation 0 à 5
+{clr}{wait}{end}
+
+@7
+Orientation 3{ind}Animation 0 à 5
+{clr}{wait}{end}

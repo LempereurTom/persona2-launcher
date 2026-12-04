@@ -1,0 +1,6 @@
+# M005E - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Maya obtient {1235}{ffff}.
+Vite, retour au casino !{name:1}{clr}{wait}{end}

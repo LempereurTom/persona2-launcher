@@ -1,0 +1,138 @@
+# E012B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Là où Cthulhu avait disparu
+{ind}flottait une pure lumière éclatante.
+{clr}{wait}{end}
+
+@1
+Juste à côté, Zula surgit d'un bond,
+{ind}comme s'il traversait l'espace.
+{clr}{wait}{end}
+
+@2
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Bien joué, section ! Faire fuir Cthulhu
+{ind}lui-même ! Salut d'éloge !
+{clr}{wait}{end}
+
+@3
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Si vous n'étiez pas manieurs de Persona,
+{ind}le voir ou le toucher vous aurait
+{ind}rendus fous.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Même ça, c'est dans nos cœurs ?
+{ind}C'est un peu trop différent, non ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}La folie qui ronge lentement le cœur,
+{ind}la peur qui s'insinue, devenues formes...
+{ind}quelque chose comme ça ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{0183}{0135}{00ca}{0236}{name:1}
+{ind}Aujourd'hui, les types qui ont perdu la boule,
+{ind}ça manque pas. Des monstres pareils traînent
+{ind}peut-être déjà en ville, sous la surface.
+{clr}{wait}{end}
+
+@7
+{name:11}{0183}{0135}{00ca}{0236}{name:1}
+{ind}Un pays qui parle chaque jour d'enfants tués
+{ind}et compte 30 000 suicides par an, c'est pas
+{ind}normal. On vit dans un monde effrayant...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}<{0233}{01ca}{00a1}>{name:1}
+{ind}Comment rester sains d'esprit... ?
+{1107}{clr}{wait}{end}
+
+@9
+Comment rester sains d'esprit... ?
+Let's positive thinking, <{0233}{01ca}{00a1}>.
+Qu'est-ce qu'on pourrait faire...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Oui, oui, je savais qu'elle dirait ça.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Sa formule magique préférée.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Même si c'est de l'autosuggestion, peu importe.
+{ind}On dit bien que tout est dans la tête.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}<{0233}{01ca}{00a1}>{name:1}
+{ind}...C'est vrai.
+{ind}Inutile de ne regarder que les ténèbres.
+{clr}{wait}{end}
+
+@14
+{name:11}<{0233}{01ca}{00a1}>{name:1}
+{ind}Merci, Maya-nee...
+{1107}{clr}{wait}{end}
+
+@15
+Maya et les autres obtinrent 200 cartes Strength.
+{ind}
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Y a pas de recette.
+{ind}Faut tenir bon à ce qu'on est, c'est tout.
+{ind}Et avoir un bon verre pour souffler.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{071e}{01c2}{name:1}
+{ind}Il faut avoir conscience de la vie publique :
+{ind}pas seulement réclamer ses droits, mais
+{ind}remplir ses devoirs. On ne vit pas seuls.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Ulala{name:1}
+{ind}Et puis la gentillesse...
+{ind}Si chacun était gentil, tout le monde
+{ind}serait heureux... Enfin, je dis ça.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}<{0233}{01ca}{00a1}>{name:1}
+{ind}On ne vit pas seuls...
+{ind}Je vois...
+{ind}C'est vrai.
+{1107}{clr}{wait}{end}
+
+@21
+Maya et les autres obtinrent 50 cartes Emperor.
+{ind}
+{1107}{clr}{wait}{end}
+
+@22
+Maya et les autres obtinrent le Trapézoèdre
+{ind}de la Volonté et quittèrent la tour.
+{1107}{clr}{wait}{end}

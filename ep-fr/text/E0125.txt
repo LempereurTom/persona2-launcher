@@ -1,0 +1,17 @@
+# E0125 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Philémon{name:1}
+{ind}{1121}... {tatsuya}...
+{ind}Vas-tu périr ici... sans l'avoir sauvée...?
+{clr}{wait}{end}
+
+@1
+{name:11}Philémon{name:1}
+{ind}La marque qu'il a gravée en toi...
+{ind}nul autre que toi ne peut la briser...
+{clr}{wait}{name:11}Philémon{name:1}
+{ind}Allons... encore une fois...
+{ind}repars du moment que tu as gravé...
+{clr}{wait}{end}

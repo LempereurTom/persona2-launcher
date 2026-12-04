@@ -1,0 +1,69 @@
+# M0065 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Igor{name:1}
+{ind}Tiens...
+{ind}Je ne m'attendais pas à ce que vous apportiez
+{ind}ici le fragment de mémoire de quelqu'un...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Ceci... semble appartenir à
+{ind}maître {1121} {tatsuya}.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Maître {1121} sait, semble-t-il, bien des
+{ind}choses que vous ignorez.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}En regardant dans ce fragment de mémoire,
+{ind}vous pourrez les découvrir.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais parmi elles, il en est peut-être
+{ind}que vous ne devez pas encore connaître.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je vous conseille d'y regarder en étant prêts.
+{clr}{wait}{end}
+
+@1
+{name:11}Igor{name:1}
+{ind}...Il semble que la mémoire vous ait rejetés.
+{ind}Je le garde auprès de moi : vous pourrez
+{ind}retenter l'expérience quand bon vous semblera.
+{clr}{wait}{end}
+
+@2
+{name:11}Igor{name:1}
+{ind}Bon retour. Vous l'avez éprouvé vous-mêmes :
+{ind}les Contrées du Rêve
+{ind}sont un lieu dangereux...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je m'inquiète pour mademoiselle Shiori, mais
+{ind}votre défaite ne servirait à rien.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mieux vaut revenir tenter l'épreuve
+{ind}après vous être renforcés.
+{clr}{wait}{end}
+
+@3
+{name:11}Igor{name:1}
+{ind}Bon retour. Comment était-ce ?
+{ind}...Avez-vous un peu mieux compris la souffrance
+{ind}de maître {1121} {tatsuya} ?
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Je garde le fragment de mémoire :
+{ind}si vous souhaitez le revoir,
+{ind}faites-le-moi savoir.
+{clr}{wait}{end}
+
+@4
+{name:11}Igor{name:1}
+{ind}Bon retour. Vous avez, semble-t-il,
+{ind}brillamment déjoué le piège
+{ind}du Chaos rampant...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Permettez-moi, pour l'instant, de vous féliciter.
+{ind}Mais ce n'était là, au fond,
+{ind}qu'une escarmouche...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Le véritable piège vous attend
+{ind}sans nul doute plus loin.
+{ind}Soyez prudents.
+{clr}{wait}{end}

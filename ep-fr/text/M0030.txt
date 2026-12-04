@@ -1,0 +1,931 @@
+# M0030 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre membres dans l'équipe.
+{ind}Ça va planter.
+{ind}Contactez Kaneda ou Kataoka.
+{ind}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Hein ? Ma-ya, tu veux te faire tirer les cartes ?
+{ind}Alors va plutôt au Wang Long.
+{ind}Là-bas, c'est beaucoup plus fiable.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}C'est juste mon intuition, mais
+{ind}« ce gamin » dont il parlait...
+{ind}ce serait pas le garçon du déjà-vu ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Au fait,
+{ind}je m'étais fait prédire où était Makimura...
+{ind}Ça sert plus à rien, maintenant.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}On a pu sauver cette Noriko, mais...
+{ind}c'était de la chance.
+{ind}Il y a sûrement d'autres gens enlevés...
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ce Nanjo, tu trouves pas
+{ind}qu'il fait plus vieux que nous ?
+{ind}Trop parfait... enfin, trop sérieux, quoi.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Le Wang Long aussi, un coup du Nouvel Ordre...
+{ind}Pff... pourquoi je me fais toujours avoir...
+{ind}Pas de chance en amour, ni en divination...
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Finalement, j'ai peut-être bien fait
+{ind}de rester avec Ma-ya et les autres.
+{ind}Avant, je serais allée à la conférence avec plaisir.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Qui est « ce gamin » dont parlait Tatsuya ?
+{ind}À l'entendre,
+{ind}il aurait un lien avec Amano...
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Ensuite, j'ai fait fouiller la côte par mes hommes,
+{ind}mais ils n'ont pas trouvé {1121}...
+{ind}Où se cache-t-il ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Nous sommes en sous-nombre.
+{ind}Impossible d'empêcher tous les enlèvements seuls.
+{ind}Si au moins on savait où ils sont retenus...
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Ce Nanjo a donc vingt ans.
+{ind}{1121} en a dix-huit... deux ans d'écart...
+{ind}et pourtant, quelle différence...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}L'affaire du penthouse...
+{ind}c'était l'œuvre de Sneak ?
+{ind}...Mais...
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}En fait, chaque fois qu'on faisait la malédiction
+{ind}de JOKER en ville, il filait de l'hôpital...
+{ind}Quel dévouement.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}La divination, les dieux...
+{ind}ces gens peuvent rien faire sans béquille ?
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Hein ? Et les Personas, ça va ?
+{ind}Je l'ai pas déjà dit ?
+{ind}Les Personas, c'est des outils. Les outils, ça va...
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Quoi ? C'est vrai que j'ai tué 25 personnes ?
+{ind}C'était pas plutôt 25 bêtes ?
+{ind}J'ai pas l'impression d'avoir tué des humains.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Les femmes, quand elles s'énervent, y a rien à faire...
+{ind}Ou c'est Serizawa qui est spéciale ?
+{ind}Franchement... plus jamais ce rôle-là.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Ce Sneak nous a peut-être refilé l'info
+{ind}pour retrouver où sont
+{ind}le fiston et la demoiselle.
+{clr}{wait}{end}
+
+@19
+{name:11}Nanjo{name:1}
+{ind}Après tout, la chance dépend du ciel...
+{ind}Quelle que soit la méthode de divination,
+{ind}ce principe ne change pas.
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}Vous doutez peut-être de nos méthodes.
+{ind}Mais comprenez que tout a une raison.
+{ind}Nous aussi, nous avons quelque chose à protéger.
+{clr}{wait}{end}
+
+@21
+{name:11}Elly{name:1}
+{ind}Utiliser à la fois le Tarot et la boule de cristal,
+{ind}c'est une voyante originale.
+{ind}Je doute fort... que ce soit fiable...
+{clr}{wait}{end}
+
+@22
+{name:11}Elly{name:1}
+{ind}Oh...
+{ind}Ici, ce n'était pas du Tarot, avant ?
+{ind}Elle a changé de méthode ?
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Brandir l'existence terrifiante de JOKER,
+{ind}et proposer un acte comme voie du salut...
+{ind}Ses oracles, c'est du chantage.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Mais grâce aux prédictions passées, les gens
+{ind}ont une confiance absolue en Wang Long Chizuru...
+{ind}Ainsi, tout ira comme le veut le Nouvel Ordre.
+{clr}{wait}{end}
+
+@25
+{name:11}Makimura{name:1}
+{ind}La voix de cette voyante...
+{ind}j'ai l'impression de l'avoir déjà entendue...
+{ind}Comme si elle m'avait fait un sale coup...
+{clr}{wait}{end}
+
+@26
+{name:11}Homme timide{name:1}
+{ind}Tu sais...
+{ind}Je suis timide, alors... je suis nul...
+{ind}Nul pour quoi... pour décider...
+{clr}{wait}{name:11}Homme timide{name:1}
+{ind}C'est pour ça que je viens
+{ind}me faire prédire l'avenir...
+{ind}J'ai peur de me planter.
+{clr}{wait}{end}
+
+@27
+{name:11}Homme timide{name:1}
+{ind}Euh... qu'est-ce qu'il y a ?
+{ind}Tu me veux quelque chose ?
+{ind}Alors dis-le vite.
+{clr}{wait}{end}
+
+@28
+{ind}Bon... tu veux quoi ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@29
+YUUTA IKENAKA
+{end}
+
+@30
+{name:11}Homme timide{name:1}
+{ind}C'est qui, ça ?
+{ind}Je connais pas ce nom...
+{ind}Tu me confonds pas avec quelqu'un ?
+{clr}{wait}{end}
+
+@31
+{name:11}Homme timide{name:1}
+{ind}...!?
+{ind}Comment tu connais mon nom... ?
+{ind}T'es médium ?
+{clr}{wait}{name:11}Yûta Ikenaka{name:1}
+{ind}Quoi ? Un avis de recherche ?
+{ind}On me cherche, moi ?
+{ind}Ça alors, quelle surprise.
+{clr}{wait}{name:11}Yûta Ikenaka{name:1}
+{ind}Bon, d'accord.
+{ind}Je vais appeler Shiraishi.
+{ind}Merci.
+{clr}{wait}{end}
+
+@32
+{name:11}Homme timide{name:1}
+{end}
+
+@33
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@34
+{ind}Il paraît qu'elle fait du Wang Long, ici, depuis peu.
+{ind}Et qu'elle voit juste, ça se dit déjà.
+{ind}Alors je suis venu... mais j'ai le trac, quand même.
+{clr}{wait}{end}
+
+@35
+{name:11}Homme timide{name:1}
+{end}
+
+@36
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@37
+{ind}Cette voyante, elle fait vraiment de tout.
+{ind}Maintenant, elle a lancé les tests d'affinités.
+{ind}Mais une bonne affinité avec un homme, ça m'attriste.
+{clr}{wait}{end}
+
+@38
+{name:11}Homme timide{name:1}
+{end}
+
+@39
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@40
+{ind}Ici, les tests d'affinités sont réputés fiables.
+{ind}Si on a une bonne affinité avec le patron,
+{ind}il fait vraiment des réductions.
+{clr}{wait}{end}
+
+@41
+{name:11}Homme timide{name:1}
+{end}
+
+@42
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@43
+{ind}Mais bon,
+{ind}une bonne affinité, ça veut pas dire
+{ind}qu'on aura forcément quelque chose en retour.
+{clr}{wait}{end}
+
+@44
+{name:11}Homme timide{name:1}
+{end}
+
+@45
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@46
+{ind}Y a des gens que les affinités laissent indifférents,
+{ind}et même s'ils les sentent,
+{ind}certains le montrent pas.
+{clr}{wait}{end}
+
+@47
+{name:11}Homme timide{name:1}
+{end}
+
+@48
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@49
+{ind}La voyante a gagné en puissance, on dirait.
+{ind}En quoi ? Dans les tests d'affinités.
+{ind}Elle trouve plus de gens compatibles, paraît-il.
+{clr}{wait}{end}
+
+@50
+{name:11}Homme timide{name:1}
+{end}
+
+@51
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@52
+{ind}Ceux qui ont vu sortir la dame de Satomi Tadashi...
+{ind}c'est le moment.
+{ind}Vous pourriez rencontrer quelqu'un d'inattendu.
+{clr}{wait}{end}
+
+@53
+{name:11}Homme timide{name:1}
+{end}
+
+@54
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@55
+{ind}Moi, je suis né en décembre,
+{ind}alors au Wang Long, je suis Dragon Pourpre.
+{ind}Le type très intuitif, paraît-il.
+{clr}{wait}{end}
+
+@56
+{name:11}Homme timide{name:1}
+{end}
+
+@57
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@58
+{ind}Le Wang Long viendrait du Feng shui.
+{ind}Le Feng shui, c'est... j'ai pas bien compris.
+{ind}Bah, tant que ça marche, peu importe.
+{clr}{wait}{end}
+
+@59
+{name:11}Homme timide{name:1}
+{end}
+
+@60
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@61
+{ind}J-J'ai pas fait la malédiction de JOKER.
+{ind}Enfin... j'ai eu envie, mais
+{ind}j'ai renoncé. J'ai bien fait.
+{clr}{wait}{end}
+
+@62
+{name:11}Homme timide{name:1}
+{end}
+
+@63
+{name:11}Yûta Ikenaka{name:1}
+{end}
+
+@64
+{ind}D'après le Feng shui,
+{ind}les veines de la terre sont comparées à des dragons.
+{ind}Et il y en aurait douze.
+{clr}{wait}{end}
+
+@65
+{name:11}Jeune homme{name:1}
+{ind}J'ai entendu la rumeur, et je suis venu :
+{ind}elle fait du Wang Long aussi, ici ?
+{ind}On peut changer de divination comme ça ?
+{clr}{wait}{end}
+
+@66
+{name:11}Jeune homme{name:1}
+{ind}Le Wang Long, c'était cette formule-là ?
+{ind}Ça me paraît différent...
+{ind}Elle dit juste « Wang Long », peut-être ?
+{clr}{wait}{end}
+
+@67
+{name:11}Jeune homme{name:1}
+{ind}Je l'ai vu !
+{ind}Quoi ? Un dirigeable, il volait !
+{ind}E-Enfin, un dirigeable, ça vole... bref...
+{clr}{wait}{end}
+
+@68
+{name:11}Jeune homme{name:1}
+{ind}Depuis cette émission, un pote panique.
+{ind}Il aurait fait la malédiction de JOKER sur un rival.
+{ind}Ça va pas le transformer en JOKER, quand même.
+{clr}{wait}{end}
+
+@69
+{name:11}Jeune homme{name:1}
+{ind}Merde. Un pote s'est fait arrêter par la police.
+{ind}Flagrant délit de violences, paraît-il...
+{ind}Il était si calme, pourtant, pourquoi...
+{clr}{wait}{end}
+
+@70
+{name:11}Génie de Sumaru{name:1}
+{ind}Que désires-tu d'autre ?
+{ind}Parle sans crainte.
+{1107}{clr}{wait}{end}
+
+@71
+{name:11}Génie de Sumaru{name:1}
+{ind}Ici viennent ceux qui errent dans le dédale de la vie.
+{ind}J'éclaire leur sombre avenir et leur montre la voie.
+{ind}J'en suis la gardienne, le Génie de Sumaru.
+{1107}{clr}{wait}{end}
+
+@72
+{name:11}Génie de Sumaru{name:9}
+{ind}Voyante dont la voix rauque évoque une beauté.
+{ind}Moins juste, elle est moins populaire.
+{ind}On aurait vu sa silhouette en ville, la nuit...{name:1}
+{1107}{clr}{wait}{end}
+
+@73
+{name:11}Génie de Sumaru{name:1}
+{ind}Oh, c'est ta première visite ici ?
+{ind}Alors ouvre-moi ton cœur sans crainte.
+{ind}Ce cristal et ces cartes t'apporteront la lumière.
+{1107}{clr}{wait}{end}
+
+@74
+{name:11}Génie de Sumaru{name:1}
+{ind}Oh, la visiteuse de l'autre jour.
+{ind}En vérité, une rumeur venue de nulle part dit
+{ind}que je me suis mise au Wang Long.
+{1107}{clr}{wait}{end}
+
+@75
+{name:11}Génie de Sumaru{name:1}
+{ind}Je m'y suis donc pliée, faute de mieux,
+{ind}et mes prédictions sont devenues justes !!
+{ind}C'est la volonté divine ! Trop de chance !!
+{1107}{clr}{wait}{end}
+
+@76
+{name:11}Génie de Sumaru{name:1}
+{ind}Désormais, toutes mes réponses deviendront réalité !
+{ind}Allons, cette fois, tout ira bien.
+{ind}Ouvre-moi ton cœur sans crainte.
+{1107}{clr}{wait}{end}
+
+@77
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm...
+{ind}Je faisais aussi les tests d'affinités ?
+{ind}Non... il me semble que oui, peut-être...
+{1107}{clr}{wait}{end}
+
+@78
+{name:11}Génie de Sumaru{name:1}
+{ind}B-Bah, il faut tout essayer.
+{ind}C'est ainsi que j'ai commencé le Wang Long.
+{ind}Bien, reprenons...
+{1107}{clr}{wait}{end}
+
+@79
+{name:11}Génie de Sumaru{name:1}
+{ind}J'ai lancé les tests d'affinités.
+{ind}Si tu le souhaites, je ferai apparaître dans ce cristal
+{ind}la personne qui s'accorde parfaitement avec toi.
+{1107}{clr}{wait}{end}
+
+@80
+{name:11}Génie de Sumaru{name:1}
+{ind}Ces temps-ci, de drôles de rumeurs courent sur moi.
+{ind}Cette fois, j'aurais gagné en puissance...
+{ind}Gagné en puissance... que dois-je faire, au juste ?
+{1107}{clr}{wait}{end}
+
+@81
+{name:11}Génie de Sumaru{name:1}
+{ind}Bah... rien n'est impossible...
+{ind}Ce fut pareil pour le Wang Long.
+{ind}Il ne reste qu'à faire front.
+{1107}{clr}{wait}{end}
+
+@82
+{name:11}Génie de Sumaru{name:1}
+{ind}Mes tests d'affinités ont porté leurs fruits, et
+{ind}je perçois désormais bien plus d'affinités.
+{ind}Mieux vaut voir que d'entendre. Essaie donc.
+{1107}{clr}{wait}{end}
+
+@83
+{name:11}Génie de Sumaru{name:1}
+{ind}Sois la bienvenue.
+
+{1107}{clr}{wait}{end}
+
+@84
+{name:11}Génie de Sumaru{name:1}
+{ind}Pour quelle raison viens-tu me trouver ?
+{1208}{0004}Prédiction
+Parler au Génie de Sumaru
+Rien
+Sortir
+{1109}{wait}{end}
+
+@85
+{name:11}Génie de Sumaru{name:1}
+{ind}De quoi veux-tu discuter ?
+{1208}{0003}Bavarder
+{162a}{0003}{0624}{0620}{06aa}{0000}La divination
+Rien
+{1109}{wait}{end}
+
+@86
+{name:11}Génie de Sumaru{name:1}
+{ind}Pour quelle raison viens-tu me trouver ?
+{1208}{0005}Prédiction
+Test d'affinités
+Parler au Génie de Sumaru
+Rien
+Sortir
+{1109}{wait}{end}
+
+@87
+{name:11}Génie de Sumaru{name:1}
+{ind}De quoi veux-tu discuter ?
+{1208}{0003}Bavarder
+{162a}{0003}{0624}{0620}{06aa}{0000}La divination
+Rien
+{1109}{wait}{end}
+
+@88
+{name:11}Génie de Sumaru{name:1}
+{ind}Que désires-tu d'autre ?
+{ind}Parle sans crainte.
+{1107}{clr}{wait}{end}
+
+@89
+{name:11}Génie de Sumaru{name:1}
+{ind}Marmonne... Désormais, ce serait le Wang Long ?
+{ind}On le dit bien plus fiable... marmonne.
+{ind}Et si je changeais de divination... marmonne.
+{1107}{clr}{wait}{end}
+
+@90
+{name:11}Génie de Sumaru{name:1}
+{ind}Quelle joie, mes prédictions sont justes à nouveau.
+{ind}Et si j'en profitais pour tenter une autre divination...
+{ind}Hmm... en matière de divination...
+{1107}{clr}{wait}{end}
+
+@91
+{name:11}Génie de Sumaru{name:1}
+{ind}...Trop de prédictions m'ont un peu fatiguée...
+{ind}L'incendie du musée des sciences... c'est déjà arrivé...
+{ind}N-Non, impossible. Reprends-toi.
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Génie de Sumaru{name:1}
+{ind}J'ai vu cette Wang Long Chizuru à la télé...
+{ind}Devrais-je m'habiller ainsi, moi aussi ?
+{ind}Changer juste la formule manque d'ambiance...
+{1107}{clr}{wait}{end}
+
+@93
+{name:11}Génie de Sumaru{name:1}
+{ind}Il y aurait des disparitions mystérieuses en ville.
+{ind}Rien de commun entre les victimes, prises au hasard.
+{ind}Toi qui es une faible jeune fille, prends garde.
+{1107}{clr}{wait}{end}
+
+@94
+{name:11}Génie de Sumaru{name:1}
+{ind}Pardonne-moi... depuis la mode du Wang Long,
+{ind}allez savoir pourquoi, mes prédictions
+{ind}ne se réalisent plus.
+{1107}{clr}{wait}{end}
+
+@95
+{name:11}Génie de Sumaru{name:1}
+{ind}Une voyante qui végète...
+{ind}Même les mouches ne viennent plus...
+{ind}Il faut faire quelque chose...
+{1107}{clr}{wait}{end}
+
+@96
+{name:11}Génie de Sumaru{name:1}
+{ind}Quand tu perdras ta voie,
+{ind}reviens quand tu veux.
+{1107}{clr}{wait}{end}
+
+@97
+{name:11}Génie de Sumaru{name:1}
+{ind}Au fait, mes tests d'affinités n'ont rien à voir avec
+{ind}les Contacts. Les commandes ne changent pas.
+{ind}Ne te méprends pas.
+{1107}{clr}{wait}{end}
+
+@98
+{name:11}Génie de Sumaru{name:1}
+{ind}Au fait, même plus puissants,
+{ind}mes tests d'affinités n'ont rien à voir avec
+{ind}les Contacts. Les commandes ne changent pas.
+{1107}{clr}{wait}{end}
+
+@99
+{name:11}Génie de Sumaru{name:1}
+{ind}Je vais donc te prédire l'avenir.
+{ind}Am am am... Royce Carol Premium...
+{ind}Cristal, montre-moi l'avenir de cette personne...
+{1107}{clr}{wait}{end}
+
+@100
+{name:11}Génie de Sumaru{name:1}
+{ind}...Quoi, en vérité, tu es un homme ?
+{ind}Tes habits, ta coiffure, tout n'est que camouflage,
+{ind}et par dépit, tu trompes les autres hommes...
+{1107}{clr}{wait}{end}
+
+@101
+{name:11}Génie de Sumaru{name:1}
+{ind}......
+{1107}{clr}{wait}{end}
+
+@102
+{name:11}Génie de Sumaru{name:1}
+{ind}......Ce n'est pas ça...
+{ind}Bien sûr que non...
+{1107}{clr}{wait}{end}
+
+@103
+{name:11}Génie de Sumaru{name:1}
+{ind}Je vois.
+{ind}Tu as deux enfants.
+{ind}L'un est plein d'énergie, en CP !!
+{1107}{clr}{wait}{end}
+
+@104
+{name:11}Génie de Sumaru{name:1}
+{ind}......
+{1107}{clr}{wait}{end}
+
+@105
+{name:11}Génie de Sumaru{name:1}
+{ind}......Tu n'en as pas...
+{ind}...Tu es célibataire, sûrement...
+{ind}......Je le savais, va...
+{1107}{clr}{wait}{end}
+
+@106
+{name:11}Génie de Sumaru{name:1}
+{ind}Je vois... tu viens d'un pays étranger ?
+{ind}L'Amérique... non, la France...
+{ind}Oui, tu es française !!
+{1107}{clr}{wait}{end}
+
+@107
+{name:11}Génie de Sumaru{name:1}
+{ind}......
+{1107}{clr}{wait}{end}
+
+@108
+{name:11}Génie de Sumaru{name:1}
+{ind}...Tu es japonaise.
+{ind}...Tu es japonaise, hein ? Évidemment.
+{ind}......Je le savais, va...
+{1107}{clr}{wait}{end}
+
+@109
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm, toi...
+{ind}Tu as des coussinets dans ton soutien-gorge !!
+{ind}Une fausse silhouette pour accaparer les regards...
+{1107}{clr}{wait}{end}
+
+@110
+{name:11}Génie de Sumaru{name:1}
+{ind}......
+{1107}{clr}{wait}{end}
+
+@111
+{name:11}Génie de Sumaru{name:1}
+{ind}J-Je plaisante.
+{ind}Ne le prends pas au sérieux.
+{ind}C-C'est du vrai... évidemment.
+{1107}{clr}{wait}{end}
+
+@112
+{name:11}Génie de Sumaru{name:1}
+{ind}Oh... tu es enseignante de métier ?
+{ind}...Sans doute professeure d'anglais.
+{ind}C'est écrit sur ton visage.
+{1107}{clr}{wait}{end}
+
+@113
+{name:11}Génie de Sumaru{name:1}
+{ind}......
+{1107}{clr}{wait}{end}
+
+@114
+{name:11}Génie de Sumaru{name:1}
+{ind}...Non ? ...Je me suis trompée ?
+{ind}...Hein ? Journaliste de magazine...
+{ind}Ha ha... rien à voir...
+{1107}{clr}{wait}{end}
+
+@115
+{name:11}Génie de Sumaru{name:1}
+{ind}Fort bien.
+{ind}Il m'en coûtera \3000...
+{1107}{clr}{wait}{end}
+
+@116
+{name:11}Génie de Sumaru{name:1}
+{ind}Cela te convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@117
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm... mais il te manque de l'argent.
+{ind}La lumière d'Amida a un prix, l'enfer aussi.
+{ind}Reviens plus tard.
+{1107}{clr}{wait}{end}
+
+@118
+{name:11}Génie de Sumaru{name:1}
+{ind}Attends. Tu subis encore le sortilège
+{ind}du {end}
+
+@119
+Dragon de Lumière{end}
+
+@120
+Dragon Noir{end}
+
+@121
+Dragon Jaune{end}
+
+@122
+Dragon Bleu{end}
+
+@123
+Dragon Rouge{end}
+
+@124
+Dragon d'Argent{end}
+
+@125
+ qui pèse sur toi.
+{ind}Reviens quand tu te seras retrouvée.
+{1107}{clr}{wait}{end}
+
+@126
+{name:11}Génie de Sumaru{name:1}
+{ind}Commençons...
+{ind}Wang Long, Wang Long, Wang Looong !!
+{end}
+
+@127
+{ind}Looong, Looooooong !!!
+{1107}{clr}{wait}{end}
+
+@128
+{name:11}Génie de Sumaru{name:1}
+{ind}Oh... un souffle éclatant... le Dragon de Lumière...
+{ind}Tu vas un temps acquérir beaucoup d'expérience,
+{ind}mais ta fortune baisse. Sois économe.
+{1107}{clr}{wait}{end}
+
+@129
+{name:11}Génie de Sumaru{name:1}
+{ind}Oh... une présence noire sous terre... le Dragon Noir...
+{ind}Tu seras un temps à l'aise côté argent,
+{ind}mais tu gagneras peu d'expérience. Sois prudente.
+{1107}{clr}{wait}{end}
+
+@130
+{name:11}Génie de Sumaru{name:1}
+{ind}Oh... ce dragon si vif... le Dragon Jaune...
+{ind}Tu auras un temps de la chance, encore et encore.
+{ind}C'est le moment de tenter les jeux d'argent.
+{1107}{clr}{wait}{end}
+
+@131
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm... un flux paisible... le Dragon Bleu...
+{ind}Tu verras un temps les autres sous un autre jour.
+{ind}Les timides deviendront hardis : tout s'inversera.
+{1107}{clr}{wait}{end}
+
+@132
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm... un torrent de passion... le Dragon Rouge...
+{ind}Toi et tes amis serez un temps surexcités,
+{ind}et pousserez des cris de joie après la victoire.
+{1107}{clr}{wait}{end}
+
+@133
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm... un éclat blanc sincère... le Dragon d'Argent...
+{ind}Tu auras un temps du mal à t'exprimer,
+{ind}et tes négociations seront ardues.
+{1107}{clr}{wait}{end}
+
+@134
+{name:11}Génie de Sumaru{name:1}
+{ind}Bien... Désires-tu autre chose ?
+{ind}Parle sans crainte.
+{1208}{0004}Prédiction
+Parler au Génie de Sumaru
+Rien
+Sortir
+{1109}{wait}{end}
+
+@135
+{name:11}Génie de Sumaru{name:1}
+{ind}De quoi veux-tu discuter ?
+{1208}{0003}Bavarder
+{162a}{0003}{0624}{0620}{06aa}{0000}La divination
+Rien
+{1109}{wait}{end}
+
+@136
+{name:11}Génie de Sumaru{name:1}
+{ind}Pour quelle raison viens-tu me trouver ?
+{1208}{0005}Prédiction
+Test d'affinités
+Parler au Génie de Sumaru
+Rien
+Sortir
+{1109}{wait}{end}
+
+@137
+{name:11}Génie de Sumaru{name:1}
+{ind}De quoi veux-tu discuter ?
+{1208}{0003}Bavarder
+{162a}{0003}{0624}{0620}{06aa}{0000}La divination
+Rien
+{1109}{wait}{end}
+
+@138
+{name:11}Génie de Sumaru{name:1}
+{ind}Fort bien.
+{ind}Il m'en coûtera \5000...
+{1107}{clr}{wait}{end}
+
+@139
+{name:11}Génie de Sumaru{name:1}
+{ind}Cela te convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@140
+{name:11}Génie de Sumaru{name:1}
+{ind}Hmm... mais il te manque de l'argent.
+{ind}La lumière d'Amida a un prix, l'enfer aussi.
+{ind}Reviens plus tard.
+{1107}{clr}{wait}{end}
+
+@141
+Choisis
+{1208}{0005}{name:5}Wang Long{name:1}
+{name:7}Affinités{name:1}
+{name:9}Puissance+{name:1}
+{name:13}Argent{name:1}
+{name:3}Fin{name:1}
+{1109}{wait}{end}
+
+@142
+{name:11}Génie de Sumaru{name:1}
+{ind}De quoi veux-tu discuter ?
+{1208}{0003}La divination
+{1428}{0001}{0620}{0000}Les tests d'affinités
+Rien
+{1109}{wait}{end}
+
+@143
+{name:11}Génie de Sumaru{name:1}
+{ind}Je vais donc t'expliquer ce que je fais ici.
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}Demande une « Prédiction », et
+{ind}j'entreverrai ton avenir.
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}La prédiction peut t'annoncer
+{ind}bonne ou mauvaise fortune.
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}Je ne pourrai sonder ton avenir à nouveau
+{ind}qu'une fois l'effet de la précédente dissipé.
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}Le choix t'appartient. Et je ne réponds
+{ind}pas des visions que je vois.
+{clr}{wait}{end}
+
+@144
+{name:11}Génie de Sumaru{name:1}
+{ind}Je vais t'expliquer les tests d'affinités.
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}Demande un « Test d'affinités », et
+{ind}je te poserai des questions. Selon tes réponses,
+{ind}je t'associerai à une personne compatible.
+{clr}{wait}{name:11}Génie de Sumaru{name:1}
+{ind}Cette personne pourrait mieux réagir
+{ind}la prochaine fois que tu la rencontreras.
+{clr}{wait}{end}

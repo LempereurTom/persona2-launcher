@@ -1,0 +1,196 @@
+# E0121 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Dieu sans visage{name:1}
+{ind}Hé hé... Restons-en là pour le divertissement.
+{ind}Allez, retournez vite au monde de l'éveil.
+{clr}{wait}{name:11}Dieu sans visage{name:1}
+{ind}Bientôt, ce n'est plus mon avatar,
+{ind}mais moi-même qui vous affronterai.
+{clr}{wait}{end}
+
+@1
+{name:11}Dieu sans visage{name:1}
+{ind}Je vous attends.
+{ind}Je vous attends...
+{1107}{clr}{wait}{end}
+
+@2
+{name:9}Le puissant messager disparut, laissant
+le Trapézoèdre de l'Émotion
+de Randolph Carter.{name:1}
+{1107}{clr}{wait}{end}
+
+@3
+{name:9}Maya et les autres se retournèrent.
+{1121} étranglait Shiori.{name:1}
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Guuuuuuuh !
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Shiori{name:1}
+{ind}Pardon... ne...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}{1121}, arrête !!
+{1107}{clr}{wait}{end}
+
+@7
+{name:9}Katsuya ceintura {1121} par-derrière.{name:1}
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Hein... !?
+{1107}{clr}{wait}{end}
+
+@9
+{name:9}Quand {1121} revint à lui et lâcha prise,
+Shiori redevint le Trapézoèdre du Reflet,
+d'un éclat noir, et roula aux pieds
+de {1121}.{name:1}
+{1107}{clr}{wait}{end}
+
+@10
+{name:9}{1121} se jeta sur le Trapézoèdre du Reflet,
+le serra contre lui et se recroquevilla.{name:1}
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}Gh... !
+{ind}Uuuuuh...
+{ind}Pardon... Shiori... pardon...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Lieutenant-général Zula{name:1}
+{ind}...Heureusement, le Trapézoèdre ne s'est pas
+{ind}brisé. Vous avez sauvé le cœur de Shiori.
+{ind}Une victoire amère, mais remarquable...
+{1107}{clr}{wait}{end}
+
+@17
+{name:9}L'Ultime Portail s'ouvrit,
+et maître Chandraputra apparut.{name:1}
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ton fragment, prisonnier du Dieu sans visage,
+{ind}ces gens l'ont repris avec brio,
+{ind}Randolph Carter.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Randolph Carter...?
+{ind}Ce n'était pas votre disciple ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Randolph Carter{name:1}
+{ind}PARDONNEZ-MOI
+{ind}MON SILENCE.
+{clr}{wait}{name:11}Randolph Carter{name:1}
+{ind}JE NE VOULAIS PAS
+{ind}VOUS TROMPER...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Randolph Carter{name:1}
+{ind}JE NE VOULAIS PAS VOUS
+{ind}EFFRAYER EN VOUS MONTRANT
+{ind}CETTE APPARENCE.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Ulala{name:1}
+{ind}Oh...
+{ind}Alors, vous, en fait...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Randolph Carter{name:1}
+{ind}OUI. COMME LA FEMME
+{ind}QUE VOUS AVEZ SAUVÉE,
+{clr}{wait}{name:11}Randolph Carter{name:1}
+{ind}MON CORPS A ÉTÉ PRIS
+{ind}PAR UNE PERSONA.
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Dans le cas de Carter, c'est en explorant lui-même
+{ind}l'inconscient qu'il s'est attiré la colère
+{ind}du Chaos rampant.
+{clr}{wait}{end}
+
+@25
+{name:11}Lieutenant-général Zula{name:1}
+{ind}S'il a pu garder une conscience
+{ind}humaine sous cette forme, c'est
+{ind}grâce à sa seule force d'esprit.
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Randolph Carter{name:1}
+{ind}GRÂCE À VOUS,
+{ind}JE VAIS ENFIN POUVOIR
+{ind}REDEVENIR HUMAIN.
+{clr}{wait}{name:11}Randolph Carter{name:1}
+{ind}CE FUT SI LONG...
+{ind}MERCI INFINIMENT.
+{clr}{wait}{end}
+
+@27
+{name:11}Randolph Carter{name:1}
+{ind}À PRÉSENT, JE VAIS VOUS
+{ind}RENVOYER DANS
+{ind}LE MONDE DE L'ÉVEIL.
+{clr}{wait}{name:11}Randolph Carter{name:1}
+{ind}AVEC L'AIDE D'IGOR,
+{ind}VOUS POURREZ SANS DOUTE
+{clr}{wait}{name:11}Randolph Carter{name:1}
+{ind}RENDRE AUSSI À CETTE FEMME
+{ind}SA FORME D'ORIGINE.
+{1107}{clr}{wait}{end}
+
+@28
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{clr}{wait}{end}
+
+@29
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{clr}{wait}{end}
+
+@30
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}

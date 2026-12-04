@@ -1,0 +1,556 @@
+# E00e6 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}13/XX{ind}{ind}1 h 10{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}Yumezaki, club Zodiac{ind}{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}(13 h 37 plus tôt){ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}
+{end}
+
+@2
+{name:11}Jolie femme{name:1}
+{ind}Anna Yoshizaka ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Anna{name:1}
+{ind}...T'es qui, toi ?
+{1107}{clr}{wait}{end}
+
+@4
+Interrogée sur son nom sans prévenir, elle ne nia pas
+et me demanda au contraire qui j'étais :
+la preuve que c'était bien elle.
+{clr}{wait}{end}
+
+@5
+Le visage impassible, régulier mais sans expression
+pour mon âge, j'ouvris mon calepin
+et lui montrai ma carte.
+{clr}{wait}{end}
+
+@6
+Je n'aimais guère ma photo revêche, collée
+au-dessus de mon nom et de mon grade d'agente.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Jolie femme{name:1}
+{ind}Shiori Miyashiro, service des mineurs du
+{ind}commissariat de Kônan.
+{ind}Enchantée.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Anna{name:1}
+{ind}...Je suis juste venue utiliser les toilettes.
+{ind}J'allais justement partir.
+{1107}{clr}{wait}{end}
+
+@9
+Elle avait dû comprendre ce que signifiait,
+à cette heure, la venue d'une policière des mineurs
+plutôt que de la circulation, qu'elle connaissait.
+{clr}{wait}{end}
+
+@10
+Anna décolla son dos du mur auquel elle
+s'adossait et se dirigea vers la sortie
+en mentant avec aplomb.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Shiori{name:1}
+{ind}Je ne suis pas venue pour ça.
+{ind}Pas aujourd'hui, en tout cas.
+{ind}J'ai quelque chose à te demander.
+{1107}{clr}{wait}{end}
+
+@12
+Anna s'arrêta et se retourna par-dessus
+son épaule, le regard vide d'émotion.
+Elle avait compris sa méprise sur ma venue.
+{clr}{wait}{end}
+
+@13
+Sinon, quoi que je lui dise, elle serait
+sortie sans s'arrêter,
+pour ne pas causer d'ennuis au club.
+{clr}{wait}{end}
+
+@14
+Toute communauté a ses règles tacites.
+Sortie de l'école et du monde de l'athlétisme,
+elle s'était fait une place là où il ne fallait pas,
+et vivait déjà dans ce monde blasé.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Shiori{name:1}
+{ind}Daisuke Kaneda, le chauffard qui t'a renversée,
+{ind}a été libéré sous caution.
+{ind}Tu es au courant, non ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Anna{name:1}
+{ind}...Et alors ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Shiori{name:1}
+{ind}Il a été tué.
+{1107}{clr}{wait}{end}
+
+@18
+Pour la première fois, une émotion parut
+sur le visage d'Anna. Mais ses jolis sourcils,
+froncés de perplexité, retrouvèrent aussitôt
+leur masque, et elle souffla brièvement.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Anna{name:1}
+{ind}Alors t'es venue enquêter sur moi...
+{ind}Il est mort quand ?
+{1107}{clr}{wait}{end}
+
+@20
+Ce que demande la police dans ces cas-là,
+elle l'avait appris plus que de raison lors de l'affaire
+qui avait brisé sa carrière. Elle me devança
+en demandant l'heure présumée de la mort.
+{clr}{wait}{end}
+
+@21
+Elle avait du sang-froid, et l'esprit vif.
+{clr}{wait}{end}
+
+@22
+Elle avait sûrement un alibi.
+Je n'en doutais pas.
+{clr}{wait}Mais on peut tuer sans agir de ses mains.
+Dans cette ville, à présent...
+à Sumaru.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Shiori{name:1}
+{ind}Ce n'est pas ton alibi qui m'intéresse.
+{ind}De vrais enquêteurs viendront te le demander.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Moi, je veux savoir ce que c'est.
+{ind}Tu as déjà vu ça ?
+{1107}{clr}{wait}{end}
+
+@24
+Je sortis une carte noire imprimée de lettres
+blanches et la lui tendis.
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Anna{name:1}
+{ind}"C'EST tOn tOUr."
+{ind}...C'est quoi, ce truc ?
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Shiori{name:1}
+{ind}L'expéditeur, c'est le Joker.
+{clr}{wait}{end}
+
+@27
+{name:11}Shiori{name:1}
+{ind}Tu appelles ton propre numéro avec ton portable,
+{ind}et il tue celui que tu détestes : c'est le tueur
+{ind}en série des rumeurs.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Tu en as entendu parler, non ?
+{clr}{wait}{end}
+
+@28
+{name:11}Shiori{name:1}
+{ind}Kaneda avait reçu la même chez lui.
+{ind}Le Joker envoie consciencieusement des préavis.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Je ne pensais pas que ce serait aussi
+{ind}fidèle à la rumeur.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Anna{name:1}
+{ind}...Je vois.
+{ind}Tu crois que je lui ai demandé de le tuer.
+{ind}Désolée, mais je l'aurais plutôt fait moi-même.
+{1107}{clr}{wait}{end}
+
+@30
+Anna retourna la carte sans y penser, vit
+le nom du destinataire, et sa main tendue pour
+me la rendre s'arrêta.
+Deuxième expression de la journée.
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Shiori{name:1}
+{ind}Oui, elle m'est adressée.
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Anna{name:1}
+{ind}...T'as une idée de qui ?
+{ind}C'est une blague, à mon avis.
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Shiori{name:1}
+{ind}Avec mon métier, il y a sûrement des jeunes
+{ind}qui m'en veulent.
+{clr}{wait}{end}
+
+@34
+{name:11}Shiori{name:1}
+{ind}Mais c'est moi qui l'ai fait.
+{ind}J'ai appelé le Joker.
+{ind}Pour qu'il tue Shiori Miyashiro.
+{1107}{clr}{wait}{end}
+
+@35
+Sans voix, Anna ne retrouva pas son masque.
+Bien des hommes voudraient lui voir un autre air.
+{clr}{wait}Ceux qui se trémoussaient autour de nous
+auraient pu me féliciter.
+{clr}{wait}{end}
+
+@36
+Encore que ce n'était sûrement pas
+ce visage-là qu'ils voulaient voir.
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Shiori{name:1}
+{ind}Tu as déjà appelé ton propre numéro ?
+{ind}Normalement, c'est occupé et ça ne passe pas,
+{ind}mais là, ça a sonné.
+{clr}{wait}{end}
+
+@38
+{name:11}Shiori{name:1}
+{ind}Personne n'a parlé, mais comme le dit
+{ind}la rumeur, quelqu'un a bien décroché.
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Anna{name:1}
+{ind}...Pourquoi ton propre nom ?
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Shiori{name:1}
+{ind}Je ne pouvais pas essayer avec le nom d'un autre.
+{ind}Dis, et toi, comment ça s'est passé ?
+{clr}{wait}{end}
+
+@41
+{name:11}Shiori{name:1}
+{ind}Le Joker se contente de tuer ?
+{ind}Il ne réclame pas de contrepartie, de paiement ?
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Tu as échangé des mots avec lui,
+{ind}tu l'as vu ?
+{clr}{wait}{end}
+
+@42
+{name:11}Shiori{name:1}
+{ind}Ses cheveux, s'il ne les a pas coupés,
+{ind}c'est une crinière de lion en bataille, non ?
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Et il a la fin de la vingtaine...
+{ind}dans les 27, 28 ans, non ?
+{1107}{clr}{wait}{end}
+
+@43
+Devant mon flot de questions, Anna sembla
+se refermer de nouveau. L'œil froid, elle tendit
+son bras arrêté en chemin et me rendit la carte.
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Anna{name:1}
+{ind}...Si tu veux tant savoir, demande-lui.
+{ind}Si ce Joker existe vraiment,
+{ind}il viendra te tuer, non ?
+{clr}{wait}{end}
+
+@45
+{name:11}Anna{name:1}
+{ind}Désolée, t'as même apporté des accessoires,
+{ind}mais j'ai demandé à personne
+{ind}de tuer qui que ce soit.
+{1107}{clr}{wait}{end}
+
+@46
+Elle avait raison.
+Si le Joker était tel que le disait la rumeur,
+il viendrait de lui-même.
+Il suffisait d'attendre.
+{clr}{wait}{end}
+
+@47
+C'était bien mon intention au départ,
+quand j'avais donné mon nom à cette présence
+au bout du fil.
+{clr}{wait}{end}
+
+@48
+Si j'étais tout de même venue voir cette fille,
+c'était pour apaiser mon anxiété et mon impatience.
+{clr}{wait}{end}
+
+@49
+Les photos des victimes, vues à la cellule d'enquête
+commune sur les meurtres en série, me revinrent
+à l'esprit. Personne ne voudrait mourir
+de cette façon.
+{clr}{wait}{end}
+
+@50
+Si cette fille avait commandé un meurtre au Joker,
+j'obtiendrais peut-être une piste vers son identité.
+Je pourrais peut-être même l'arrêter
+avant qu'il ne fasse d'autres victimes.
+{clr}{wait}{end}
+
+@51
+Mais cela voulait dire que cette malheureuse
+serait accusée de coaction de meurtre,
+ou d'incitation.
+Par souci de moi-même, pressée de démasquer
+{clr}{wait}le Joker, je l'avais inconsciemment espéré.
+{clr}{wait}{end}
+
+@52
+Elle avait le droit de me mépriser.
+C'était indigne d'une policière des mineurs,
+dont la mission affichée est l'éducation
+saine de la jeunesse.
+{clr}{wait}{end}
+
+@53
+Pourtant, j'étais un peu soulagée.
+À voir ses réactions, cette fille était innocente.
+Ça valait la peine de la questionner
+sans détour, quitte à la fâcher.
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Shiori{name:1}
+{ind}Tu as raison...
+{ind}Pardon de t'avoir interrogée si durement.
+{ind}Je dois vérifier par moi-même.
+{1107}{clr}{wait}{end}
+
+@55
+Enquêter sur elle sans en avertir la cellule,
+indisposer une jeune fille qui était aussi
+une victime : je devais réparer cela.
+{clr}{wait}Même isolée, sans personne pour m'aider,
+je n'avais pas à devenir moi aussi
+une flic pourrie.
+Pour cela, il fallait démasquer et arrêter le Joker.
+{clr}{wait}{end}
+
+@56
+Ma décision prise, je m'approchai
+de l'employé à l'entrée, lui montrai
+ma carte de police et l'interpellai.
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}Shiori{name:1}
+{ind}Il y a un espace VIP au fond du club, non ?
+{ind}Il n'y a pas d'autre accès
+{ind}que cette porte-là ?
+{1107}{clr}{wait}{end}
+
+@58
+L'homme évita mon regard.
+Il savait que ça allait lui attirer des ennuis.
+{1107}{clr}{wait}{end}
+
+@59
+{name:11}Employé{name:1}
+{ind}Ben zut...
+{ind}Le patron a changé, le fond est en travaux.
+{ind}On s'en sert pas, y a personne, là-bas.
+{1107}{clr}{wait}{end}
+
+@60
+{name:11}Shiori{name:1}
+{ind}Parfait.
+{ind}Tu me le prêtes jusqu'au matin ? Donne-moi la clé.
+{1107}{clr}{wait}{end}
+
+@61
+{name:11}Employé{name:1}
+{ind}Hein ?
+{ind}B-ben, je suis qu'un extra, moi,
+{ind}je connais rien à ces trucs-là...
+{1107}{clr}{wait}{end}
+
+@62
+{name:11}Shiori{name:1}
+{ind}Ce club est déclaré comme
+{ind}établissement de danse, non ?
+{ind}Il est quelle heure ?
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Depuis quand tu sers de l'alcool tard ?
+{ind}Tu connais la loi sur les établissements
+{ind}de divertissement ?
+{clr}{wait}{end}
+
+@63
+{name:11}Shiori{name:1}
+{ind}Si tu ne la connais pas,
+{ind}on peut demander au service de la sécurité publique.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Toi aussi, tu aurais au moins un mois
+{ind}de congés forcés, mais ton nouveau patron
+{ind}ne serait pas content, non ?
+{1107}{clr}{wait}{end}
+
+@64
+Congés forcés : autrement dit, arrestation
+des responsables et fermeture administrative.
+{clr}{wait}Un lieu où les clients dansent debout
+doit légalement être déclaré comme
+établissement de divertissement.
+{clr}{wait}{end}
+
+@65
+Mais il ne peut alors ouvrir que jusqu'à minuit.
+Un club qui ferme à cette heure-là
+ne marche pas.
+Pour ouvrir jusqu'au matin, il faut
+{clr}{wait}se déclarer comme débit de boissons
+de nuit. Mais alors, les clients
+n'ont plus le droit de danser.
+{clr}{wait}{end}
+
+@66
+Les petits et moyens clubs, comme on dit,
+ne sont que tolérés.
+{clr}{wait}Légalement, leur activité
+reste dans une zone grise.
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Employé{name:1}
+{ind}B-bon, d'accord...
+{ind}Vous allez faire quoi, au juste ?
+{ind}Pas d'embrouilles, s'il vous plaît.
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Shiori{name:1}
+{ind}Merci.
+{ind}Je vais juste danser jusqu'au matin.
+{ind}Si je suis encore en vie.
+{1107}{clr}{wait}{end}
+
+@69
+Je pris les deux clés et lui tendis une carte
+portant mon numéro de portable.
+{clr}{wait}{end}
+
+@70
+Je la donne aux jeunes que j'interpelle,
+pour qu'ils m'appellent s'ils ont un souci.
+Bien sûr, pour éviter les abus,
+elle ne mentionne pas que je suis policière.
+{clr}{wait}{end}
+
+@71
+Puis je lui demandai poliment de m'appeler
+si quelqu'un d'autre que moi passait la porte VIP.
+{clr}{wait}J'ajoutai que si personne ne ressortait
+au matin, il devait aussi appeler le brigadier
+{tatsuya}, de la police judiciaire.
+{clr}{wait}{end}
+
+@72
+En insistant pour qu'il ne prévienne aucun
+autre policier. S'il appelait comme je le
+demandais, l'inspecteur {tatsuya} serait surpris.
+{clr}{wait}{end}
+
+@73
+Nous n'avions presque jamais parlé.
+Mais lui ne me connaissait pas : moi, si.
+{1107}{clr}{wait}{end}
+
+@74
+{name:11}Anna{name:1}
+{ind}Tu vas faire quoi ?
+{1107}{clr}{wait}{end}
+
+@75
+{name:11}Shiori{name:1}
+{ind}Jusqu'ici, les victimes ont été visées
+{ind}quand elles étaient seules.
+{clr}{wait}{end}
+
+@76
+{name:11}Shiori{name:1}
+{ind}Au fond de ce club, c'est l'idéal
+{ind}pour être seule.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Et il n'y a qu'une entrée : si quelqu'un d'autre
+{ind}que moi la franchit, ce sera le Joker.
+{1107}{clr}{wait}{end}
+
+@77
+{name:11}Anna{name:1}
+{ind}C'est du sérieux... cette carte ?
+{1107}{clr}{wait}{end}
+
+@78
+{name:11}Shiori{name:1}
+{ind}Toi, rentre vite chez toi.
+{ind}Les adultes ne sont pas tous compréhensifs,
+{ind}alors ne traîne pas trop la nuit.
+{clr}{wait}{end}
+
+@79
+{name:11}Shiori{name:1}
+{ind}Quoi qu'il arrive, ne viens surtout pas
+{ind}jeter un œil au fond.
+{1107}{clr}{wait}{end}
+
+@80
+{name:11}Anna{name:1}
+{ind}L'inspecteur {tatsuya} dont tu parlais...
+{1107}{clr}{wait}{end}
+
+@81
+{name:11}Shiori{name:1}
+{ind}Il viendra sûrement te voir aussi.
+{ind}Il enquête sur le 501... le Joker.
+{clr}{wait}{end}
+
+@82
+{name:11}Shiori{name:1}
+{ind}S'il vient, explique-lui ce que
+{ind}je t'ai demandé ce soir,
+{ind}et dis-lui que tu ne sais rien d'autre.
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Lui non plus ne croira pas que tu
+{ind}as fait appel au 501.
+{1107}{clr}{wait}{end}
+
+@83
+Sur ces mots, je franchis la porte de l'espace
+VIP et, par précaution, la verrouillai de l'intérieur.
+{clr}{wait}Pour le 501, une pièce close comme celle-ci
+ne devait poser aucun problème.
+{1107}{clr}{wait}{end}

@@ -1,0 +1,118 @@
+# E0073 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ginji{name:1}
+{ind}Mais qui êtes-vous !?
+{ind}Faites ça, et le Kegare vous possédera !
+{ind}Moi, je purifie les péchés de tout le monde...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Si ça effaçait les péchés, ce serait trop simple.
+{end}
+
+@2
+{ind}Cessez donc d'égarer les gens
+{ind}avec vos absurdités...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Tout à fait...
+{end}
+
+@4
+{ind}On a des tas de questions à te poser.
+{ind}Au lieu de cette machine, inquiète-toi pour toi...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ginji{name:1}
+{ind}Je ne dirai rien !?
+{end}
+
+@6
+{ind}C'est un abus ! Appelez mon avocat !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'il braille, celui-là...
+{end}
+
+@8
+{ind}Amano... montre-lui que ce truc
+{ind}sert strictement à rien...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ginji{name:1}
+{ind}Q-qu'est-ce que tu vas faire ?
+{end}
+
+@10
+{ind}A-arrête... {1205}{001e}ça va être terrible !
+{end}
+
+@11
+{ind}Arrêêête !!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ginji{name:1}
+{ind}Gyaaaah !
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Elly{name:1}
+{ind}What's !?
+{ind}C'est... vivant !?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nanjô{name:1}
+{ind}Absurde... Ça aurait une volonté !?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}C'est entré... dans son corps...
+{ind}Beuh !
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Hé, ça va !?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Joker Ginji{name:1}
+{ind}Je vous avais dit que ce serait terrible !
+{ind}Hyahahahaha !
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Elly{name:1}
+{ind}I got it... j'ai compris...
+{ind}Le Kegare, c'est le Joker lui-même...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Nanjô{name:1}
+{ind}Je vois...
+{ind}Le Kegare, péché humain matérialisé,
+{ind}n'est autre que le Joker...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Une Persona née du péché...
+{ind}Pas étonnant qu'elle gagne en puissance...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Rien à voir avec ce qu'on a vu jusqu'ici... Le voilà !
+{1107}{clr}{wait}{end}

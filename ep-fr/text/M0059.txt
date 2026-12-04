@@ -1,0 +1,129 @@
+# M0059 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Homme au sabre{name:1}
+{ind}Nuit tranquille... la ville dort...
+{ind}Dans cette maison... vivait jadis ma bien-aimée...
+{ind}Haa... mon cœur aussi est vide...... Tiens ?
+{clr}{wait}{end}
+
+@1
+{name:11}Homme au sabre{name:1}
+{ind}Qui êtes-vous... ?
+{ind}J'ignore qui vous êtes, mais...
+{ind}pourriez-vous me dire...
+{clr}{wait}{name:11}Homme au sabre{name:1}
+{ind}Où suis-je ?
+{ind}QUI... suis-je... ?
+{ind}Pourquoi ai-je ce sabre... ?
+{clr}{wait}{end}
+
+@2
+{name:11}Homme au sabre{name:1}
+{ind}...Je ne me souviens de rien...
+{ind}Je crois être venu ici pour une raison...
+{ind}Mais je ne me souviens de rien... pourquoi...
+{clr}{wait}{end}
+
+@3
+{name:11}Homme au sabre{name:1}
+{ind}Avec un déclic, la mémoire
+{ind}me reviendrait peut-être...
+{ind}...Ne pas avoir de souvenirs... c'est bien triste...
+{clr}{wait}{end}
+
+@4
+{name:11}Homme au sabre{name:1}
+{ind}Ça me revient un peu...
+{ind}J'avais quelque chose à faire ici.
+{ind}Mais quoi, au juste...
+{clr}{wait}{end}
+
+@5
+{name:11}Homme au sabre{name:1}
+{ind}Encore un peu...
+{ind}Encore un peu et je me souviendrai de tout...
+{ind}Et alors...
+{clr}{wait}{end}
+
+@6
+{ind}Montrer {name:9}{120e}{0000}{name:1} ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@7
+{name:11}Homme au sabre{name:1}
+{ind}Hm ? ...C'est...
+{ind}{name:9}{120e}{0000}{name:1} !?
+{ind}O-oui... c'est bien à moi...
+
+{clr}{wait}{end}
+
+@8
+{ind}Montrer {name:9}{120e}{0000}{name:1} ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@9
+{name:11}Homme au sabre{name:1}
+{ind}C-c'est... {name:9}{120e}{0000}{name:1} ?
+{ind}Je connais ça... c'est bien à moi...
+{ind}Ça me revient... ça me revient...
+{clr}{wait}{end}
+
+@10
+{ind}Montrer {name:9}{120e}{0000}{name:1} ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@11
+{name:11}Homme au sabre{name:1}
+{ind}...!?
+{ind}C... ce {name:9}{120e}{0000}{name:1}...
+{ind}C-c'est bien à moi... ça me revient...
+{clr}{wait}{end}
+
+@12
+{name:11}Homme au sabre{name:1}
+{ind}J-juste un peu, mais...
+{ind}quelque chose me revient...
+{ind}Ngh... nnngh...
+{clr}{wait}{end}
+
+@13
+{name:11}Homme au sabre{name:1}
+{ind}Mais qui suis-je...
+{ind}Je ne m'en souviens toujours pas...
+{ind}Qui suis-je... nnnngh...
+{clr}{wait}{end}
+
+@14
+{name:11}Homme au sabre{name:1}
+{ind}Nnnnngh...
+{ind}Gwoooooooh !!!!!
+{clr}{wait}{end}
+
+@15
+{name:11}Tatsuya Sudô{name:1}
+{ind}Hyahaaaaa !!!
+{ind}Je me souviens !! Je me souviens de tout !!
+{ind}De qui je suis, et de ce que je dois faire !!
+{clr}{wait}{end}
+
+@16
+{name:11}Tatsuya Sudô{name:1}
+{ind}Je les entends, les ondes !!
+{ind}Ondes ondes ondes ondes ondes ondes ondes !!
+{ind}Les ondes me disent...
+{clr}{wait}{end}
+
+@17
+{name:11}Tatsuya Sudô{name:1}
+{ind}De réduire ce monde en cendres.
+{ind}Hyaahahahahaa !!
+{ind}Je vais tout réduire en cendres ! Hyahaa !!
+{clr}{wait}{end}

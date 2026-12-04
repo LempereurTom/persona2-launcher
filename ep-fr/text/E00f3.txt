@@ -1,0 +1,364 @@
+# E00f3 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}02/XX{ind}16 h 36{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}Lunar Palace de Kônan, chez Shiori Miyashiro
+{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Je suis rentré...
+{1107}{clr}{wait}{end}
+
+@3
+Je savais que personne ne répondrait.
+À cette heure, Shiori-san était encore au travail.
+{clr}{wait}{end}
+
+@4
+Entrer chez quelqu'un sans rien dire me gênait,
+mais si je disais "pardon de déranger", elle se fâchait.
+{1107}{clr}{wait}{end}
+
+@5
+J'allai droit à la douche, et me douchai
+avec ma combinaison de moto.
+De toute façon, elle était gorgée d'eau de mer.
+Pour dessaler, c'était plus rapide.
+{clr}{wait}{end}
+
+@6
+Tatsuya Sudô était mort, mais je ne pensais pas
+que ça s'arrêterait là. Maya n'avait pas renoncé.
+Avec mon frère, Ulala-san et les autres,
+{clr}{wait}elle avait suivi ma trace et celle de Sudô,
+semblait-il.
+{clr}{wait}{end}
+
+@7
+Quand j'avais sauvé Yoshizaka à l'horloge du lycée,
+je lui avais donné l'emblème en lui disant de
+répandre la rumeur. J'avais espéré pouvoir les
+laisser un moment tranquilles... Naïf.{clr}{wait}{end}
+
+@8
+Plus je reculais, plus elle avançait avec le sourire,
+et finissait par s'installer d'office dans mon cœur.
+{clr}{wait}{end}
+
+@9
+Elle m'avait déjà eu comme ça autrefois. Ce simple
+avertissement n'avait fait qu'ajouter du charbon
+dans la locomotive.
+{clr}{wait}{end}
+
+@10
+Mais j'avais eu raison de surveiller Jun pendant
+ce temps.
+{clr}{wait}Sudô, après avoir voulu enlever Yoshizaka,
+chercherait forcément à faire de Jun le Joker
+du Parti du Masque. J'avais vu juste.
+{clr}{wait}{end}
+
+@11
+J'aurais voulu en finir avant que Sudô ne prenne Jun,
+mais l'apparition de Maya m'avait troublé.
+{clr}{wait}J'avais décidé de ne plus jamais avoir affaire
+à elle, et voilà qu'elle avait vu mon visage,
+avec Jun mêlé à tout ça...
+{clr}{wait}{end}
+
+@12
+Franchement, à ce rythme, il me faudrait au moins
+cinq corps pour protéger tout le monde.
+{clr}{wait}{end}
+
+@13
+"Il" avait sûrement déjà joué son coup suivant.
+Je n'avais sans doute pas dévié d'un millimètre
+des rails qu'"il" avait posés.
+{1107}{clr}{wait}{end}
+
+@14
+Je me déshabillai, rinçai le sel de ma peau,
+sortis de la salle de bains et enfilai le jean
+que Shiori-san m'avait acheté.
+{clr}{wait}J'aurais voulu faire sécher la combinaison
+à l'ombre ; faute de mieux, j'allumai
+le séchage de la salle de bains.
+{clr}{wait}{end}
+
+@15
+J'allai dans la chambre qu'elle me prêtait et
+me jetai sur le canapé-lit, seul meuble de la pièce.
+{clr}{wait}{end}
+
+@16
+À part ça, il n'y avait qu'une dizaine de cartons
+de Shiori-san, pas encore déballés, empilés dans
+un coin, et une commode pour mes vêtements.
+{clr}{wait}{end}
+
+@17
+D'ici, je pouvais vite rejoindre la maison de Maya
+en cas de besoin, et j'avais de quoi dormir.
+C'était amplement suffisant.
+{clr}{wait}{end}
+
+@18
+Mais pour ne pas mêler Shiori-san à tout ça,
+j'aurais dû partir sans rien dire, ce soir-là,
+au Zodiac.
+{clr}{wait}{end}
+
+@19
+Mais j'avais appris l'histoire de son frère.
+Je ne pouvais pas m'en aller sans un mot.
+Son frère avait été tué par Sudô à ma place.
+{1107}{clr}{wait}{end}
+
+@20
+Il avait été tué il y a dix ans, le jour même
+où, de l'autre côté, Maya et moi étions restés
+enfermés au sanctuaire Alaya.
+{clr}{wait}{end}
+
+@21
+De l'autre côté, Sudô avait mis le feu au sanctuaire
+où nous étions enfermés.
+{clr}{wait}J'avais trouvé sous le plancher un passage à peine
+assez grand pour un enfant ; en sortant pour sauver
+Maya, j'avais reçu un coup de couteau dans le dos.
+{clr}{wait}{end}
+
+@22
+Ma Persona s'était alors éveillée et avait brûlé
+le visage de Sudô. Croyant que c'était l'œuvre
+de Maya, Sudô s'était mis à la traquer
+avec acharnement.
+{clr}{wait}{end}
+
+@23
+Mais vaincus par "lui", pour recréer un monde
+où Maya serait en vie, nous avions modifié
+un point de l'histoire et effacé ces faits.
+{clr}{wait}{end}
+
+@24
+Ici, on ne s'est pas rencontrés il y a dix ans.
+Le coup de couteau de Sudô a été effacé lui aussi.
+{clr}{wait}{end}
+
+@25
+Son frère a été tué pour combler ce vide.
+{clr}{wait}{end}
+
+@26
+Je le sais. Un cadeau de "sa" part, pour me faire
+comprendre ce qu'il en coûte de changer l'histoire.
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Merde !
+{ind}Merde !!
+{1107}{clr}{wait}{end}
+
+@28
+Je m'arrachai les cheveux en me tordant.
+Je "le" haïssais à en devenir fou.
+{clr}{wait}Impardonnable. Je voulais le tuer. Je voulais mourir.
+Je plantai mes ongles dans la marque
+qu'"il" avait laissée sur ma main droite.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}!?
+{1107}{clr}{wait}{end}
+
+@30
+La sonnerie soudaine du téléphone me ramena à moi.
+Le message du répondeur m'avait semblé avoir
+la voix de Maya : je devais être à bout.
+{clr}{wait}{end}
+
+@31
+L'appel arrivait sur le fixe de la chambre
+de Shiori-san. Mais quelque chose clochait.
+L'interlocuteur ne parlait pas, ne raccrochait pas :
+il gardait le silence.
+{clr}{wait}{end}
+
+@32
+Je tendis l'oreille aux sons de la pièce voisine,
+par la porte entrouverte. Une minute s'écoula,
+peut-être. Soudain, une voix d'homme marmonna,
+avec hésitation.
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Voix inconnue{name:1}
+{ind}Nous savons qui vous avez appelé.
+{ind}Si vous entendez cet appel, contactez
+{ind}le brigadier {tatsuya}. Sans tarder...
+{1107}{clr}{wait}{end}
+
+@34
+Contacter mon frère ?
+Un message obscur.
+Le problème, c'était la personne qu'elle avait appelée.
+{clr}{wait}{end}
+
+@35
+Un appel...? J'eus un mauvais pressentiment.
+Je bondis, courus dans la chambre de Shiori-san
+et allumai la télé.
+{clr}{wait}{end}
+
+@36
+De l'autre côté, "il" avait rendu les rumeurs réelles,
+semé l'angoisse et poussé les gens à s'autodétruire.
+{clr}{wait}{end}
+
+@37
+S'il me jetait Sudô dans les pattes et jouait si
+ostensiblement avec la rumeur du Joker, c'est
+qu'il annonçait le même piège de ce côté-ci.
+{clr}{wait}Rumeurs et infos aideraient à deviner "son" jeu.
+{clr}{wait}{end}
+
+@38
+Après quelques changements de chaîne, je tombai
+sur une émission avec la voyante louche à la mode,
+celle de la divination Wang Long.
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Wang Long Chizuru (télé){name:1}
+{ind}La souillure appelle la souillure, et Joka fait
+{ind}accumuler les péchés... Plus les hommes pèchent,
+{ind}plus la souillure gagne en force.
+{clr}{wait}{end}
+
+@40
+{name:11}Wang Long Chizuru{name:1}
+{ind}On récolte ce qu'on sème... Ne vous laissez pas aller,
+{ind}par jalousie ou rancune, à la malédiction du Joker !
+{clr}{wait}{end}
+
+@41
+{name:11}Wang Long Chizuru{name:1}
+{ind}Sinon, Joka vous possédera, et celui qui
+{ind}aura lancé la malédiction deviendra
+{ind}lui-même un Joker.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}{1121}{name:1}
+{ind}Quoi...
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Présentateur (télé){name:1}
+{ind}Incroyable... !
+{ind}Le Joker ne désignerait donc pas
+{ind}une personne en particulier !?
+{1107}{clr}{wait}{end}
+
+@44
+Mon cœur battait à tout rompre, tous mes poils
+se hérissèrent.
+{clr}{wait}Dans ma tête tourbillonnaient mes souvenirs de
+l'autre côté et ce qui s'était passé ici ; je compris
+le sens du message et des dernières paroles
+de Tatsuya Sudô.
+{clr}{wait}{end}
+
+@45
+L'homme au téléphone savait que Shiori-san avait
+appelé le Joker, et ce que montrerait cette émission.
+{clr}{wait}{end}
+
+@46
+Et il l'avait avertie à demi-mot du danger
+qu'elle devienne elle-même un Joker.
+{clr}{wait}{end}
+
+@47
+J'ignorais qui c'était, mais il était en position
+de savoir tout ça. Pourtant, il ne pouvait pas
+y faire face lui-même. C'est pour ça qu'il disait
+de s'adresser à mon frère.
+{clr}{wait}{end}
+
+@48
+Shiori-san disait que certains, dans la police,
+cherchaient à égarer l'enquête sur le Joker et Sudô.
+Sans doute quelqu'un de la police qui, comme elle,
+{clr}{wait}savait qui ils étaient.
+{clr}{wait}{end}
+
+@49
+"La peur a été semée", "Le Joker ne meurt pas"...
+Sudô voulait dire que le Joker allait
+ainsi se propager et se multiplier.
+{clr}{wait}{end}
+
+@50
+Je me jetai sur le téléphone et composai
+le numéro de Shiori-san, que je connaissais par cœur.
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}{1121}{name:1}
+{ind}Réponds, je t'en prie... !
+{1107}{clr}{wait}{end}
+
+@52
+Le Joker attirait déjà l'attention de tous.
+Avec une émission pareille, la rumeur s'étendrait
+en un clin d'œil. Des Joker partout en ville :
+ce n'était qu'une question de temps.
+{clr}{wait}{end}
+
+@53
+Une personne sensée en rirait.
+Mais si une voyante réputée infaillible le dit ?
+{clr}{wait}Beaucoup en feraient une plaisanterie,
+ou un sujet de conversation, "et si c'était vrai".
+{clr}{wait}{end}
+
+@54
+De bouche à oreille, l'angoisse et la peur se
+répandent comme une épidémie, et finissent par
+remplacer la réalité.
+{clr}{wait}C'est ainsi que les malédictions lancées sans le savoir
+sont devenues une conviction commune, et ont
+détruit l'autre côté, comme "il" l'avait prévu.
+{clr}{wait}{end}
+
+@55
+La même chose était en train de se produire ici.
+En sacrifiant mes proches.
+{1107}{clr}{wait}{end}
+
+@56
+{name:11}{1121}{name:1}
+{ind}Merde !
+{1107}{clr}{wait}{end}
+
+@57
+Rien à faire, elle ne répond pas.
+{clr}{wait}{end}
+
+@58
+Même pas de répondeur : ça m'inquiétait.
+Je retournai dans ma chambre, saisis le sabre
+pris à Sudô au Zodiac et quittai l'appartement.
+{clr}{wait}{end}
+
+@59
+Il fallait la trouver avant qu'elle ne tue quelqu'un.
+{1107}{clr}{wait}{end}

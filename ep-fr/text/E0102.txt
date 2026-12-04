@@ -1,0 +1,86 @@
+# E0102 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Pilote du X-0{name:1}
+{ind}C-c'est ici, à ce qu'on m'a dit.
+{clr}{wait}{end}
+
+@1
+Je lui fis indiquer où était Shiori. Il s'arrêta
+devant une pièce qui semblait être un labo.
+Autant lui demander qui ils étaient,
+pendant que j'y étais.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Qui êtes-vous ?
+{ind}Qu'est-ce que vous faites ici ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Pilote du X-0{name:1}
+{ind}Tu es venu... sans le savoir ?
+{ind}Et toi, qui es-tu, au juste ?
+{clr}{wait}{end}
+
+@4
+J'armai le chien du pistolet sans un mot.
+{clr}{wait}{end}
+
+@5
+{name:11}Pilote du X-0{name:1}
+{ind}M-même si je te parlais du Nouvel Ordre,
+{ind}un gamin comme toi n'y comprendrait rien !
+{clr}{wait}{name:11}Pilote du X-0{name:1}
+{ind}Seuls les techniciens savent en détail
+{ind}ce qui se passe là-dedans.
+{clr}{wait}{name:11}Pilote du X-0{name:1}
+{ind}Shinjô mène toutes sortes d'expériences
+{ind}sur les sujets qu'on lui livre.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}C'est lui, le chef ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Pilote du X-0{name:1}
+{ind}Shinjô ne fait que diriger ce site.
+{ind}Hé, hé...
+{ind}Les vrais patrons feraient trembler le pays.
+{clr}{wait}{end}
+
+@8
+{name:11}Pilote du X-0{name:1}
+{ind}Tatsuzô Sudô... tu connais au moins ce nom.
+{ind}Un gamin comme toi ne peut rien contre lui.
+{clr}{wait}{name:11}Pilote du X-0{name:1}
+{ind}Le Nouvel Ordre va créer un monde nouveau,
+{ind}sans péché originel !
+{clr}{wait}{end}
+
+@9
+Tatsuzô Sudô... Le père de Tatsuya Sudô,
+celui qui avait piégé mon père.
+Il était encore ministre, si je me
+souvenais bien.
+{clr}{wait}{end}
+
+@10
+Pas étonnant qu'il manipule la police, la mafia,
+les médias et des installations comme celle-ci.
+{1107}{clr}{wait}{end}
+
+@11
+Aucun doute : Tatsuzô était le principal
+larbin de « lui ».
+{clr}{wait}{end}
+
+@12
+Je frappai la nuque du bavard avec la crosse
+pour qu'il n'ait plus à parler, puis
+j'entrai dans le labo.
+{1107}{clr}{wait}{end}

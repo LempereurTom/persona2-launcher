@@ -1,0 +1,73 @@
+# M004B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Au fait, le garçon du déjà-vu
+{ind}dont tu parlais, Maya...
+{ind}Il portait l'uniforme d'ici, non ?
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Une cravate bleue, ça veut dire terminale...
+{ind}T'as vu un garçon comme ça ?
+{ind}Il est peut-être déjà rentré.
+{clr}{wait}{end}
+
+@2
+{name:11}Lycéen sérieux{name:1}
+{ind}...Vue de l'extérieur, c'est peut-être une délinquante...
+{ind}Mais Anna n'est pas quelqu'un de mauvais.
+{end}
+
+@3
+{ind}Sans cet accident de la route...
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}...Je vois... Compris. Merci.
+{end}
+
+@5
+{ind}...Au fait, il y a un certain {1121}, ici ?
+{ind}Comment se comporte-t-il, ces temps-ci ?
+{clr}{wait}{end}
+
+@6
+{name:11}Lycéen sérieux{name:1}
+{ind}Hein ? {1121} ?
+{ind}Il a encore fait quelque chose ?
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}« Encore » !?
+{ind}N-non... ce n'est pas ça...
+{ind}Je vois...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Lycéen dégoûté{name:1}
+{ind}C'est un flic, lui, non ?
+{ind}{1121} a encore fait des siennes...
+{ind}Il retient jamais la leçon...
+{clr}{wait}{end}
+
+@9
+{name:11}Lycéenne réservée{name:1}
+{ind}{1121} ne vient plus au lycée, ces temps-ci.
+{end}
+
+@10
+{ind}Il séchait souvent les cours,
+{ind}mais il venait toujours au lycée.
+{clr}{wait}{end}
+
+@11
+{name:11}Lycéen serviable{name:1}
+{ind}Les salles de classe s'arrêtent au 2e étage.
+{ind}Au 3e, il n'y a que la grande horloge.
+{ind}Le gardien la nettoie toujours.
+{clr}{wait}{end}

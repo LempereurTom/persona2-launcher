@@ -1,0 +1,1085 @@
+# M002A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Alors JOKER, c'était ce type-là.
+{ind}Les tueurs existent vraiment. Je l'ai vu, j'y crois !
+{ind}...La malédiction de JOKER, c'est dangereux, non ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Le chef de l'agence, il est bizarre, non ?
+{ind}Un esprit vif qu'on soupçonnerait pas vu son allure,
+{ind}son apparence colle pas avec ce qu'il est, non ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Dis, Ma-ya, allons vite sauver Noriko.
+{ind}Faut se dépêcher... vite, vite !
+{ind}Faut pas qu'une fille si jeune devienne JOKER !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Baofu au Zodiac, il faisait peur, hein.
+{ind}Il a l'air d'avoir un passé inavouable,
+{ind}c'est à cause de ça, tu crois ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Une organisation maléfique menée par un ministre...
+{ind}Dans un vieux manga, l'organisation maléfique
+{ind}était en fait le gouvernement du pays !
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Dis, mon plan a marché, hein ?
+{ind}Quoi, Ma-ya ? ...C'est un regard admiratif ?
+{ind}Arrête, qu'est-ce que tu regardes !?
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Amano...
+{ind}Manipuler les rumeurs sur un commerce, ce n'est pas
+{ind}de l'entrave à l'activité commerciale ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Je dis ça, mais
+{ind}la jurisprudence n'a sûrement aucun cas pareil...
+{ind}Je sens les limites de la loi et les miennes...
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}...Il est mignon~ ce gros chat porte-bonheur.
+{ind}Quoi !? Mon allure ne colle pas avec moi ?
+{ind}C'est... bizarre d'aimer les chats ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Devenir JOKER par la malédiction de JOKER...
+{ind}C'est donc ce que Sudô a dit
+{ind}avant de mourir.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Poursuivre l'escroc pour ses autres délits ?
+{ind}Je ne compte pas fermer les yeux, mais les vies
+{ind}d'abord ! Bien sûr, ça attendra !
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Amano, Mlle Serizawa a raison.
+{ind}On ne doit pas la laisser commettre d'autres crimes !
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Dis, Baofu...
+{ind}Et si tu arrêtais enfin les cachotteries ?
+{ind}Si je peux t'aider, je n'hésiterai pas.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}L'influence de Sudô, ministre des Affaires étrangères,
+{ind}est grande. Mais je vais lui montrer que certains
+{ind}ne plient pas devant elle !
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Nous avons pu contacter Nanjo et Kirishima.
+{ind}Utiliser les rumeurs, je n'y aurais jamais pensé.
+{ind}L'imagination de Mlle Serizawa me surprend.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Y a des types pareils sur le Net aussi.
+{ind}Éloquents sur les forums et par mail, mais
+{ind}muets dans la vraie vie. ...C'est pas pareil, si ?
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Écoute, Amano ! On peut compter sur personne !
+{ind}La société, les amis : méfie-toi de tout le monde !
+{ind}On peut compter que sur soi-même... compris !?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}« JOKER ne meurt pas », hein...
+{ind}C'est vrai, même si ce salaud meurt, ça finira pas.
+{ind}Hmph, bien dit.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Hé hé, l'escroc a pris le parti de l'aplomb.
+{ind}Qu'est-ce qu'on fait, {tatsuya} ?
+{ind}On le cuisine à fond ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Même si c'est une fille mineure...
+{ind}même si c'est un meurtre indirect par la malédiction,
+{ind}une faute, ça se paie.
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}...J'ai rien à dire.
+{ind}Et puis, t'as pas de temps à perdre avec moi, si ?
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Les rumeurs noires collent à la peau
+{ind}de ce Tatsuzô Sudô.
+{ind}...Depuis toujours.
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Le plan de Serizawa, c'est une sacrée idée.
+{ind}Une tête normale y aurait pas pensé.
+{ind}...Mais ça marche vraiment ?
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Tiens, un visage familier.
+{ind}Tu ne devais pas aller à l'université... ?
+{ind}...Un petit boulot ? Ici ?
+{clr}{wait}{end}
+
+@25
+{name:11}Nanjo{name:1}
+{ind}Nous retrouver en manipulant les rumeurs...
+{ind}Quelle idée, ou plutôt...
+{ind}Qui se noie s'accroche à une paille, hein ?
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Oh ! Ça fait longtemps, Ms. Tamaki !
+{ind}Vous allez bien ?
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Si le Nouvel Ordre contrôle le Kotodama,
+{ind}il aurait pu empêcher notre Contact
+{ind}avec vous... Why ?
+{clr}{wait}{end}
+
+@28
+{name:11}Tamaki{name:1}
+{ind}Bonjour !
+{ind}Alors, qu'est-ce qui vous amène ?
+{clr}{wait}{end}
+
+@29
+{ind}Ah, bonjour~ !
+{ind}Tiens~ ? Mlle Amano, il vous est arrivé un truc ?
+{ind}...Parce que vous êtes devenue super jolie !
+{clr}{wait}{end}
+
+@30
+{name:11}Tamaki{name:1}
+{ind}Ha ha~ ? Ce serait pas...
+{ind}Je blague !! Hé hé.
+{clr}{wait}{end}
+
+@31
+{name:11}Tamaki{name:1}
+{ind}Maintenant, la rumeur sur les concours va
+{ind}se réaliser. Je m'occupe des participations.
+{ind}Vous êtes très occupés, non ?
+{clr}{wait}{end}
+
+@32
+{name:11}Tamaki{name:1}
+{ind}Alors, que voulez-vous faire ?
+{1208}{0004}Parler à Tamaki
+Participer au concours
+Le concours, c'est quoi ?
+Rien
+{1109}{wait}{end}
+
+@33
+{name:11}Tamaki{name:1}
+{ind}D'accord, vous voulez participer.
+{ind}Alors, Battle Master...{1205}{001e}
+{ind}Bzzzt !! Raté !
+{clr}{wait}{end}
+
+@34
+{name:11}Tamaki{name:1}
+{ind}Vous n'avez pas vérifié votre dernière
+{ind}participation, si ? Les lots arrivent à la
+{ind}rédaction de Kismet, allez voir d'abord.
+{clr}{wait}{end}
+
+@35
+{name:11}Tamaki{name:1}
+{end}
+
+@36
+{ind}D'accord, vous voulez participer.
+{end}
+
+@37
+{ind}Oh, encore une participation ?
+{end}
+
+@38
+{ind}Alors, Miracle...{1205}{001e}
+{ind}Bzzzt !! Raté !
+{clr}{wait}{end}
+
+@39
+{name:11}Tamaki{name:1}
+{ind}Vous n'avez pas vérifié votre dernière
+{ind}participation, si ? Les lots arrivent à la
+{ind}rédaction de Kismet, allez voir d'abord.
+{clr}{wait}{end}
+
+@40
+{name:11}Tamaki{name:1}
+{end}
+
+@41
+{ind}D'accord, vous voulez participer.
+{end}
+
+@42
+{ind}Oh, encore une participation ?
+{end}
+
+@43
+{ind}Alors, Fantasy World...{1205}{001e}
+{ind}Bzzzt !! Raté !
+{clr}{wait}{end}
+
+@44
+{name:11}Tamaki{name:1}
+{ind}Vous n'avez pas vérifié votre dernière
+{ind}participation, si ? Les lots arrivent à la
+{ind}rédaction de Kismet, allez voir d'abord.
+{clr}{wait}{end}
+
+@45
+{name:11}Tamaki{name:1}
+{ind}D'accord, vous voulez participer.
+{ind}Alors, Battle Master...{1205}{001e}
+{ind}Pour {120e}{0001} exemplaires, c'est ça ?
+{clr}{wait}{end}
+
+@46
+{name:11}Tamaki{name:1}
+{ind}Envoi à...
+{ind}la rédaction des Éditions Kismet... voilà.
+{clr}{wait}{end}
+
+@47
+{name:11}Tamaki{name:1}
+{end}
+
+@48
+{ind}D'accord, vous voulez participer.
+{end}
+
+@49
+{ind}Oh, encore une participation ?
+{end}
+
+@50
+{ind}Alors, Miracle...{1205}{001e}
+{ind}Pour {120e}{0002} exemplaires, c'est ça ?
+{clr}{wait}{end}
+
+@51
+{name:11}Tamaki{name:1}
+{ind}Envoi à...
+{ind}la rédaction des Éditions Kismet... voilà.
+{clr}{wait}{end}
+
+@52
+{name:11}Tamaki{name:1}
+{end}
+
+@53
+{ind}D'accord, vous voulez participer.
+{end}
+
+@54
+{ind}Oh, encore une participation ?
+{end}
+
+@55
+{ind}Alors, Fantasy World...{1205}{001e}
+{ind}Pour {120e}{0003} exemplaires, c'est ça ?
+{clr}{wait}{end}
+
+@56
+{name:11}Tamaki{name:1}
+{ind}Envoi à...
+{ind}la rédaction des Éditions Kismet... voilà.
+{clr}{wait}{end}
+
+@57
+{ind}Vous êtes sûre ?
+{1208}{0002}OK
+Finalement, non
+{1109}{wait}{end}
+
+@58
+{name:11}Tamaki{name:1}
+{ind}Bien reçu !
+{ind}J'envoie tout ça.
+{ind}J'espère que vous gagnerez quelque chose !
+{clr}{wait}{end}
+
+@59
+{name:11}Tamaki{name:1}
+{ind}Bien reçu ! J'envoie tout ça.
+{ind}Voyons, quoi d'autre...
+{clr}{wait}{end}
+
+@60
+{name:11}Tamaki{name:1}
+{ind}Bien reçu ! J'envoie tout ça.
+{ind}Voyons, quoi d'autre...
+{clr}{wait}{end}
+
+@61
+{name:11}Tamaki{name:1}
+{ind}Bien reçu !
+{ind}Revenez quand vous voudrez participer.
+{clr}{wait}{end}
+
+@62
+{name:11}Tamaki{name:1}
+{ind}Bien reçu !
+{ind}Dites-moi quand vous voudrez participer.
+{ind}Voyons, quoi d'autre...
+{clr}{wait}{end}
+
+@63
+{name:11}Tamaki{name:1}
+{ind}Bien reçu !
+{ind}Dites-moi quand vous voudrez participer.
+{ind}Voyons, quoi d'autre...
+{clr}{wait}{end}
+
+@64
+{name:11}Tamaki{name:1}
+{ind}OK !{1205}{001e}
+{ind}...Mais vous n'avez aucun magazine...
+{ind}Achetez-en chez Satomi Tadashi.
+{clr}{wait}{end}
+
+@65
+{name:11}Tamaki{name:1}
+{ind}...On dirait que c'est tout.
+{ind}J'espère que vous gagnerez quelque chose !
+{clr}{wait}{end}
+
+@66
+{name:11}Tamaki{name:1}
+{ind}Un concours, c'est un tirage au sort de lots.
+{ind}On achète le magazine, on participe, et avec
+{ind}un peu de chance, on gagne un objet !
+{clr}{wait}{end}
+
+@67
+{name:11}Tamaki{name:1}
+{ind}Achetez le magazine chez Satomi Tadashi,
+{ind}donnez-le-moi, je participe à votre place,
+{ind}et vous récupérez le lot chez Kismet.
+{clr}{wait}{end}
+
+@68
+{name:11}Tamaki{name:1}
+{ind}La règle !! Une participation à la fois.
+{ind}Pas de nouvelle avant le résultat de la
+{ind}précédente. ...Pourquoi ? Parce que !
+{clr}{wait}{end}
+
+@69
+{name:11}Tamaki{name:1}
+{ind}On peut envoyer jusqu'à 99 exemplaires.
+{ind}Plus on en envoie, plus on a de chances.
+{ind}Moi, je conseille 99 à chaque fois !
+{clr}{wait}{end}
+
+@70
+{name:11}Tamaki{name:1}
+{ind}Enfin, il faut du temps avant les résultats.
+{ind}Ça ne sert à rien d'attendre sans bouger.
+{ind}Allez plutôt explorer des donjons.
+{clr}{wait}{end}
+
+@71
+{name:11}Tamaki{name:1}
+{ind}Après, c'est de la patience et de la chance !
+{ind}Si vous ne perdez pas espoir, vous aurez
+{ind}peut-être un objet rare...
+{clr}{wait}{end}
+
+@72
+{name:11}Tamaki{name:1}
+{ind}Tiens~ ? Mlle Amano, il vous est arrivé un truc ?
+{ind}...Parce que vous êtes devenue super jolie !
+{clr}{wait}{end}
+
+@73
+{name:11}Tamaki{name:1}
+{ind}Ha ha~ ? Ce serait pas...
+{ind}Je blague !! Hé hé.
+{clr}{wait}{end}
+
+@74
+{name:11}Tamaki{name:1}
+{ind}Qui aurait cru que les rumeurs deviendraient réalité ?
+{ind}Mais de nos jours, plus rien n'étonne !!
+{ind}Suivre ces changements, c'est ça, la jeunesse.
+{clr}{wait}{end}
+
+@75
+{name:11}Tamaki{name:1}
+{ind}Il disait qu'un tueur le pourchassait,
+{ind}c'était JOKER, vous croyez ?
+{ind}...Qui aurait le temps de maudire un type pareil ?
+{clr}{wait}{end}
+
+@76
+{name:11}Tamaki{name:1}
+{ind}Ah, ne faites pas attention.
+{ind}Je parlais toute seule...
+{clr}{wait}{end}
+
+@77
+{name:11}Tamaki{name:1}
+{ind}Nous aussi, on fait plein de recherches,
+{ind}mais on n'a rien trouvé du tout.
+{ind}L'augmentation des disparitions y serait liée ?
+{clr}{wait}{end}
+
+@78
+{name:11}Tamaki{name:1}
+{ind}Le Nouvel Ordre ? Jamais entendu parler, mais
+{ind}il y a des gros bonnets de la finance, non ?
+{ind}Alors on devrait vite le démasquer.
+{clr}{wait}{end}
+
+@79
+{name:11}Tamaki{name:1}
+{ind}Tiens, c'est pas Nanjo ?
+{ind}Pourquoi tu es avec Mlle Amano ?
+{ind}...Hein, Elly aussi ? Ah bon, d'accord.
+{clr}{wait}{end}
+
+@80
+{name:11}Tamaki{name:1}
+{ind}Nanjo et Elly sont, comme moi,
+{ind}anciens élèves du lycée St. Hermelin.
+{ind}Ça fait plaisir de voir tout le monde en forme.
+{clr}{wait}{end}
+
+@81
+{name:11}Tamaki{name:1}
+{ind}Tiens, c'est pas Elly ?
+{ind}Pourquoi tu es avec Mlle Amano ?
+{ind}...Hein, Nanjo aussi ? Ah bon, d'accord.
+{clr}{wait}{end}
+
+@82
+{name:11}Tamaki{name:1}
+{ind}Elly et Nanjo sont, comme moi,
+{ind}anciens élèves du lycée St. Hermelin.
+{ind}Ça fait plaisir de voir tout le monde en forme.
+{clr}{wait}{end}
+
+@83
+{name:11}Tamaki{name:1}
+{ind}Si vous avez besoin, dites-le-moi.
+{ind}Je vous aiderai autant que je peux.
+{ind}{1205}{001e}...Seulement ce que je peux, hein ?
+{clr}{wait}{end}
+
+@84
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Je recommence... Enchantée, miaou.
+{ind}Je suis Nekomata, j'adore les rumeurs, miaou.
+{ind}Je collectionne celles que les humains ignorent.
+{clr}{wait}{end}
+
+@85
+{name:11}Nekomata{name:9}
+{ind}Démon allié de Tamaki, la Devil Summoner.
+{ind}Farceuse, et incapable de résister à l'argent.
+{ind}Elle connaît bien les rumeurs entre démons.{name:1}
+{clr}{wait}{end}
+
+@86
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Au fait...
+{ind}Qu'est-ce qui t'amène aujourd'hui, miaou ?
+{clr}{wait}{end}
+
+@87
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Miaou miaou, te revoilà, miaou !?
+{ind}Tu veux entendre mes histoires, miaou ?
+{ind}Mais {1205}{001e}frappe avant d'ouvrir, miaou !
+{clr}{wait}{end}
+
+@88
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Au fait...
+{ind}Qu'est-ce qui t'amène aujourd'hui, miaou ?
+{clr}{wait}{end}
+
+@89
+{ind}Qu'est-ce qui t'amène aujourd'hui, miaou ?
+{1208}{0003}Je veux entendre des rumeurs
+Je veux discuter
+Rien
+{1109}{wait}{end}
+
+@90
+{name:11}Colporteuse Nekomata{name:1}
+{ind}J'ai plus de rumeur à raconter, miaou...
+{ind}...Pardon, miaou.
+{clr}{wait}{end}
+
+@91
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Tu veux entendre une rumeur, miaou ?
+{ind}Voyons voir, miaou...
+{ind}Toi aussi, raconte-moi une rumeur, miaou !
+{clr}{wait}{end}
+
+@92
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Comment ça, je dois te dire une rumeur !
+{ind}Alors raconte-m'en une en échange, miaou !
+{ind}On échange nos infos, miaou !
+{clr}{wait}{end}
+
+@93
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Mes infos à moi sont spéciales, miaou.{067e}
+{ind}T'as une rumeur qui vaille autant, miaou ?
+{clr}{wait}{end}
+
+@94
+{name:11}Colporteuse Nekomata{name:1}
+{ind}C-c'est vrai, ça, miaou !?
+{ind}Je viens d'apprendre un truc énorme, miaou !
+{ind}...Promis, je te raconte la mienne, miaou.
+{clr}{wait}{end}
+
+@95
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Hé, y a une rumeur pareille sur cette personne ?
+{ind}Hmm, les humains sont marrants, miaou.
+{ind}Bon, à mon tour, miaou.{067e}
+{clr}{wait}{end}
+
+@96
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Celle-là, je l'entends souvent, miaou.
+{ind}Bon, pour aujourd'hui, je te la passe, miaou ?
+{clr}{wait}{end}
+
+@97
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Tu connais le démon {name:13}Trish{name:1}, miaou ?
+{ind}Paraît qu'elle {name:13}s'est repentie{name:1} !
+{ind}Moi, j'y crois pas du tout, miaou.
+{clr}{wait}{end}
+
+@98
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Tu connais la boutique {name:13}Kaori{name:1}, miaou ?
+{ind}Elle s'est {name:13}mise à l'aromathérapie{name:1} !
+{ind}Et ça marche ! Même les démons sont surpris !
+{clr}{wait}{end}
+
+@99
+{name:11}Colporteuse Nekomata{name:1}
+{ind}L'institut louche... c'est quoi, déjà ? Ah oui !
+{ind}Chez {name:13}Etheria{name:1}, il y a un tout
+{ind}{name:13}nouveau soin de beauté{name:1}. Les démons adorent !
+{clr}{wait}{end}
+
+@100
+{name:11}Colporteuse Nekomata{name:1}
+{ind}T'as déjà rencontré le démon {name:13}Trish{name:1}, miaou ?
+{ind}On dit qu'{name:13}elle vend des glaces dans
+{ind}les donjons{name:1}. Pour l'argent, sûrement, miaou.
+{clr}{wait}{end}
+
+@101
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Tu savais, miaou ? Tamaki-chan est
+{ind}en fait une Devil Summoner, miaou.
+{ind}Et moi, je suis son démon allié, miaou.
+{clr}{wait}{end}
+
+@102
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Le Joker maltraite les démons, miaou.
+{ind}C'est pour ça que je le déteste !!
+{ind}Pourvu qu'il n'y en ait pas d'autres, miaou.
+{clr}{wait}{end}
+
+@103
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Aaah !! Tu sais quoi, miaou !? Ton nouveau
+{ind}compagnon est un manieur de Persona, miaou !!
+{ind}...Quoi, tu le savais ? Pff, quelle déception.
+{clr}{wait}{end}
+
+@104
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Ces temps-ci, on néglige les démons, miaou.
+{ind}Dis, nous autres, tu nous vois comment ?
+{ind}...Avant, on était des "alliés", non ?
+{clr}{wait}{end}
+
+@105
+{name:11}Colporteuse Nekomata{name:1}
+{ind}À la prochaine, miaou.{067e}
+{clr}{wait}{end}
+
+@106
+{name:11}Makimura{name:1}
+{ind}Une agence de détectives ?
+{ind}Quoi, vous voulez enquêter sur mes conquêtes ?
+{ind}Vous cherchez d'autres délits, inspecteur ?
+{clr}{wait}{end}
+
+@107
+{name:11}Chef Todoroki{name:1}
+{ind}Te voilà...
+
+{clr}{wait}{end}
+
+@108
+{name:11}Chef Todoroki{name:1}
+{ind}Tiens, te voilà.
+{ind}...Qu'y a-t-il ? Un souci ?
+{ind}Bon, aujourd'hui, je vais t'aider, exceptionnellement.
+{clr}{wait}{end}
+
+@109
+{name:11}Chef Todoroki{name:1}
+{ind}Mais le tarif reste le même.
+{ind}...Bah, tout est une question d'état d'esprit.
+{clr}{wait}{end}
+
+@110
+{name:11}Chef Todoroki{name:1}
+{ind}Qu'est-ce qui t'amène
+{ind}aujourd'hui ?
+{1208}{0005}Répandre une rumeur
+Vérifier les rumeurs
+Parler au chef
+Annuler
+Quitter l'agence
+{1109}{wait}{end}
+
+@111
+{name:11}Chef Todoroki{name:1}
+{ind}Qu'est-ce que vous voulez savoir ?
+{1208}{0003}Faire la conversation
+Les rumeurs, comment ça marche
+{1428}{0001}{02ac}{0000}Éléments cachés
+{1109}{wait}{end}
+
+@112
+{name:11}Chef Todoroki{name:1}
+{ind}Autre chose ?
+{1208}{0005}Répandre une rumeur
+Vérifier les rumeurs
+Parler au chef
+Annuler
+Quitter l'agence
+{1109}{wait}{end}
+
+@113
+{name:11}Chef Todoroki{name:1}
+{ind}Qu'est-ce que vous voulez savoir ?
+{1208}{0003}Faire la conversation
+Les rumeurs, comment ça marche
+{1428}{0001}{02ac}{0000}Éléments cachés
+{1109}{wait}{end}
+
+@114
+{name:11}Chef Todoroki{name:1}
+{ind}Une rumeur ne se répand pas si facilement.
+{ind}La psychologie de ceux qui l'entendent
+{ind}et la répètent compte énormément.
+{clr}{wait}{end}
+
+@115
+{name:11}Chef Todoroki{name:1}
+{ind}Il y a dans cette ville des colporteurs de rumeurs.
+{ind}Leurs rumeurs à eux se répandent facilement,
+{ind}et pourraient bien se réaliser sans peine.
+{clr}{wait}{end}
+
+@116
+{name:11}Chef Todoroki{name:1}
+{ind}Ne te laisse pas mener par les apparences.
+{ind}Il y a forcément quelque chose derrière tout ça.
+{ind}Écoute, n'oublie jamais ça.
+{clr}{wait}{end}
+
+@117
+{name:11}Chef Todoroki{name:1}
+{ind}Si de plus en plus de gens deviennent JOKER,
+{ind}la ville devrait être bien plus agitée...
+{ind}Pourquoi ne le sent-on pas ?
+{clr}{wait}{end}
+
+@118
+{name:11}Chef Todoroki{name:1}
+{ind}Le Nouvel Ordre... l'organisation derrière l'affaire...
+{ind}Voilà qui est intéressant.
+{ind}Je vais peut-être fouiner un peu ?
+{clr}{wait}{end}
+
+@119
+{name:11}Chef Todoroki{name:1}
+{ind}Tamaki et tes compagnons se connaissaient...
+{ind}Le monde est petit. Quoique moi, je ne risque
+{ind}pas de croiser des gens pareils...
+{clr}{wait}{end}
+
+@120
+{name:11}Chef Todoroki{name:1}
+{ind}Je peux seulement manipuler les rumeurs.
+{ind}Pour le reste, c'est à vous de jouer.
+{ind}Allez... à la prochaine.
+{clr}{wait}{end}
+
+@121
+{name:11}Chef Todoroki{name:1}
+{ind}Les concours...
+{ind}Pour participer, demandez à Tamaki.
+{ind}Voyez ça avec elle.
+{clr}{wait}{end}
+
+@122
+{name:11}Maneki-neko{name:1}
+{ind}Ça faisait longtemps, miaou{067e}
+{ind}Cette fois, t'es adulte : 1000 \, miaou{067e}
+{clr}{wait}{end}
+
+@123
+{name:11}Maneki-neko{name:1}
+{ind}T'es adulte : mets 1000 \, miaou{067e}
+{clr}{wait}{end}
+
+@124
+{ind}Mets 1000 \ là-dedans, miaou{067e}
+{1208}{0002}Mettre
+Ne pas mettre
+{1109}{wait}{end}
+
+@125
+{name:11}Maneki-neko{name:1}
+{ind}Ah, t'as pas d'argent, miaou{067e}
+{ind}Qui ment vole un oeuf, miaou{067e}
+{ind}Reviens jamais, miaou{067e}
+{clr}{wait}{end}
+
+@126
+{name:11}Maneki-neko{name:1}
+{ind}Je suis ému, miaou{067e}{1205}{000f}
+{ind}Ça fait déjà 20 fois 1000 \, miaou{1205}{000f}
+{ind}J'attends la suite avec impatience, miaou{067e}
+{clr}{wait}{end}
+
+@127
+{name:11}Maneki-neko{name:1}
+{ind}Miaou miaou miaou{067e}{1205}{000f}
+{ind}Ça fait déjà 50 fois 1000 \, miaou{1205}{000f}
+{ind}Onee-san, t'es vraiment généreuse, miaou{067e}
+{clr}{wait}{end}
+
+@128
+{name:11}Maneki-neko{name:1}
+{ind}Incroyable ! Fantastique !{1205}{000f}
+{ind}Ça fait déjà 80 fois 1000 \, miaou{067e}{1205}{000f}
+{ind}T'as une idée derrière la tête, miaou ?
+{clr}{wait}{end}
+
+@129
+{name:11}Maneki-neko{name:1}
+{ind}Merci, miaou{067e}
+{clr}{wait}{end}
+
+@130
+{name:11}Maneki-neko{name:1}
+{ind}...{1205}{000f}Radine.
+{clr}{wait}{end}
+
+@131
+{name:11}Maneki-neko{name:1}
+{ind}L-le grand moment est arrivé, miaou...{1205}{000f}
+{ind}La 100e fois, à marquer d'une pierre blanche...{1205}{000f}
+{ind}J'ai amassé 100 000 \, miaou !
+{clr}{wait}{end}
+
+@132
+{name:11}Maneki-neko{name:1}
+{ind}Tout prendre sans rien rendre,
+{ind}ça me gêne un peu, miaou.{1205}{001e}
+{ind}Alors exceptionnellement... {1205}{000f}viens par ici, miaou !
+{clr}{wait}{end}
+
+@133
+{name:11}Maneki-neko{name:1}
+{ind}Par ici, par ici, miaou{067e}
+{clr}{wait}{end}
+
+@134
+{name:11}Maneki-neko{name:1}
+{ind}Tu comprends pas, miaou ?
+{ind}Par ici, par ici, miaou !!
+{clr}{wait}{end}
+
+@135
+{name:11}Colporteuse Nekomata{name:1}
+{ind}Enchantée...{1205}{001e} Miaou miaou !!
+{clr}{wait}{end}
+
+@136
+{name:11}Tamaki{name:1}
+{ind}Hé, qu'est-ce que tu fabriques !!
+{clr}{wait}{end}
+
+@137
+{name:11}Colporteuse Nekomata{name:1}
+{ind}T-{1205}{001e}Tamaki-chan !!
+{ind}P... pardon, miaou.
+{ind}Je m'ennuyais tellement... alors...
+{clr}{wait}{end}
+
+@138
+{name:11}Tamaki{name:1}
+{ind}Je suis désolée, Maya-san.
+{ind}Elle adore faire des farces, c'est pénible.
+{clr}{wait}{end}
+
+@139
+{name:11}Tamaki{name:1}
+{ind}Franchement !!
+{ind}Excuse-toi auprès de Maya-san, aussi !
+{ind}...Non mais vraiment.
+{clr}{wait}{end}
+
+@140
+{name:11}Colporteuse Nekomata{name:1}
+{ind}P-pardon, miaou...
+{ind}Pour me faire pardonner, je vais te dire
+{ind}ma rumeur la plus précieuse, miaou !
+{clr}{wait}{end}
+
+@141
+{name:11}Maneki-neko{name:1}
+{ind}Ça, ça s'ouvrira sûrement pas, miaou.
+{1107}{clr}{wait}{end}
+
+@142
+Rumeur du concours demandée
+Bit On !!
+{clr}{wait}{end}
+
+@143
+Magazine concours{ind}99{0003}0{0003}99
+{clr}{wait}{end}
+
+@144
+Magazine concours{ind}1{0003}50{0003}0
+Participation miracle possible
+{clr}{wait}{end}
+
+@145
+Compteur chat +49{03d2}{02e4}
+{clr}{wait}{end}
+
+@146
+Compteur chat
+encore +49{03d2}{02e4}
+{clr}{wait}{end}
+
+@147
+MBIT{ind}AIS{ind}19
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@148
+MBIT{ind}AIS{ind}25
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@149
+EBIT{ind}E0015
+Seven Sisters terminé{0213}{03ee}{02ab}{03e3}{00c4}{00c1}{00dd}
+Bit On !!
+{clr}{wait}{end}
+
+@150
+EBIT{ind}E0018
+Bar fini, 1re arrivée de Baofu{0229}{04e4}{02e4}
+Bit On !!
+{clr}{wait}{end}
+
+@151
+EBIT{ind}E0033
+{0000}Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@152
+EBIT{ind}E0037
+Commissariat{1132}accueil terminé
+Bit On !!
+{clr}{wait}{end}
+
+@153
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@154
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@155
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@156
+EBIT{ind}E0044
+{0000}Parc Aoba terminé
+Bit On !!
+{clr}{wait}{end}
+
+@157
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe{00e1}{00c1}{0095}{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@158
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@159
+{name:11}Chef Todoroki{name:1}
+{ind}Des explications sur les rumeurs ?
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Choisissez "Lancer une rumeur" et la rumeur
+{ind}voulue : je la répandrai dans tout Sumaru.
+{ind}C'est un service, alors ce sera payant.
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Les rumeurs, il faut les récolter auprès
+{ind}des colporteurs.
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Il y a des colporteurs partout à Sumaru.
+{ind}Cherchez un peu, vous les trouverez.
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}Pour revoir les rumeurs déjà lancées,
+{ind}utilisez "Vérifier les rumeurs".
+{clr}{wait}{name:11}Chef Todoroki{name:1}
+{ind}En plus de celles que j'ai lancées pour vous,
+{ind}vous y verrez celles qui courent chez les démons.
+{ind}...Voilà, c'est à peu près tout.
+{clr}{wait}{end}
+
+@160
+{name:11}Bibliothèque{name:1}
+{ind}{name:9}Une bibliothèque coulissante.
+{ind}On dirait qu'elle peut bouger...{name:1}
+{clr}{wait}{end}
+
+@161
+{name:11}Bibliothèque{name:1}
+{ind}{name:9}Une bibliothèque coulissante, mais elle ne bouge pas.{name:1}
+{clr}{wait}{end}
+
+@162
+{name:11}Bibliothèque{name:1}
+{ind}{name:9}Une bibliothèque coulissante, mais elle ne bouge pas.{name:1}
+{clr}{wait}{end}
+
+@163
+{name:11}Bibliothèque{name:1}
+{ind}{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@164
+{name:11}Chef Todoroki{name:1}
+{ind}Cette rumeur coûte {120e}{0000} \.
+{ind}Je m'en occupe ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@165
+{name:11}Chef Todoroki{name:1}
+{ind}Cette rumeur coûte {120e}{0000} \.
+{ind}Je m'en occupe ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@166
+{name:11}Chef Todoroki{name:1}
+{ind}Je ne sais pas comment celle-ci va tourner...
+{ind}Elle coûte {120e}{0000} \.
+{ind}Vous la voulez quand même ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@167
+{name:11}Chef Todoroki{name:1}
+{ind}Vous n'avez pas de quoi payer.{clr}{wait}{end}

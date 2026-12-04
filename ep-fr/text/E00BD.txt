@@ -1,0 +1,141 @@
+# E00BD - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Miki{name:1}
+{ind}Saga... -san...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Miki Asai{name:1}
+{ind}{name:9}Greffière du parquet, partenaire de Baofu.
+{ind}En enquêtant sur le "Tien Tao Lien" il y a 5 ans,
+{ind}elle a été tuée par Yung Pao à Taïwan.{name:1}
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Miki... !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}C'est elle... Miki-san...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Odysseus inversé{name:1}
+{ind}Kaoru Saga... JE SUIS TOI...
+{end}
+
+@5
+{ind}CE QUI EST À TOI EST À MOI...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Miki{name:1}
+{ind}Ugh... !
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Arrête !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Odysseus inversé{name:1}
+{ind}LA COLÈRE QUI COUVE EN TOI...
+{ind}CONTRE QUI EST-ELLE DIRIGÉE... DIS-LE...
+{end}
+
+@9
+{ind}SINON, CETTE FEMME VA SE BRISER...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Espèce de...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Miki{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Espèce de salaaaaaaud !!
+{1107}{clr}{wait}{end}
+
+@13
+{ind}Espèce de salaaaaaaud !!
+{1208}{0002}Non ! Il ne faut pas l'attaquer !!
+.........
+{1109}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}...C'est moi !!
+{end}
+
+@15
+{ind}Ni Tatsuzô, ni Yung Pao, ni vous autres... !!{1205}{001e}
+{end}
+
+@16
+{ind}Celui que je pardonne pas... {1205}{001e}c'est moi !!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Pardon... Miki...{1205}{001e}
+{end}
+
+@18
+{ind}À l'époque... j'étais un gamin prétentieux...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Je croyais que rien m'était impossible...
+{ind}J'ai foncé, je t'ai entraînée, et t'es morte...
+{end}
+
+@20
+{ind}Et moi... je m'en suis sorti, tranquille...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}C'est pas la Persona... ni la loi impuissante...
+{end}
+
+@22
+{ind}Je pensais qu'à moi...
+{ind}C'est moi qui étais impuissant...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Miki{name:1}
+{ind}Ne te le reproche pas autant...{1205}{001e}
+{end}
+
+@24
+{ind}Je t'ai aidé... et j'ai aimé ça...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Miki{name:1}
+{ind}Tu regardais toujours droit devant...
+{ind}Tu ne doutais jamais d'avoir raison...
+{end}
+
+@26
+{ind}Moi, cet homme-là, je...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Baofu{name:1}
+{ind}Kh...
+{ind}C'était... donc ça...
+{1107}{clr}{wait}{end}

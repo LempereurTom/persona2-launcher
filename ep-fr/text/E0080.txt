@@ -1,0 +1,61 @@
+# E0080 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}On dirait une carte des fonds marins...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}On dirait...
+{ind}Elles sont où, les ruines sous-marines ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}À peu près là où se tient Amano.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Faut pas traîner... On se dépêche.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Cette sorte d'autel... ça ne t'intrigue pas ?
+{ind}Qui pouvait bien être dedans... ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}C'est ici qu'ils manigançaient leurs coups...
+{ind}Attends-moi... Tatsuzô...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Maya, tu te souviens de la soirée de rencontres ?
+{ind}C'était une soirée sur un bateau...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Un bateau, d'accord, mais monter sur un bateau
+{ind}pareil, j'y aurais jamais pensé...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}Mêler technologie moderne et magie,
+{ind}c'est la spécialité du Nouvel Ordre.
+{ind}Quelle extravagance.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Elly{name:1}
+{ind}Ce mark sur le sol...
+{ind}On dirait un sign magique.
+{ind}Il ressemble au Signe des Anciens...
+{1107}{clr}{wait}{end}

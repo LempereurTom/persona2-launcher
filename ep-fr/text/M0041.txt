@@ -1,0 +1,795 @@
+# M0041 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Le monsieur étranger près de la fenêtre,
+{ind}il est louche, hein.
+{ind}On devrait pas prévenir {tatsuya} ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}...Il est pas là, en ce moment.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Baofu, il s'est passé un truc avec ce tueur ?
+{ind}Il veut rien dire sur son passé,
+{ind}alors on y comprend rien.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Baofu, il a foncé tête baissée pour sa partenaire.
+{ind}Et une partenaire femme ! Pour une femme, hein !?
+{ind}Ah~ là là.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}J'ignorais qu'il y avait un tel endroit sous la mer.
+{ind}L'Atlantide existe peut-être, finalement !
+{ind}{1205}{000f}...!! {1205}{001e}On a trouvé un trésor, là-bas !?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}{1121} aussi, il est pas causant~
+{ind}Pour un truc pareil, il aurait pu
+{ind}nous en parler quand il voulait.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Personne louche ne veut pas dire criminel.
+{ind}Les amateurs de rumeurs se réunissent ici,
+{ind}normal qu'un homme comme lui fasse jaser.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Une chance d'arrêter Tatsuzô Sudô...
+{ind}Est-ce vraiment ce que veut Baofu ?
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Les Forces d'autodéfense ont des armes pareilles...
+{ind}Et puis, faut-il de tels engins pour se défendre ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Mlle Amano, dépêchons-nous.
+{ind}...Je veux entendre ce que {1121} a à dire !
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Hahaha, pour Mlle Serizawa,
+{ind}les soucis de {1121} ne sont qu'« un truc pareil ».
+{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}La rumeur change les gens, ou l'inverse ?
+{ind}Dur à dire, mais pour cet étranger,
+{ind}ce sont les gens qui font la rumeur.
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'elle raconte, Serizawa ?
+{ind}Une partenaire, c'est une partenaire, non ?
+{ind}Rien de plus...{1205}{001e}Rien de moins.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Hé hé hé, Serizawa change pas...
+{ind}Mais le gamin a le regard perdu au loin...
+{ind}Lui, il saurait ce qu'est devenue l'Atlantide.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}{1121} a sa fierté, non ?
+{ind}Livrer son secret, c'est facile,
+{ind}mais il voulait pas se soulager comme ça... ?
+{clr}{wait}{end}
+
+@16
+{name:11}Nanjo{name:1}
+{ind}Ceux qui possèdent de grandes richesses
+{ind}sont souvent l'objet de soupçons infondés.
+{ind}...C'est inévitable, peut-être ?
+{clr}{wait}{end}
+
+@17
+{name:11}Nanjo{name:1}
+{ind}Mr. Baofu et Tatsuzô Sudô...
+{ind}J'ignore ce qui s'est passé entre eux,
+{ind}mais ce coup de fil était sans doute...
+{clr}{wait}{end}
+
+@18
+{name:11}Nanjo{name:1}
+{ind}Ce blindé humanoïde était déjà terminé...
+{ind}Puisque Matsuoka ne m'en a rien dit,
+{ind}il a dû être développé à l'étranger...
+{clr}{wait}{end}
+
+@19
+{name:11}Nanjo{name:1}
+{ind}Il a effectivement le regard lointain.
+{ind}...Voit-il quelque chose qui nous échappe ?
+{clr}{wait}{end}
+
+@20
+{name:11}Elly{name:1}
+{ind}Les êtres singuliers attirent l'admiration,
+{ind}mais aussi les regards méfiants.
+{ind}C'est de là que naissent les rumeurs.
+{clr}{wait}{end}
+
+@21
+{name:11}Elly{name:1}
+{ind}On dit que chacun a deux visages,
+{ind}mais chez Mr. Baofu, l'écart est immense...
+{ind}Cache-t-il une profonde tristesse ?
+{clr}{wait}{end}
+
+@22
+{name:11}Elly{name:1}
+{ind}Forces d'autodéfense, mafia taïwanaise, célébrités...
+{ind}Le Nouvel Ordre a le bras long.
+{ind}Quel est leur véritable but ?
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Il a effectivement le regard lointain.
+{ind}Voit-il quelque chose
+{ind}qui nous échappe ?
+{clr}{wait}{end}
+
+@24
+{name:11}{1121}{name:1}
+{ind}C'est dangereux, ici.
+{ind}...On n'a pas le temps de traîner.
+{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}Je suis venu pour changer le destin.
+{ind}...Je me bats pour ça, c'est tout.
+{clr}{wait}{end}
+
+@26
+{name:11}Amateur de rumeurs{name:1}
+{ind}Ça n'a peut-être aucun rapport, mais il y a eu
+{ind}beaucoup de cas de déjà-vu, ces temps-ci. D'ailleurs,
+{ind}moi aussi... C'est quoi, le Masked Circle ?
+{clr}{wait}{end}
+
+@27
+{name:11}Amateur de rumeurs{name:1}
+{ind}Tu crois qu'il y a vraiment des ruines sous la mer ?
+{ind}Avec la mode de l'histoire ancienne, ça débat ferme...
+{ind}L'inversion des pôles ? On s'en fiche.
+{clr}{wait}{end}
+
+@28
+{name:11}Amateur de rumeurs{name:1}
+{ind}Dis, il paraît que Narumi est dangereux...
+{ind}L'Ame-no-Torifune a été trouvé
+{ind}sur le chantier du métro.
+{clr}{wait}{end}
+
+@29
+{name:11}Amateur de rumeurs{name:1}
+{ind}Les séismes frappent Narumi,
+{ind}et un train passerait en plein dans les ruines.
+{ind}Fais gaffe.
+{clr}{wait}{end}
+
+@30
+{name:11}Amateur de rumeurs{name:1}
+{ind}D'après la rumeur, cet étranger serait
+{ind}un millionnaire collectionneur de cartes.
+{clr}{wait}{end}
+
+@31
+{name:11}Amateur de rumeurs{name:1}
+{ind}Et un ponte d'une société mystérieuse
+{ind}appelée « Démon »...
+{ind}Non, c'est pas une rumeur. C'est vrai !
+{clr}{wait}{end}
+
+@32
+{name:11}Salam Ladeen{name:1}
+{ind}Allah, jolie demoiselle !
+{ind}...Quoi ? Collection de cartes ?
+{ind}Pourquoi toi connaître mon passe-temps ?
+{clr}{wait}{end}
+
+@33
+{name:11}Salam Ladeen{name:1}
+{ind}Moi plus envie d'argent. Pas intéressé.
+{ind}Maintenant, seulement collection de cartes.
+{ind}...Au fait, quoi toi vouloir aujourd'hui ?
+{clr}{wait}{end}
+
+@34
+{name:11}Salam Ladeen{name:1}
+{ind}Ooh, jolie demoiselle !
+{ind}Toi revenue chez moi. Moi très contennnt.
+{ind}Alors, aujourd'hui, quoi ?
+{clr}{wait}{end}
+
+@35
+{name:11}Salam Ladeen{name:1}
+{ind}Alors, aujourd'hui, quoi ?
+{1208}{0004}{1428}{0000}{0001}{0000}Prendre une commande
+Parler
+{1428}{0000}{0001}{0000}Explications
+Rien
+{1109}{wait}{end}
+
+@36
+{name:11}Salam Ladeen{name:1}
+{ind}Alors, aujourd'hui, quoi ?
+{1208}{0004}{1428}{0000}{0001}{0000}Donner le plan
+Parler
+{1428}{0000}{0001}{0000}Explications
+Rien
+{1109}{wait}{end}
+
+@37
+{name:11}Salam Ladeen{name:1}
+{ind}Si toi accepter ma commande, moi donner
+{ind}plan vierge du lieu. Avec, quand toi entrer
+{ind}là-bas, toi voir plan pas comme d'habitude.
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Endroits pas encore parcourus sont gris.
+{ind}Toi marcher pour les effacer. Oublis, après
+{ind}c'est embêtant : alors fais bien attention.
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Tout effacé, plan fini ! Toi rapporter ici,
+{ind}et moi échanger contre bonne chose !
+{ind}Très, très bonne chose !
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Ah, et si toi plus pouvoir entrer là-bas,
+{ind}plan terminé. Rapporter plan pas fini...
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Moi échanger plans complets
+{ind}contre cartes spéciales.
+{clr}{wait}{end}
+
+@38
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Hein, ce plan, moi déjà l'avoir ?
+{ind}Moi vouloir plan d'un autre endroit.
+{clr}{wait}{end}
+
+@39
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Hein ? Parc Aoba ? Non merci.
+{ind}Un parc, ça a rien de rare, non ?
+{clr}{wait}{end}
+
+@40
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Bah, juste là-bas...
+{ind}Plan de là-bas... moi pas besoin.
+{clr}{wait}{end}
+
+@41
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Hein, sanctuaire ? Pas intéressé~
+{ind}Plan de là-bas... moi pas besoin.
+{clr}{wait}{end}
+
+@42
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Château de Sumaru ? N-Non merci.
+{ind}Fâcher le seigneur, c'est hara-kiri, non ?
+{clr}{wait}{end}
+
+@43
+{name:11}Salam Ladeen{name:1}
+{ind}...Moi lassé de l'argent. Pas intéressé.
+{ind}Maintenant, seul plaisir : collection de plans.
+{ind}Demoiselle, toi aller où, maintenant ?
+{clr}{wait}{end}
+
+@44
+{name:11}Salam Ladeen{name:1}
+{ind}...{1205}{000a}...{1205}{000a}...{1205}{0001}Hmm, endroit moi pas connaître.
+{ind}Endroit rare ! Toi pas l'explorer pour moi ?
+{ind}Demoiselle, fais-moi le plan de là-bas !
+{clr}{wait}{end}
+
+@45
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}...{1205}{0001}Hmm, encore inconnu de moi.
+{ind}Demoiselle, fais-moi le plan de là-bas !
+{clr}{wait}{end}
+
+@46
+{ind}Toi faire le plan pour moi ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@47
+{name:11}Salam Ladeen{name:1}
+{ind}Bon ! Toi faire le plan pour moi !
+{ind}Moi compter vraiment sur toi, demoiselle.
+{ind}Alors moi donner ce plan vierge.
+{clr}{wait}{end}
+
+@48
+{name:11}Salam Ladeen{name:1}
+{ind}Toi marcher, marcher, et finir le plan.
+{ind}Si bien fait, moi l'échanger contre
+{ind}mes précieuses cartes.
+{clr}{wait}{end}
+
+@49
+{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@50
+{name:9}Maya obtient {1235}{fffe} et
+{1235}{fffd}.{name:1}
+{clr}{wait}{end}
+
+@51
+{name:11}Salam Ladeen{name:1}
+{ind}...Bon... toi pas faire le plan pour moi.
+{ind}Si bien fait, moi échanger contre cartes rares.
+{ind}Très dommaaage, demoiselle.
+{clr}{wait}{end}
+
+@52
+{name:11}Salam Ladeen{name:1}
+{ind}Ooh, toi apporter plan rare !
+{ind}Maintenant, seul plaisir : collection de plans.
+{ind}Voyons voir......
+{clr}{wait}{end}
+
+@53
+{name:11}Salam Ladeen{name:1}
+{ind}Plan rare, oui... mais... pas fini ?
+{ind}Moi pas pouvoir l'échanger contre cartes.
+{ind}...Toi le finir, s'il te plaît !
+{clr}{wait}{end}
+
+@54
+{name:11}Salam Ladeen{name:1}
+{ind}Plan rare, oui... mais pas fini...
+{ind}Moi pas pouvoir l'échanger contre cartes.
+{ind}...Mais ce plan, moi le garder !
+{clr}{wait}{end}
+
+@55
+{name:11}Salam Ladeen{name:1}
+{ind}Ça, c'est vraiment plan rare !
+{ind}Moi l'échanger contre cartes, oh oui !!
+{clr}{wait}{end}
+
+@56
+{name:11}Salam Ladeen{name:1}
+{ind}Bon ! Toi faire le plan pour moi !
+{ind}Alors moi donner ce plan vier......
+{ind}Quoi !? Toi déjà allée là-bas ?
+{clr}{wait}{end}
+
+@57
+{name:11}Salam Ladeen{name:1}
+{ind}Voyons voir......
+{ind}Ça, c'est vraiment plan rare !
+{ind}Moi l'échanger contre cartes, oh oui !!
+{clr}{wait}{end}
+
+@58
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes FINAL.{name:1}
+{1107}{clr}{wait}{end}
+
+@59
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes TAROT SPECIAL.{name:1}
+{1107}{clr}{wait}{end}
+
+@60
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : compétences 2.{name:1}
+{1107}{clr}{wait}{end}
+
+@61
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : compétences.{name:1}
+{1107}{clr}{wait}{end}
+
+@62
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : booster.{name:1}
+{1107}{clr}{wait}{end}
+
+@63
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes 2.{name:1}
+{1107}{clr}{wait}{end}
+
+@64
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes.{name:1}
+{1107}{clr}{wait}{end}
+
+@65
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes.{name:1}
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Salam Ladeen{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi tout, hein.
+{clr}{wait}{end}
+
+@67
+{name:11}Salam Ladeen{name:1}
+{ind}Reviens, jolie demoiselle.
+{ind}Mais moi, c'est secret, d'accord ?
+{ind}Moi beaucoup d'ennemis dans la pègre... Ha ha ha.
+{clr}{wait}{end}
+
+@68
+{name:11}Salam Ladeen{name:1}
+{ind}Qui derrière histoires télé et laboratoire ?
+{ind}Quel but ? Toi savoir ? Moi avoir peur...
+{ind}...Moi croire Japon pays tranquille.
+{clr}{wait}{end}
+
+@69
+{name:11}Salam Ladeen{name:1}
+{ind}Nouvel Ordre ? Moi jamais entendu.
+{ind}N-O-U-V... Non, pas sur ma liste.
+{ind}Eux rien du tout. Eux rien pouvoir faire.
+{clr}{wait}{end}
+
+@70
+{name:11}Salam Ladeen{name:1}
+{ind}Quoi, ce séisme !
+{ind}Si terre trembler comme ça, tout le monde mourir.
+{ind}Ne pas dire... ça être Bôryû-jutsu ?
+{clr}{wait}{end}
+
+@71
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Bienvenue.
+{ind}Voulez-vous me dire votre humeur du jour ?
+{ind}Je vous préparerai quelque chose à votre goût.
+{clr}{wait}{end}
+
+@72
+{name:11}Barmaid friande de rumeurs{name:9}
+{ind}Barmaid de l'Ebony, le lounge panoramique
+{ind}de l'hôtel Pleiades... Son métier l'oblige
+{ind}à connaître les rumeurs.{name:1}
+{clr}{wait}{end}
+
+@73
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}...Nous aurions de bonnes affinités ?
+{ind}Hihi, j'en suis flattée.
+{ind}En souvenir, aujourd'hui, c'est la maison qui offre.
+{clr}{wait}{end}
+
+@74
+{name:11}Barmaid friande de rumeurs{name:9}
+{ind}Barmaid de l'Ebony, le lounge panoramique
+{ind}de l'hôtel Pleiades... Son métier l'oblige
+{ind}à connaître les rumeurs.{name:1}
+{clr}{wait}{end}
+
+@75
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Que prendrez-vous aujourd'hui ?
+{clr}{wait}{end}
+
+@76
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Que prendrez-vous aujourd'hui ?
+{1208}{0004}Commander
+Discuter
+Rien
+Quitter le bar
+{1109}{wait}{end}
+
+@77
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@78
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Désirez-vous autre chose ?
+{ind}Ah, ne vous forcez pas.
+{ind}Ça me va si vous venez juste discuter...
+{1208}{0004}Commander
+Discuter
+Rien
+Quitter le bar
+{1109}{wait}{end}
+
+@79
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Le bar
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@80
+{name:11}Barmaid commère{name:1}
+{ind}Quelle histoire voulez-vous ?
+{1208}{0003}Une rumeur
+Une histoire
+Rien
+{1109}{wait}{end}
+
+@81
+{name:11}Barmaid commère{name:1}
+{ind}Une rumeur ? Hmm, désolée !
+{ind}Je suis à court d'anecdotes.
+{ind}Je vous en trouverai de nouvelles.
+{clr}{wait}{end}
+
+@82
+{name:11}Barmaid commère{name:1}
+{ind}Une rumeur ? D'accord, mais...
+{ind}en échange, vous m'en racontez une ?
+{clr}{wait}{end}
+
+@83
+{name:11}Barmaid commère{name:1}
+{ind}Hi hi.
+{ind}J'ai une super rumeur gardée pour aujourd'hui.
+{ind}Oups, mais d'abord, racontez-moi la vôtre.
+{clr}{wait}{end}
+
+@84
+{name:11}Barmaid commère{name:1}
+{ind}Les potins de la télé et des magazines, c'est daté.
+{ind}Moi, je veux des rumeurs toutes fraîches.
+{ind}...Vous avez du bon ?
+{clr}{wait}{end}
+
+@85
+{name:11}Barmaid commère{name:1}
+{ind}Hmm, je vois~
+{ind}Merci pour cette rumeur amusante.
+{ind}Bon, à mon tour de vous raconter la mienne.
+{clr}{wait}{end}
+
+@86
+{name:11}Barmaid commère{name:1}
+{ind}Oh, vraiment !?
+{ind}Je n'en savais absolument rien.
+{ind}Hmm, alors ma rumeur à moi...
+{clr}{wait}{end}
+
+@87
+{name:11}Barmaid commère{name:1}
+{ind}Oh ?
+{ind}J'ai déjà entendu une rumeur du même genre.
+{ind}C'est un peu dommage. Bon...
+{clr}{wait}{end}
+
+@88
+{name:11}Barmaid commère{name:1}
+{ind}Vous connaissez le restaurant {name:13}Clair de Lune{name:1} ?
+{ind}Il paraît qu'il {name:13}vend des armes{name:1}.
+{ind}Des {name:13}armes mystérieuses{name:1}, dit-on.
+{clr}{wait}{end}
+
+@89
+{name:11}Barmaid commère{name:1}
+{ind}Vous connaissez la bijouterie {name:13}Padparadscha{name:1} ?
+{ind}Son créateur ferait aussi, dit-on, des
+{ind}{name:13}armes et armures sur mesure{name:1}.
+{clr}{wait}{end}
+
+@90
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}L'étranger qui loge dans la suite de l'hôtel...
+{ind}...Ah, le monsieur là-bas !
+{ind}Vous connaissez les rumeurs sur lui ?
+{clr}{wait}{end}
+
+@91
+{name:11}Barmaid commère{name:1}
+{ind}Ce monsieur... il s'appelle {name:13}Salam{name:1},
+{ind}c'est un milliardaire qui {name:13}collectionne les plans{name:1}.
+{ind}Pour un plan, il pactiserait même avec le diable !
+{clr}{wait}{end}
+
+@92
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}La purification du Kegare est à la mode...
+{ind}Je trouve normal d'avoir ce « péché ».
+{ind}On ne peut pas vivre parfaitement pur.
+{clr}{wait}{end}
+
+@93
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Ce serait bien de vivre pur, mais
+{ind}c'est le mélange qui donne
+{ind}du goût... Comme dans un cocktail.
+{clr}{wait}{end}
+
+@94
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Je n'aurais jamais cru que le monde finirait
+{ind}à cause du Wang Long. Je n'y croyais pas,
+{ind}au début, mais avec la mode de la divination...
+{clr}{wait}{end}
+
+@95
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Où étiez-vous pendant le séisme ?
+{ind}C'était effrayant au dernier étage,
+{ind}et j'avais peur d'un tsunami !
+{clr}{wait}{end}
+
+@96
+{name:11}Barmaid commère{name:1}
+{ind}Revenez nous voir.
+{ind}Même un jour où tout va mal.
+{ind}Je secouerai vos idées noires au shaker.
+{clr}{wait}{end}
+
+@97
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée
+Bit On !!
+{clr}{wait}{end}
+
+@98
+Rumeur du cartographe : fixée
+Bit On !!
+{clr}{wait}{end}
+
+@99
+Commande du cartographe acceptée
+Bit On !!
+{clr}{wait}{end}
+
+@100
+Commande du cartographe acceptée
+Bit Off !!
+Bit Off !!
+{clr}{wait}{end}
+
+@101
+Plan terminé
+Bit on
+{clr}{wait}{end}
+
+@102
+Plan terminé
+Bit off
+{clr}{wait}{end}
+
+@103
+MBIT AIS 50
+Affinités
+Bit on
+{clr}{wait}{end}
+
+@104
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@105
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@106
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@107
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@108
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@109
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@110
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@111
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@112
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@113
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0002}Les consommations
+Rien
+{1109}{wait}{end}
+
+@114
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Les consommations ?
+{ind}Choisissez « Commander »,
+{ind}et je vous prépare un cocktail !
+{clr}{wait}{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Les repas augmentent un moment
+{ind}les capacités d'un personnage.
+{clr}{wait}{name:11}Barmaid friande de rumeurs{name:1}
+{ind}L'effet dépend de la boisson, et après
+{ind}en avoir pris une, pas d'autre
+{ind}tant que l'effet n'est pas dissipé.
+{clr}{wait}{end}
+
+@115
+{name:11}Barmaid friande de rumeurs{name:1}
+{ind}Ce cocktail fera \{120e}{0000}
+{ind}Vous le prenez ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@116
+{name:9}Interdit aux mineurs de boire !
+{clr}{wait}{end}

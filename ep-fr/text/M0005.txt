@@ -1,0 +1,766 @@
+# M0005 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Le jeu va se bloquer !
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Ah... qu'est-ce qu'il a, lui ?
+{ind}Il me fixe. Je vais te manger, moi !
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Il a de l'entrain, le patron !
+{ind}Si tous les gens de la ville étaient comme lui...
+{ind}Quoique, ce serait bruyant ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Hé, Taro ! Tu vas bien ?
+{ind}T'as l'air bon, toi...
+{ind}Je vais t'avaler tout rond !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Tu dois être partagée, Maya, non ?
+{ind}Dans l'autre monde, tu es morte.
+{ind}...Bon... ça ne te paraît sans doute pas réel.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Taro... tu vas bien ? La ville vole, tu sais !
+{ind}Tu ne peux pas comprendre, mais...
+{ind}je vais arranger ça, moi !
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Dis, Maya,
+{ind}je peux acheter ce poisson ?
+{end}
+
+@7
+{ind}C-ce n'est pas pour le manger ! Je vais l'élever !
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Sneak... hein.
+{ind}Je trouvais bien cette voix familière...
+{ind}Pourquoi ne l'ai-je pas reconnue tout de suite !
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Céder à la panique maintenant,
+{ind}ce serait faire leur jeu.
+{ind}N'y a-t-il rien à faire...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}{1121} avait l'air très surpris
+{ind}en voyant le Gatten Sushi...
+{ind}Qu'est-ce qui lui prend ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{ind}De « l'autre côté », ce restaurant
+{ind}se trouvait à Hirasaka...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Saga...
+{ind}Merci d'avoir su retenir {1121}, mais
+{ind}il n'était pas utile de parler de mes économies...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Même si on empêche ce rite,
+{ind}que fera-t-on ensuite ?
+{ind}Pourra-t-on faire redescendre la ville ?
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Pour le patron, pour Eikichi, pour tous...
+{ind}On ne peut pas perdre... Amano.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'elle fabrique, Serizawa ?
+{ind}Elle a perdu la boule ?
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}On est peut-être comme
+{ind}les poissons de ce vivier...
+{ind}...Ça me déprime.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Serizawa remet ça ?
+{ind}Donner des noms aux poissons du vivier,
+{ind}à quoi ça rime ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Héhéhé,
+{ind}{tatsuya} a l'air plutôt fâché.
+{ind}Bah, œil pour œil, comme on dit.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}À force de lui parler, Serizawa s'est
+{ind}attachée à lui, paraît-il.
+{ind}Elle va finir par l'acheter, non ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Au final, Yung Pao comme Tatsuzô n'étaient que
+{ind}des pions de ce Nyarla, hein...
+{ind}Il se fiche bien de nous...
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Frapper une seule conférence
+{ind}ne suffira pas... hein.
+{ind}Combien ont déjà subi un lavage de cerveau...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Ce garçon, Eikichi,
+{ind}semble être le fils de la maison...
+{ind}Il n'est toujours pas rentré...
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Je vois... Kido est parti.
+{ind}J'aurais voulu lui parler de Kandori moi-même...
+{ind}Nous nous reverrons sans doute un jour.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Frapper une seule conférence
+{ind}ne suffira guère...
+{ind}Combien ont déjà subi un lavage de cerveau...
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}No... en voyant l'oursin,
+{ind}je repense à cette boue...
+{ind}Mon appétit est en baisse...
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}C'est Reiji, là-bas !
+{ind}Lui aussi est un ancien compagnon.
+{ind}Qui aurait cru le retrouver ici ?
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Chizuru, du Wang Long...
+{ind}Je l'envie un peu, vous savez.
+{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}...Reiji est parti,
+{ind}semble-t-il. Le reverrai-je un jour ?
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}P-pourquoi le Gatten Sushi est à Rengedai...
+{ind}Il n'était pas à Hirasaka... ?
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Maya...
+{ind}Tu te souviens que c'est chez Eikichi, ici... ?
+{ind}Eikichi... n'est pas là... ?
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}Cette forme du Torifune est la même
+{ind}que Xibalba, apparu de « l'autre côté ».
+{ind}Si ça continue, la mémoire des gens...
+{clr}{wait}{end}
+
+@32
+{name:11}{1121}{name:1}
+{ind}Eikichi...
+{ind}Je vais en finir, c'est sûr...
+{ind}Attends-moi...
+{clr}{wait}{end}
+
+@33
+{name:11}Colporteur Toro{name:1}
+{ind}Je vais pas vous mentir, je suis un as de la
+{ind}vente, et le métier m'a rendu calé en rumeurs.
+{ind}On m'appelle même « le Colporteur ».
+{clr}{wait}{end}
+
+@34
+{name:11}Kenta Yokouchi{name:1}
+{ind}{name:9}Ancien élève de St. Hermelin. Vendeur à domicile
+{ind}vedette, féru de rumeurs. Il devrait en fait
+{ind}ses bons résultats à sa Persona.{name:1}
+{clr}{wait}{end}
+
+@35
+{name:11}Colporteur Toro{name:1}
+{ind}Les rumeurs, ça aide à vendre, tu vois.
+{ind}Si tu entends une rumeur sympa, dis-la-moi.
+{ind}En échange, je te donne celles que je connais.
+{clr}{wait}{end}
+
+@36
+{name:11}Colporteur Toro{name:1}
+{ind}Muhaaa...
+{ind}Le sushi, c'est l'engawa ! Vive l'engawa !!
+{ind}...Alors ? Je peux faire quoi pour toi ?
+{clr}{wait}{end}
+
+@37
+{ind}Je peux faire quoi pour toi ?
+{end}
+
+@38
+{ind}Autre chose ?
+{end}
+
+@39
+{1208}{0003}Écouter des rumeurs
+Parler à Toro
+Rien
+{1109}{wait}{end}
+
+@40
+{name:11}Colporteur Toro{name:1}
+{ind}Hmm...
+{ind}Pour l'instant, j'ai pas d'autres infos.
+{ind}Je vais m'en procurer.
+{clr}{wait}{end}
+
+@41
+{name:11}Colporteur Toro{name:1}
+{ind}Une rumeur, hein ?
+{ind}J'en ai justement une bonne.
+{ind}Mais d'abord, dis-moi ce que tu sais.
+{clr}{wait}{end}
+
+@42
+{name:11}Colporteur Toro{name:1}
+{ind}Muhaaa, avec plaisir !
+{ind}Alors, tu me dis d'abord ce que tu sais ?
+{ind}Et du frais, hein, sinon ça compte pas.
+{clr}{wait}{end}
+
+@43
+{name:11}Colporteur Toro{name:1}
+{ind}......Hmm. Pas mal, ton info.
+{ind}Enfin, je veux dire, t'es douée.
+{ind}Alors, voilà la mienne...
+{clr}{wait}{end}
+
+@44
+{name:11}Colporteur Toro{name:1}
+{ind}Ooh, celle-là, je la connaissais pas.
+{ind}Muhaaa, une pêche miraculeuse !
+{ind}Alors je te donne la mienne.
+{clr}{wait}{end}
+
+@45
+{name:11}Colporteur Toro{name:1}
+{ind}Au {name:13}château du Temps{name:1}, une boutique
+{ind}du quartier, on vendrait des {name:13}cartes magiques{name:1}.
+{ind}Mais la magie, ça existe vraiment ?
+{clr}{wait}{end}
+
+@46
+{name:11}Colporteur Toro{name:1}
+{ind}Encore une rumeur sur le {name:13}château du Temps{name:1}.
+{ind}Le patron là-bas ferait même
+{ind}des {name:13}copies des cartes magiques{name:1}.
+{clr}{wait}{end}
+
+@47
+{name:11}Colporteur Toro{name:1}
+{ind}Tu connais le magazine {name:13}Battle Master{name:1} ?
+{ind}Il paraît qu'en participant à son concours,
+{ind}on peut gagner de {name:13}vraies armes{name:1}.
+{clr}{wait}{end}
+
+@48
+{name:11}Colporteur Toro{name:1}
+{ind}Tu connais le magazine {name:13}Fantasy World{name:1} ?
+{ind}On dit qu'en participant à son concours,
+{ind}on peut gagner de {name:13}vraies armes{name:1}.
+{clr}{wait}{end}
+
+@49
+{name:11}Colporteur Toro{name:1}
+{ind}Waouh, l'engawa, c'est trop bon !!
+{ind}Mais j'en donnerai pas à Reiji.
+{ind}Hihihi...
+{clr}{wait}{end}
+
+@50
+{name:11}Colporteur Toro{name:1}
+{ind}Le Wang Long... la fin du monde... le Torifune...
+{ind}J'ai l'impression que c'est déjà arrivé...
+{ind}et que je mangeais déjà de l'engawa...
+{clr}{wait}{name:11}Colporteur Toro{name:1}
+{ind}C'est mon imagination, tu crois ?
+{ind}Oui, ça doit être mon imagination.
+{clr}{wait}{end}
+
+@51
+{name:11}Colporteur Toro{name:1}
+{ind}J'étais en train d'apprendre à un collègue
+{ind}nul les ficelles de la vente.
+{ind}Il va progresser un peu ?... Non, sûrement pas.
+{clr}{wait}{end}
+
+@52
+{name:11}Colporteur Toro{name:1}
+{ind}Reiji est retourné au siège.
+{ind}Tu avais quelque chose d'important à lui dire ?
+{clr}{wait}{end}
+
+@53
+{name:11}Colporteur Toro{name:1}
+{ind}Dis... j'ai commandé un poisson du vivier,
+{ind}et une femme aux cheveux roux m'a fusillé
+{ind}du regard, en larmes... J'ai fait un truc ?
+{clr}{wait}{end}
+
+@54
+{name:11}Colporteur Toro{name:1}
+{ind}La Persona, c'est un autre toi-même,
+{ind}mais aussi une part de nous tous.
+{ind}Tu ne te bats pas seule.
+{clr}{wait}{name:11}Colporteur Toro{name:1}
+{ind}La résonance des Personas...
+{ind}Je savais tout, depuis le début.
+{ind}Alors... bon courage.
+{clr}{wait}{end}
+
+@55
+{name:11}Colporteur Toro{name:1}
+{ind}D'accord.
+{ind}Reviens si tu veux d'autres rumeurs.
+{ind}Je serai là, à manger de l'engawa sans arrêt.
+{clr}{wait}{end}
+
+@56
+{name:11}Duc Sushi{name:1}
+{ind}L'autre jour, j'ai vu le PDG qui était au fond.
+{ind}Je lui ai parlé, et il répétait que ça :
+{ind}« Let's Positive... » machin. Qu'est-ce qu'il a ?
+{clr}{wait}{end}
+
+@57
+{name:11}Duc Sushi{name:1}
+{ind}Le Wang Long, c'est la divination
+{ind}à la mode, non ?
+{ind}Ça peut détruire le monde, ce truc-là ?
+{clr}{wait}{end}
+
+@58
+{name:11}Duc Sushi{name:1}
+{ind}Bon sang,
+{ind}ça arrête pas de trembler !
+{ind}Y a un poisson-chat qui s'agite là-dessous ?
+{clr}{wait}{end}
+
+@59
+{name:11}Duc Sushi{name:1}
+{ind}Les travaux du métro à Narumi.
+{ind}Paraît que c'est pas vraiment des travaux,
+{ind}qu'ils déterrent l'Ame no Torifune.
+{clr}{wait}{name:11}Duc Sushi{name:1}
+{ind}Bon, j'ai juste entendu la rumeur,
+{ind}j'ai pas vu l'intérieur de mes yeux...
+{ind}Mais c'est pas impossible, hein ?
+{clr}{wait}{end}
+
+@60
+{name:11}Duc Sushi{name:1}
+{ind}Dites... vous connaissez « Xibalba » ?
+{ind}Quand j'ai vu cet anneau gigantesque,
+{ind}c'est ce qui m'est sorti de la bouche...
+{clr}{wait}{name:11}Duc Sushi{name:1}
+{ind}Mais c'est quoi, Xibalba ?
+{ind}Impossible de m'en souvenir...
+{clr}{wait}{end}
+
+@61
+{name:11}Duc Sushi{name:1}
+{ind}Le fils du patron a disparu, paraît-il.
+{ind}Avec tout ce qui se passe...
+{ind}Même le chef ne peut pas rester calme...
+{clr}{wait}{end}
+
+@62
+{name:11}Noble du sushi{name:1}
+{ind}La Noblesse du Sushi se nourrit de sushis !
+{ind}Pour être digne de mon rang de noble, je
+{ind}mange de l'engawa de toutes mes forces !!
+{clr}{wait}{name:11}Noble du sushi{name:1}
+{ind}J'ai le ventre plein, je ne pourrai rien
+{ind}manger en rentrant. Mais c'est pas grave !
+{ind}C'est ainsi que vit la noblesse !
+{clr}{wait}{end}
+
+@63
+{name:11}Noble du sushi{name:1}
+{ind}Hein ?
+{ind}Vous me voulez encore quelque chose ?
+{ind}Vous voulez devenir membre, peut-être ?
+{clr}{wait}{end}
+
+@64
+{ind}Qu'y a-t-il ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@65
+YUICHI SUZUKI
+{end}
+
+@66
+{name:11}Noble du sushi{name:1}
+{ind}Hein ?
+{ind}C'est... qui, ça ?
+{ind}Je connais personne de ce nom-là.
+{clr}{wait}{end}
+
+@67
+{name:11}Noble du sushi{name:1}
+{ind}Hein hein hein ?
+{ind}Comment vous connaissez mon nom ?
+{ind}Mais qui êtes-vous... ?
+{clr}{wait}{name:11}Yûichi Suzuki{name:1}
+{ind}Hein !? Un avis de recherche pour moi !?
+{ind}Ha ha, c'est sûrement un coup de maman.
+{ind}Elle s'inquiète pour un rien...
+{clr}{wait}{name:11}Yûichi Suzuki{name:1}
+{ind}Compris ! Merci de m'avoir prévenu !
+{ind}Je préviendrai Shiraishi et maman.
+{ind}Merci beaucoup !
+{clr}{wait}{end}
+
+@68
+{name:11}Noble du sushi{name:1}
+{end}
+
+@69
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@70
+{ind}Vous connaissez le Nouvel Ordre ?
+{ind}Il paraît qu'il existe une organisation comme ça.
+{ind}Elle rassemble la souillure... et manipule les gens...
+{clr}{wait}{end}
+
+@71
+{name:11}Noble du sushi{name:1}
+{end}
+
+@72
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@73
+{ind}Je le sais, moi.
+{ind}Quand le chef a entendu la nouvelle du
+{ind}Torifune, il avait vraiment la frousse.
+{clr}{wait}{end}
+
+@74
+{name:11}Noble du sushi{name:1}
+{end}
+
+@75
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@76
+{ind}Il fait clairement semblant d'avoir le moral.
+{clr}{wait}{end}
+
+@77
+{name:11}Noble du sushi{name:1}
+{end}
+
+@78
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@79
+{ind}Alors le Torifune existe vraiment ?
+{ind}Il y a des séismes sans arrêt !!
+{ind}Alors la fin du monde aussi... Ahhh...
+{clr}{wait}{end}
+
+@80
+{name:11}Noble du sushi{name:1}
+{end}
+
+@81
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@82
+{ind}Comme toujours,
+{ind}celui qui a eu le plus peur du Torifune,
+{ind}c'est le chef d'ici.
+{clr}{wait}{end}
+
+@83
+{name:11}Noble du sushi{name:1}
+{end}
+
+@84
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@85
+{ind}Comme d'habitude,
+{ind}il fait semblant d'avoir le moral.
+{clr}{wait}{end}
+
+@86
+{name:11}Noble du sushi{name:1}
+{end}
+
+@87
+{name:11}Yûichi Suzuki{name:1}
+{end}
+
+@88
+{ind}Je sais... que c'est grave.
+{ind}Mais s'agiter ne sert à rien, non ?
+{ind}Alors je mange pour oublier.
+{clr}{wait}{end}
+
+@89
+{name:11}Reiji{name:1}
+{ind}Ce type
+{ind}ne fait que manger des sushis,
+{ind}il m'écoute pas du tout !
+{clr}{wait}{end}
+
+@90
+{name:11}Reiji{name:1}
+{ind}J'ai à peu près réglé mes affaires...
+{ind}Je vais y aller.
+{ind}Prenez soin de vous.
+{clr}{wait}{name:11}Reiji{name:1}
+{ind}Au fait... si un jour il vous faut un bon
+{ind}couteau pour la cuisine, appelez-moi.
+{ind}J'arriverai tout de suite.
+{clr}{wait}{end}
+
+@91
+{name:11}Reiji{name:1}
+{ind}B-bonjour... euh, mon brave monsieur,
+{ind}je suis représentant en couteaux de cuisine...
+{ind}......
+{clr}{wait}{end}
+
+@92
+{name:11}Reiji{name:1}
+{ind}J'y arrive pas...
+{ind}Ce ton mielleux,
+{ind}c'est vraiment pas mon truc...
+{clr}{wait}{end}
+
+@93
+{name:11}Reiji Kido{name:1}
+{ind}{name:9}Ancien compagnon de Nanjo et Elly, utilisateur
+{ind}de Persona. Surnommé « le Chef torse nu ».
+{ind}Demi-frère de Kandori, que Nanjo poursuit.{name:1}
+{clr}{wait}{end}
+
+@94
+{name:11}Reiji{name:1}
+{ind}Hm ?
+{ind}Ma Persona entre en résonance...
+{ind}...Je vois, c'est toi.
+{clr}{wait}{end}
+
+@95
+{name:11}Reiji{name:1}
+{ind}Nanjo m'a parlé de toi.
+{ind}Il paraît que tu aides mes anciens potes.
+{ind}Je te remercie, quand même.
+{clr}{wait}{end}
+
+@96
+{name:11}Kankichi{name:1}
+{ind}Bienvenue, bienvenue !!
+{ind}Oh, c'est la première fois ?
+{ind}Merci d'être venus !!
+{clr}{wait}{name:11}Kankichi{name:1}
+{ind}Le Gatten Sushi, c'est du poisson frais
+{ind}et des prix défiant toute concurrence !!
+{ind}Mangez à volonté !
+{clr}{wait}{end}
+
+@97
+{name:11}Kankichi{name:1}
+{ind}...N'empêche... c'est drôle...
+{ind}Vous, ma p'tite dame, vous m'êtes pas inconnue.
+{ind}Allez ! Aujourd'hui, je vous fais un prix !!
+{clr}{wait}{end}
+
+@98
+{name:11}Kankichi{name:1}
+{ind}Bienvenuuue !!
+{ind}Hein, il est beau, mon cri d'accueil ?
+{ind}Les clients, on les reçoit avec cœur et âme.
+{clr}{wait}{end}
+
+@99
+{name:11}Kankichi{name:1}
+{ind}Tiens, c'est bizarre.
+{ind}Vous, ma p'tite dame, vous m'êtes pas inconnue.
+{ind}Allez ! Je vous fais une ristourne !
+{clr}{wait}{end}
+
+@100
+{name:11}Kankichi{name:1}
+{ind}Bienvenue, bienvenue ! Merci d'être venus !
+{1208}{0004}Manger
+Parler à Kankichi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@101
+{name:11}Kankichi{name:1}
+{ind}Entendu ! Qu'est-ce qui vous tracasse ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@102
+{name:11}Kankichi{name:1}
+{ind}Vous voulez autre chose ?
+{ind}Demandez, faut pas vous gêner !!
+{ind}J'adore les clients qui ont du cran !!
+{1208}{0004}Manger
+Parler à Kankichi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@103
+{name:11}Kankichi{name:1}
+{ind}Entendu ! Qu'est-ce qui vous tracasse ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@104
+{name:11}Kankichi{name:1}
+{ind}Paraît qu'il y a eu un début d'incendie
+{ind}au Smile Hirasaka !
+{ind}Faut faire gaffe au feu, hein !
+{clr}{wait}{end}
+
+@105
+{name:11}Kankichi{name:1}
+{ind}Fin du monde ou pas,
+{ind}le Gatten Sushi est ouvert toute l'année !
+{ind}Venez sans crainte !!
+{clr}{wait}{end}
+
+@106
+{name:11}Kankichi{name:1}
+{ind}Tiens...
+{ind}ce jeune homme en rouge...
+{ind}je l'ai déjà vu quelque part... non ?
+{clr}{wait}{end}
+
+@107
+{name:11}Kankichi{name:1}
+{ind}Sacrebleu, nom d'un chien !!
+{ind}Voler dans le ciel, hein,
+{ind}elle a de l'énergie, cette ville !
+{clr}{wait}{end}
+
+@108
+{name:11}Kankichi{name:1}
+{ind}Eikichi ? Il est toujours pas rentré...
+{ind}Il ira bien... il est pas du genre à mourir facilement...
+{clr}{wait}{end}
+
+@109
+{name:11}Kankichi{name:1}
+{ind}Si je crois pas en mon propre fils,
+{ind}comment je pourrais faire des sushis...!
+{ind}Jusqu'à son retour, je fais des sushis, point !
+{clr}{wait}{end}
+
+@110
+{name:11}Kankichi{name:1}
+{ind}Allez !
+{ind}Revenez tant que le poisson est frais !
+{ind}Vous serez les bienvenus !
+{clr}{wait}{end}
+
+@111
+{name:11}Kankichi{name:1}
+{ind}Ah, les repas, c'est ça ?
+{ind}Choisissez « Manger » pour un bon repas !
+{clr}{wait}{name:11}Kankichi{name:1}
+{ind}Nos plats ont des effets qui renforcent
+{ind}les capacités, différents pour chaque plat.
+{ind}Goûtez-les pour voir ce que ça donne !
+{clr}{wait}{name:11}Kankichi{name:1}
+{ind}Une fois servis, vous pourrez pas remanger
+{ind}tant que l'effet aura pas disparu.
+{ind}Voilà, c'est à peu près tout !
+{clr}{wait}{end}
+
+@112
+{name:11}Kankichi{name:1}
+{ind}Ça fera \{120e}{0000} !
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

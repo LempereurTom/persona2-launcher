@@ -1,0 +1,82 @@
+# E0092 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Eikichi{name:1}
+{ind}Bon sang de bonsoir !
+{ind}C'est quoi, ce lycée !?
+{ind}Pourquoi c'est sur moi que ça tombe !?{clr}{wait}{end}
+
+@1
+{name:11}Lisa{name:1}
+{ind}Tu viens à Seven avec l'insigne
+{ind}de ton lycée pourri, c'est ta faute !{clr}{wait}{end}
+
+@2
+{name:11}Eikichi{name:1}
+{ind}Quoi !?
+{ind}Au départ, c'est toi qui as appelé
+{ind}ce Joker, c'est pour ça qu'on en est là !{clr}{wait}{end}
+
+@3
+{name:11}Eikichi{name:1}
+{ind}Assume et débrouille-toi !!
+{clr}{wait}{end}
+
+@4
+{name:11}Lisa{name:1}
+{ind}Kek-hei ! Ça m'énerve !
+{ind}J'y peux rien, je pensais pas
+{ind}que ça tournerait comme ça !
+{clr}{wait}{end}
+
+@5
+{name:11}Lisa{name:1}
+{ind}Non mais !
+{ind}Un pervers qui baisse la culotte des gens
+{ind}et qui prend ses grands airs !!
+{clr}{wait}{end}
+
+@6
+{name:11}Lisa{name:1}
+{ind}Espèce de...
+{ind}Chef-culotte !
+{ind}Chef-culotte ! Chef-culotte ! Chef-culotte !
+{clr}{wait}{end}
+
+@7
+{name:11}Eikichi{name:1}
+{ind}Et toi, t'es étrangère
+{ind}et tu causes japonais comme une pie !
+{ind}En plus, tu sors des mots incompréhensibles !
+{clr}{wait}{end}
+
+@8
+{name:11}Eikichi{name:1}
+{ind}T'es de quel pays, au juste !?
+{ind}Bon, je vais te renommer, ce sera plus simple !
+{clr}{wait}{end}
+
+@9
+{name:11}Eikichi{name:1}
+{ind}À partir d'aujourd'hui, tu t'appelles « Ginko » !
+{ind}Ginko ! Ginko ! Ginko ! Ginko !
+{clr}{wait}{end}
+
+@10
+{name:11}Ginko{name:1}
+{ind}Fan-na ! Non ! Non, non, non !
+{ind}Me donne pas un surnom aussi nul !
+{clr}{wait}{end}
+
+@11
+{name:11}Voix de {1121}{name:1}
+{ind}Par hasard, on a lancé le sort du Joker, qui exauce
+{ind}les vœux... et ce Joker nous a juré vengeance.
+{ind}On est devenus ses cibles...
+{clr}{wait}{name:11}Voix de {1121}{name:1}
+{ind}Et alors qu'on cherchait le proviseur,
+{ind}lié au Joker... Maya-nee, en plein reportage,
+{ind}est apparue devant nous...{clr}{wait}{name:11}Voix de {1121}{name:1}
+{ind}On a décidé de traquer le Joker ensemble...
+{clr}{wait}{end}

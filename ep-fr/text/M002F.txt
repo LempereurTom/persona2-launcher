@@ -1,0 +1,711 @@
+# M002F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Yukino{name:1}
+{ind}À la télé, je me demandais comment ça finirait,
+{ind}mais tant mieux si tout le monde va bien.
+{ind}Mais quand même... Kandori était vivant...
+{clr}{wait}{end}
+
+@1
+{name:11}Yukino{name:1}
+{ind}Eriko m'a raconté !
+{ind}Toi aussi, Maya, tu manies une Persona.
+{clr}{wait}{end}
+
+@2
+{name:11}Yukino{name:1}
+{ind}Cette impression étrange, la première fois...
+{ind}c'était donc bien une résonance.
+{clr}{wait}{end}
+
+@3
+{name:11}Yukino{name:1}
+{ind}Désolée, Maya.
+{ind}J'ai pas pu le cacher à Shunsuke...
+{clr}{wait}{end}
+
+@4
+{name:11}Yukino{name:1}
+{ind}Mec, qu'est-ce que t'as fait... !?
+{clr}{wait}{end}
+
+@5
+{name:11}Yukino{name:1}
+{ind}Mec, qu'est-ce que t'as fait... !?
+{clr}{wait}{end}
+
+@6
+{name:11}Fujii{name:1}
+{ind}Que s'est-il passé à la chaîne de télé, ce jour-là ?
+{ind}Yukki ne veut rien m'expliquer non plus...
+{ind}Tu ne peux pas me le dire ?
+{clr}{wait}{end}
+
+@7
+{name:11}Fujii{name:1}
+{ind}Ce qui s'est passé à Sumaru TV...
+{ind}Tu le sais, Makki ?
+{clr}{wait}{end}
+
+@8
+{name:11}Fujii{name:1}
+{ind}Yukki et Brown, qui étaient avec moi,
+{ind}ont l'air de savoir quelque chose, mais
+{ind}aucun des deux ne veut m'expliquer.
+{clr}{wait}{end}
+
+@9
+{name:11}Fujii{name:1}
+{ind}Yukki m'a raconté.
+{ind}Cette organisation, le Nouvel Ordre,
+{ind}c'est elle que vous combattez.
+{clr}{wait}{end}
+
+@10
+{name:11}Fujii{name:1}
+{ind}J'ai encore du mal à y croire...
+{ind}Je peux dire ça ?{1205}{001e}
+{ind}...Courage, Makki !
+{clr}{wait}{end}
+
+@11
+{name:11}Fujii{name:1}
+{ind}...Hein, Yukki ?
+{ind}Yukki est partie protéger tout le monde.
+{ind}......Pour arrêter l'armée Tenchû.
+{clr}{wait}{end}
+
+@12
+{name:11}Fujii{name:1}
+{ind}Moi, je vais tout enregistrer sur pellicule.
+{ind}C'est la seule chose que je puisse faire...
+{ind}Mon combat à moi, différent du vôtre.
+{clr}{wait}{end}
+
+@13
+{name:11}Fujii{name:1}
+{ind}Je ne comprends pas bien ce qui se passe, mais
+{ind}Makki... Yukki... et vos amis à toutes les deux...
+{ind}vous suivez la voie en laquelle vous croyez.
+{clr}{wait}{end}
+
+@14
+{name:11}Fujii{name:1}
+{ind}...Makki, décroche les étoiles.
+{clr}{wait}{end}
+
+@15
+{name:11}Nouvelle recrue{name:1}
+{ind}Vous rentrez si peu que je pensais
+{ind}que vous aviez été enlevée.
+{ind}...Ça arrive souvent en ce moment, faites attention.
+{clr}{wait}{end}
+
+@16
+{name:11}Nouvelle recrue{name:1}
+{ind}Mlle Amano, vous allez faire quoi ?
+{ind}...Quoi ? Ben, pour la fin du monde !
+{ind}Pff... je démissionne et je m'amuse à fond ?
+{clr}{wait}{end}
+
+@17
+{name:11}Nouvelle recrue{name:1}
+{ind}Ah, cheeef~ !?
+{ind}On flotte vraiment, là !?
+{ind}C'est pas que je croyais pas au Feng shui, mais...
+{clr}{wait}{end}
+
+@18
+{name:11}Nouvelle recrue{name:1}
+{ind}Je fais quoi, moi, maintenant ?
+{ind}Dites-le-moi, chef !
+{clr}{wait}{end}
+
+@19
+{name:11}Nouvelle recrue{name:1}
+{ind}Ah, chef... tant mieux que tout le monde aille bien.
+{ind}Après tout ce stress, je suis vidé.
+{ind}...Hein, le boulot ? J'avais complètement oublié.
+{clr}{wait}{end}
+
+@20
+{name:11}Nouvelle recrue{name:1}
+{ind}Ah, bon retour, chef.
+{ind}Un truc vient d'arriver pour vous.
+{clr}{wait}{end}
+
+@21
+{name:11}Nouvelle recrue{name:1}
+{ind}Je l'ai mis dans la boîte près de votre bureau,
+{ind}pensez à vérifier.
+{clr}{wait}{end}
+
+@22
+{name:11}Collègue{name:1}
+{ind}Amano~ arrête d'être toujours dehors,
+{ind}fais un peu de tâches administratives, des fois~
+{clr}{wait}{end}
+
+@23
+{name:11}Collègue{name:1}
+{ind}Ah, mais pas besoin de faire le ménage.
+{ind}Quand tu nettoies, ça met encore plus de bazar.
+{clr}{wait}{end}
+
+@24
+{name:11}Collègue{name:1}
+{ind}Fin du monde ? Inversion des pôles ?
+{ind}Ça fait des sujets, mais bon,
+{ind}je veux plus me farcir les plaintes, moi !?
+{clr}{wait}{end}
+
+@25
+{name:11}Collègue{name:1}
+{ind}...Choisissons nos sujets un peu plus prudemment.
+{clr}{wait}{end}
+
+@26
+{name:11}Collègue{name:1}
+{ind}Quoi, c'est bien la fin du siècle !
+{ind}Pas la Grand-Croix, l'inversion des pôles !
+{ind}On aurait dû se fier au calendrier lunaire !
+{clr}{wait}{end}
+
+@27
+{name:11}Collègue{name:1}
+{ind}Ah~ dire que j'ai traité les plaintes sérieusement~ !
+{clr}{wait}{end}
+
+@28
+{name:11}Collègue{name:1}
+{ind}Pff~ la cheffe est en pleine forme~
+{ind}Une vraie éditrice dans l'âme.
+{ind}...J'en serais capable, moi ?
+{clr}{wait}{end}
+
+@29
+{name:11}Consœur{name:1}
+{ind}Depuis cette émission télé, le Wang Long
+{ind}passe un peu pour un truc occulte.
+{ind}On dirait qu'il a gagné d'autres fans.
+{clr}{wait}{end}
+
+@30
+{name:11}Consœur{name:1}
+{ind}Ce sera quoi, le dossier de la prochaine une ?
+{ind}Avec tout ça, quel sujet choisir ?
+{ind}...Pas facile.
+{clr}{wait}{end}
+
+@31
+{name:11}Consœur{name:1}
+{ind}Bravo le Wang Long ! Non, le Feng shui !
+{ind}Comme prévu, on s'est vraiment envolés.
+{ind}...La fin du monde ? Tu t'inquiètes pour ça ?
+{clr}{wait}{end}
+
+@32
+{name:11}Consœur{name:1}
+{ind}Sumaru...
+{ind}non, l'Amenotorifune, elle est sûre !
+{ind}Amano~ lis bien les articles, voyons.
+{clr}{wait}{end}
+
+@33
+{name:11}Consœur{name:1}
+{ind}Tiens, et l'inversion des pôles ?
+{ind}Le Feng shui s'est planté ? Non, impossible ?
+{ind}J'y crois pas.
+{clr}{wait}{end}
+
+@34
+{name:11}Journaliste{name:1}
+{ind}Quelle époque effrayante.
+{ind}Amano, tu vis chez tes parents ?
+{ind}...Quoi, non !
+{clr}{wait}{end}
+
+@35
+{name:11}Journaliste{name:1}
+{ind}C'est dangereux, une fille qui vit seule~ !
+{ind}...Vous êtes deux filles, alors ça va ?
+{ind}Pff~ si tu le dis...
+{clr}{wait}{end}
+
+@36
+{name:11}Journaliste{name:1}
+{ind}Amano, t'es allée aux conférences de purification ?
+{ind}...Quoi, non ?
+{ind}C'est grave, ça.
+{clr}{wait}{end}
+
+@37
+{name:11}Journaliste{name:1}
+{ind}Moi non plus, j'y suis pas allé, c'est risqué,
+{ind}mais toi aussi, vas-y vite.
+{clr}{wait}{end}
+
+@38
+{name:11}Journaliste{name:1}
+{ind}C'est grave, c'est grave. On va se faire purger.
+{ind}Ah, Amano !! T'as reçu la purification ?
+{ind}Non !! C'est grave, ça !
+{clr}{wait}{end}
+
+@39
+{name:11}Journaliste{name:1}
+{ind}Les gens au cœur souillé de Kegare se font tuer
+{ind}par le Nouvel Ordre... non, l'armée Tenchû !
+{ind}...J'ai trop de boulot, j'y suis pas encore allé~
+{clr}{wait}{end}
+
+@40
+{name:11}Journaliste{name:1}
+{ind}Pff~ que va devenir Sumaru ?
+{ind}Et toi, Amano, tu vas faire quoi ?
+{ind}...Hein ? Le Nyarla-tango ?
+{clr}{wait}{end}
+
+@41
+{name:11}Journaliste{name:1}
+{ind}Tu vas danser avec quelqu'un, quoi.
+{ind}C'est bien, t'as l'air heureuse.
+{clr}{wait}{end}
+
+@42
+{name:11}Tasaki{name:1}
+{ind}Dites, où est passé le manuscrit de l'autre jour ?
+{ind}Et les épreuves couleur du dernier numéro !?
+{ind}Franchement... oh, Mlle Amano ! ...Vous étiez là ?
+{clr}{wait}{end}
+
+@43
+{name:11}Tasaki{name:1}
+{ind}...Du calme. ...Réfléchissons calmement.
+{ind}Quelle info veulent les lycéens, en ce moment ?
+{ind}...Ah ! Des infos de survie !?
+{clr}{wait}{end}
+
+@44
+{name:11}Tasaki{name:1}
+{ind}Non, non.
+{ind}Plutôt quelque chose de plus... marmonne... marmonne...
+{clr}{wait}{end}
+
+@45
+{name:11}Tasaki{name:1}
+{ind}Ah, si j'avais su...
+{ind}Je n'aurais jamais cru que le contenu de nos articles
+{ind}finirait par me tomber dessus.
+{clr}{wait}{end}
+
+@46
+{name:11}Tasaki{name:1}
+{ind}J'ai diffusé l'information de façon si unilatérale.
+{ind}...Vous l'avez déjà pensé, Mlle Amano ?
+{clr}{wait}{end}
+
+@47
+{name:11}Tasaki{name:1}
+{ind}Vous savez, je pensais que faire grimper
+{ind}le tirage de Coolest était le plus important.
+{ind}Mais il y a quelque chose qui cloche, non ?
+{clr}{wait}{end}
+
+@48
+{name:11}Tasaki{name:1}
+{ind}...Oh, pardon.
+{ind}C'était trop compliqué pour vous, Mlle Amano.
+{clr}{wait}{end}
+
+@49
+{name:11}Journaliste chevronné{name:1}
+{ind}Après les meurtres, les enlèvements en plein jour...
+{ind}Sumaru fonce droit vers la ville du crime.
+{ind}...T'es pas au courant des enlèvements ?
+{clr}{wait}{end}
+
+@50
+{name:11}Journaliste chevronné{name:1}
+{ind}Lis au moins les journaux, toi !
+{ind}...Les jour-naux !!
+{clr}{wait}{end}
+
+@51
+{name:11}Journaliste chevronné{name:1}
+{ind}La fin du monde du Nouvel Ordre... hein ? Donc,
+{ind}la mode du Wang Long et celle de l'histoire antique,
+{ind}c'est le Nouvel Ordre qui les a lancées ?
+{clr}{wait}{end}
+
+@52
+{name:11}Journaliste chevronné{name:1}
+{ind}Plus fort qu'une agence de pub.
+{clr}{wait}{end}
+
+@53
+{name:11}Journaliste chevronné{name:1}
+{ind}Hé, l'Amenotorifune, c'était
+{ind}la ville de Sumaru elle-même ?
+{ind}...Et mon gamin, il va bien ?
+{clr}{wait}{end}
+
+@54
+{name:11}Journaliste chevronné{name:1}
+{ind}...Quoi ? ...Mon gamin ?
+{ind}Quoi, tu t'inquiétais pour lui ?
+{ind}Ouais, il va bien. ...Merci.
+{clr}{wait}{end}
+
+@55
+{name:11}Journaliste senior{name:1}
+{ind}Moi, les magazines pour lycéens, je déteste ça.
+{ind}Je veux être journaliste, et
+{ind}je dois éditer Coolest, c'est insupportable.
+{clr}{wait}{end}
+
+@56
+{name:11}Journaliste senior{name:1}
+{ind}...Quoi, Amano ?
+{ind}Tu veux quelque chose ?
+{clr}{wait}{end}
+
+@57
+{ind}Tu veux quoi ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@58
+OSAMITSU TANAKA
+{end}
+
+@59
+{name:11}Journaliste senior{name:1}
+{ind}Amano~ ?
+{ind}Tu connais même pas le nom de tes aînés ?
+{ind}...Franchement, les jeunes d'aujourd'hui, c'est nul.
+{clr}{wait}{end}
+
+@60
+{name:11}Osamitsu Tanaka{name:1}
+{ind}Qu'est-ce qui te prend, si formelle tout à coup ?
+{ind}Quoi ? ...Un camarade de classe ? ...Du lycée ?
+{ind}Il me cherche ?
+{clr}{wait}{end}
+
+@61
+{name:11}Osamitsu Tanaka{name:1}
+{ind}...Tiens donc.
+{ind}Ça fait dix ans que je l'ai pas vu.
+{ind}Ah, que de souvenirs.
+{clr}{wait}{end}
+
+@62
+{name:11}Osamitsu Tanaka{name:1}
+{ind}D'accord, je vais l'appeler sur son portable...
+{ind}Au fait, Amano...{1205}{001e}
+{ind}...Pas de petits boulots à côté.
+{clr}{wait}{end}
+
+@63
+{name:11}Journaliste senior{name:1}
+{end}
+
+@64
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@65
+{ind}Dénoncer la corruption du ministre en exercice...
+{ind}J'ai bu un verre avec l'auteur de l'article~
+{ind}Il avait l'air plein d'entrain~
+{clr}{wait}{end}
+
+@66
+{name:11}Journaliste senior{name:1}
+{end}
+
+@67
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@68
+{ind}Les faits de société, ça me fait envie~...
+{clr}{wait}{end}
+
+@69
+{name:11}Journaliste senior{name:1}
+{end}
+
+@70
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@71
+{ind}Le type de ma promo parti aux faits de société,
+{ind}il fait quoi en ce moment ?
+{ind}Il écrit sûrement ses papiers avec joie...
+{clr}{wait}{end}
+
+@72
+{name:11}Journaliste senior{name:1}
+{end}
+
+@73
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@74
+{ind}Ah, les faits de société...
+{clr}{wait}{end}
+
+@75
+{name:11}Journaliste senior{name:1}
+{end}
+
+@76
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@77
+{ind}C'est l'occasion ! Écrire plein d'articles maintenant,
+{ind}pour quand tout sera revenu à la normale...
+{ind}Et si ça revient pas ? Eh bien...{1205}{000f}tant pis !
+{clr}{wait}{end}
+
+@78
+{name:11}Journaliste senior{name:1}
+{end}
+
+@79
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@80
+{ind}Lycéens ou pas, je m'en fiche !!
+{ind}Je vais faire un dossier sur toute cette pagaille !
+{ind}Bouclage ce week-end !
+{clr}{wait}{end}
+
+@81
+{name:11}Journaliste senior{name:1}
+{end}
+
+@82
+{name:11}Osamitsu Tanaka{name:1}
+{end}
+
+@83
+{ind}Un papier du prof d'archéologie... non, d'ésotérisme,
+{ind}et la photo de couverture... Fujii ! Fujiii~ !
+{ind}Où est passée la diapo~~~ !!
+{clr}{wait}{end}
+
+@84
+{name:11}Bureau de la rédactrice en chef{name:1}
+{ind}{name:9}...Une réunion semble en cours.{name:1}
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Bureau de la rédactrice en chef{name:1}
+{ind}{name:9}...La rédactrice en chef semble être en congé.{name:1}
+{1107}{clr}{wait}{end}
+
+@86
+{name:11}Escalier de secours{name:1}
+{ind}{name:9}Accès interdit.{name:1}
+{1107}{clr}{wait}{end}
+
+@87
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du mensuel
+{ind}Battle Master.{name:1}
+{1107}{clr}{wait}{end}
+
+@88
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@89
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du magazine
+{ind}Miracle.{name:1}
+{1107}{clr}{wait}{end}
+
+@90
+{name:11}Lettre de Miracle{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@91
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre de
+{ind}Fantasy World.{name:1}
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Hélas, vous n'avez pas été tirée au sort.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@93
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du mensuel
+{ind}Battle Master.{name:1}
+{1107}{clr}{wait}{end}
+
+@94
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@95
+{name:11}Lettre de Battle Master{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@96
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@97
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre du magazine
+{ind}Miracle.{name:1}
+{1107}{clr}{wait}{end}
+
+@98
+{name:11}Lettre de Miracle{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@99
+{name:11}Lettre de Miracle{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind}{name:9}{120e}{0000}{name:1}.
+{ind}Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@100
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@101
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre de
+{ind}Fantasy World.{name:1}
+{1107}{clr}{wait}{end}
+
+@102
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Merci d'avoir participé à notre concours.
+{ind}Vous faites partie des gagnants.
+{ind}Félicitations !!"{clr}{wait}{end}
+
+@103
+{name:11}Lettre de Fantasy World{name:1}
+{ind}"Nous avons le plaisir de vous envoyer
+{ind} {name:9}{120e}{0000}{name:1}.
+{ind} Au plaisir de votre prochaine participation."{clr}{wait}{end}
+
+@104
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{clr}{wait}{end}
+
+@105
+{name:11}Dans la boîte{name:1}
+{ind}{name:9}Il y a une lettre.{name:1}
+{1107}{clr}{wait}{end}
+
+@106
+{name:11}Lettre anonyme{name:1}
+{ind}Es-tu digne de posséder ceci ?
+{clr}{wait}{end}
+
+@107
+{name:9}Maya obtient {1235}{ffff}.{name:1}
+{1107}{clr}{wait}{end}
+
+@108
+Concours - Battle/World
+Bit On !!
+{clr}{wait}{end}
+
+@109
+Concours - Miracle
+Bit On !!
+{clr}{wait}{end}
+
+@110
+Concours - Miracle
+Bit On !!
+{clr}{wait}{end}
+
+@111
+MBIT{ind}AIS{ind}32
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@112
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@113
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part
+Bit On !!
+{clr}{wait}{end}
+
+@114
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient
+Bit On !!
+{clr}{wait}{end}
+
+@115
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@116
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@117
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@118
+EBIT E009F
+Mont Iwato terminé - Nanjo/Elly partent, {1121} rejoint
+{clr}{wait}{end}
+
+@119
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@120
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}

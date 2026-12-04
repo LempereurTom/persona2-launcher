@@ -1,0 +1,701 @@
+# M0034 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:5}À ce rythme, le jeu va se bloquer.{name:1}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Une psychothérapie... Maya, t'as des soucis ?
+{ind}Franchement, tu pourrais me le dire.
+{ind}Dans ces cas-là, tu viens m'en parler et...
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Hein ? C'est pas ça ? Ha... haha... bien sûr.
+{ind}Toi, c'est toujours « Let's positive thinking »...
+{ind}Pas la peine de s'inquiéter pour toi.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Moi... pourquoi je m'entraîne à la boxe, au fond...
+{ind}Je pensais qu'à coller une raclée à Makimura,
+{ind}je cognais le sac de frappe comme une folle...
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Et au final, c'est sur toi que c'est retombé, Maya,
+{ind}et Makimura... en le voyant, j'ai tout lâché...
+{ind}Franchement, je suis trop bête.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Au fait, Maya, j'ai pas déjà croisé
+{ind}Makimura au GOLD, avant ?
+{ind}J'ai cette impression... Pourtant, c'était la 1re fois...
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Cette déco...
+{ind}Plutôt que de me détendre, elle me gêne un peu...
+{ind}Faut croire que je suis devenue adulte.
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Tiens ? Et Maki, au fait ?
+{ind}Elle est passée où... Elle est de repos aujourd'hui ?
+{end}
+
+@8
+{ind}Oh, elle s'est pas fait chasser par JOKER !?
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}...Non, ça m'étonnerait.
+{ind}C'est pas moi, quand même.
+{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}J'ai l'impression que Nanjo et les autres
+{ind}se battent dans un autre monde que nous.
+{ind}Une vieille histoire... peut-être.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Hm... ? Une résonance...
+{ind}Une résonance de Persona.
+{ind}Il y a un autre utilisateur de Persona ici.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Elle étudie déjà pour devenir conseillère...
+{ind}Si jeune, et suivre sa voie avec tant de conviction,
+{ind}c'est vraiment admirable.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}J'aimerais qu'il en prenne un peu de la graine.
+{ind}Je devrais lui ramener un peu de son exemple...
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}La police a déjà reçu de nombreux signalements
+{ind}qui semblent liés aux affaires JOKER.
+{ind}La malédiction s'étend sûrement sur la ville.
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Une thérapie...
+{ind}Et si j'amenais {1121} ici ?
+{ind}Je comprendrais peut-être un peu ce qu'il pense.
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Une conférence de cette ampleur...
+{ind}Ils s'attendent forcément à ce que nous venions.
+{ind}Ginji Sasaki n'est peut-être qu'un pion sacrifié...
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}C'est donc elle...
+{ind}Hé... comme quoi, faut pas se fier aux apparences.
+{ind}Ce corps si frêle cache une sacrée force.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Une Persona, c'est capricieux.
+{ind}Ça peut être un allié de poids comme le pire ennemi.
+{ind}...Ça te rappelle pas quelqu'un ? Toi-même ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}...N'empêche, y en a des utilisateurs de Persona ici.
+{ind}Moi qui supporte pas les Personas, je suis servi.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}On n'a toujours aucune trace de Tatsuzô.
+{ind}Je le vois pas venir à la conférence non plus...
+{ind}Où prépare-t-il son coup, en ce moment...
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Je vois... Sonomura travaille donc ici...
+{ind}...Pour le meilleur ou pour le pire, c'est bien elle.
+{ind}Elle s'est endurcie...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Hm ?
+{ind}Au fait, Kirishima était-elle au courant ?
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Une ancienne camarade de classe doit travailler ici...
+{ind}Elle semble être de repos aujourd'hui.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Avait-il vraiment l'intention de tuer Eikichi ?
+{ind}Certes, si ce {1121} ne s'était pas interposé,
+{ind}Eikichi serait mort... mais tout de même...
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}...Maki... elle est déjà partie, on dirait...
+{ind}Je suis désolée pour Kei,
+{ind}mais on ne peut pas en rester là.
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Elles doivent régler cela elles-mêmes.
+{ind}C'est pour cela aussi que Kei traque Kandori.
+{ind}Mais Mr. Kandori est-il vraiment en vie ?
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Mr. Kandori était donc bien en vie.
+{ind}Mais je ne crois pas qu'il refasse les mêmes erreurs.
+{ind}Le scandale SEBEC est terminé, après tout...
+{clr}{wait}{end}
+
+@28
+{name:11}Makimura{name:1}
+{ind}Oh... cette fille aux cheveux courts, pas mal...
+{ind}Il y avait une fille aussi canon ici !
+{ind}Allez, la prochaine, ce sera elle...
+{clr}{wait}{end}
+
+@29
+{name:11}Makimura{name:1}
+{ind}...Si j'en reviens vivant, bien sûr...
+{clr}{wait}{end}
+
+@30
+{name:11}Dr Reiko{name:1}
+{ind}Bonjour. Bienvenue à Hiiragi Psychothérapie.
+{ind}Je suis Reiko, la conseillère du cabinet.
+{ind}Enchantée.
+{clr}{wait}{end}
+
+@31
+{name:11}Dr Reiko{name:1}
+{ind}Au fait... ne nous sommes-nous pas déjà vues ?
+{ind}Je me sens si proche de vous...
+{ind}Nous devons avoir de grandes affinités.
+{clr}{wait}{end}
+
+@32
+{name:11}Dr Reiko{name:1}
+{ind}Oh, bonjour.
+{clr}{wait}{end}
+
+@33
+{name:11}Dr Reiko{name:1}
+{ind}Vous ressemblez peut-être à une de mes amies...
+{ind}C'est la première fois que je me sens si proche
+{ind}de quelqu'un... Quelles affinités, hihi.
+{clr}{wait}{end}
+
+@34
+{name:11}Dr Reiko{name:1}
+{ind}Que puis-je pour vous aujourd'hui ?
+{1208}{0004}« Je veux être soignée. »
+« Je veux parler. »
+« Rien, en fait. »
+Partir
+{1109}{wait}{end}
+
+@35
+{name:11}Dr Reiko{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@36
+{name:11}Dr Reiko{name:1}
+{ind}Autre chose ?
+{clr}{wait}{end}
+
+@37
+{name:11}Dr Reiko{name:1}
+{ind}Maki m'aide vraiment beaucoup.
+{ind}Avec autant de dévouement envers les patients,
+{ind}elle peut tout à fait devenir conseillère.
+{clr}{wait}{end}
+
+@38
+{name:11}Dr Reiko{name:1}
+{ind}Peut-être qu'elle voit chez les patients
+{ind}la personne qu'elle était autrefois.
+{ind}Elle est trop gentille.
+{clr}{wait}{end}
+
+@39
+{name:11}Dr Reiko{name:1}
+{ind}Vous connaissez la malédiction JOKER ?
+{ind}Au début, c'était peut-être une blague,
+{ind}mais elle est clairement liée aux meurtres.
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Pourtant, le nombre de gens qui y ont
+{ind}recours ne diminue pas...
+{ind}Il augmente, même... C'est si triste...
+{clr}{wait}{end}
+
+@40
+{name:11}Dr Reiko{name:1}
+{ind}Wang Long Chizuru me semble dangereuse.
+{ind}Elle n'a pas tort sur le fond, mais elle
+{ind}n'a pas besoin de suggestions si menaçantes...
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Tout le monde éprouve jalousie ou envie.
+{ind}Beaucoup ont dû recourir à la malédiction JOKER.
+{ind}Sait-elle ce que ressentent ces gens... ?
+{clr}{wait}{end}
+
+@41
+{name:11}Dr Reiko{name:1}
+{ind}Ces temps-ci, il arrive souvent en ville
+{ind}que des gens normaux deviennent violents.
+{ind}Le stress y est peut-être pour quelque chose...
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Mais que ça arrive si souvent, c'est étrange...
+{ind}Il doit y avoir une cause extérieure...
+{ind}Mais alors, il y aurait plus de victimes...
+{clr}{wait}{end}
+
+@42
+{name:11}Dr Reiko{name:1}
+{ind}Mon assistante a dû s'absenter pour une urgence.
+{ind}C'est pourtant rare, chez elle...
+{ind}Que s'est-il passé ?
+{clr}{wait}{end}
+
+@43
+{name:11}Dr Reiko{name:1}
+{ind}Mlle Sonomura est de repos aujourd'hui.
+{ind}Elle avait une affaire importante, paraît-il.
+{ind}Désolée, je n'en sais pas plus.
+{clr}{wait}{end}
+
+@44
+{name:11}Dr Reiko{name:1}
+{ind}Qu'arrive-t-il à Mlle Sonomura ?
+{ind}Elle avait l'air si préoccupée.
+{ind}J'aimerais pouvoir l'aider...
+{clr}{wait}{end}
+
+@45
+{name:11}Dr Reiko{name:1}
+{ind}On comprend toujours mal son propre cœur.
+{ind}Alors, en cas de difficulté, venez quand vous voulez.
+{ind}Je serai là pour vous écouter.
+{clr}{wait}{end}
+
+@46
+{name:11}Maki{name:1}
+{ind}Bonjour.
+{ind}Bienvenue à Hiiragi Psychothéra...
+{end}
+
+@47
+{ind}...Hein ?
+{clr}{wait}{end}
+
+@48
+{name:11}Maki{name:1}
+{ind}Dites... vous pouvez utiliser une Persona... ?
+{ind}Et cette résonance... Yukino ?
+{ind}Euh... vous connaissez Yukino ?
+{clr}{wait}{end}
+
+@49
+{ind}Vous connaissez Yukino Mayuzumi ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@50
+{name:11}Maki{name:1}
+{ind}J'en étais sûre ! Dans votre résonance,
+{ind}il y avait la présence de Yukino !
+{ind}Alors je me suis demandé...
+{clr}{wait}{end}
+
+@51
+{name:11}Maki{name:1}
+{ind}Hihi, inutile de mentir.
+{ind}Dans votre résonance, il y a sa présence.
+{ind}...Hmm, vous travaillez ensemble, peut-être ?
+{clr}{wait}{end}
+
+@52
+{name:11}Maki{name:1}
+{ind}Ah, pardon, je parle toute seule.
+{end}
+
+@53
+{ind}Je suis Maki Sonomura, la meilleure amie de Yukino.
+{ind}Et ! Je suis une utilisatrice de Persona, comme vous.
+{clr}{wait}{end}
+
+@54
+{name:11}Maki Sonomura{name:9}
+{ind}Amie de Yukino, elle veut devenir conseillère.
+{ind}Elle semble se sentir coupable de son passé.
+{ind}Son Persona s'est éveillé au lycée.{name:1}
+{clr}{wait}{end}
+
+@55
+{name:11}Maki{name:1}
+{ind}Maya... Amano ? Mlle Amano, d'accord, je retiens !
+{end}
+
+@56
+{ind}Les amis de Yukino sont aussi mes amis.
+{ind}Enchantée !
+{clr}{wait}{name:11}Maki{name:1}
+{ind}J'étudie la psychothérapie,
+{ind}alors j'aide le Dr Reiko.
+{end}
+
+@57
+{ind}Cette fois, c'est moi qui veux aider les autres...
+{clr}{wait}{end}
+
+@58
+{name:11}Maki{name:1}
+{ind}Alors, je suis toujours ici.
+{ind}Si vous avez un souci, parlez-m'en.
+{ind}Je vous aiderai.
+{clr}{wait}{end}
+
+@59
+{name:11}Maki{name:1}
+{ind}Le Dr Reiko est une conseillère réputée...
+{ind}On raconte même qu'elle guérit
+{ind}les blessures et les maladies en un instant.
+{clr}{wait}{name:11}Maki{name:1}
+{ind}Bien sûr, elle ne soigne pas les blessures...
+{ind}Mais elle soulage tant les gens qu'ils ne
+{ind}s'en rendent même pas compte. Elle est géniale.
+{clr}{wait}{end}
+
+@60
+{name:11}Maki{name:1}
+{ind}Ces temps-ci, je sens souvent des résonances...
+{ind}Toutes avaient une présence violente et dangereuse...
+{ind}Que se passe-t-il dans cette ville...
+{clr}{wait}{name:11}Maki{name:1}
+{ind}Pourquoi... ?
+{ind}J'ai l'impression d'avoir déjà ressenti ça...
+{ind}C'est pour ça que je le sais. C'est un présage.
+{clr}{wait}{end}
+
+@61
+{name:11}Maki{name:1}
+{ind}Plus il y a d'affaires JOKER,
+{ind}plus je sens de résonances de Persona en ville.
+{ind}JOKER serait-il... une Persona ?
+{clr}{wait}{end}
+
+@62
+{name:11}Maki{name:1}
+{ind}M. Kandori est vivant... Pourquoi au Nouvel Ordre...
+{ind}Serait-il... manipulé, lui aussi...
+{ind}Ou alors...
+{clr}{wait}{end}
+
+@63
+{name:11}Jeune homme{name:1}
+{ind}Vous avez déjà voulu effacer vos souvenirs... ?
+{ind}Tout le monde a des souvenirs pénibles...
+{ind}Vous n'avez pas envie de les effacer ?
+{clr}{wait}{name:11}Jeune homme{name:1}
+{ind}On ne peut rien changer au passé.
+{ind}Mais... la douleur reste dans mon cœur,
+{ind}tout le temps... C'est dur...
+{clr}{wait}{end}
+
+@64
+{name:11}Jeune homme{name:1}
+{ind}Vous me voulez encore quelque chose ?
+{ind}Laissez-moi tranquille...
+{ind}Les autres, ça n'apporte que des ennuis...
+{clr}{wait}{end}
+
+@65
+{ind}Qu'est-ce que vous me voulez ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@66
+JUN SAITO
+{end}
+
+@67
+{name:11}Jeune homme{name:1}
+{ind}Hein ? C'est qui, ça ?
+{ind}Je m'appelle pas comme ça.
+{ind}Bah... mon nom, on s'en fiche.
+{clr}{wait}{end}
+
+@68
+{name:11}Jeune homme{name:1}
+{ind}...!? Vous me connaissez ?
+{ind}Moi, je vous connais pas.
+{ind}Qui êtes-vous ?
+{clr}{wait}{end}
+
+@69
+{name:11}Jun Saitô{name:1}
+{ind}Un avis de recherche... pour moi...
+{ind}Je vois... C'est elle qui l'a lancé...
+{ind}De quoi elle se mêle...
+{clr}{wait}{name:11}Jun Saitô{name:1}
+{ind}Enfin, merci quand même...
+{ind}Je contacterai ce « Man Searcher ».
+{ind}Alors, laissez-moi tranquille...
+{clr}{wait}{end}
+
+@70
+{name:11}Jeune homme{name:1}
+{end}
+
+@71
+{name:11}Jun Saitô{name:1}
+{end}
+
+@72
+{ind}Elle est bizarre, la déco, hein ?
+{ind}Paraît que les contes apaisent les adultes,
+{ind}alors ils ont fait ça...
+{clr}{wait}{end}
+
+@73
+{name:11}Jeune homme{name:1}
+{end}
+
+@74
+{name:11}Jun Saitô{name:1}
+{end}
+
+@75
+{ind}Bon, sur moi, ça a pas l'air de marcher...
+{ind}...Ah, si quelqu'un pouvait effacer mes souvenirs...
+{ind}Effacer cette culpabilité qui me pèse...
+{clr}{wait}{end}
+
+@76
+{name:11}Jeune homme{name:1}
+{end}
+
+@77
+{name:11}Jun Saitô{name:1}
+{end}
+
+@78
+{ind}Tout le monde se plante. Mais...
+{ind}Tout le monde ne s'en relève pas, non ?
+{ind}Moi, je regrette encore mes erreurs passées...
+{clr}{wait}{end}
+
+@79
+{name:11}Jeune homme{name:1}
+{end}
+
+@80
+{name:11}Jun Saitô{name:1}
+{end}
+
+@81
+{ind}C'est pathétique, hein ? Pas classe du tout...
+{ind}Mais j'y peux rien...
+{ind}D'un coup, c'est insupportable.
+{clr}{wait}{end}
+
+@82
+{name:11}Jeune homme{name:1}
+{end}
+
+@83
+{name:11}Jun Saitô{name:1}
+{end}
+
+@84
+{ind}J'en avais peur... je voulais pas que ça arrive...
+{ind}alors je me suis réfugié ici.
+{ind}Comme on s'accroche à n'importe quoi...
+{clr}{wait}{end}
+
+@85
+{name:11}Jeune homme{name:1}
+{end}
+
+@86
+{name:11}Jun Saitô{name:1}
+{end}
+
+@87
+{ind}Je n'ai qu'un seul souhait :
+{ind}effacer mes souvenirs...
+{ind}Sans eux... je pourrais repartir à zéro.
+{clr}{wait}{end}
+
+@88
+{name:11}Jeune homme{name:1}
+{end}
+
+@89
+{name:11}Jun Saitô{name:1}
+{end}
+
+@90
+{ind}Vous avez vu ce truc à la télé ?
+{ind}J'ai pas fait la malédiction JOKER, mais...
+{ind}Je suis plus souillé que tous... un jour, moi aussi...
+{clr}{wait}{end}
+
+@91
+{name:11}Homme épuisé{name:1}
+{ind}Marmonne, marmonne... J'ai... vu...
+{ind}Marmonne... devant moi, quelqu'un...
+{ind}C'était... JOKER... marmonne...
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Homme épuisé{name:1}
+{ind}Marmonne... C'est JOKER...
+{ind}Tout le monde va devenir JOKER... marmonne...
+{ind}Marmonne... JOKER... va venir me tuer...
+{1107}{clr}{wait}{end}
+
+@93
+{name:11}Dr Reiko{name:1}
+{ind}Hihi... mais vous semblez en pleine santé.
+{ind}Si ça ne va pas, revenez quand vous voulez.
+{ind}Je serai toujours là à vous attendre...
+{clr}{wait}{end}
+
+@94
+{name:11}Dr Reiko{name:1}
+{ind}Entendu.
+{ind}Mais la séance coûte
+{ind}environ \3000...{clr}{wait}{end}
+
+@95
+{name:11}Dr Reiko{name:1}
+{ind}Normalement, la séance coûte \3000...
+{ind}Hihi... Bon.
+{ind}Pour vous, \1500 suffiront.
+{clr}{wait}{end}
+
+@96
+{name:11}Dr Reiko{name:1}
+{ind}D'accord ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@97
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@98
+{name:11}Dr Reiko{name:1}
+{ind}Oh... il semble que vous n'ayez pas assez...
+{ind}Je suis désolée.
+{clr}{wait}{end}
+
+@99
+{name:11}Dr Reiko{name:1}
+{ind}Autre chose ?
+{1208}{0004}« Je veux être soignée. »
+« Je veux parler. »
+« Rien, en fait. »
+Partir
+{1109}{wait}{end}
+
+@100
+{name:11}Dr Reiko{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@101
+{name:11}Dr Reiko{name:1}
+{ind}Vous souciez-vous trop du regard des autres ?
+{ind}Mais eux aussi se soucient du vôtre.
+{ind}Alors... inutile de vous mettre la pression.
+{clr}{wait}{end}
+
+@102
+{name:11}Dr Reiko{name:1}
+{ind}Personne ne se connaît vraiment soi-même.
+{ind}L'image que vous avez de vous-même
+{ind}n'est jamais tout ce que vous êtes.
+{clr}{wait}{end}
+
+@103
+{name:11}Dr Reiko{name:1}
+{ind}Accepter les autres, c'est difficile.
+{ind}Mais accepter ses propres qualités,
+{ind}c'est encore plus difficile.
+{clr}{wait}{end}
+
+@104
+{name:11}Dr Reiko{name:1}
+{ind}Qu'est-ce qui vous accable en ce moment ?
+{ind}Les événements extérieurs ne peuvent vous blesser.
+{ind}Vous seule pouvez vous blesser.
+{clr}{wait}{end}
+
+@105
+{name:11}Dr Reiko{name:1}
+{ind}En grandissant, on se bâtit un mur
+{ind}appelé fierté.
+{ind}Demander de l'aide, c'est aussi du courage.
+{clr}{wait}{end}
+
+@106
+{name:11}Dr Reiko{name:1}
+{ind}Vous voulez savoir en quoi consistent les soins ?
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Si vous demandez à être soignée, la thérapie
+{ind}guérira vos PV, vos PS et les altérations
+{ind}comme le poison.
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}C'est un peu cher, mais mes séances de groupe
+{ind}vous soignent tous d'un coup, donc c'est
+{ind}moins cher au final.
+{clr}{wait}{end}

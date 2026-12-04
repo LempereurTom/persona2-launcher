@@ -1,0 +1,563 @@
+# M0011 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Sneak est un traître, et {tatsuya} fait cavalier seul.
+{ind}Haa... personne n'arrive à rester soudé, hein.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Tomber dans le piège de l'ennemi, c'est nul.
+{ind}Mais si personne ne croyait à cette histoire,
+{ind}le plan du Nouvel Ordre échouerait, non ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ma-ya, t'as mal au dos ?
+{ind}Fais-toi soigner vite et on y va.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Il est touchant, {1121}, hein.
+{ind}Et toi, Ma-ya, t'en penses quoi ?
+{ind}Ça te déplaît pas, avoue ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Le parc Honmaru, Ma-ya, tu connais ?
+{ind}Il paraît que les couples qui s'y donnent
+{ind}rendez-vous rompent à coup sûr. Fais gaffe~
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Arrête un peu de parler de mourir.
+{ind}...Moi aussi, j'ai peur, tu sais.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}...J'ai fait passer mes sentiments d'abord.
+{ind}Je suis désolé.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Ce reportage tombe juste après l'affaire du Joker.
+{ind}Tant que l'inquiétude règne, les gens l'accepteront
+{ind}et croiront tout, j'imagine.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Amano, tu ne te sens pas bien ?
+{ind}Allons, fais-toi vite soigner.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}{1121} tenait donc à toi à ce point.
+{ind}...Hm ? Mais c'est le {1121} de « l'autre côté »,
+{ind}pas mon frère... Pourtant, {1121} est mon frère ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Un château apparu avec l'Ame-no-Torifune.
+{ind}Est-il lié au château de Sumaru de l'histoire ?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}...Papa, maman, j'y vais.
+{ind}Ne vous inquiétez pas pour {1121}.
+{ind}Je suis avec lui, tout ira bien.
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}On a beau agir ensemble, chacun a ses buts
+{ind}et sa façon de voir. J'en veux pas à {tatsuya}.
+{ind}...Au fond, chacun tient à sa propre peau.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}La mode du Wang Long, celle de l'Antiquité,
+{ind}tout ça, c'était leur travail préparatoire.
+{ind}...Bien joué, faut l'admettre.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce qu'il y a, Amano ?
+{ind}T'as un problème de tête ?
+{ind}Hé hé, fais-toi vite soigner.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}La goutte d'eau finit par percer la pierre, d'accord,
+{ind}mais changer le monde, c'est autre chose.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Être aimée à ce point par un homme,
+{ind}c'est le plus beau cadeau pour une femme.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Le château de Sumaru, celui du tyran Kiyotada...
+{ind}La mode de l'Antiquité l'avait réhabilité, mais
+{ind}pourquoi ils ont fait ressortir ce château ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}{1121}, mourir, c'est perdre, hein ?
+{ind}Quoi que t'accomplisses, si tu meurs, c'est fini.
+{ind}...Ce serait triste, non ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Écoute bien : toi, tu reviens vivant.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}...Même lit, rêves différents.
+{ind}Une organisation étant faite d'individus,
+{ind}une certaine disparité est inévitable...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Inutile de regretter d'être tombés
+{ind}dans le piège du Nouvel Ordre.
+{ind}Pensons plutôt à la suite.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Qu'y a-t-il, Ms. Amano ?
+{ind}Vous avez affaire ici ?
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Je ne l'accepte pas vraiment, mais
+{ind}une organisation étant faite d'individus,
+{ind}c'est inévitable.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Inutile de regretter d'être tombés dans
+{ind}le trap du Nouvel Ordre.
+{ind}Pensons plutôt à la suite.
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Qu'y a-t-il, Ms. Amano ?
+{ind}Vous avez affaire ici ?
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}...Je ne suis malade de rien.
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}...Vous aimez les histoires futiles.
+{ind}Ce n'est vraiment pas le moment.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Le château de Sumaru... Là-bas, c'était un parc...
+{ind}Décidément, ce n'est plus comme avant.
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}On ne reviendra peut-être pas vivants.
+{ind}Mais je n'ai aucun regret... Maya-nee.
+{clr}{wait}{end}
+
+@31
+{name:11}Vieil homme{name:1}
+{ind}C'est quoi, ces jeunes ? Positive thinking ?
+{ind}Ils se ressemblent, et ils disent tous pareil ?
+{ind}Ils savent pas être autonomes. Ah, c'est navrant !
+{clr}{wait}{end}
+
+@32
+{name:11}Vieil homme{name:1}
+{ind}On peut plus se fier aux infos, on dirait.
+{ind}Un navire sous cette ville ?
+{ind}Les navires, c'est sur la mer. Pourquoi sous terre !
+{clr}{wait}{end}
+
+@33
+{name:11}Vieil homme{name:1}
+{ind}Haa, toute la ville en panique. Sortir, ça fait peur.
+{ind}Les gens acculés, on sait jamais ce qu'ils feront !
+{ind}...Le docteur Tomi, lui, il est admirable.
+{clr}{wait}{end}
+
+@34
+{name:11}Vieil homme{name:1}
+{ind}Même le docteur Tomi peut pas masser son dos~
+{ind}Mais bon, même s'il pouvait pas s'enfuir,
+{ind}quel aplomb, quand même. ...Oui.
+{clr}{wait}{end}
+
+@35
+{name:11}Papi guéri ?{name:1}
+{ind}Ma belle-fille est une bonne belle-fille, mais...
+{ind}elle oublie tout.
+{ind}Et me mettre tout sur le dos, c'est pas du jeu.
+{clr}{wait}{end}
+
+@36
+{name:11}Papi guéri ?{name:1}
+{ind}...Qu'est-ce qu'il y a ?
+{ind}Tu me veux encore quelque chose ?
+{clr}{wait}{end}
+
+@37
+{ind}Qu'est-ce que tu veux ?
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@38
+TAICHI NAGASE
+{end}
+
+@39
+{name:11}Papi guéri ?{name:1}
+{ind}Héééé ?
+{ind}De qui tu parles ?
+{clr}{wait}{end}
+
+@40
+{name:11}Taichi Nagase{name:1}
+{ind}Hein !?
+{ind}Comment tu connais mon nom ?
+{ind}...Ma belle-fille me cherche !?
+{clr}{wait}{end}
+
+@41
+{name:11}Taichi Nagase{name:1}
+{ind}...Je vois, je vois.
+{ind}Je l'ai inquiétée, on dirait.
+{ind}Pourtant, je lui avais dit que je venais ici, non ?
+{clr}{wait}{end}
+
+@42
+{name:11}Taichi Nagase{name:1}
+{ind}Bah, je vais appeler à la maison.
+{ind}Vraiment, c'est une bonne belle-fille.
+{ind}...Dommage qu'elle oublie tout comme ça.
+{clr}{wait}{end}
+
+@43
+{name:11}Papi guéri ?{name:1}
+{end}
+
+@44
+{name:11}Taichi Nagase{name:1}
+{end}
+
+@45
+{ind}C'est vrai que le docteur Tomi guérit tout.
+{ind}J'oublie plus rien, et en plus, je me souviens
+{ind}même de choses qui sont jamais arrivées.
+{clr}{wait}{end}
+
+@46
+{name:11}Papi guéri ?{name:1}
+{end}
+
+@47
+{name:11}Taichi Nagase{name:1}
+{end}
+
+@48
+{ind}Hmm, c'est bien comme je m'en souvenais.
+{ind}Je te le dis, à toi seulement ?
+{ind}Cette ville... en fait, elle vole.
+{clr}{wait}{end}
+
+@49
+{name:11}Papi guéri ?{name:1}
+{end}
+
+@50
+{name:11}Taichi Nagase{name:1}
+{end}
+
+@51
+{ind}Tiens, c'est bien ce que je disais, hein ?
+{ind}...Mais c'est pas le moment de s'en réjouir.
+{ind}...J'étais peut-être plus heureux gâteux ?
+{clr}{wait}{end}
+
+@52
+{name:11}Papi guéri ?{name:1}
+{end}
+
+@53
+{name:11}Taichi Nagase{name:1}
+{end}
+
+@54
+{ind}Le bonheur, c'est différent pour chacun.
+{ind}Mais ça, on le sait seulement en vivant...{1205}{001e}
+{ind}Que tout le monde...{1205}{000f}soit...{1205}{000f}heureux...{1205}{000f}et.....
+{clr}{wait}{end}
+
+@55
+{name:11}Papi guéri ?{name:1}
+{end}
+
+@56
+{name:11}Taichi Nagase{name:1}
+{end}
+
+@57
+{ind}...Hein !!
+{ind}Papi s'était un peu assoupi.
+{clr}{wait}{end}
+
+@58
+{name:11}Mr. Tomi{name:1}
+{ind}Bienvenue au cabinet Tominaga, Gold Finger !!{1205}{001e}
+{ind}Je suis Mr. Tomi, l'homme aux doigts d'or.
+{1208}{0004}Recevoir des soins
+Parler à Mr. Tomi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@59
+{name:11}Mr. Tomi{name:1}
+{ind}Go~~~ld Finger !!{1205}{001e}
+{ind}Pourquoi suis-je si content de te voir !?
+{ind}Oui, aujourd'hui, je te fais un prix !
+{1208}{0004}Recevoir des soins
+Parler à Mr. Tomi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@60
+{name:11}Mr. Tomi{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@61
+{name:11}Mr. Tomi{name:1}
+{ind}Hmm, beaucoup se plaignent de troubles de mémoire.
+{ind}C'est étrange, mais la cause doit être le coccyx !
+{ind}...Mon coccyx serait-il déplacé, lui aussi ?
+{clr}{wait}{end}
+
+@62
+{name:11}Mr. Tomi{name:1}
+{ind}L-Le Nouvel Ordre... et alors ! Ces gens-là
+{ind}ne font pas le poids face à mon Gold Finger...
+{clr}{wait}{end}
+
+@63
+{name:11}Mr. Tomi{name:1}
+{ind}Rien ne résiste à mon Gold Finger !
+{ind}Je ne crains rien ! Ouvert toute l'année !
+{ind}Quoi qu'il arrive, je n'abandonne pas mes patients.
+{clr}{wait}{end}
+
+@64
+{name:11}Mr. Tomi{name:1}
+{ind}Rien ne résiste à mon Gold Finger !
+{ind}...Hélaaas, je n'ai pas pu soigner mon lumbago.
+{ind}E-En fait, je voulais fuir, mais impossible !!
+{clr}{wait}{end}
+
+@65
+{name:11}Mr. Tomi{name:1}
+{ind}Autre chose ?
+{ind}Avec mon Gold Finger,
+{ind}tous tes problèmes seront réglés !?
+{1208}{0004}Recevoir des soins
+Parler à Mr. Tomi
+Rien
+Sortir
+{1109}{wait}{end}
+
+@66
+{name:11}Mr. Tomi{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@67
+{name:11}Mr. Tomi{name:1}
+{ind}Reviens quand tu seras fatigué.
+{ind}Rien ne résiste à mes doigts d'or !
+{ind}Gold Finger !!
+{clr}{wait}{end}
+
+@68
+{name:11}Mr. Tomi{name:1}
+{ind}Hm ? Mais vous êtes tous en pleine santé.
+{ind}L'excès en tout est un défaut.
+{ind}Pas besoin de traitement.
+{clr}{wait}{end}
+
+@69
+{name:11}Mr. Tomi{name:1}
+{ind}Oh, c'est grave. La colonne est très déformée.
+{ind}Il faut une correction, en effet.
+{ind}Au fait, le traitement coûte dans les 3000 yens...
+{clr}{wait}{end}
+
+@70
+{name:11}Mr. Tomi{name:1}
+{ind}Hmm, voilà qui...
+{ind}C'est grave, la colonne est très déformée.
+{ind}Tant pis, je te fais le traitement à 1500 yens.
+{clr}{wait}{end}
+
+@71
+{name:11}Mr. Tomi{name:1}
+{ind}Tu veux le traitement ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@72
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@73
+{name:11}Mr. Tomi{name:1}
+{ind}Mmmmh !! Hélas, il te manque de l'argent.
+{ind}Je ne peux pas te soigner comme ça.
+{clr}{wait}{end}
+
+@74
+{name:11}Mr. Tomi{name:1}
+{ind}Allons donc...
+{ind}Avec mon Gold Finger, ces blessures
+{ind}guériraient...{1205}{000f}Ne force pas trop.
+{clr}{wait}{end}
+
+@75
+{name:11}Mr. Tomi{name:1}
+{ind}Entendu. Alors... je trace les repères au feutre...
+{ind}C'est parti !! Ma botte secrète !!
+{ind}Gold Fingeeeeer !!!
+{clr}{wait}{end}
+
+@76
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@77
+MBIT{ind}AIS{ind}54
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@78
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@79
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@80
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@81
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@82
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@83
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@84
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@85
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@86
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@87
+{name:11}Mr. Tomi{name:1}
+{ind}Bien, tu veux savoir comment je soigne.
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Choisis « Recevoir des soins », et mon massage
+{ind}en personne te rendra tes PV et tes PS, et
+{ind}guérira les altérations d'état, poison compris.
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Mes soins ne sont pas donnés, mais je soigne
+{ind}tout le groupe : c'est moins cher que les remèdes.
+{clr}{wait}{name:11}Mr. Tomi{name:1}
+{ind}Voilà, c'est tout. Envie de goûter
+{ind}à mes doigts d'or, maintenant ?
+{clr}{wait}{end}

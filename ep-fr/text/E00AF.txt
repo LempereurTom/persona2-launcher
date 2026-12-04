@@ -1,0 +1,27 @@
+# E00AF - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}C'est la souillure recueillie chez les gens de la ville...
+{ind}On dirait qu'elle est envoyée... quelque part...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Et on peut pas la casser sans réfléchir...
+{ind}Ils ont amassé un sacré truc encombrant...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Il y en a combien, au juste...?
+{ind}On voit même pas le fond, c'est tout brumeux...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}On ne peut pas...
+{ind}fuir aussi facilement les péchés qu'on a commis...
+{ind}Un péché... il faut l'expier soi-même...
+{1107}{clr}{wait}{end}

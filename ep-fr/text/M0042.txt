@@ -1,0 +1,126 @@
+# M0042 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Quel appartement, quand même~
+{ind}J'aimerais bien vivre dans un endroit pareil...
+{ind}mais le ménage, tous les jours, quelle galère !
+{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Avoir installé un tel matériel...
+{ind}On reconnaît bien là le groupe Nanjo.
+{ind}De l'extérieur, je ne l'aurais jamais imaginé.
+{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Une pièce sans rien de superflu.
+{ind}Comme un whisky pur malt, sans mélange.
+{ind}...Moi, j'aime bien un peu de fantaisie.
+{clr}{wait}{end}
+
+@4
+{name:11}Nanjo{name:1}
+{ind}D'ici, on obtient toutes les infos du Japon...
+{ind}non, du monde entier. Si je le voulais, je
+{ind}pourrais extraire les données d'un président.
+{clr}{wait}{end}
+
+@5
+{name:11}Nanjo{name:1}
+{ind}...Et pourtant, même avec ces installations,
+{ind}impossible de suivre le Nouvel Ordre.
+{clr}{wait}{end}
+
+@6
+{name:11}Elly{name:1}
+{ind}Le pouvoir du Nouvel Ordre ne s'étend pas qu'à la
+{ind}politique et à l'économie, mais aussi aux médias.
+{ind}À l'ère de l'information, c'est très dangereux.
+{clr}{wait}{end}
+
+@7
+{name:11}Matsuoka{name:1}
+{ind}...Oui ?
+{ind}Si vous souhaitez savoir quelque chose,
+{ind}n'hésitez pas à me le demander.
+{clr}{wait}{end}
+
+@8
+{name:11}Enquêteur privé{name:1}
+{ind}Cet écran ?
+{ind}Il affiche l'évolution des cours de la Bourse.
+{ind}...Du Japon ? Non, du monde entier.
+{clr}{wait}{end}
+
+@9
+{name:11}Enquêteur privé{name:1}
+{ind}...Un mouvement important ?
+{ind}L'action d'un groupe pétrolier européen vient
+{ind}de chuter. Une firme japonaise serait en cause.
+{clr}{wait}{end}
+
+@10
+{name:11}Enquêteur privé{name:1}
+{ind}Ces données-ci ?
+{ind}La ligne rouge indique la route de la 7e flotte,
+{ind}les points bleus, l'armement des avions embarqués.
+{clr}{wait}{end}
+
+@11
+{name:11}Enquêteur privé{name:1}
+{ind}...Un lien avec le Nouvel Ordre ?
+{ind}Eh bien, impossible à dire pour l'instant...
+{ind}Mais ils patrouillent depuis environ deux mois.
+{clr}{wait}{end}
+
+@12
+MBIT AIS 29
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@13
+EBIT E0037
+Fin de l'accueil du commissariat
+Bit On !!
+{clr}{wait}{end}
+
+@14
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@15
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@16
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@17
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@18
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}

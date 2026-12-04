@@ -1,0 +1,80 @@
+# E00cc - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Maki{name:1}
+{ind}Il est parti... Nanjô-kun.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Garçon au piercing{name:1}
+{ind}En fait, moi non plus, je ne pourrai pas
+{ind}vous voir pendant un moment.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Maki{name:1}
+{ind}Quoi !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Elly{name:1}
+{ind}M-mais pourquoi !?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Elly{name:1}
+{ind}Je vois...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Maki{name:1}
+{ind}...D-dis donc !{1205}{001e}
+{end}
+
+@6
+{ind}Eriko a réussi son audition
+{ind}de mannequin, pas vrai !?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Maki{name:1}
+{ind}Elle a fait le premier pas vers son rêve !!
+{end}
+
+@8
+{ind}Trop bien~
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Maki{name:1}
+{ind}Allez, Eriko...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Elly{name:1}
+{ind}Euh...{1205}{001e}
+{end}
+
+@11
+{ind}Je vais faire de mon mieux... alors toi aussi...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}La prochaine... la prochaine fois qu'on se verra...{1205}{001e}
+{end}
+
+@13
+{ind}je serai une femme que vous ne reconnaîtrez pas.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Garçon au piercing{name:1}
+{ind}Alors, c'est promis.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}

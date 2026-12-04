@@ -1,0 +1,83 @@
+# E00e5 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}Persona 2 : Eternal Punishment{0088}Lone Shadow{0088}{0088}
+{end}
+
+@2
+{ind}   13/XX{ind}16 h 47
+{ind} Lunar Palace de Kônan
+Domicile de Shiori Miyashiro
+{end}
+
+@4
+{name:11}Jolie femme{name:1}
+{ind}Entre, {1121}-kun.
+{ind}La chambre d'à côté est libre, elle est à toi.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Jolie femme{name:1}
+{ind}Jusqu'à l'an dernier, je vivais au foyer de la police.
+{ind}Mais côté intimité, c'était pas ça,
+{ind}alors je me suis offert cet appartement.
+{clr}{wait}{end}
+
+@6
+{name:11}Jolie femme{name:1}
+{ind}Il est un peu grand pour une personne seule,
+{ind}alors ça tombe bien que tu viennes.
+{clr}{wait}{name:11}Jolie femme{name:1}
+{ind}Tu vois, c'était le seul logement libre
+{ind}près de mon travail.
+{clr}{wait}{end}
+
+@7
+{name:11}Jolie femme{name:1}
+{ind}Euh, tout à l'heure, je mettrai le canapé du salon
+{ind}dans ta chambre.
+{clr}{wait}{name:11}Jolie femme{name:1}
+{ind}Tu préfères un lit ? Ah, et si tu veux regarder
+{ind}la télé, cette pièce est à toi quand tu veux.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@9
+Après l'avoir fait entrer, je ramassai les
+vêtements laissés traîner et mes produits
+de beauté épars, tout en parlant{clr}{wait}gaiement.
+Ma voix était peut-être un peu trop aiguë.{clr}{wait}{end}
+
+@10
+Par égard pour moi, ou parce qu'il ne savait
+où se mettre, il restait muet près de
+la fenêtre, évitant de regarder
+la pièce.{clr}{wait}{end}
+
+@11
+À sa place, la longue ombre étirée au sol
+racontait son état d'esprit : le désarroi,
+le rejet, et la solitude...
+{clr}{wait}{end}
+
+@12
+Il comptait continuer ainsi, seul, à jamais,
+et disparaître quelque part, comme une ombre
+qui se fond dans la nuit au coucher du soleil.
+{clr}{wait}{end}
+
+@13
+Je ne le laisserais pas faire.
+Moi aussi, j'avais mes raisons :
+j'attendais depuis dix ans.
+{clr}{wait}{end}
+
+@14
+Oui, cette histoire n'est pas que la sienne.
+C'est la nôtre, à lui et à moi.
+{1107}{clr}{wait}{end}

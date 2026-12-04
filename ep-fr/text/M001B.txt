@@ -1,0 +1,540 @@
+# M001B - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Contactez Kaneda ou Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Ma-ya, écoute ça ! Le gars m'a demandé
+{ind}si on irait pas dîner ensemble un de ces jours.
+{ind}Non mais je rêve !
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Tiens... une formule blanchiment.
+{ind}C'est un salon de bronzage, non ?
+{ind}Ils savent blanchir, ici ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}{1121}, il est sacrément fort, ou complètement fou.
+{ind}S'attaquer tout seul à des types pareils,
+{ind}c'est normal, ça ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}L'esprit, c'est celui du {1121} de « l'autre côté »,
+{ind}mais le corps, c'est celui de « ce côté-ci », non ?
+{ind}Alors l'esprit du {1121} d'ici, il dort ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ta façon de t'en sortir dans la salle-four...
+{ind}De « l'autre côté » aussi, tu faisais des folies...
+{end}
+
+@6
+{ind}Bon, ça te ressemble bien, cela dit.
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Au fait, je ne t'ai pas remerciée.
+{ind}Sans vous, Amano,
+{ind}ils auraient eu ma peau. Merci.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Au fond, même en étant ensemble,
+{ind}chacun se bat pour une raison différente...
+{ind}...C'est peut-être normal.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Mais pourquoi {1121} en veut-il à Tatsuzô...
+{ind}Saurait-il quelque chose au sujet de notre père ?
+{ind}Ou bien y a-t-il une autre raison...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Les déjà-vu prouvent que l'équilibre
+{ind}entre les deux mondes commence à se rompre...
+{ind}Et cela continue encore maintenant.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Si Tatsuzô commence son rituel sacré,
+{ind}on ne pourra plus l'empêcher.
+{ind}Il faut l'arrêter avant...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Seul, on ne peut pas faire grand-chose...
+{ind}Mais ensemble, rien n'est impossible...
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Faire la grimace sans pouvoir ignorer
+{ind}les gens, c'est le défaut de Serizawa.
+{ind}Elle va encore se faire arnaquer, c'est sûr.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Un truc me gêne... le robot en fer-blanc de l'usine,
+{ind}j'ai l'impression d'avoir déjà vu un truc pareil...
+{ind}...Je me fais des idées... hein.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Si le gamin court après Tatsuzô,
+{ind}c'est pas pour les mêmes raisons que {tatsuya}.
+{ind}Bah, c'est juste une intuition...
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Avec des affaires pareilles qui se répètent,
+{ind}les gens d'ici vont finir par se souvenir
+{ind}de « l'autre côté ». Faut pas traîner.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Eux, ils ont tout préparé, et nous,
+{ind}on navigue à vue en permanence, hein ?
+{ind}Avec ça, on va arrêter le rituel ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Ce type, c'est la conscience négative des hommes.
+{ind}L'affronter, c'est peut-être comme
+{ind}se mettre l'humanité entière à dos.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Hé hé... c'est ironique.
+{ind}Moi, affronter un type pareil.
+{ind}Bah, je regrette rien.
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}En rentrant au Japon, ce qui m'a d'abord surpris,
+{ind}c'est le nombre de femmes bronzées.
+{ind}Elles se mettent quelque chose sur le visage ?
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Mais... même pour se soigner,
+{ind}entrer ici me rebute.
+{ind}Se griller la peau pour se maquiller ? Non merci...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Parfois, je ne sais pourquoi,
+{ind}je vois Kandori se superposer à {tatsuya}...
+{ind}...Pourquoi donc...
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Hi hi hi, le patron vient
+{ind}de m'inviter à dîner.
+{ind}J'ai poliment refusé, bien sûr.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Euh...
+{ind}Je ne tiens pas trop à bronzer...
+{ind}C'est... sans risque, ici ?
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Quel était le but de Mr. Kandori...
+{ind}J'ai l'impression que son but se trouvait
+{ind}ailleurs que celui du Nouvel Ordre.
+{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Si seulement,
+{ind}quand on s'est vus à Seven Sisters...
+{ind}tu avais oublié cette affaire...
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Ce monde aussi, comme l'autre côté,
+{ind}avance sûrement vers sa perte.
+{ind}Ça, il faut l'empêcher à tout prix !
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Heureusement que le temple n'est pas apparu...
+{ind}Plus il y a de différences avec le monde
+{ind}de « l'autre côté », mieux c'est.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}On est en mauvaise posture, c'est vrai...
+{ind}mais je ne me sens pas vaincu.
+{ind}Parce que je ne suis plus... seul.
+{clr}{wait}{end}
+
+@30
+{name:11}Frérot{name:1}
+{ind}Hello, ça gaze ? Je suis canon, hein ?
+{ind}Bienvenue au Bikini Line{067e}
+{clr}{wait}{end}
+
+@31
+{name:11}Frérot{name:1}
+{ind}Oh là... qu'est-ce que c'est que ce cœur qui bat~
+{ind}On est peut-être faits l'un pour l'autre~
+{ind}Faut que je te fasse un prix, alors~
+{clr}{wait}{end}
+
+@32
+{name:11}Frérot{name:1}
+{ind}Alors, quelle formule aujourd'hui~ ?
+{1208}{0004}Recevoir des soins
+Parler au Frérot
+Rien
+Sortir
+{1109}{wait}{end}
+
+@33
+{name:11}Frérot{name:1}
+{ind}Ah ouais ? On parle de quoi~ ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@34
+{name:11}Frérot{name:1}
+{ind}Alors, autre chose ?
+{ind}Dis-moi, dis-moi, vas-y !
+{ind}Je suis du genre très attentionné.
+{clr}{wait}{end}
+
+@35
+{name:11}Frérot{name:1}
+{ind}Au fait, toi, un dîner un de ces jours~ ?
+{ind}Je connais un resto vraiment délicieux~
+{ind}Je suis copain avec le chef~
+{clr}{wait}{end}
+
+@36
+{name:11}Frérot{name:1}
+{ind}Ce qu'on fait au quotidien, c'est important, hein.
+{ind}Moi, de ce côté-là, je suis nickel,
+{ind}alors je pourrai monter dans la Torifune~
+{clr}{wait}{end}
+
+@37
+{name:11}Frérot{name:1}
+{ind}Je peux te demander un truc ?
+{ind}Le gars en rouge, là, tu le connais ?
+{ind}J'ai l'impression de l'avoir déjà vu quelque part...
+{clr}{wait}{end}
+
+@38
+{name:11}Frérot{name:1}
+{ind}Bizarre~ J'ai déjà rêvé
+{ind}d'une ville qui volait dans le ciel~
+{ind}C'était un rêve prémonitoire, peut-être~ ?
+{clr}{wait}{end}
+
+@39
+{name:11}Frérot{name:1}
+{ind}Dis, dis, dis, on est où, là ?
+{ind}Pourquoi le ciel est rouge !?
+{ind}C'est peut-être un présage...
+{clr}{wait}{end}
+
+@40
+{name:11}Frérot{name:1}
+{ind}Ooh~ tu pars déjà ?
+{ind}Je suis triste... tout triste, moi.
+{ind}Alors reviens, hein~
+{clr}{wait}{end}
+
+@41
+{name:11}Frérot{name:1}
+{ind}Ben ? Vous avez tous l'air en forme~
+{ind}Avec notre lumière, vous seriez trop en forme,
+{ind}la cata. Vaut mieux laisser tomber, non ?
+{clr}{wait}{end}
+
+@42
+{name:11}Frérot{name:1}
+{ind}Alors... tarif spécial rien que pour toi.
+{ind}3000 yens, ça ira.{clr}{wait}{end}
+
+@43
+{name:11}Frérot{name:1}
+{ind}Hmm, toi qui es faite pour moi,
+{ind}je peux pas te faire payer.
+{ind}Alors moitié prix, 1500 yens.
+{clr}{wait}{end}
+
+@44
+{name:11}Frérot{name:1}
+{ind}Tu te fais soigner, évidemment ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@45
+{name:11}Frérot{name:1}
+{ind}Quoi~ ? T'es sûre ? Les soins,
+{ind}ce serait vraiment mieux d'en profiter~
+{ind}Je suis triste~
+{clr}{wait}{end}
+
+@46
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@47
+{name:11}Frérot{name:1}
+{ind}Oh là là là ?
+{ind}T'as pas assez d'argent, on dirait.
+{ind}Dommage~
+{clr}{wait}{end}
+
+@48
+{name:11}Frérot{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi, dis-moi, vas-y !
+{ind}Je suis à ton service.
+{1208}{0004}Recevoir des soins
+Parler au Frérot
+Rien
+Sortir
+{1109}{wait}{end}
+
+@49
+{name:11}Frérot{name:1}
+{ind}Ah ouais ? On parle de quoi~ ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@50
+{name:11}Frérot{name:1}
+{ind}Youhou !! Guidez nos petites chattes...
+{ind}euh, nos {120e}{0001}clients !
+{ind}Faites dorer le corps et l'âme !
+{clr}{wait}{end}
+
+@51
+{name:11}Frérot{name:1}
+{ind}Guidez nos {120e}{0001} petites chattes et nos {120e}{0002} gars.
+{ind}Faites dorer le corps et l'âme !
+{clr}{wait}{end}
+
+@52
+{name:11}Fille au teint pâle{name:1}
+{ind}Trop la rage ! Je suis allée voir Ginji Sasaki
+{ind}à Smile Hirasaka, genre !
+{ind}Y avait le feu, ils m'ont pas laissée entrer !
+{clr}{wait}{end}
+
+@53
+{name:11}Fille au teint pâle{name:1}
+{ind}Genre, y a une Torifune là-dessous, non ?
+{ind}Si on est pas dedans, on y passe avec le reste,
+{ind}alors si on est bien ici, trop la chance.
+{clr}{wait}{end}
+
+@54
+{name:11}Fille au teint pâle{name:1}
+{ind}Dis, c'est qui le mec en rouge ?
+{ind}Il est trop canon, genre !
+{ind}Je l'invite, tiens ?
+{clr}{wait}{end}
+
+@55
+{name:11}Fille au teint pâle{name:1}
+{ind}Genre, j'ai entendu une rumeur :
+{ind}ils déterrent l'Ame-no-Torifune à Narumi ?
+{ind}Officiellement, c'est des travaux de métro.
+{clr}{wait}{end}
+
+@56
+{name:11}Fille au teint pâle{name:1}
+{ind}C'est quoi, ce château à Rengedai ?
+{ind}Ça a un rapport avec la légende de la Torifune ?
+{ind}Genre, je pige rien.
+{clr}{wait}{end}
+
+@57
+{name:11}Fille au teint pâle{name:1}
+{ind}L'armée Tenchû m'a attaquée, j'étais
+{ind}en danger grave, et j'ai été sauvée
+{ind}par un mec trop canon !!
+{clr}{wait}{name:11}Fille au teint pâle{name:1}
+{ind}Un genre de commercial, mais il a cogné
+{ind}l'armée Tenchû à mains nues... Il a dit :
+{ind}« Les amateurs, planquez-vous. » Kyaa~
+{clr}{wait}{end}
+
+@58
+{name:11}Femme impassible{name:1}
+{ind}Grrr... franchement, celui-là !
+{ind}Dès qu'une cliente arrive, il fait le joli cœur !
+{ind}Alors qu'il disait que j'étais la meilleure, grrr...
+{clr}{wait}{end}
+
+@59
+{name:11}Femme impassible{name:1}
+{ind}Hé, ça fait un moment que vous me fixez !
+{ind}Quoi ! Qu'est-ce qu'il y a !?
+{ind}Vous me voulez quelque chose ?
+{clr}{wait}{end}
+
+@60
+{ind}Si vous voulez quelque chose, dites-le vite !
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@61
+JUNKO IKEDA
+{end}
+
+@62
+{name:11}Femme impassible{name:1}
+{ind}Hein ? C'est qui, ça ?
+{ind}Si vous cherchez quelqu'un, demandez à d'autres.
+{ind}J'ai pas que ça à faire.
+{clr}{wait}{end}
+
+@63
+{name:11}Femme impassible{name:1}
+{ind}Hein ? Comment vous connaissez mon nom ?
+{ind}At... attendez, c'est flippant...
+{ind}Vous êtes qui, vous ?
+{clr}{wait}{end}
+
+@64
+{name:11}Junko Ikeda{name:1}
+{ind}Chercher quelqu'un... mais...
+{ind}Ça veut dire qu'on me recherche ?
+{ind}Mais... pourquoi ?
+{clr}{wait}{name:11}Junko Ikeda{name:1}
+{ind}B-Bon, d'accord.
+{ind}Je n'ai qu'à demander au Man Searcher.
+{ind}Je lui parlerai de vous aussi.
+{clr}{wait}{name:11}Junko Ikeda{name:1}
+{ind}Mais comment vous avez su que j'étais ici...
+{ind}C'était dur de me trouver ?
+{ind}Bon, merci quand même.
+{clr}{wait}{end}
+
+@65
+{name:11}Femme impassible{name:1}
+{end}
+
+@66
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@67
+{ind}Faites attention.
+{ind}Le patron drague toutes les femmes
+{ind}qui entrent dans le salon !
+{clr}{wait}{end}
+
+@68
+{name:11}Femme impassible{name:1}
+{end}
+
+@69
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@70
+{ind}N'importe quoi !
+{ind}Une Torifune, ça existe pas.
+{ind}Les gens de cette ville sont tous fous !
+{clr}{wait}{end}
+
+@71
+{name:11}Femme impassible{name:1}
+{end}
+
+@72
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@73
+{ind}Ça n'arrête pas de trembler, et
+{ind}les gens disent que ça annonce le départ
+{ind}de la Torifune ! Ils rêvent trop !
+{clr}{wait}{end}
+
+@74
+{name:11}Femme impassible{name:1}
+{end}
+
+@75
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@76
+{ind}Non... la légende de la Torifune était vraie...
+{ind}Alors la fin du monde aussi ?
+{ind}Q-Qu'est-ce que je fais...
+{clr}{wait}{end}
+
+@77
+{name:11}Femme impassible{name:1}
+{end}
+
+@78
+{name:11}Junko Ikeda{name:1}
+{end}
+
+@79
+{ind}Ce monde va peut-être finir...
+{ind}Et moi, toujours près de lui, même maintenant...
+{ind}Je suis bête... Vraiment... c'est navrant.
+{clr}{wait}{end}
+
+@80
+{name:11}Frérot{name:1}
+{ind}Ouais, je t'explique comment ça marche.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Choisis « Recevoir des soins », et nos cabines
+{ind}te rendent tes PV et tes SP, et soignent
+{ind}en prime les altérations comme le poison.
+{clr}{wait}{name:11}Frérot{name:1}
+{ind}Ouais, c'est un peu cher, mais comme ça
+{ind}soigne tout le groupe, au final, c'est moins cher.
+{clr}{wait}{end}

@@ -4,14 +4,14 @@
 @0
 {name:11}Ulala{name:1}
 {ind}...Alors tu as escaladé le mur pour suivre
-{ind}ton ami, devenu JOKER et enlevé ?
+{ind}ton ami, devenu Joker et enlevé ?
 {1107}{clr}{wait}{end}
 
 @1
 {name:11}Ulala{name:1}
 {ind}T'es pas un peu inconscient, toi...
 {ind}C'est pas toi, d'ailleurs,
-{ind}qu'il avait maudit en JOKER ?
+{ind}qu'il avait maudit en Joker ?
 {1107}{clr}{wait}{end}
 
 @2

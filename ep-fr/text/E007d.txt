@@ -1,0 +1,129 @@
+# E007d - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Matsuoka{name:1}
+{ind}D'après nos infos, le Nichirin Maru mouille
+{ind}à 10 km au large de la baie de Sumaru...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Matsuoka{name:1}
+{ind}Extérieurement, c'est un paquebot, mais l'intérieur
+{ind}aurait été largement modifié.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Matsuoka{name:1}
+{ind}La 15e division de l'Armée de terre et une partie
+{ind}de la Marine semblent entièrement sous leur contrôle...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Matsuoka{name:1}
+{ind}Les huiles de Nagatachô ont enfin compris, et la
+{ind}Sécurité publique et la Défense s'activent...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Nanjô{name:1}
+{ind}Il est bien tard...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Matsuoka{name:1}
+{ind}Mais ce que vous comptez faire n'est pas digne
+{ind}du futur dirigeant du groupe Nanjô.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Matsuoka{name:1}
+{ind}Le groupe Nanjô a du pouvoir.
+{ind}Il y a mille façons d'étouffer l'affaire.
+{ind}Retenez-vous.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nanjô{name:1}
+{ind}C'est justement pour ça que j'y vais.
+{ind}J'ai besoin de mesurer
+{ind}ce qu'est vraiment ce pouvoir...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nanjô{name:1}
+{ind}Je ne me contenterai pas d'un simple héritage.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Matsuoka{name:1}
+{ind}...Bien.
+{ind}Faites comme vous l'entendez.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Matsuoka{name:1}
+{ind}Mademoiselle Amano...
+{ind}Je vous confie Kei-sama.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Matsuoka{name:1}
+{ind}Monsieur Yamaoka...
+{ind}Le jeune maître a bien grandi.
+{ind}Grâce à vous... et à ses amis...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Matsuoka{name:1}
+{ind}C'est moi.
+{ind}On s'attend à voir l'« humanoïde » combattre.
+{ind}Récupérez les données coûte que coûte.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Matsuoka{name:1}
+{ind}Effacez toute trace du groupe Nanjô.
+{ind}Le groupe Nanjô est propre...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nanjô{name:1}
+{ind}D'après nos infos, le Nichirin Maru mouille
+{ind}à 10 km au large de la baie de Sumaru.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nanjô{name:1}
+{ind}Extérieurement, c'est un paquebot, mais l'intérieur
+{ind}aurait été largement modifié... Prudence.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Elly{name:1}
+{ind}Le réseau Nanjô, quelle efficacité.
+{ind}Ne t'inquiète pas.
+{ind}Nous reviendrons saines et sauves.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Quoi~ !? C'est toi qui conduis~ !?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Ulala{name:1}
+{ind}Ta conduite en voiture m'a suffi !!
+{ind}Pas question !!
+{ind}Pousse-toi, allez !!
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Arrête tes bêtises et recule...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Bon, on l'emprunte.
+{1107}{clr}{wait}{end}

@@ -1,0 +1,215 @@
+# E010c - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre d'une tour semblable à la salle de
+Philémon se tenait debout un chat pareil à un
+abyssin, la queue plus longue que le corps
+dressée bien droite.{name:1}
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Chat{name:1}
+{ind}Section, garde-à-vous !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Il parle !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}...Bon, on n'en est plus là.
+{ind}Avec des papillons qui parlent et des démons
+{ind}avec qui on discute, hein.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}On dirait un abyssin.
+{ind}Qu'il est mignon...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}Garde-à-vous, qu'il dit...
+{ind}Il se prend pour qui, ce chat ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Chat{name:1}
+{ind}Je suis Zula, lieutenant-général des chats d'Ulthar.
+{clr}{wait}{end}
+
+@7
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Carter m'a parlé de vous.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Vous ne connaissez pas le monde de
+{ind}l'inconscient : je vais donc vous
+{ind}servir de guide.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Carter ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:9}Maya et {1121} échangèrent un regard.{name:1}
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Compris ? Alors, salut de gratitude !
+{ind}Saluez !
+{1107}{clr}{wait}{end}
+
+@11
+{name:9}Par réflexe, Katsuya fit le salut militaire.{name:1}
+{clr}{wait}{end}
+
+@12
+{name:9}Zula lui rendit un salut impeccable.{name:1}
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce qu'Ulthar, mon général ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Une terre sacrée, dans la couche médiane
+{ind}de l'inconscient collectif, et la ligne
+{ind}de front de notre guerre.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Notre peuple félin y combat
+{ind}les abominables Zoogs.
+{clr}{wait}{end}
+
+@15
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Cela n'a rien à voir avec votre expédition.
+{ind}Ne vous en souciez pas.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Compris ? Alors, salut de gratitude !
+{ind}Saluez, humains !
+{1107}{clr}{wait}{end}
+
+@16
+{name:9}Par réflexe, Katsuya salua de nouveau.{name:1}
+{clr}{wait}{end}
+
+@17
+{name:9}Zula lui rendit encore un salut parfait.{name:1}
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{1121}{name:1}
+{ind}Où sont les fragments du cœur de Shiori ?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Pas de précipitation.
+{clr}{wait}{end}
+
+@20
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Vous allez devoir chercher les fragments
+{ind}de cœur qui forment l'ego
+{ind}de Shiori Miyashiro.
+{clr}{wait}{end}
+
+@21
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ce qui distingue le soi des autres, perçoit
+{ind}et enregistre le monde extérieur :
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}« Perception », « Savoir », « Mémoire ».
+{clr}{wait}{end}
+
+@22
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ce qui connaît son monde intérieur
+{ind}et forme l'esprit :
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}« Persévérance », « Émotion », « Pulsion »,
+{ind}« Sagesse », « Volonté ».
+{clr}{wait}{end}
+
+@23
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Enfin, ce qui unit la perception du dehors
+{ind}et la connaissance du dedans, et règle
+{ind}l'équilibre avec la société :
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}« Raison », « Éthique », et son complexe,
+{ind}le « Reflet ».
+{clr}{wait}{end}
+
+@24
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Qu'un seul de ces onze fragments, ces
+{ind}Trapézoèdres, vienne à manquer, et Shiori
+{ind}Miyashiro ne pourra exister en tant que telle.
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Ça va pas être du gâteau...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ces Trapézoèdres ont chacun été trouvés
+{ind}et pris par le démon qui y règne.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Vaincus ou par la négociation,
+{ind}reprenez-les-leur.
+{clr}{wait}{end}
+
+@27
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ce mandala de Kadath a la forme d'un
+{ind}hexagramme contenant un pentagramme,
+{ind}l'antique Signe des Anciens.
+{clr}{wait}{end}
+
+@28
+{name:11}Lieutenant-général Zula{name:1}
+{ind}L'hexagramme figure le macrocosme, l'univers,
+{ind}le pentagramme le microcosme qu'est l'homme.
+{clr}{wait}{end}
+
+@29
+{name:11}Lieutenant-général Zula{name:1}
+{ind}À chaque pointe se dresse une tour comme
+{ind}celle-ci, où siège un démon. Si vous vous
+{ind}perdez, visez la pointe de l'étoile.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Compris ?
+{1107}{clr}{wait}{end}
+
+@30
+{name:9}Maya hocha la tête : en gros, oui.{name:1}
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Les démons qui détiennent les Trapézoèdres
+{ind}du cœur sont tous bien plus puissants
+{ind}que vous, sachez-le.
+{clr}{wait}{end}
+
+@32
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Je le dis par précaution : gravez souvent
+{ind}vos souvenirs, sans écraser
+{ind}les précédents.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Sinon, je décline
+{ind}toute responsabilité.
+{1107}{clr}{wait}{end}

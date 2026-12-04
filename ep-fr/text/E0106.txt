@@ -1,0 +1,106 @@
+# E0106 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Kandori{name:1}
+{ind}Remarquable, garçon « singularité ».
+{ind}Mais tu ne maîtrises pas encore ta jeunesse.
+{1107}{clr}{wait}{end}
+
+@1
+Je balayai de gauche à droite à hauteur du cou ;
+Kandori recula d'un demi-pas à chaque fois,
+comme s'il dansait, et esquiva.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Comment rendre sa forme à Shiori !
+{1107}{clr}{wait}{end}
+
+@3
+Sans ramener de force ma lame balayée à gauche,
+je poussai le pommeau de la paume gauche et
+frappai d'estoc, visant sous son nez.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Kandori{name:1}
+{ind}Je vais te donner un indice.
+{1107}{clr}{wait}{end}
+
+@5
+Kandori esquiva encore en penchant la tête,
+puis saisit de la main gauche la lame
+qui lui avait frôlé l'oreille.
+{clr}{wait}Je n'avais qu'à tirer, et il y laissait
+tous ses doigts. Un sourire me vint
+naturellement aux lèvres.
+{clr}{wait}{end}
+
+@6
+Mais j'eus beau tirer de toutes mes forces,
+le sabre ne bougea pas d'un pouce,
+comme pris dans un étau.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Kandori{name:1}
+{ind}La création est l'union des contradictions.
+{ind}Quand des contraires inconciliables s'unissent,
+{ind}quelque chose naît.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Quoi ?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Kandori{name:1}
+{ind}Toi comme moi, nous ne faisons que
+{ind}jouer notre rôle. Mais il n'y a pas
+{ind}de honte à cela.
+{clr}{wait}{name:11}Kandori{name:1}
+{ind}Tout résultat passe par un processus.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}C'est un larbin qui dit ça !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Kandori{name:1}
+{ind}Hm... Si tu veux sauver Shiori Miyashiro,
+{ind}cherche le lieu qui lui convient.
+{clr}{wait}{name:11}Kandori{name:1}
+{ind}Du moins, si tu te crois capable de
+{ind}saisir en même temps des valeurs
+{ind}qui se contredisent.
+{1107}{clr}{wait}{end}
+
+@12
+Il profita de l'instant où je réfléchissais.
+Son pied droit s'enfonça dans mon flanc
+et me coupa le souffle.
+{clr}{wait}Pendant que je titubais, il sauta d'un bond
+la rambarde du palier jusqu'à l'étage du dessous.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}Attends !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Kandori{name:1}
+{ind}Réfléchis-y à loisir,
+{ind}en t'amusant les mains.
+{1107}{clr}{wait}{end}
+
+@15
+Kandori leva les yeux vers moi, brandit les
+boules de qi gong qu'il tenait, puis passa
+la porte d'en bas et disparut.
+{1107}{clr}{wait}{end}

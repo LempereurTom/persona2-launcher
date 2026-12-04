@@ -1,0 +1,314 @@
+# M0058 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+ID de hit introuvable.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}On vend des objets dans un endroit pareil...
+{ind}Mais où est-ce qu'elle se procure
+{ind}tout ça ?
+{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Q-qu'est-ce que c'est que cette pièce ?
+{ind}Je sens une présence semblable à l'espace de
+{ind}Philémon... C'est aussi un autre monde ?
+{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Les lieux d'un crime ont toujours
+{ind}une atmosphère particulière.
+{ind}D'où, sans doute, tant d'histoires sinistres.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Sur les lieux du récent meurtre sordide aussi,
+{ind}il circulait ce genre d'histoire... Vraiment,
+{ind}même pour rire, j'aimerais qu'on arrête.
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Le prix des soins, et celui des objets aussi,
+{ind}sont bien différents de ceux de la ville...
+{ind}On ne dirait pas l'œuvre d'une fée.
+{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Je connais pas bien cette pièce non plus.
+{ind}La bestiole qui voltige, c'est la patronne, non ?
+{ind}Va donc lui demander.
+{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Une fée radine, un démon bavard...
+{ind}À force de voir des énergumènes pareils,
+{ind}les histoires de fantômes paraissent bidon, non ?
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Mais y a une histoire qui fait vraiment peur.
+{ind}Quand je l'ai entendue, même moi, j'ai frissonné.
+{ind}Bah, je te la raconterai un jour, si ça me dit.
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Cette fée, elle serait pas de mèche
+{ind}avec Satomi Tadashi ?
+{ind}Un jour, la musique d'ambiance aura des paroles.
+{clr}{wait}{end}
+
+@10
+{name:11}Nanjo{name:1}
+{ind}...Encore elle...
+{ind}Comment fait-elle pour installer une fontaine
+{ind}partout où l'on va ? Plus mobile que nous...
+{clr}{wait}{end}
+
+@11
+{name:11}Nanjo{name:1}
+{ind}Des soins hors de prix et des objets chers.
+{ind}L'avidité n'a pas de limite, chez elle.
+{ind}L'avare finit toujours par prospérer...
+{clr}{wait}{end}
+
+@12
+{name:11}Elly{name:1}
+{ind}Il ne faut pas se fier aux apparences.
+{ind}Sous son joli minois, c'est une vraie rapace.
+{end}
+
+@13
+{ind}Jamais je n'aurais cru la revoir...
+{clr}{wait}{end}
+
+@14
+{name:11}Elly{name:1}
+{ind}Une question me trotte dans la tête...
+{ind}C'est quoi, ce « cours des soins » de Trish ?
+{ind}Les tarifs ne font que grimper...
+{clr}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}Si le Médicament coûte 500 yens,
+{ind}elle vend ses objets cinq fois plus cher
+{ind}que Satomi Tadashi...
+{clr}{wait}{end}
+
+@16
+{name:11}Trish{name:1}
+{ind}Hi ! Welcome !!
+{ind}Bienvenue à la boutique d'objets de Trish{067e}
+{ind}Hihihi.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Trish{name:1}
+{ind}En fait, j'ai décidé de vendre des objets aussi.
+{ind}Les soins seuls, ça rapporte pas assez.
+{ind}Moi aussi, je vise la conquête du pays~ !
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Trish{name:1}
+{ind}Dans la vie, c'est give and take !
+{ind}Avec de l'argent, je recover tout !
+{ind}Qu'est-ce qu'il te faut ?{1107}{clr}{wait}{end}
+
+@19
+{name:11}Trish{name:1}
+{ind}Qu'est-ce qu'il te faut ?
+{1208}{0007}Se faire soigner
+Acheter
+Vendre
+{1428}{0001}{02ac}{0000}Voir les objets
+Parler à Trish
+Rien
+Sortir
+{1109}{wait}{end}
+
+@20
+{name:11}Trish{name:1}
+{ind}Qu'est-ce que tu me vends ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@21
+{name:11}Trish{name:1}
+{ind}Ouais, tu veux savoir quoi ?
+{1208}{0002}Bavarder
+La fontaine de soins
+{1109}{wait}{end}
+
+@22
+{name:11}Trish{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi tout, tout{067e}
+{1208}{0007}Se faire soigner
+Acheter
+Vendre
+{1428}{0001}{02ac}{0000}Voir les objets
+Parler à Trish
+Rien
+Sortir
+{1109}{wait}{end}
+
+@23
+{name:11}Trish{name:1}
+{ind}Qu'est-ce que tu me vends ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@24
+{name:11}Trish{name:1}
+{ind}Ouais, tu veux savoir quoi ?
+{1208}{0002}Bavarder
+La fontaine de soins
+{1109}{wait}{end}
+
+@25
+{name:11}Trish{name:1}
+{ind}Dehors, c'est dangerous !
+{ind}Une seconde d'inattention, une blessure à vie.
+{ind}Alors pas de radinerie : recover à fond !{1107}{clr}{wait}{end}
+
+@26
+{name:11}Trish{name:1}
+{ind}Allez, bobo, bobo, envole-toi~{067e}
+{ind}...Mais vous êtes tous en pleine forme !
+{ind}Je peux rien soigner, là~ !!{1107}{clr}{wait}{end}
+
+@27
+{name:11}Trish{name:1}
+{ind}OK !!
+{ind}Alors, au cours actuel des soins...
+{ind}Ça fera \{120e}{0005} !
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Trish{name:1}
+{ind}Tu te fais soigner, hein ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@29
+{name:11}Trish{name:1}
+{ind}Tch, tu joues les durs.
+{ind}Crève, si ça te chante.
+{ind}Ou plutôt, crève, radin !{1107}{clr}{wait}{end}
+
+@30
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@31
+{name:11}Trish{name:1}
+{ind}Allez, bobo, bobo, envole-toi~{067e}
+{ind}...Mais t'as pas assez d'argent !
+{ind}Reviens plus tard !!{1107}{clr}{wait}{end}
+
+@32
+{name:11}Trish{name:1}
+{ind}C'est parti~ !
+{ind}Bobo, bobo, envole-toi~ !
+{ind}Pirororo~{067e}{1107}{clr}{wait}{end}
+
+@33
+{name:11}Trish{name:1}
+{ind}Alors, reviens vite !
+{ind}Je t'attends.
+{ind}Bye-bye !{1107}{clr}{wait}{end}
+
+@34
+{name:11}Trish{name:1}
+{ind}Qu'est-ce que tu veux savoir ?
+{1208}{0004}Les soins
+Les achats
+Les ventes
+Rien
+{1109}{wait}{end}
+
+@35
+{name:11}Trish{name:1}
+{ind}OK ! Les soins, c'est ça ?
+{ind}Choisis « Se faire soigner » : je rends PV et PM,
+{ind}et je guéris les altérations comme le poison.
+{clr}{wait}{name:11}Trish{name:1}
+{ind}Mes tarifs suivent le cours des soins, mais
+{ind}je soigne tout le monde d'un coup, alors à la
+{ind}longue, tu fais des économies.
+{clr}{wait}{end}
+
+@36
+{name:11}Trish{name:1}
+{ind}OK ! Les achats, c'est ça ? Tu peux acheter
+{ind}équipements et consommables. Pour certains objets,
+{ind}la quantité qu'on peut porter est limitée.
+{clr}{wait}{end}
+
+@37
+{name:11}Trish{name:1}
+{ind}OK ! Les ventes, c'est ça ?
+{ind}Tu peux vendre les objets que tu as.
+{ind}Je les reprends à moitié prix.
+{clr}{wait}{name:9}Vente{name:1}
+{ind}Impossible de vendre ce que tu as équipé.
+{ind}Et certains objets ne peuvent
+{ind}pas être revendus.
+{clr}{wait}{end}
+
+@38
+ID de hit introuvable.
+{clr}{wait}{end}
+
+@39
+{name:11}Trish{name:1}
+{ind}Cette glace, je te la sers pour \{120e}{0000}
+{ind}Tu la manges ici ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@40
+{name:11}Trish{name:1}
+{ind}Hein !?
+{ind}Y a nothing à vendre, là !?{clr}{wait}{end}
+
+@41
+{name:11}Trish{name:1}
+{ind}Voyons... au cours actuel des objets...
+{ind}Ça fait \{120e}{0000}, tu l'achètes ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@42
+{name:11}Trish{name:1}
+{ind}Ça, je te le reprends pour \{120e}{0000}
+{ind}Tu le vends ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

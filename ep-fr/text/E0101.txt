@@ -1,0 +1,116 @@
+# E0101 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Pilote du X-0{name:1}
+{ind}Merde, merde !
+{ind}Ce tas de ferraille ne sait que marcher !
+{1107}{clr}{wait}{end}
+
+@1
+Les circuits grillèrent et le robot se mit à
+fumer de partout. La trappe de la carcasse
+s'ouvrit et le pilote en jaillit.
+{clr}{wait}Il voulut dégainer l'arme à sa ceinture,
+mais la pointe de mon sabre sur son front
+suffit à le calmer.
+{clr}{wait}{end}
+
+@2
+Derrière la grille, le jeune avait déjà
+disparu.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Les mains en l'air.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Pilote du X-0{name:1}
+{ind}Q-qu'est-ce que tu veux ?
+{ind}Tu crois sortir d'ici vivant...
+{clr}{wait}{end}
+
+@5
+J'appuyai la lame, à peine. La pointe
+s'enfonça dans son front, et du sang
+coula le long de son nez.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Monte dans l'ascenseur.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Pilote du X-0{name:1}
+{ind}...D-d'accord.
+{1107}{clr}{wait}{end}
+
+@8
+Il leva les mains. Louchant sur la pointe,
+il tourna autour de moi pas à pas sans
+changer de position, jusqu'à se retrouver
+du côté de l'ascenseur.
+{clr}{wait}{end}
+
+@9
+La lame resta tout ce temps plantée dans son front.
+D'une main, il tâtonna derrière lui jusqu'au bouton.
+{clr}{wait}{end}
+
+@10
+Les portes finirent par s'ouvrir. J'avançai sans
+ménagement, le sabre toujours pointé : il recula
+et tomba sur les fesses dans la cabine.
+{1107}{clr}{wait}{end}
+
+@11
+Je lui envoyai un coup de pied au menton pour lui
+secouer la cervelle, le relevai par le col, lui
+écrasai le visage contre le panneau de boutons
+et lui pris le pistolet automatique à sa ceinture.
+{clr}{wait}{end}
+
+@12
+J'ôtai la sécurité et tirai la culasse :
+une balle déjà engagée fut éjectée
+et roula par terre.
+{clr}{wait}{end}
+
+@13
+J'imitais Maya-nee, mais il devait tirer.
+Je collai le canon derrière l'oreille
+du type.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Le 4e.
+{1107}{clr}{wait}{end}
+
+@15
+Le sang au front et au nez, il appuya à la suite
+sur 3, 1, 1, 2, 3, 2, 1, 3, B1. Avec une légère
+pression vers le bas, l'ascenseur se mit
+en marche.
+{clr}{wait}{end}
+
+@16
+Je le tins par le col, face à la porte.
+S'il avait tenté une ruse, c'est lui qui
+se ferait tirer dessus en premier.
+{clr}{wait}{end}
+
+@17
+Passé le 3e, l'afficheur se mit à clignoter
+sur 3. Quelques secondes plus tard, les
+portes s'ouvrirent. Nous étions au 4e.
+{clr}{wait}{end}
+
+@18
+Je m'attendais à des vigiles, mais personne.
+Je poussai le type dans le dos et sortis
+de l'ascenseur.
+{1107}{clr}{wait}{end}

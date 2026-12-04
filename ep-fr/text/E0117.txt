@@ -1,0 +1,372 @@
+# E0117 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour, un être immense,
+à l'air redoutable, était assis.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:11}Angra Mainyu{name:1}
+{ind}Oh... Des humains ?
+{ind}Il y a longtemps que je n'avais vu dans cet abîme
+{ind}des humains qui restent eux-mêmes.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Depuis ce Carter,
+{ind}il y a 25 940 jours.
+{clr}{wait}{end}
+
+@2
+{name:11}Angra Mainyu{name:1}
+{ind}Est-il temps de trancher à nouveau avec ce dieu
+{ind}fou et aveugle qui croit en un bien absolu ?
+{ind}Je vais vous interroger pour le présager.
+{clr}{wait}{end}
+
+@3
+{name:11}Angra Mainyu{name:1}
+{ind}Pour vous, le bien est-il là,
+{ind}inébranlable ?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Cette puissante créature, vaincue par le bon
+{ind}Ahura Mazda, fut jetée dans l'abîme bien avant
+{ind}la naissance du monde de l'éveil.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Voyons ce que vous allez répondre.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}La justice et le bien, j'en ai jamais vu
+{ind}qu'en façade. Mais le mal, j'en ai vu
+{ind}à en vomir.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Il y a aussi ceux qui commettent des crimes
+{ind}en croyant bien faire, convaincus
+{ind}d'être dans leur droit...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Les trucs compliqués, j'y comprends rien, mais...
+{ind}Un point de repère pour savoir ce qui est bien
+{ind}ou mal, quoi ?
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}Ça, j'aimerais bien qu'il y en ait un.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Que ce soit bien ou mal, peu importe.
+{ind}Je fais seulement ce que je dois faire.
+{1107}{clr}{wait}{end}
+
+@9
+{ind}Le bien est-il là, inébranlable ?
+{1208}{0002}Le bien absolu existe.
+Le bien et le mal sont relatifs, non ?
+{1109}{wait}{end}
+
+@10
+{name:11}Angra Mainyu{name:1}
+{ind}De l'Antiquité à nos jours, vous, humains, avez
+{ind}détruit d'innombrables peuples et pays ennemis
+{ind}au nom de Dieu, en appelant cela le bien.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Est-ce le bien ?
+{clr}{wait}{end}
+
+@11
+{name:11}Angra Mainyu{name:1}
+{ind}Pour mieux vous préserver, vous fixez
+{ind}par la morale ce qui est « bien ».
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Mais pour survivre, vous avez toujours
+{ind}écrasé, dévoré et détruit les autres,
+{ind}en appelant cela le bien.
+{clr}{wait}{end}
+
+@12
+{name:11}Angra Mainyu{name:1}
+{ind}Mais on n'y peut rien.
+{ind}La loi de la nature est, par essence,
+{ind}égoïste et mauvaise.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Le but de la vie est de se reproduire
+{ind}et d'étendre son espèce.
+{clr}{wait}{end}
+
+@13
+{name:11}Angra Mainyu{name:1}
+{ind}Vous, humains, n'êtes pas les seuls.
+{ind}Tout ce qui vit, petit ou grand,
+{ind}vit selon le principe du mal.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Malgré cela, le bien existe-t-il ?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Alors toi non plus, tu n'existes pas.
+{ind}Sans le bien, le mal ne peut pas exister.
+{1107}{clr}{wait}{end}
+
+@15
+{name:9}La puissante créature, satisfaite,
+eut un rictus.{name:1}
+{clr}{wait}{end}
+
+@16
+{name:11}Angra Mainyu{name:1}
+{ind}Justement.
+{clr}{wait}{end}
+
+@17
+{name:11}Angra Mainyu{name:1}
+{ind}Si le bien et le mal n'ont pas de frontière, s'ils
+{ind}n'existent pas, alors Ahura Mazda n'a jamais existé.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Ne crois-tu pas que j'ai ainsi gagné notre
+{ind}rivalité qui revient éternellement ?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Pas de vérité, seulement des interprétations...
+{ind}Comme conclusion, ça se tient, j'imagine.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Alors t'es resté ici à ressasser pourquoi
+{ind}t'as perdu et comment prendre ta revanche ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Et au final, le dieu du mal en vient à nier
+{ind}sa propre existence... C'est ironique.
+{ind}Beau travail.
+{1107}{clr}{wait}{end}
+
+@21
+{name:9}Dans la main de la puissante créature
+apparut le Trapézoèdre de l'Éthique, étincelant.{name:1}
+{clr}{wait}{end}
+
+@22
+{name:11}Angra Mainyu{name:1}
+{ind}Montrez à cette gardienne de la justice et du
+{ind}bien combien ce qu'elle protège est vain.
+{clr}{wait}{end}
+
+@23
+{name:9}La puissante créature disparut, laissant
+le Trapézoèdre de l'Éthique.{name:1}
+{1107}{clr}{wait}{end}
+
+@24
+{name:9}Maya et les autres obtinrent 2 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@25
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de l'Éthique de Shiori, et quittèrent
+la tour de l'Éthique.{name:1}
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Angra Mainyu{name:1}
+{ind}En effet. Le bien et le mal sont relatifs :
+{ind}sans frontière entre eux,
+{ind}ils n'existent pas.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Ce qui est bien ou mal pour soi n'est
+{ind}qu'une interprétation.
+{clr}{wait}{end}
+
+@27
+{name:11}Angra Mainyu{name:1}
+{ind}Mais interpréter les contraires
+{ind}exige un affrontement.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Je vais vous le faire sentir. Une
+{ind}interprétation sans expérience vécue
+{ind}n'est qu'une illusion.
+{clr}{wait}{end}
+
+@28
+{name:9}Dans la main de la puissante créature
+apparut le Trapézoèdre de l'Éthique, étincelant.{name:1}
+{clr}{wait}{end}
+
+@29
+{name:11}Angra Mainyu{name:1}
+{ind}Pour vous, moi qui détiens ce Trapézoèdre,
+{ind}je suis le mal. Pour moi, vous qui le voulez,
+{ind}vous êtes le mal.
+{clr}{wait}{end}
+
+@30
+{name:11}Angra Mainyu{name:1}
+{ind}Allez, célébrez la joie de vivre
+{ind}à travers vos interprétations.
+{1107}{clr}{wait}{end}
+
+@31
+{ind}Le bien est-il là, inébranlable ?
+{1208}{0002}Le bien absolu existe.
+Le bien et le mal sont relatifs, non ?
+{1109}{wait}{end}
+
+@32
+{name:11}Angra Mainyu{name:1}
+{ind}De l'Antiquité à nos jours, vous, humains, avez
+{ind}détruit d'innombrables peuples et pays ennemis
+{ind}au nom de Dieu, en appelant cela le bien.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Est-ce le bien ?
+{clr}{wait}{end}
+
+@33
+{name:11}Angra Mainyu{name:1}
+{ind}Pour mieux vous préserver, vous fixez
+{ind}par la morale ce qui est « bien ».
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Mais pour survivre, vous avez toujours
+{ind}écrasé, dévoré et détruit les autres,
+{ind}en appelant cela le bien.
+{clr}{wait}{end}
+
+@34
+{name:11}Angra Mainyu{name:1}
+{ind}Mais on n'y peut rien.
+{ind}La loi de la nature est, par essence,
+{ind}égoïste et mauvaise.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Le but de la vie est de se reproduire
+{ind}et d'étendre son espèce.
+{clr}{wait}{end}
+
+@35
+{name:11}Angra Mainyu{name:1}
+{ind}Vous, humains, n'êtes pas les seuls.
+{ind}Tout ce qui vit, petit ou grand,
+{ind}vit selon le principe du mal.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Malgré cela, le bien existe-t-il ?
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Katsuya{name:1}
+{ind}Alors toi non plus, tu n'existes pas.
+{ind}Sans le bien, le mal ne peut pas exister.
+{1107}{clr}{wait}{end}
+
+@37
+{name:9}La puissante créature, satisfaite,
+eut un rictus.{name:1}
+{clr}{wait}{end}
+
+@38
+{name:11}Angra Mainyu{name:1}
+{ind}Justement.
+{clr}{wait}{end}
+
+@39
+{name:11}Angra Mainyu{name:1}
+{ind}Si le bien et le mal n'ont pas de frontière, s'ils
+{ind}n'existent pas, alors Ahura Mazda n'a jamais existé.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Ne crois-tu pas que j'ai ainsi gagné notre
+{ind}rivalité qui revient éternellement ?
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Baofu{name:1}
+{ind}Pas de vérité, seulement des interprétations...
+{ind}Comme conclusion, ça se tient, j'imagine.
+{clr}{wait}{end}
+
+@41
+{name:11}Baofu{name:1}
+{ind}Alors t'es resté ici à ressasser pourquoi
+{ind}t'as perdu et comment prendre ta revanche ?
+{clr}{wait}{end}
+
+@42
+{name:11}Baofu{name:1}
+{ind}Et au final, le dieu du mal en vient à nier
+{ind}sa propre existence... C'est ironique.
+{ind}Beau travail.
+{1107}{clr}{wait}{end}
+
+@43
+{name:9}Dans la main de la puissante créature
+apparut le Trapézoèdre de l'Éthique, étincelant.{name:1}
+{clr}{wait}{end}
+
+@44
+{name:11}Angra Mainyu{name:1}
+{ind}Montrez à cette gardienne de la justice et du
+{ind}bien combien ce qu'elle protège est vain.
+{clr}{wait}{end}
+
+@45
+{name:9}La puissante créature disparut, laissant
+le Trapézoèdre de l'Éthique.{name:1}
+{1107}{clr}{wait}{end}
+
+@46
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@47
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de l'Éthique de Shiori, et quittèrent
+la tour de l'Éthique.{name:1}
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}Angra Mainyu{name:1}
+{ind}En effet. Le bien et le mal sont relatifs :
+{ind}sans frontière entre eux,
+{ind}ils n'existent pas.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Ce qui est bien ou mal pour soi n'est
+{ind}qu'une interprétation.
+{clr}{wait}{end}
+
+@49
+{name:11}Angra Mainyu{name:1}
+{ind}Mais interpréter les contraires
+{ind}exige un affrontement.
+{clr}{wait}{name:11}Angra Mainyu{name:1}
+{ind}Je vais vous le faire sentir. Une
+{ind}interprétation sans expérience vécue
+{ind}n'est qu'une illusion.
+{clr}{wait}{end}
+
+@50
+{name:9}Dans la main de la puissante créature
+apparut le Trapézoèdre de l'Éthique, étincelant.{name:1}
+{clr}{wait}{end}
+
+@51
+{name:11}Angra Mainyu{name:1}
+{ind}Pour vous, moi qui détiens ce Trapézoèdre,
+{ind}je suis le mal. Pour moi, vous qui le voulez,
+{ind}vous êtes le mal.
+{clr}{wait}{end}
+
+@52
+{name:11}Angra Mainyu{name:1}
+{ind}Allez, célébrez la joie de vivre
+{ind}à travers vos interprétations.
+{1107}{clr}{wait}{end}

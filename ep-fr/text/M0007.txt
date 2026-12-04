@@ -1,0 +1,534 @@
+# M0007 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Pourquoi le lavage de cerveau rend
+{ind}« Let's Positive Thinking » ?
+{ind}On dirait plein de Maya, ça fait flipper !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Aïe...
+{ind}Même la pharmacie ne parle que du Torifune ?
+{ind}Que faire... ? Rien, de toute façon...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Mais {1121}, pourquoi il évite
+{ind}autant Maya ?
+{ind}C'est de l'amour à l'envers, peut-être ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Hé... pardon, pardon,
+{ind}je plaisante.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}À mon avis, {1121}, c'est le genre
+{ind}à tout porter seul sur ses épaules.
+{ind}Bon... il a peut-être ses raisons.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Quand même, hein.
+{ind}Même moi, ça me ferait rougir.
+{ind}Maya, t'as peut-être de la chance, toi ?
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Hihi, j'aurais dû aller à cette soirée !
+{ind}J'aurais déjà trouvé un homme bien...
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}Et regarde dans quel pétrin je suis...
+{ind}Franchement...
+{ind}Ça n'arrive qu'à moi !
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Fonctionnaire ou pas, on reste un être humain.
+{ind}On peut commettre... une erreur un jour...
+{ind}Jusqu'où la loi peut-elle juger les hommes...
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Les Nanjo savent vraiment manipuler l'information.
+{ind}L'histoire du Torifune s'est répandue si vite...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}En grandissant, même entre frères,
+{ind}on a des choses qu'on ne peut pas se dire...
+{ind}Je ne le nie pas, mais... lui, c'est spécial.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}{1121} n'a pas très bonne mine...
+{ind}Que veut-il encore nous montrer ?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Un {1121} venu d'un autre monde... hein.
+{ind}Enfin... l'un comme l'autre reste mon frère.
+{ind}Je ne compte pas le traiter à part.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Même voix, même apparence...
+{ind}S'il dit ne pas être mon frère, je l'accepte ?
+{ind}Je ne suis pas si souple, moi.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Ce {1121}-là comprendrait peut-être
+{ind}ce que ressentait notre père...
+{ind}J'espère pouvoir le lui dire, un jour.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}S'ils peuvent laver autant de cerveaux à la fois...
+{ind}Combien de temps faudrait-il pour tous
+{ind}les habitants de Sumaru, à ton avis ?
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Quelle que soit la réalité créée par la rumeur,
+{ind}il suffit de la frapper directement.
+{ind}Pas vrai ?
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Ces types ont l'air de considérer
+{ind}{1121} comme spécial...
+{ind}Pourquoi...
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}J'aime pas qu'on fasse des mystères.
+{ind}Qu'on me dise vite les secrets et le reste.
+{ind}Il y a quelque chose sur ce mont Iwato ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Hé, Amano... on est sur le point
+{ind}de découvrir le secret
+{ind}de ton déjà-vu... ?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}On ferait mieux de rebrousser chemin, non ?
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Les singularités et le monde de « l'autre côté »...
+{ind}Je vois.
+{ind}Je comprends enfin de quoi ils parlaient.
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Le patron d'ici...
+{ind}Sans même un lavage de cerveau,
+{ind}il est si positif. Chapeau.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Un appareil qui ôte la part mauvaise de l'homme...
+{ind}Sans Kandori, il n'aurait jamais été achevé.
+{ind}Mais de là à le produire en série...
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}La fin du monde par le Wang Long...
+{ind}l'Ame no Torifune...
+{ind}Aucune personne sensée n'y croirait.
+{clr}{wait}{end}
+
+@25
+{name:11}Nanjo{name:1}
+{ind}Tous les actes du Nouvel Ordre ont préparé
+{ind}cette manipulation de l'information.
+{ind}Vraiment... nous avons été de vrais pantins !
+{clr}{wait}{end}
+
+@26
+{name:11}Nanjo{name:1}
+{ind}...Le regard de {tatsuya} rappelle le sien...
+{ind}celui de Kandori...
+{ind}...Je ne sais pas pourquoi je pense cela...
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}Le sanctuaire Araya...
+{ind}et le mont Iwato...
+{ind}Ce que ce garçon veut nous montrer, serait-ce...
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Mr. Baofu a raison.
+{ind}Ce n'est pas votre problème à vous seule.
+{ind}Mieux vaut vite rentrer.
+{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}Ce monsieur a dû subir un lavage de cerveau
+{ind}ailleurs qu'au Smile Hirasaka...
+{ind}Il faut s'attaquer à la source, c'est évident.
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}Je n'aurais jamais cru que nos actions
+{ind}mèneraient à un tel résultat...
+{ind}...Il faut trouver une solution !
+{clr}{wait}{end}
+
+@31
+{name:11}Elly{name:1}
+{ind}Étrangement, {1121} ne me semble
+{ind}pas être un inconnu.
+{ind}L'aurais-je déjà rencontré... ?
+{clr}{wait}{end}
+
+@32
+{name:11}Elly{name:1}
+{ind}Le sanctuaire Araya...
+{ind}et... le mont Iwato.
+{ind}Peut-être que {1121}...
+{clr}{wait}{end}
+
+@33
+{name:11}Elly{name:1}
+{ind}Mr. Baofu a raison.
+{ind}Rentrons vite.
+{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}......
+{ind}Désolé... laissez-moi seul...
+{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Si possible, laissez tomber dès maintenant...
+{ind}Il y a des choses qu'il vaut mieux ignorer.
+{clr}{wait}{end}
+
+@36
+{name:11}{1121}{name:1}
+{ind}...Si Jun et Eikichi retrouvent la mémoire,
+{ind}ce monde aussi disparaîtra...
+{ind}Ça... je ne le permettrai pas... !
+{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}Tch... l'Ame no Torifune...
+{ind}Il a la même forme que Xibalba...
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}Je ne referai jamais... la même erreur...
+{ind}Je trancherai ici tous les liens du destin... !
+{ind}C'est pour ça que je suis là...
+{clr}{wait}{end}
+
+@39
+{name:11}Sœur Satomi 6{name:1}
+{ind}Enchantée, bonjour !
+{ind}Je suis la sixième des sept sœurs Satomi !
+{ind}Pour vos achats, pensez à la boutique de la 6e !
+{clr}{wait}{end}
+
+@40
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyo ! Mon cœur bat la chamade !
+{ind}Avec vous, j'imagine des liaisons dangereuses{067e}
+{ind}C'est la complicité, alors je vous fais un prix !
+{clr}{wait}{end}
+
+@41
+{name:11}Sœur Satomi 6{name:1}
+{ind}Enchantée, bonjour !
+{ind}Je suis la sixième des sept sœurs Satomi !
+{ind}Pour vos achats, pensez à la boutique de la 6e !
+{clr}{wait}{end}
+
+@42
+{name:11}Sœur Satomi 6{name:1}
+{ind}...Oh là là, on se connaît à peine, et pourtant !
+{ind}Avec vous, j'imagine des liaisons dangereuses{067e}
+{ind}C'est la complicité, alors je vous fais un prix !
+{clr}{wait}{end}
+
+@43
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo...
+{ind}Bienvenuuue !
+{clr}{wait}{end}
+
+@44
+{name:11}Sœur Satomi 6{name:1}
+{ind}Bienvenue !
+{ind}Ouhyohyohyo...
+{1208}{0006}Acheter
+Vendre
+Parler à la 6e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@45
+{name:11}Sœur Satomi 6{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@46
+{name:11}Sœur Satomi 6{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@47
+{name:11}Sœur Satomi 6{name:1}
+{ind}Vous désirez autre chose ?
+{1208}{0006}Acheter
+Vendre
+Parler à la 6e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@48
+{name:11}Sœur Satomi 6{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@49
+{name:11}Sœur Satomi 6{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@50
+{name:11}Sœur Satomi 6{name:1}
+{ind}Qu'est-ce qu'il a, le monsieur, là-bas ?
+{ind}C'est l'effet du son Satomi, peut-être ?
+{ind}Alors... moi aussi, je suis en danger !
+{clr}{wait}{end}
+
+@51
+{name:11}Sœur Satomi 6{name:1}
+{ind}Mince !! Je l'ai vu à la télé !
+{ind}Le monde va être détruit !
+{ind}Je ne pourrai pas conquérir le pays, alors !
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}...Mais c'est bizarre.
+{ind}J'ai l'impression que c'est déjà arrivé.
+{ind}C'est peut-être la panique.
+{clr}{wait}{end}
+
+@52
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ça a tremblé !
+{ind}Il y a eu plein de séismes !!
+{ind}Le Torifune s'est mis en marche !?
+{clr}{wait}{end}
+
+@53
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo ! Même si le monde finit,
+{ind}la famille Satomi est éternelle !
+{ind}À défaut du pays, on unifiera le Torifune !
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}On commencera par ouvrir
+{ind}une succursale Satomi Tadashi sur le Torifune,
+{ind}dixit ma sœur ! Ouhyohyohyo !!
+{clr}{wait}{end}
+
+@54
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo !
+{ind}Satomi Tadashi est toujours ouvert !
+{ind}Si le monde est détruit, le conquérir sera facile !
+{clr}{wait}{end}
+
+@55
+{name:11}Sœur Satomi 6{name:1}
+{ind}Merci, à la prochaine !
+{clr}{wait}{end}
+
+@56
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 6{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@57
+{name:11}Monsieur{name:1}
+{ind}Let's Positive Thinking !!
+{ind}Tout en positif ! Tout voir du bon côté !!
+{ind}Let's Positive Thinking !!
+{clr}{wait}{end}
+
+@58
+{name:11}Monsieur{name:1}
+{ind}Let's Positive Thinking !!
+{ind}Le monde va finir ! Seuls les meilleurs survivront !
+{ind}Et une nouvelle ère commencera !!
+{clr}{wait}{end}
+
+@59
+{name:11}Monsieur{name:1}
+{ind}Let's Positive Thinking !!
+{ind}J'entends ! J'entends battre le cœur du Torifune !!
+{ind}Le monde va bientôt finir !
+{clr}{wait}{end}
+
+@60
+{name:11}Monsieur{name:1}
+{ind}Let's Positive Thinking !!
+{ind}Le Torifune ! Le Torifune !!
+{ind}La souillure va disparaître, le monde sera purifié !!
+{clr}{wait}{end}
+
+@61
+{name:11}Monsieur{name:1}
+{ind}Let's Positive Thinking !!
+{ind}Mais... les dragons ont disparu...
+{ind}Le monde... reste souillé...
+{clr}{wait}{name:11}Monsieur{name:1}
+{ind}Aaargh !!
+{ind}Ce sentiment positif qui tourne à vide !
+{ind}Où est-ce que je dois le diriger !?
+{clr}{wait}{end}
+
+@62
+{name:11}Jeune homme{name:1}
+{ind}Qu'est-ce qu'il a, le type là-bas ?
+{ind}Il répète que « Let's Positive Thinking ».
+{ind}Mais il y a de plus en plus de gens comme ça.
+{clr}{wait}{end}
+
+@63
+{name:11}Jeune homme{name:1}
+{ind}T'as vu la télé ?
+{ind}Il y aurait des ruines, l'Ame no Torifune, sous
+{ind}terre ! Et ça pourrait même voler dans le ciel !
+{clr}{wait}{end}
+
+@64
+{name:11}Jeune homme{name:1}
+{ind}Tu savais ?
+{ind}Si le Torifune s'envole, on échappera
+{ind}à la fin du monde !
+{clr}{wait}{end}
+
+@65
+{name:11}Jeune homme{name:1}
+{ind}Tu savais ? Si le Nouvel Ordre fait son rite,
+{ind}les douze dragons
+{ind}vont se rassembler au même endroit.
+{clr}{wait}{name:11}Jeune homme{name:1}
+{ind}D'après le Wang Long, si les douze dragons
+{ind}se rassemblent, il y aura un cataclysme.
+{ind}Mais je sais pas lequel...
+{clr}{wait}{end}
+
+@66
+{name:11}Jeune homme{name:1}
+{ind}C'est trop chaud... !
+{ind}D'abord, faire des réserves... !
+{ind}Pas le temps de s'occuper des autres !
+{clr}{wait}{end}
+
+@67
+{name:11}Sœur Satomi 6{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@68
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@69
+{name:11}Sœur Satomi 6{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

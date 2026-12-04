@@ -1,0 +1,310 @@
+# E00e7 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Le couloir menant à la piste secrète, accessible
+seulement sur recommandation d'un habitué,
+avait été refait dans un style chinois,
+tout en rouge.
+{clr}{wait}{end}
+
+@1
+Apparemment, la rumeur du rachat du club
+par la mafia taïwanaise était vraie.
+{clr}{wait}{end}
+
+@2
+La dernière fois, quand j'étais venue interpeller
+des élèves du lycée Kasugayama, le décor était
+de pacotille, orné de constellations,
+fidèle au nom du club : Zodiac.
+{clr}{wait}{end}
+
+@3
+Longeant ce couloir rouge au goût vulgaire
+de nouveau riche, je sortis mon portable
+et composai le numéro que je connaissais si bien.
+{clr}{wait}Après cinq sonneries, quelqu'un décrocha.
+La rumeur disait donc vrai.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Shiori{name:1}
+{ind}Tu te rappelles ? Je t'ai demandé de tuer Shiori
+{ind}Miyashiro. Elle est à Yumezaki, au club
+{ind}Zodiac, dans l'espace VIP.
+{1107}{clr}{wait}{end}
+
+@5
+Sur ces mots, je raccrochai.
+Impossible de faire marche arrière.
+D'ici la fin de la nuit, je saurais s'il était
+tel que le dit la rumeur. Sinon, un mort de plus.
+{1107}{clr}{wait}{end}
+
+@6
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}13/XX{ind}{ind}1 h 34{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}Maison {tatsuya}, garage{ind}{ind}{ind}
+{end}
+
+@8
+Ce jour-là, je me suis souvenu de tout : que j'étais
+quelqu'un de l'autre côté, et de tout ce qui
+s'y était passé.
+{clr}{wait}{end}
+
+@9
+Maya, Mayuzumi-san, Eikichi, Lisa, et Jun...
+Les amis dont je m'étais séparé en jurant
+de ne jamais oublier regardaient Maya...
+et me regardaient.
+{1107}{clr}{wait}{end}
+
+@10
+Maya... cette Maya-là me souriait, juste devant moi.
+"Ça va ? Tu n'es pas blessé ?
+{clr}{wait}Pardon, je suis tellement étourdie.
+Tiens... on ne se serait pas déjà vus
+quelque part ?"
+{clr}{wait}{end}
+
+@11
+Oui, oui, bien sûr que si !
+Même si je le voulais, je ne pourrais pas oublier.
+Depuis que je suis gamin, je n'ai pas cessé
+de courir après ton image.
+{clr}{wait}{end}
+
+@12
+Oui, continue de sourire comme ça.
+J'ai promis à Jun de protéger ce sourire.
+{clr}{wait}{end}
+
+@13
+Et pourtant, j'ai échoué.
+La première fois, il y a dix ans ;
+la deuxième, dans "son" monde ;
+la troisième...
+{clr}{wait}{end}
+
+@14
+Quel désastre...
+Je suis parti comme un fuyard.
+Je ne savais pas quoi faire.
+{clr}{wait}{end}
+
+@15
+Alors j'ai décidé de m'enfermer dans le moi
+de ce côté-ci, et de dormir.
+{clr}{wait}Ne rien voir, ne rien entendre, ne rien ressentir :
+peut-être qu'ainsi, je ne briserais pas
+la vie paisible que tous avaient trouvée.
+Mais "lui" n'allait pas laisser passer ça.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Voix inconnue{name:1}
+{ind}Fuis tes péchés et cache-toi, si tu le veux.
+{ind}Mais tu sais ce qu'il adviendra de ce monde,
+{ind}n'est-ce pas ?
+{clr}{wait}{end}
+
+@17
+{name:11}Voix inconnue{name:1}
+{ind}Pantin mû par les fils du destin,
+{ind}nul n'échappe aux mâchoires des cœurs obscurs.
+{ind}Je t'attends. Je t'attends...
+{1107}{clr}{wait}{end}
+
+@18
+Dans mon rêve, "il" a laissé une marque sur ma
+main droite : celle du pécheur envoûté par l'ombre.
+{clr}{wait}{end}
+
+@19
+J'ai compris ce qui allait arriver.
+On ne peut ni fuir ni se cacher de soi-même.
+{1107}{clr}{wait}{end}
+
+@20
+Je n'ai qu'une chose à faire.
+S'il veut ma vie, je la lui donnerai.
+S'il veut que je sombre dans les ténèbres, soit.
+{clr}{wait}{end}
+
+@21
+Mais Maya... et ce monde où vivent mes amis,
+je ne laisserai personne en faire ce qu'il veut.
+{clr}{wait}{end}
+
+@22
+Le seul dont "il" peut disposer, c'est moi.
+Mais ça ne sera pas facile.
+Au prix de tout mon être, je brûlerai ce visage
+sans visage plein de mépris, avec "son" monde.
+{clr}{wait}{end}
+
+@23
+C'est la seule expiation qui soit à ma portée.
+{1107}{clr}{wait}{end}
+
+@24
+Soudain, le portable du moi de ce côté-ci sonna.
+Pas mon frère : sans que j'aie à m'en charger,
+son numéro était déjà bloqué. De ce côté-ci aussi,
+nous deux, on ne s'entendait pas mieux.
+{clr}{wait}{end}
+
+@25
+L'écran affichait Anna Yoshizaka. Je savais que le moi
+d'ici traînait avec elle. Mais moi, je suis celui de
+l'autre côté. Je ne peux pas lui répondre comme lui.
+{clr}{wait}{end}
+
+@26
+Au bout de dix, vingt, trente sonneries, je décrochai.
+Puisque j'emprunte ce corps pour un temps,
+mieux valait lui dire qu'elle ne pourrait pas
+me joindre.
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Voix d'Anna{name:1}
+{ind}{1121}...?
+{ind}T'es pas blessé ?
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Non.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Voix d'Anna{name:1}
+{ind}Tant mieux...
+{ind}C'était pas un accident.
+{1107}{clr}{wait}{end}
+
+@30
+Yoshizaka avait dû attendre toute la nuit
+au Zodiac le moi de ce côté-ci. Je le savais.
+{clr}{wait}{end}
+
+@31
+Sans me reprocher mon absence, ni de ne pas
+répondre, elle eut un soupir de soulagement.
+{clr}{wait}{end}
+
+@32
+Cette voix-là, elle ne la fait entendre qu'au moi
+d'ici. Comme j'avais des amis précieux, le moi
+d'ici et Yoshizaka en ont aussi.
+J'en avais le cœur serré.
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Voix d'Anna{name:1}
+{ind}{1121}, ton frère est flic, tu m'avais dit...
+{ind}Tout à l'heure, une drôle de fliquette est venue
+{ind}et s'est enfermée dans l'espace VIP.
+{clr}{wait}{end}
+
+@34
+{name:11}Voix d'Anna{name:1}
+{ind}Elle a appelé le Joker pour qu'il la tue.
+{ind}Si elle ressort pas d'ici au matin, elle a dit à
+{ind}Nakamura-san d'appeler ton frère.
+{clr}{wait}{end}
+
+@35
+{name:11}Voix d'Anna{name:1}
+{ind}Tu veux pas voir ton frère, hein ?
+{ind}Je vais aller jeter un œil, mais toi,
+{ind}vaut mieux pas venir ce soir.
+{clr}{wait}{end}
+
+@36
+{name:11}Voix d'Anna{name:1}
+{ind}C'est tout.
+{1107}{clr}{wait}{end}
+
+@37
+Sans doute parce que le moi d'ici n'a jamais
+manqué une promesse, Yoshizaka croyait encore
+que j'allais venir... Elle m'avait appelé pour
+m'éviter de tomber sur mon frère de ce côté-ci.
+{clr}{wait}{end}
+
+@38
+Mais plus que ça, entendre le nom du Joker
+dans sa bouche me fit un choc. De l'autre côté,
+Maya et moi avions combattu Yoshizaka,
+devenue l'instrument du Joker.
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}{1121}{name:1}
+{ind}Non, Yoshizaka.
+{ind}Ne va surtout pas au fond, j'y vais.
+{ind}Sors du club. Approche pas du Joker.
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Voix d'Anna{name:1}
+{ind}Yoshizaka...?
+{ind}D'accord.
+{ind}Si tu me le dis, {1121}, je le fais.
+{1107}{clr}{wait}{end}
+
+@41
+Le moi d'ici l'appelait par son prénom.
+Mais pas le temps de me reprendre.
+Le Joker était peut-être tout près d'elle.
+Et cette femme qui avait cité mon frère m'intriguait.
+{clr}{wait}{end}
+
+@42
+De l'autre côté, la mémoire de mon meilleur ami,
+Jun Kurosu, avait été déformée par "lui",
+et Jun avait porté le masque du Joker.
+{clr}{wait}Mais Jun a tenu sa dernière promesse : il a
+oublié l'autre côté, et doit vivre en paix ici
+en tant que Jun Kashihara.
+{clr}{wait}{end}
+
+@43
+Quelqu'un d'autre que Jun était devenu le Joker
+d'ici, et tuait encore et encore pour "lui".
+{clr}{wait}{end}
+
+@44
+"Et le temps recommencera"...
+La dernière phrase de l'Oracle de Maia,
+qui avait précipité la perte de l'autre côté,
+me revint avec netteté.
+{clr}{wait}{end}
+
+@45
+Refaire ici ce qui s'était passé là-bas.
+Voilà ce qu'"il" tramait entre les deux mondes
+depuis plus de dix ans.
+{clr}{wait}{end}
+
+@46
+Quel choix nous ferions après avoir perdu Maya,
+et ce qui s'ensuivrait, "il" le savait
+depuis le début.
+{1107}{clr}{wait}{end}
+
+@47
+Je serrai les dents, attrapai par précaution
+le casque de Yoshizaka aussi, et filai à moto
+dans la ville en pleine nuit.
+{clr}{wait}{end}
+
+@48
+Soit.
+Toutes les sales combines qu'"il" a tissées
+dans la causalité, je les déchirerai une à une.
+Et pour finir, avec "sa" gorge...
+{1107}{clr}{wait}{end}

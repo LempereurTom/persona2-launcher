@@ -1,0 +1,144 @@
+# E009d - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Ils se sont servis de ce métro pour
+{ind}transporter leurs affaires, non ?
+{ind}Il y a de la nourriture et plein d'autres trucs.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Tss, la nouvelle ligne circulaire, tu parles...
+{ind}Préparer tout ça avec soin pour rendre
+{ind}une rumeur réelle... faut être cinglé...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Ah, Amano-kun... tu tiens le coup, aux commandes ?
+{ind}Tu veux que je prenne le relais ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}{1121}-kun, il y a du café en canette, t'en veux ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Dis, {1121}-kun...
+{ind}Il y a un truc qui me tracasse...
+{ind}Toi seul te rappelles "l'autre côté", pourquoi ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Ce que tu veux pas dire, garde-le pour toi...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Plutôt...
+{ind}De "l'autre côté", on était comment, nous ?
+{ind}On y était, non ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}Mon frère était fidèle à lui-même...
+{ind}Ulala-san s'était fait avoir par un escroc...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}Toi, tout ce que je sais, c'est que
+{ind}tu récoltais des rumeurs sur le Net...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Pareil de "l'autre côté", hein...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}C'est dur... d'être un adulte...?
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Hein ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Non... rien...
+{ind}Oublie ça...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Et toi, ça va...?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Pareil...
+{ind}Y a rien de bon là-dedans.
+{ind}Juste... de plus en plus de douleur...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Ulala{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Katsuya/Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Hm...?
+{ind}Amano-kun, c'est une impasse... arrête-toi.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Bon... nous voilà aux portes de l'enfer...
+{ind}Tes états d'âme, garde-les pour plus tard...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}T'es encore jeune... t'as tout le temps devant toi.
+{ind}Si tu survis, bien sûr...
+{1107}{clr}{wait}{end}

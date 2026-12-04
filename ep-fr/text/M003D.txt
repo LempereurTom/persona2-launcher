@@ -1,0 +1,1011 @@
+# M003D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Les gens qui se font purifier de leur Kegare,
+{ind}ils se croient vraiment souillés ?
+{ind}Sur quoi ils se basent ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Tout le monde panique dehors,
+{ind}mais le garçon d'ici reste calme, hein ?
+{ind}...Un homme compétent, c'est autre chose.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}{tatsuya}, tu mettais de l'argent de côté pour ton frère ?
+{ind}Combien t'as économisé, au juste ?
+{ind}Hahaha... {1205}{000f}(soupir)
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}{1121}, il garde tout pour lui, hein ?
+{ind}Moi, je dirais tout,
+{ind}et je demanderais de l'aide à tout le monde.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ce Tatsuzô Sudô s'est même servi
+{ind}de son propre fils comme JOKER, non ?
+{ind}Franchement, quel père !!
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Ces deux-là sont bien insouciants~
+{ind}Quand on voit ça,
+{ind}se battre paraît complètement idiot !
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Même sans avoir rien fait de mal,
+{ind}certains sont nerveux devant un policier.
+{ind}Tout le monde aurait quelque chose à cacher ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Il garde toujours son sang-froid...
+{ind}Son surnom de garçon de l'enfer et la rumeur
+{ind}de la Légion étrangère ne sont pas usurpés.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Étaler ma vie privée devant tout le monde...
+{ind}Baofu ! C'est de la diffamation !!
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Il ne pouvait même pas se confier à son frère ?
+{ind}...Idiot... vraiment, quel idiot de frère.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Un homme prêt à tout pour arriver à ses fins.
+{ind}Tatsuzô Sudô est peut-être vraiment fort.
+{ind}...Moi, je n'en serais pas capable.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Rien n'est encore terminé, mais je suis très
+{ind}heureux que les gens retrouvent un peu de sérénité.
+{ind}Rien que ça, je me sens récompensé.
+{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Les gens ont un sentiment de culpabilité.
+{ind}Même sans rien avoir fait, ils ont peur
+{ind}de cette chose qu'on appelle le Kegare.
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Hé, Amano, imagine un peu.
+{ind}Le garçon Soejima en pleine panique... hein ?
+{ind}Qui s'agite dans tous les sens ? Marrant, non ?
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}« Il économise » : jusqu'à 3 ans de prison
+{ind}ou \500000 d'amende, c'est ça ?
+{ind}Ça t'a vexé, ça, {tatsuya} ?
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Ce gamin, il joue les adultes.
+{ind}Un grand frère, c'est fait pour s'occuper du petit.
+{ind}...Franchement, il pourrait respecter son frangin.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Vu comment était le fils...
+{ind}le père doit être cinglé aussi, non ?
+{ind}Ça expliquerait ce plan absurde.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Les gens retrouvent leur sérénité... pas mal.
+{ind}Mais c'est pas nous qui les rassurons, hein ?
+{ind}C'est grâce à Kirishima et sa bande.
+{clr}{wait}{end}
+
+@19
+{name:11}Nanjo{name:1}
+{ind}On assiste aux conférences de purification
+{ind}pour alléger sa culpabilité...
+{ind}...C'est comme acheter des indulgences.
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}Le calme de ce garçon ne s'explique pas
+{ind}que par la rumeur. Sans doute son sens du métier...
+{ind}sa conscience de professionnel du service.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}J'ai seulement enquêté sur l'inspecteur {tatsuya}.
+{ind}Et à la demande de Mr. Baofu...
+{ind}Je ne me suis pas intéressé qu'à son épargne.
+{clr}{wait}{end}
+
+@22
+{name:11}Elly{name:1}
+{ind}On assiste aux conférences de purification
+{ind}pour alléger sa culpabilité...
+{ind}...C'est comme acheter des indulgences.
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Un homme compétent, n'est-ce pas quelqu'un
+{ind}d'entreprenant qui sait se mettre en valeur ?
+{ind}Hmm... la mentalité japonaise m'échappe.
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Hihi, Mr. Baofu n'est pas très gentil.
+{ind}Fouiller dans la vie privée des gens...
+{ind}...Et Kei, qui a enquêté, s'ennuyait, je suppose.
+{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}Ce que mon frère...{1205}{001e} cherche à faire
+{ind}n'a rien à voir avec le moi
+{ind}de « l'autre côté »...
+{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Ses erreurs, on est seul à pouvoir les racheter.
+{ind}C'est pour ça que j'ai choisi d'être seul.
+{ind}...C'est tout.
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Tout ça est sûrement son œuvre...
+{ind}Mais il faut d'abord arrêter Tatsuzô et le rituel !
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Ginko... Eikichi... Jun...
+{ind}Attendez-moi... je vais en finir...
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Eikichi... Lisa... Jun... Attendez-moi... je vais en finir...
+{clr}{wait}{end}
+
+@30
+{name:11}Dame très maquillée{name:1}
+{ind}Ahaha, il ne faut pas rester prisonnière du passé !
+{ind}J'oublie le temps où j'étais une idole !
+{ind}Oui, mon passé de vedette n'a aucun sens !
+{clr}{wait}{end}
+
+@31
+{name:11}Dame très maquillée{name:1}
+{ind}J'ai une mission... je dois agir pour tout le monde !
+{ind}Mais oui, je suis née pour ça, n'est-ce pas !?
+{end}
+
+@32
+{ind}Leeet's positive thinking !!
+{clr}{wait}{end}
+
+@33
+{name:11}Dame très maquillée{name:1}
+{ind}Tout va bien, tout le monde. Acceptons tout.
+{ind}Inutile de craindre l'inversion des pôles.
+{ind}Regardez au-delà...
+{clr}{wait}{end}
+
+@34
+{name:11}Dame très maquillée{name:1}
+{ind}Let's positive thinking !!
+{clr}{wait}{end}
+
+@35
+{name:11}Dame très maquillée{name:1}
+{ind}Ahaha, les dragons arrivent... vous les voyez aussi ?
+{ind}La purification du monde commence. Nous en serons
+{ind}les fondations. Les fondations du nouveau monde...
+{clr}{wait}{end}
+
+@36
+{name:11}Dame très maquillée{name:1}
+{ind}Let's positive thinking !!
+{clr}{wait}{end}
+
+@37
+{name:11}Dame très maquillée{name:1}
+{ind}L-les dragons ont disparu... et le nouveau monde ?
+{ind}La purification du monde... hein !?
+{clr}{wait}{end}
+
+@38
+{name:11}Dame très maquillée{name:1}
+{ind}Leeet's positive thinking !
+{ind}C'est fini ! Le nouveau monde, c'est maintenant~ !
+{clr}{wait}{end}
+
+@39
+{name:11}Homme prétentieux{name:1}
+{ind}Quoi, bébé ?
+{ind}Toi aussi, tu rêves de percer dans le milieu ?
+{ind}...Si tu veux, je peux te présenter.
+{clr}{wait}{end}
+
+@40
+{name:11}Employée{name:1}
+{ind}Ne crois pas ce qu'il raconte.
+{ind}Il joue les gens du milieu, mais sans aucune preuve.
+{ind}...Même le numéro sur sa carte était bidon.
+{clr}{wait}{end}
+
+@41
+{name:11}Homme prétentieux{name:1}
+{ind}Oh, toi, tu me crois !?
+{ind}Je t'aiderai pour tout ce que je peux.
+{ind}...Vas-y, demande-moi n'importe quoi.
+{clr}{wait}{end}
+
+@42
+{ind}Demande-moi n'importe quoi.
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@43
+KENICHI NAKATANI
+{end}
+
+@44
+{name:11}Homme prétentieux{name:1}
+{ind}Hein, qui ça ?
+{ind}Ah~ tu parles de cet acteur ?
+{ind}Désolé, je le connais pas personnellement~
+{clr}{wait}{end}
+
+@45
+{name:11}Kenichi Nakatani{name:1}
+{ind}Oh, mon nom est devenu célèbre, dis donc.
+{ind}...Non ? Mon cousin me cherche !?
+{clr}{wait}{end}
+
+@46
+{name:11}Kenichi Nakatani{name:1}
+{ind}Aïe aïe aïe !!
+{ind}Il a déjà découvert que j'utilise son numéro.
+{ind}...Je vais m'excuser vite fait.
+{clr}{wait}{end}
+
+@47
+{name:11}Homme prétentieux{name:1}
+{ind}Alors, chérie ?
+{ind}J'ai eu raison de ne pas aller voir l'émission, non ?
+{ind}Grâce à mon don de prémonition... unique.
+{clr}{wait}{end}
+
+@48
+{name:11}Employée{name:1}
+{ind}...Ton don, c'était ton mal de ventre soudain ?
+{ind}Et puis, ton meilleur ami réalisateur
+{ind}de l'émission, c'était vrai, ça ?
+{clr}{wait}{end}
+
+@49
+{name:11}Employée{name:1}
+{ind}...Tu mens encore, hein ?
+{clr}{wait}{end}
+
+@50
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@51
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@52
+{ind}Chérie, tu sais quoi ? Dans le sol de ce
+{ind}restaurant, il y a des pierres de lune incrustées.
+{ind}Tu vois, celles qui brillent d'un blanc bleuté.
+{clr}{wait}{end}
+
+@53
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@54
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@55
+{ind}La pierre de lune transmet les sentiments amoureux.
+{ind}Alors on dit qu'un homme et une femme qui dînent
+{ind}ensemble ici finissent toujours ensemble.
+{clr}{wait}{end}
+
+@56
+{name:11}Employée{name:1}
+{ind}Ah bon~ ...Hé, attends un peu !!
+{ind}C'est pour ça que tu m'amènes toujours ici !
+{ind}Pff, que des mensonges, je te pardonnerai jamais !
+{clr}{wait}{end}
+
+@57
+{name:11}Employée{name:1}
+{ind}Franchement ! (...Mais qu'est-ce que c'est ?)
+{ind}Ça suffit ! (Ce pincement au cœur ?)
+{ind}Tu m'intéresses pas ! (Ne serait-ce pas...)
+{clr}{wait}{end}
+
+@58
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@59
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@60
+{ind}La fin du monde, et alors ! Qu-quoi, et alors ?
+{ind}N-n-ne t'inquiète pas, chérie,
+{ind}j-je te protégerai ! Au péril de ma vie !
+{clr}{wait}{end}
+
+@61
+{name:11}Employée{name:1}
+{ind}Aaah ! Que tu es courageux !
+{ind}Voix tremblante, jambes en coton, ça se voit.
+{ind}Mais bizarrement, je trouve ça craquant !
+{clr}{wait}{end}
+
+@62
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@63
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@64
+{ind}Ah, tu es sauve...
+{ind}Tant mieux... keuf keuf... si tu vas bien...
+{ind}Je... t... t'.......
+{clr}{wait}{end}
+
+@65
+{name:11}Employée{name:1}
+{ind}...Non ! Non !! Me laisse pas toute seule !
+{ind}Mais... t'as rien fait du tout, toi.
+{ind}Et pourtant, je te trouve craquant !
+{clr}{wait}{end}
+
+@66
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@67
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@68
+{ind}Alors, chérie ?
+{ind}Ce restaurant d'Aoba est toujours aussi beau, non ?
+{clr}{wait}{end}
+
+@69
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@70
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@71
+{ind}Ce qui est beau et magnifique ne change pas.
+{ind}C'est pourquoi... mon amour pour toi ne change pas.
+{clr}{wait}{end}
+
+@72
+{name:11}Employée{name:1}
+{ind}Ce restaurant est beau, d'accord...
+{ind}Mais toi, t'es ringard. Bien trop ringard !
+{ind}...Et pourtant, pourquoi je te trouve craquant ?
+{clr}{wait}{end}
+
+@73
+{name:11}Homme prétentieux{name:1}
+{end}
+
+@74
+{name:11}Kenichi Nakatani{name:1}
+{end}
+
+@75
+{ind}Tu vois, l'histoire du matériel militaire,
+{ind}c'était vrai, hein ?
+{ind}Alors, chérie ?
+{clr}{wait}{end}
+
+@76
+{name:11}Employée{name:1}
+{ind}Oh, c'est vrai, en plus.
+{ind}Tu dis la vérité, de temps en temps.
+{ind}...Pour un prétexte, c'est plutôt réussi, non ?
+{clr}{wait}{end}
+
+@77
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune.
+{ind}Que désirez-vous aujourd'hui ?
+{clr}{wait}{end}
+
+@78
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour.
+{ind}Bienvenue au Clair de Lune d'Aoba.
+{ind}Que désirez-vous aujourd'hui ?
+{clr}{wait}{end}
+
+@79
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@80
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons désormais les meilleurs plats
+{ind}et des armures très raffinées.
+{clr}{wait}{end}
+
+@81
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune d'Aoba,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@82
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons désormais les meilleurs plats
+{ind}et des armures très raffinées.
+{clr}{wait}{end}
+
+@83
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@84
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons désormais les meilleurs plats
+{ind}et des armes très raffinées.
+{clr}{wait}{end}
+
+@85
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune d'Aoba,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@86
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons désormais les meilleurs plats
+{ind}et des armes très raffinées.
+{clr}{wait}{end}
+
+@87
+{name:11}Garçon Soejima{name:1}
+{ind}Bienvenue au Clair de Lune.
+{ind}Que prendrez-vous ? {1205}{001e}...Oh, très bien !!
+{ind}J'allais justement vous le recommander.
+{clr}{wait}{end}
+
+@88
+{name:11}Garçon Soejima{name:1}
+{ind}...En tant que garçon, j'en suis ravi.
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@89
+{name:11}Garçon Soejima{name:1}
+{ind}Bienvenue au Clair de Lune d'Aoba.
+{ind}Que prendrez-vous ? {1205}{001e}...Oh, très bien !!
+{ind}J'allais justement vous le recommander.
+{clr}{wait}{end}
+
+@90
+{name:11}Garçon Soejima{name:1}
+{ind}...En tant que garçon, j'en suis ravi.
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@91
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@92
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons les meilleurs plats et des
+{ind}armures raffinées. Non, non, j'insiste...
+{clr}{wait}{end}
+
+@93
+{name:11}Garçon Soejima{name:1}
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@94
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune d'Aoba,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@95
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons les meilleurs plats et des
+{ind}armures raffinées. Non, non, j'insiste...
+{clr}{wait}{end}
+
+@96
+{name:11}Garçon Soejima{name:1}
+{ind}Aujourd'hui, permettez-moi de vous servir
+{ind}à un tarif spécial...
+{ind}Prenez votre temps, je vous en prie.
+{clr}{wait}{end}
+
+@97
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@98
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons les meilleurs plats et des
+{ind}armes raffinées. Non, non, j'insiste...
+{clr}{wait}{end}
+
+@99
+{name:11}Garçon Soejima{name:1}
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@100
+{name:11}Garçon Soejima{name:1}
+{ind}Bonjour, mademoiselle.
+{ind}Bienvenue au Clair de Lune d'Aoba,
+{ind}entièrement renouvelé.
+{clr}{wait}{end}
+
+@101
+{name:11}Garçon Soejima{name:1}
+{ind}Pour répondre aux attentes de nos clients,
+{ind}nous proposons les meilleurs plats et des
+{ind}armes raffinées. Non, non, j'insiste...
+{clr}{wait}{end}
+
+@102
+{name:11}Garçon Soejima{name:1}
+{ind}Puisque vous êtes là, permettez-moi
+{ind}de vous offrir un tarif spécial aujourd'hui.
+{clr}{wait}{end}
+
+@103
+{name:11}Garçon Soejima{name:1}
+{ind}Prenez votre temps, je vous en prie.
+{1208}{0004}Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@104
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@105
+{name:11}Garçon Soejima{name:1}
+{ind}Prenez votre temps, je vous en prie.
+{1208}{0007}{1429}{0001}{0629}{0000}Acheter des armures
+{1428}{0001}{0629}{0000}Acheter des armes
+Vendre
+Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@106
+{name:11}Garçon Soejima{name:1}
+{ind}Que pouvez-vous me vendre ?
+{1208}{0007}{1428}{0001}{02ac}{0000}Objets cachés
+Consommables
+Armes
+{1428}{0001}{02ac}{0000}Casques
+Armures
+{1428}{0001}{02ac}{0000}Jambières
+Accessoires
+{1109}{wait}{end}
+
+@107
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@108
+{name:11}Garçon Soejima{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{ind}N'hésitez pas à demander.
+{1208}{0004}Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@109
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@110
+{name:11}Garçon Soejima{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{ind}N'hésitez pas à demander.
+{1208}{0007}{1429}{0001}{0629}{0000}Acheter des armures
+{1428}{0001}{0629}{0000}Acheter des armes
+Vendre
+Dîner
+Parler au garçon
+Rien
+Partir
+{1109}{wait}{end}
+
+@111
+{name:11}Garçon Soejima{name:1}
+{ind}Que pouvez-vous me vendre ?
+{1208}{0007}{1428}{0001}{02ac}{0000}Objets cachés
+Consommables
+Armes
+{1428}{0001}{02ac}{0000}Casques
+Armures
+{1428}{0001}{02ac}{0000}Jambières
+Accessoires
+{1109}{wait}{end}
+
+@112
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}Bavarder
+Le restaurant
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@113
+{name:11}Garçon Soejima{name:1}
+{ind}Il y a une cliente bien trop gaie.
+{ind}Cela ne sied guère à l'ambiance de la maison...
+{ind}Faut-il la prier de partir... ? J'hésite.
+{clr}{wait}{end}
+
+@114
+{name:11}Garçon Soejima{name:1}
+{ind}Quoi qu'il arrive,
+{ind}un garçon reste avec son restaurant.
+{ind}Je ne quitterai pas cet établissement.
+{clr}{wait}{end}
+
+@115
+{name:11}Garçon Soejima{name:1}
+{ind}J'attendrai toujours votre prochaine visite,
+{ind}avec des serviettes blanches et des verres clairs...
+{ind}Tant que ce lieu restera dans vos cœurs.
+{clr}{wait}{end}
+
+@116
+{name:11}Garçon Soejima{name:1}
+{ind}Je n'aurais jamais cru vous voir ici.
+{ind}En tant que patron, j'en suis heureux. Mais pour
+{ind}votre sécurité, je ne puis vraiment m'en réjouir.
+{clr}{wait}{end}
+
+@117
+{name:11}Garçon Soejima{name:1}
+{ind}Tout le monde est sain et sauf, à la même table :
+{ind}ne pouvons-nous pas simplement nous en réjouir ?
+{ind}L'avenir est incertain, mais tout ira bien.
+{clr}{wait}{end}
+
+@118
+{name:11}Garçon Soejima{name:1}
+{ind}Je vois, une telle rumeur...
+{ind}Quelqu'un connaît donc mon passé.
+{ind}À vrai dire... elle dit vrai.
+{clr}{wait}{end}
+
+@119
+{name:11}Garçon Soejima{name:1}
+{ind}La Légion ne vit que pour accomplir ses missions.
+{ind}Mes combats n'avaient besoin d'aucun but.
+{ind}...Tout cela est du passé... ma jeunesse.
+{clr}{wait}{end}
+
+@120
+{name:11}Garçon Soejima{name:1}
+{ind}Mes souvenirs de cette époque sont flous...
+{ind}Mais c'est grâce à ce passé que j'ai pu
+{ind}répondre aux souhaits de nos clients.
+{clr}{wait}{end}
+
+@121
+{name:11}Garçon Soejima{name:1}
+{ind}Je n'aurais jamais cru vous voir ici. En tant
+{ind}que patron, j'en suis heureux. Mais pour votre
+{ind}sécurité, {1205}{001e} je ne puis vraiment m'en réjouir.
+{clr}{wait}{end}
+
+@122
+{name:11}Garçon Soejima{name:1}
+{ind}Au revoir...{1205}{000f}
+{ind}Au plaisir de vous revoir très bientôt.
+{clr}{wait}{end}
+
+@123
+Changement par rumeur
+Bit On !!
+{clr}{wait}{end}
+
+@124
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@125
+MBIT{ind}KE{ind}CLEAOBA
+Lune : rumeur de déménagement à Aoba
+Bit On !!
+{clr}{wait}{end}
+
+@126
+Vente d'armes magiques répandue
+Bit On !!
+{clr}{wait}{end}
+
+@127
+MBIT{ind}KE{ind}CLE
+Bit On !!
+{clr}{wait}{end}
+
+@128
+Vente d'armures magiques répandue
+Bit On !!
+{clr}{wait}{end}
+
+@129
+MBIT{ind}AIS{ind}48
+Affinités
+Bit On !!
+{clr}{wait}{end}
+
+@130
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@131
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@132
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@133
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@134
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@135
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@136
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@137
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@138
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@139
+{name:11}Garçon Soejima{name:1}
+{ind}Que souhaitiez-vous me demander ?
+{1208}{0003}{1428}{0001}{062b}{0000}Les achats
+Les repas
+Rien
+{1109}{wait}{end}
+
+@140
+{name:11}Garçon Soejima{name:1}
+{ind}Permettez-moi de vous présenter
+{ind}notre sélection hors carte.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Si vous choisissez « Acheter des armures »,
+{ind}je vous présenterai notre équipement.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Chaque armure ne convient qu'à certains
+{ind}personnages : réfléchissez avant d'acheter.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Nous rachetons aussi vos affaires.
+{ind}Choisissez « Vendre », et je vous
+{ind}proposerai les types d'objets à vendre.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Choisissez-en un, puis l'objet à me vendre :
+{ind}je vous le rachèterai à environ
+{ind}la moitié de son prix d'origine.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Retenez qu'on ne peut vendre
+{ind}ce que l'on porte sur soi, ni certains
+{ind}objets spéciaux.
+{clr}{wait}{end}
+
+@141
+{name:11}Garçon Soejima{name:1}
+{ind}Permettez-moi de vous présenter
+{ind}notre sélection hors carte.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Si vous choisissez « Acheter des armes »,
+{ind}je vous présenterai notre équipement.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Chaque arme ne convient qu'à certains
+{ind}personnages : réfléchissez avant d'acheter.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Nous rachetons aussi vos affaires.
+{ind}Choisissez « Vendre », et je vous
+{ind}proposerai les types d'objets à vendre.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Choisissez-en un, puis l'objet à me vendre :
+{ind}je vous le rachèterai à environ
+{ind}la moitié de son prix d'origine.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Retenez qu'on ne peut vendre
+{ind}ce que l'on porte sur soi, ni certains
+{ind}objets spéciaux.
+{clr}{wait}{end}
+
+@142
+{name:11}Garçon Soejima{name:1}
+{ind}Permettez-moi d'expliquer les repas. Choisissez
+{ind}« Dîner » pour commander à la carte.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Nos plats augmentent certaines capacités
+{ind}un temps. Laquelle dépend du plat.
+{ind}Je vous conseille de tous les goûter.
+{clr}{wait}{name:11}Garçon Soejima{name:1}
+{ind}Mais après un repas, vous n'aurez plus faim
+{ind}jusqu'à ce que son effet se dissipe.
+{ind}Veuillez vous en souvenir.
+{clr}{wait}{end}
+
+@143
+{name:11}Garçon Soejima{name:1}
+{ind}Cela fera \{120e}{0000}.
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@144
+{name:11}Garçon Soejima{name:1}
+{ind}Il semble que vous n'ayez rien
+{ind}que nous puissions racheter.
+{clr}{wait}{end}
+
+@145
+{name:11}Garçon Soejima{name:1}
+{ind}Cela fera \{120e}{0000}.
+{ind}Souhaitez-vous l'acheter ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@146
+{name:11}Garçon Soejima{name:1}
+{ind}Je peux vous le racheter \{120e}{0000}.
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@147
+{name:9}Interdit aux mineurs de boire !
+{clr}{wait}{end}

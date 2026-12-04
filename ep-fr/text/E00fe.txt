@@ -1,0 +1,179 @@
+# E00fe - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Devant la grille, des vigiles fumaient,
+dos tourné. Pas très consciencieux.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Jeune vigile{name:1}
+{ind}Des intrus, c'est vrai, ce truc ?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Vigile d'âge mûr{name:1}
+{ind}Ouais, deux jeunes femmes et trois hommes.
+{ind}On nous a dit de les laisser faire.
+{1107}{clr}{wait}{end}
+
+@3
+Ça devait être Maya-nee et les autres.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Jeune vigile{name:1}
+{ind}Mais pourquoi ?
+{ind}Si ce qu'on fait ici se sait dehors,
+{ind}ça va mal tourner, non ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Vigile d'âge mûr{name:1}
+{ind}J'en sais rien, moi.
+{ind}Ordre de M. Shinjô, paraît-il.
+{1107}{clr}{wait}{end}
+
+@6
+Shinjô... Je n'avais jamais entendu ce nom,
+mais il devait être plus coriace que ces deux-là.
+{clr}{wait}{end}
+
+@7
+Les laisser faire en connaissance de cause,
+c'est soit être sûr de les prendre au piège,
+soit n'avoir rien à craindre d'eux.
+Ce genre de type est le plus dangereux.
+{clr}{wait}{end}
+
+@8
+En tout cas, mieux valait se dépêcher.
+J'allais prendre le trousseau de clés
+pendu à la ceinture du plus âgé, qui sortait
+une autre cigarette pour l'allumer.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Vigile d'âge mûr{name:1}
+{ind}Tss, plus de gaz.
+{ind}Hé, t'as du feu ?
+{1107}{clr}{wait}{end}
+
+@10
+Le jeune hocha la tête et fouilla ses poches.
+Quel empoté.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Vigile d'âge mûr{name:1}
+{ind}Hé, ça vient ?
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Jeune vigile{name:1}
+{ind}Bizarre...
+{ind}Vous l'avez allumée tout à l'heure, non ?
+{1107}{clr}{wait}{end}
+
+@13
+Je tendis le bras gauche par-derrière et leur
+offris la flamme de mon Zippo. Le plus âgé
+me remercia, alluma sa cigarette et souffla
+la fumée avec délice.
+{clr}{wait}Je l'avais acheté parce que j'avais la main
+vide sans lui. Il se révélait bien utile.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Vigile d'âge mûr{name:1}
+{ind}Ah, merci.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Jeune vigile{name:1}
+{ind}Ah, le voilà.
+{ind}Tenez, vo...
+{1107}{clr}{wait}{end}
+
+@16
+Le jeune, qui venait de trouver son briquet,
+se tourna, me vit et écarquilla les yeux.
+{clr}{wait}D'un geste vif, j'écrasai mon coude gauche
+sur le visage du plus âgé, contre le mur,
+puis j'enfonçai la garde de mon sabre
+dans le plexus du plus jeune.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Jeune vigile{name:1}
+{ind}Gueuh...
+{ind}Ah... ahh...!
+{1107}{clr}{wait}{end}
+
+@18
+Du coin de l'œil, je vis le plus âgé s'effondrer,
+les yeux révulsés. J'avais retenu mon coup
+pour le jeune, plié en deux, qui cherchait
+son souffle.
+{clr}{wait}Je l'attrapai par le col, le plaquai contre
+la grille, sortis à peine la lame du fourreau
+et la lui appuyai contre la gorge.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}Vous avez enlevé Shiori Miyashiro, une policière
+{ind}aux cheveux longs.
+{ind}Où est-elle ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Jeune vigile{name:1}
+{ind}Au... 4e étage...
+{ind}Au labo...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}{1121}{name:1}
+{ind}L'ascenseur n'indique que trois étages.
+{ind}Comment on va au 4e ?
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Jeune vigile{name:1}
+{ind}L'ordre des boutons de l'ascenseur...
+{ind}c'est un code de sécurité, paraît-il...
+{ind}Moi... je le connais pas...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Qui le connaît ?
+{ind}Lui ?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Jeune vigile{name:1}
+{ind}Derrière... cette grille...
+{ind}dans la pièce d'en face...
+{ind}le responsable de la sécurité...
+{1107}{clr}{wait}{end}
+
+@25
+Pour passer de l'autre côté de la grille,
+il fallait apparemment prendre l'ascenseur.
+{clr}{wait}{end}
+
+@26
+Il m'apprit que le trousseau du plus âgé
+contenait la clé du tableau électrique de
+l'ascenseur. Puis je l'endormis d'un coup
+de genou au plexus, en cadeau.
+{clr}{wait}{end}
+
+@27
+Inutile de les interroger sur Maya-nee.
+Je pris le trousseau du plus âgé, assommé,
+pour le remercier du feu, et quittai
+les lieux.
+{1107}{clr}{wait}{end}

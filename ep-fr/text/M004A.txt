@@ -1,0 +1,60 @@
+# M004A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Hihihi !!
+{ind}La soirée de rencontres, la soirée de rencontres{067e}{067e}
+{ind}J'ai trop hâte.
+{clr}{wait}{end}
+
+@1
+{name:11}Lycéenne déçue{name:1}
+{ind}Enfin, je t'ai dit mon anniversaire : janvier.
+{ind}T'as oublié ?
+{end}
+
+@2
+{ind}Ça me fait un choc.
+{clr}{wait}{end}
+
+@3
+{name:11}Lycéenne fan de divination{name:1}
+{ind}Janvier, alors ton dragon est le « Dragon Jaune ».
+{ind}Un tempérament stable et conservateur.
+{end}
+
+@4
+{ind}Moi, je suis « Dragon Bleu »... aïe, pas compatibles.
+{clr}{wait}{end}
+
+@5
+{name:11}Lycéen ravi{name:1}
+{ind}Elle tombe juste, la divination Wang Long.
+{ind}Rien qu'en la suivant, je me suis trouvé
+{ind}une copine formidable.
+{clr}{wait}{end}
+
+@6
+{name:11}Lycéen ravi{name:1}
+{ind}Héhé.
+{ind}Je ne peux plus vivre sans la divination Wang Long.
+{ind}Non, sérieux.
+{clr}{wait}{end}
+
+@7
+{name:11}Lycéen apeuré{name:1}
+{ind}Euh... il y a la police, on dirait...
+{ind}Il s'est passé un truc dans le lycée ?
+{ind}C'est pas l'affaire du Joker, quand même !?
+{clr}{wait}{end}
+
+@8
+{name:11}Lycéen apeuré{name:1}
+{ind}Oui... c'est forcément ça !!
+{end}
+
+@9
+{ind}Le type que j'ai vu en 3-B, c'est sûrement un flic !
+{ind}Ça craint ! Ce lycée, il craint !
+{clr}{wait}{end}

@@ -1,0 +1,247 @@
+# E010a - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}Persona 2 : Sans laisser de trace{ind}{ind}{ind}
+{end}
+
+@2
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}05/XX{ind}{ind}3 h 17{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{1132}Velvet Room{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{1132}Quelques jours plus tôt{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}
+{end}
+
+@4
+{name:11}Igor{name:1}
+{ind}Je vois.
+{ind}Voilà donc ce qui s'est passé.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Vous pouvez faire quelque chose ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Igor{name:1}
+{ind}Hélas, cela dépasse ce qui est en mon pouvoir.
+{clr}{wait}{end}
+
+@7
+{name:11}Igor{name:1}
+{ind}Je puis renvoyer dans l'inconscient collectif
+{ind}le démon qui habite ce corps...
+{clr}{wait}{name:11}Igor{name:1}
+{ind}mais je ne saurais rappeler la conscience
+{ind}de Mlle Miyashiro.
+{clr}{wait}{end}
+
+@8
+{name:11}Igor{name:1}
+{ind}Si son esprit n'en était qu'au stade de la
+{ind}possession par la Persona, comme pour les Joker,
+{ind}il y aurait encore un remède.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Mais le cœur de Mlle Miyashiro a été
+{ind}entièrement séparé de son corps.
+{clr}{wait}{end}
+
+@9
+{name:11}Igor{name:1}
+{ind}Échangés contre un démon, son ego et son soi
+{ind}sont sans doute éparpillés dans une région de
+{ind}l'inconscient collectif : le mandala de Kadath.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}Kadath ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Igor{name:1}
+{ind}Juste au-dessus de l'abîme où siègent mon maître
+{ind}Philémon et le Chaos rampant, c'est le lieu où
+{ind}dorment les archétypes des Persona et démons.
+{clr}{wait}{end}
+
+@12
+{name:11}Igor{name:1}
+{ind}Votre Persona, votre autre vous-même, vient
+{ind}aussi de Kadath, M. {tatsuya}.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}C'est là que naissent les images des dieux
+{ind}des mythes que vous partagez tous.
+{ind}Est-ce plus clair, dit ainsi ?
+{clr}{wait}{end}
+
+@13
+{name:11}Igor{name:1}
+{ind}Les manieurs de Persona d'antan, qui maîtrisaient
+{ind}le pouvoir du rêve et allaient d'eux-mêmes dans
+{ind}l'inconscient, l'appelaient les Contrées du Rêve.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Les Contrées du Rêve... Y aller la sauverait ?
+{ind}Dites-moi, Igor.
+{ind}Je veux la sauver.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Igor{name:1}
+{ind}Pour qu'une personne soit elle-même, il faut
+{ind}un nombre étonnant de définitions.
+{clr}{wait}{end}
+
+@16
+{name:11}Igor{name:1}
+{ind}Percevoir le monde extérieur, et posséder les
+{ind}perceptions, savoirs et souvenirs
+{ind}qui la distinguent des autres.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Les pulsions et émotions, la sagesse
+{ind}et les aptitudes qui lui permettent
+{ind}de connaître son monde intérieur.
+{clr}{wait}{end}
+
+@17
+{name:11}Igor{name:1}
+{ind}Et même les complexes, d'ordinaire refoulés
+{ind}et cachés, sont indispensables : ils protègent
+{ind}l'intégrité de l'ego.
+{clr}{wait}{end}
+
+@18
+{name:11}Igor{name:1}
+{ind}Si vous alliez à Kadath recueillir ces repères
+{ind}qui font de Mlle Miyashiro ce qu'elle est,
+{ind}peut-être alors...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}D'accord.
+{ind}Comment aller à Kadath ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Igor{name:1}
+{ind}Mon maître Philémon, ou votre ennemi juré,
+{ind}le Chaos rampant, pourraient ouvrir
+{ind}sur-le-champ la porte de Kadath.
+{clr}{wait}{end}
+
+@21
+{name:11}Igor{name:1}
+{ind}Mais à présent que l'énergie psychique des
+{ind}gens s'écoule vers les ombres, les pouvoirs
+{ind}de Philémon sont très affaiblis.
+{clr}{wait}{end}
+
+@22
+{name:11}Igor{name:1}
+{ind}Il ne pourra vous mener à Kadath.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}...Tout à l'heure, vous avez dit que certains
+{ind}pouvaient aller et venir d'eux-mêmes dans
+{ind}le monde de l'inconscient, non ?
+{clr}{wait}{name:11}{1121}{name:1}
+{ind}Comment devenir comme eux ?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Igor{name:1}
+{ind}Vous avez un grand talent
+{ind}de manieur de Persona.
+{clr}{wait}{end}
+
+@25
+{name:11}Igor{name:1}
+{ind}Entraîné par un bon maître, vous pourriez
+{ind}ouvrir vous-même en rêve la porte
+{ind}des abysses du cœur.
+{clr}{wait}{end}
+
+@26
+{name:11}Igor{name:1}
+{ind}Mlle Maki Sonomura, par exemple, a presque
+{ind}atteint ce stade.
+{clr}{wait}{end}
+
+@27
+{name:11}Igor{name:1}
+{ind}Mais il y faut du temps. Pendant ce temps,
+{ind}le cœur de Mlle Miyashiro, en mille morceaux,
+{ind}se dissoudrait dans l'inconscient collectif.
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Il n'y a pas d'autre moyen !?
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Igor{name:1}
+{ind}Un seul humain détient la clé qui ouvre
+{ind}physiquement l'« Ultime Portail », entre ce monde
+{ind}de l'éveil et celui de l'inconscient.
+{clr}{wait}{end}
+
+@30
+{name:11}Igor{name:1}
+{ind}Je vais vous présenter un manieur de
+{ind}Persona légendaire : maître Chandraputra.
+{clr}{wait}{end}
+
+@31
+{name:11}Igor{name:1}
+{ind}Avec la « clé d'argent » qu'il possède,
+{ind}il pourra ouvrir la porte de la
+{ind}profonde Kadath.
+{clr}{wait}{end}
+
+@32
+{name:11}Igor{name:1}
+{ind}Mais explorer l'inconscient est un voyage
+{ind}fort périlleux.
+{clr}{wait}{name:11}Igor{name:1}
+{ind}Kadath est un monde où dieux et démons sont
+{ind}protégés par mon maître et le Chaos rampant.
+{clr}{wait}{end}
+
+@33
+{name:11}Igor{name:1}
+{ind}L'esprit de qui y voyage est sans cesse
+{ind}en danger.
+{clr}{wait}{end}
+
+@34
+{name:11}Igor{name:1}
+{ind}Au moindre relâchement, un démon voulant
+{ind}prendre votre place s'emparera de votre corps
+{ind}et de votre esprit, comme Mlle Miyashiro.
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Peu importe.
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Igor{name:1}
+{ind}Bien.
+{ind}Mais le maître est un voyageur du temps
+{ind}et de l'espace très occupé.
+{clr}{wait}{end}
+
+@37
+{name:11}Igor{name:1}
+{ind}Le faire venir prendra un peu de temps.
+{ind}Revenez plus tard. Je garderai le corps
+{ind}de Mlle Miyashiro sous ma responsabilité.
+{1107}{clr}{wait}{end}

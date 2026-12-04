@@ -1,0 +1,316 @@
+# M0044 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Eh ben, quelle pièce de dingue...
+{ind}T'es du genre à jouer aux bases secrètes, petit ?
+{ind}...Oh, et ce bouton, il fait quoi ? {1205}{000f}Clic !
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}C'est amusant, d'espionner les gens ?
+{ind}Un peu comme lire le journal intime des autres ?
+{ind}...Beurk, c'est franchement malsain.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Dès que ce tueur s'en mêle, Pao change
+{ind}complètement d'attitude, tu trouves pas ?
+{ind}Il manque de sang-froid, oui.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Et avec ça, il nous traite comme des gamins.
+{ind}C'est agaçant, hein ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Le vrai nom de Baofu, c'est « Kaoru », hein.
+{ind}Et il n'a toujours pas oublié une femme du passé...
+{ind}...Tiens donc.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Hé, Maya, ça va ? T'es toute pâle !?
+{ind}Ce serait... à cause de ce que {1121} cache ?
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Est-ce que, de « l'autre côté » aussi,
+{ind}ce type m'avait roulée ?
+{ind}Hmm, je veux savoir... et en même temps non...
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Donc, de « l'autre côté » aussi, il m'a roulée.
+{ind}...Haa, exactement comme dans ton déjà-vu.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}C'est donc ici que vit Baofu... ça lui ressemble.
+{ind}Le détective d'une série que je regardais petit
+{ind}vivait dans un endroit comme celui-ci.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Hé, Baofu !
+{ind}C'est quoi, ces cibles accrochées au mur !?
+{ind}Ne me dis pas qu'en plus d'espionner, tu tues...
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}J'ai jamais fait ça !
+{ind}Mais dans ce genre de boulot, le danger est partout.
+{ind}C'est pour m'entraîner à me défendre, c'est tout !
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}......Baofu...
+{ind}Lui aussi vit avec le poids
+{ind}d'un passé douloureux.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Fouiller le passé d'autrui me gênait, mais
+{ind}c'était pour croire en Baofu, pour avancer avec
+{ind}Saga. Je n'avais pas le choix, n'est-ce pas ?
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}...Ah, Amano-kun. {1121} ?
+{ind}...Il ne me dit rien du tout.
+{ind}Que peut bien nous cacher {1121} ?
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Quoi que dise {1121}, je reste le frère
+{ind}de {1121} ! Je ne le laisserai plus souffrir !
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Je vous prête mon repaire, profitez-en.
+{ind}Même ici, on n'est plus vraiment à l'abri.
+{ind}{1205}{000f}Hein ? {1205}{000f}... Aaah ! Serizawa, touche pas !!
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}...Bon sang, tous autant qu'ils sont.
+{ind}Ils commencent à me fatiguer.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Quoi, Amano ?
+{ind}Toi aussi, t'as un truc à me dire ?
+{ind}Épargne-moi les histoires larmoyantes.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Alors, qu'est-ce que le frère de {tatsuya}
+{ind}peut bien cacher ? ...J'ai hâte de voir ça.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Le moi de « l'autre côté »... hein.
+{ind}Ça m'intéresse pas trop.
+{ind}...J'ai passé l'âge d'espérer des miracles.
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Là-bas aussi, je collectais des rumeurs, paraît-il.
+{ind}Ma situation est presque la même qu'ici...
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}En vérité...
+{ind}l'idée d'un autre monde m'emballait un peu...
+{ind}Mais c'est plutôt décevant.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Mr. Baofu agit donc seul.
+{ind}Il ne néglige pas non plus son entraînement au tir.
+{ind}...Normal, pour qui évolue dans ce milieu.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}...J'ai simplement été trop naïf.
+{clr}{wait}{end}
+
+@25
+{name:11}Nanjo{name:1}
+{ind}Je déteste qu'on fouille ma vie privée,
+{ind}mais je déteste tout autant l'exposer.
+{ind}Tenir un journal en ligne, ça me dépasse.
+{clr}{wait}{end}
+
+@26
+{name:11}Nanjo{name:1}
+{ind}...Une attitude qui ne trahit aucun passé.
+{ind}Voilà la force de Mr. Baofu.
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}Ignorer la tristesse,
+{ind}c'est ignorer la joie.
+{ind}Mr. Baofu... lui, connaît les deux.
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Mr. Baofu compte-t-il vraiment
+{ind}se retirer de cette affaire ?
+{clr}{wait}{end}
+
+@29
+{name:11}Nanjo{name:1}
+{ind}Quelle que soit la raison de {tatsuya},
+{ind}je ne peux pas abandonner après être allé si loin.
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}Kei a peut-être raison.
+{ind}Lui et moi avons sous-estimé le Shinsei-juku.
+{ind}Hélas, je ne m'en rends compte que maintenant...
+{clr}{wait}{end}
+
+@31
+{name:11}Elly{name:1}
+{ind}En parlant d'écoutes, un stalker avait caché un
+{ind}micro chez une amie mannequin.
+{ind}Mr. Baofu n'y serait pas pour quelque chose... !?
+{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}J'ai jamais fait ça !
+{ind}Moi, je ne cible que les types
+{ind}qui traînent de sales rumeurs.
+{clr}{wait}{end}
+
+@33
+{name:11}Baofu{name:1}
+{ind}J'aide pas des minables comme les stalkers !
+{clr}{wait}{end}
+
+@34
+{name:11}Elly{name:1}
+{ind}Mr. Baofu doit savoir que cette info est un piège.
+{ind}Et pourtant il fonce droit dedans.
+{ind}Il doit avoir ses raisons.
+{clr}{wait}{end}
+
+@35
+{name:11}Elly{name:1}
+{ind}Je sentais de la colère et du chagrin
+{ind}dans la Persona de Mr. Baofu.
+{ind}C'était donc lié à la mort de quelqu'un.
+{clr}{wait}{end}
+
+@36
+{name:11}Elly{name:1}
+{ind}Que sait {1121}, à votre avis ?
+{ind}Son visage tourmenté quand on l'a interrogé...
+{ind}Ms. Amano... vous avez une idée ?
+{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}...Les réponses sont au sanctuaire Alaya.
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}Va au mont Iwato...
+{ind}...là-bas, tu sauras tout.
+{clr}{wait}{end}
+
+@39
+{name:11}{1121}{name:1}
+{ind}Pardon... à cause de moi...
+{clr}{wait}{end}
+
+@40
+MBIT AIS 29
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@41
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@42
+EBIT E0077
+Smile Hirasaka terminé
+Bit on
+{clr}{wait}{end}
+
+@43
+EBIT E007A
+Salle de concert terminée
+Bit on
+{clr}{wait}{end}
+
+@44
+EBIT E007B
+Écoute de Tatsuzô
+Bit on
+{clr}{wait}{end}
+
+@45
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@46
+EBIT E009F
+Mont Iwato terminé
+Bit on
+{clr}{wait}{end}
+
+@47
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@48
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}

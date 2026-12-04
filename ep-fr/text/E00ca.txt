@@ -1,0 +1,74 @@
+# E00ca - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Pourquoi m'avoir fait venir ici...?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}{1121} de ce côté-ci{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}...Ça ne te ressemble pas.
+{ind}Il va neiger, ou quoi ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121} de ce côté-ci{name:1}
+{ind}...Ma main a bougé toute seule.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121} de ce côté-ci{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121} de ce côté-ci{name:1}
+{ind}Dis... frangin...
+{ind}C'est difficile... de devenir flic ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121} de ce côté-ci{name:1}
+{ind}...Papa... il serait fâché...?
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Bien sûr que non...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Bien, je vais t'enseigner l'art d'être policier.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121} de ce côté-ci{name:1}
+{ind}T'as arrêté d'arrêter de fumer...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Oui... il s'est passé bien des choses.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Écoute bien, un policier, vois-tu...
+{1107}{wait}{end}

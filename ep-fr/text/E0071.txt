@@ -1,0 +1,144 @@
+# E0071 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Dis, c'est pas Ginji Sasaki, là... !?
+{ind}Wang Long Chizuru... n'est pas là, on dirait.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Hé, c'est étroit, pousse pas...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ginji{name:1}
+{ind}...Pouvez-vous dire pourquoi vous êtes nés !?
+{ind}Pourquoi vous vivez comme vous vivez !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ginji Sasaki{name:9}
+{ind}Jeune producteur des MUSES, dont le succès
+{ind}a été prédit par la divination.
+{ind}On croit l'avoir déjà vu, et c'est agaçant...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ginji{name:1}
+{ind}Vous vous laissez porter, jour après jour,
+{ind}sans être satisfaits de vous-mêmes,
+{ind}sans faire d'effort pour changer !!
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ginji{name:1}
+{ind}Tout ce que vous faites, c'est envier et haïr !!
+{ind}Voilà le péché ! Voilà le Kegare !
+{ind}C'est pour ça que le Joker vous possède !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ginji{name:1}
+{ind}...Pouvez-vous dire pourquoi vous êtes nés !?
+{ind}Pourquoi vous vivez comme vous vivez !?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ginji{name:1}
+{ind}Vous vous laissez porter, jour après jour,
+{ind}sans être satisfaits de vous-mêmes,
+{ind}sans faire d'effort pour changer !!
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ginji{name:1}
+{ind}Tout ce que vous faites, c'est envier et haïr !!
+{ind}Voilà le péché ! Voilà le Kegare !
+{ind}C'est pour ça que le Joker vous possède !!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Aïe~ il a le regard qui part...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ginji{name:1}
+{ind}Mais je comprends votre angoisse...
+{end}
+
+@11
+{ind}Vous ne savez pas quoi faire, comment vivre...
+{ind}Oui, vous n'avez pas de rêve !!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ginji{name:1}
+{ind}Voilà pourquoi Wang Long Chizuru est là !
+{ind}Voilà pourquoi il y a la divination Wang Long !!
+{ind}C'est une évidence !!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ginji{name:1}
+{ind}Voici le dragon sacré que m'a confié Chizuru-sama...
+{ind}la statue de Fukki.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Ginji{name:1}
+{ind}Quiconque croit en ses paroles et touche
+{ind}cette statue sera libéré du péché et du Kegare...
+{end}
+
+@16
+{ind}Allez, renaissez purs de tout péché !
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Elly{name:1}
+{ind}C'est...
+{ind}La même machine que celle qu'a vue Kei ?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Nanjô{name:1}
+{ind}C'est...
+{ind}Le même genre de machine qu'au labo... !?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Aspirer les péchés des gens... absurde...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Homme régénéré{name:1}
+{ind}Ah... je me sens si léger !!
+{end}
+
+@21
+{ind}Je suis donc libéré de tout péché !?
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Gens étrangement positifs{name:1}
+{ind}Let's Positive Thinking !
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . !?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Ulala{name:1}
+{ind}Maya, on t'a piqué ta marque déposée !?
+{1107}{clr}{wait}{end}

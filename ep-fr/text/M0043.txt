@@ -1,0 +1,295 @@
+# M0043 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Amano... !
+{ind}Mets-moi cet énergumène dehors !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Le chef de « May », de ma promo, a insisté, alors
+{ind}je l'ai reçu : il voulait juste s'en débarrasser !
+{ind}Alors qu'on a autre chose à faire !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}C'était quoi, cet homme...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Amano...
+{ind}Ma vie consacrée au travail, à quoi a-t-elle servi... ?
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}La ville s'envole, des affaires incompréhensibles,
+{ind}on ne sait plus ce qui est réel...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Quand j'ai réfléchi à ce qui est réel pour moi...
+{ind}j'ai compris que rien ne comptait vraiment...
+{ind}Que je travaillais sans but ni rêve...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Je n'étais pas comme ça, avant... J'avais un rêve...
+{1107}{clr}{wait}{end}
+
+@7
+{ind}Je n'étais pas comme ça, avant... J'avais un rêve...
+{1208}{0002}Retrouvez votre rêve, chef !!
+. . . . . . . . .
+{1109}{wait}{end}
+
+@8
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Amano...
+{ind}Oui... ! Les jeunes ne vont pas me battre.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Allez... file.
+{ind}Je ne sais pas tout, mais tu as à faire, non ?
+{ind}Salue de ma part l'homme aux lunettes teintées.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}...Désolée de t'avoir ennuyée avec ça.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Allez... file.
+{ind}Je ne sais pas tout, mais tu as à faire, non ?
+{ind}Salue de ma part l'homme aux lunettes teintées.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Amano... tu étais devant le Parabellum, non ?
+{1107}{clr}{wait}{end}
+
+@13
+{ind}Tu étais devant le Parabellum, non ?
+{1208}{0002}Non~ De quoi vous parlez ?
+Vous êtes fatiguée, chef.
+{1109}{wait}{end}
+
+@14
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}...Tu ne mens pas, j'espère ?
+{ind}Si tu mens pour aller batifoler avec un homme,
+{ind}tu vas m'entendre !
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Une femme s'épanouit en se donnant à son travail !
+{ind}Ce n'est pas parce qu'un homme est un peu beau
+{ind}qu'il faut lui faire les yeux doux !
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Les hommes sont des démons !
+{ind}Ils arrivent tout sourire et te prennent ton argent !
+{ind}Compris ? Alors, continue ton reportage !!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Toi aussi, tu trouves ?
+{ind}Avec une carrière comme la mienne,
+{ind}la fatigue n'a rien d'ordinaire...
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Rien de bon ces temps-ci, je vais me reposer...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Amano, et ton reportage sur la malédiction JOKER !?
+{ind}On dit que la ville grouille de JOKER !
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Ce serait comme l'a prédit Wang Long Chizuru... ?
+{ind}Non, ce genre de chose non scientifique,
+{ind}ce n'est pas possible...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Je ne peux plus te laisser faire seule.
+{ind}Je vais enquêter aussi, mais si tu tiens un sujet,
+{ind}tu viens me faire ton rapport !!
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Et ce reportage au lycée Seven Sisters ?
+{ind}Fais ton rapport.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Quoi !? Tu as rencontré JOKER !?
+{ind}Une Persona... ? Un démon... ?
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Qu'est-ce que tu me racontes, tu dors debout !?
+{ind}Va faire ton reportage correctement !!
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}...Qu'est-ce que tu fais ?
+{ind}Retourne vite au travail !!
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Rédactrice en chef Mizuno{name:1}
+{ind}Allez... file.
+{ind}Je ne sais pas tout, mais tu as à faire, non ?
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}M. Kashihara{name:1}
+{ind}Ah, bonjour, bonjour.
+{ind}J'ai étudié les légendes liées aux événements actuels.
+{ind}Et j'ai découvert quelque chose d'incroyable !
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Akinari Kashihara{name:9}
+{ind}Professeur d'histoire au lycée Seven Sisters
+{ind}et père de Jun Kashihara. Il a la réputation
+{ind}d'être un professeur gentil.{name:1}
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}M. Kashihara{name:1}
+{ind}Il faut que la rédaction de « May » le sache !
+{ind}C'est ce que je me suis dit.
+{ind}C'est un peu long, mais voulez-vous m'écouter ?
+{1107}{clr}{wait}{end}
+
+@30
+{ind}C'est un peu long, mais voulez-vous m'écouter ?
+{1208}{0002}Je vous écoute !
+Ici, ce n'est pas « May ».
+{1109}{wait}{end}
+
+@31
+{name:11}M. Kashihara{name:1}
+{ind}Ah bon ?
+{ind}Oh, pardon, pardon.
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}M. Kashihara{name:1}
+{ind}Vous connaissez la légende de Kiyotada et
+{ind}du Torifune ? Jadis, des dieux venus à bord
+{ind}du Torifune auraient civilisé les hommes...
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}M. Kashihara{name:1}
+{ind}L'apprenant, Kiyotada Sumaru bâtit un château
+{ind}là où dormait le Torifune : ici, à Sumaru...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}M. Kashihara{name:1}
+{ind}En fait, toute cette légende est née à l'époque
+{ind}Sengoku, quand Kiyotada a voulu créer le Torifune
+{ind}par le pouvoir des mots, le kotodama !
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}M. Kashihara{name:1}
+{ind}Kiyotada a tracé les quartiers selon le yin et
+{ind}le yang, et donné à Sumaru son visage actuel.
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}M. Kashihara{name:1}
+{ind}L'histoire officielle en fait un simple tyran,
+{ind}mais la légende lui prête la maîtrise du kotodama
+{ind}et du Bôryû-jutsu, ce qui le rend fascinant !
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}M. Kashihara{name:1}
+{ind}Kiyotada visait l'unification par le Bôryû-jutsu interdit...
+{ind}Il fut tué lors de la révolte de {tatsuya}, de la branche
+{ind}cadette, et momifié pour expier ses crimes !
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}M. Kashihara{name:1}
+{ind}L'histoire officielle, qui le dit mort de maladie,
+{ind}se trompe ! Selon la légende, à la révolte de {tatsuya},
+{ind}le Torifune s'éleva et un château sinistre surgit.
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}M. Kashihara{name:1}
+{ind}Ça correspond exactement à ce qui se passe !?
+{ind}Ah~ si seulement je l'avais su il y a 10 ans...
+{ind}La légende disait la vérité !
+{1107}{clr}{wait}{end}
+
+@40
+{ind}La légende disait la vérité !
+{1208}{0002}Comment s'appelait le chef de la révolte ?
+Ah... je vois...
+{1109}{wait}{end}
+
+@41
+{name:11}M. Kashihara{name:1}
+{ind}Celui qui a tué Kiyotada était un jeune samouraï,
+{ind}{name:13}Tatsunoshin {tatsuya}{name:1}. Il y aurait aussi eu un vassal
+{ind}et une princesse... mais je n'en sais pas plus.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}M. Kashihara{name:1}
+{ind}Si seulement Tatsunoshin pouvait revenir
+{ind}et mettre fin à ce chaos...
+{ind}Bon, je vous laisse.
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}M. Kashihara{name:1}
+{ind}Alors, publiez-le dans « May », surtout !
+{ind}Je vous laisse.
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Ventes de Coolest{name:1}
+{ind}{name:9}Les ventes sont en baisse. Ce serait la
+{ind}cause de la nervosité de la rédactrice en chef.
+{name:1}
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Présentoir à magazines{name:1}
+{ind}{name:9}Il y a d'anciens numéros de Coolest.
+{name:1}
+{1107}{clr}{wait}{end}

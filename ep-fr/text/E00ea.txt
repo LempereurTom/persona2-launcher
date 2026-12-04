@@ -1,0 +1,27 @@
+# E00ea - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+En mourant, les monstres bouillonnaient violemment
+comme de la glace carbonique, puis disparaissaient
+en laissant une odeur à vous tordre le nez.
+{clr}{wait}{end}
+
+@1
+Pas de temps à perdre.
+Pour entrer dans l'espace VIP, il me fallait
+l'autre clé, oubliée par Nakamura au vestiaire.
+{clr}{wait}{end}
+
+@2
+Enfoncer une porte serait facile,
+mais au fond, il y avait une policière.
+{clr}{wait}Si je démolissais le club, Nakamura aurait
+des ennuis, et le moi d'ici porterait
+le chapeau pour un crime qu'il n'a pas commis.
+Tant que possible, je voulais rester discret.
+{clr}{wait}{end}
+
+@3
+Je courus vers la salle du personnel.
+{1107}{clr}{wait}{end}

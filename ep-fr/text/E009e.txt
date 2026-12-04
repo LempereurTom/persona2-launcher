@@ -1,0 +1,65 @@
+# E009e - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Le temps, c'est cruel...
+{ind}Il file tout seul, sans prévenir, et
+{ind}un jour tu te retrouves adulte, en apparence.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Faut faire ci, faut faire ça...
+{ind}À force de courir après,
+{ind}on finit par laisser quelque part...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}les souffrances de l'enfance, et les rêves aussi...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Enfant, je pensais qu'être adulte, c'était avoir
+{ind}des convictions inébranlables et savoir se maîtriser...
+{ind}Je voulais devenir un adulte comme ça...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Mais en vieillissant, on voit bien des choses...
+{ind}Et il y en a qu'on ne comprend plus...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}C'est désagréable...
+{ind}de sentir qu'on se salit peu à peu...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Les adultes, hein...
+{ind}C'est quoi, au juste, un adulte...
+{ind}Ça existe vraiment, les adultes...?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}On dirait qu'il faudra continuer à pied...
+{ind}Après, on ne pourra plus revenir facilement.
+{ind}Si tu veux faire demi-tour, c'est maintenant...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Maya... tu rentres...?
+{1107}{clr}{wait}{end}
+
+@9
+{ind}Maya... tu rentres...?
+{1208}{0002}Oui. J'ai oublié de me préparer.
+Non, non, ce n'est rien.
+{1109}{wait}{end}

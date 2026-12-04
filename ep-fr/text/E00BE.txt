@@ -1,0 +1,298 @@
+# E00BE - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Pardon... Miki...
+{ind}J'ai enfin compris...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Celui que je pouvais pas pardonner...
+{ind}c'était personne d'autre... que moi...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}À l'époque... j'étais un gamin prétentieux...
+{ind}Je croyais que rien m'était impossible...
+{end}
+
+@3
+{ind}J'ai foncé tête baissée, et t'es morte par ma faute...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}C'est pas la Persona... ni la loi impuissante...
+{end}
+
+@5
+{ind}Je pensais qu'à moi...
+{ind}C'est moi qui étais impuissant... !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Bao... fu...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Baofu{name:1}
+{ind}Vous avez compris, maintenant...{1205}{001e}
+{end}
+
+@8
+{ind}Depuis le début...
+{ind}je comptais me servir de vous comme appâts !
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Ça suffit...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Allez-y, marrez-vous un bon coup...
+{end}
+
+@11
+{ind}Un minable incapable de venger seul sa bien-aimée... !
+{end}
+
+@12
+{ind}Je vaux pas mieux que Tatsuzô !!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Ulala{name:1}
+{ind}Arrête... !!
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Calme-toi...
+{end}
+
+@15
+{ind}Alors pourquoi es-tu venu jusqu'ici...
+{ind}Tatsuzô est mort... tu as eu ce que tu voulais.
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Si tu ne peux pas le dire, je vais le dire.
+{end}
+
+@17
+{ind}Tu savais depuis toujours que tu restais
+{ind}prisonnier du passé... C'est pour ça que tu es venu.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}Arrête de te rabaisser en faisant semblant de rien...
+{end}
+
+@19
+{ind}Il serait peut-être temps... de recommencer, non...?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Et de prendre soin des sentiments
+{ind}de la femme à tes côtés... non...?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Tss... ça m'a dessoûlé...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Bon, ça va, j'arrête !
+{ind}Moi qui vous jouais
+{ind}la comédie de ma vie...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Serizawa...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Ulala{name:1}
+{ind}Quoi...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Pour ce que je te devais au bar.
+{end}
+
+@27
+{ind}Elle était pas si mal, ma comédie...
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Ulala{name:1}
+{ind}.........On dirait.
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Katsuya/Maya/{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Baofu{name:1}
+{ind}Pitoyable...
+{ind}Tout est... déballé...
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Vous avez compris, maintenant...
+{end}
+
+@33
+{ind}Depuis le début...
+{ind}je comptais me servir de vous comme appâts...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Baofu{name:1}
+{ind}Au fond, je le savais...
+{ind}Que tout seul, j'arriverais à rien...
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}Baofu{name:1}
+{ind}Hé hé...
+{ind}Pas fichu de venger seul la femme que j'aimais...
+{end}
+
+@36
+{ind}J'ai trop honte pour porter mon vrai nom...
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Ulala{name:1}
+{ind}...M-moi, je l'aime bien... ce nom... !
+{end}
+
+@38
+{ind}Il est... bien...
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}Katsuya{name:1}
+{ind}J'y pensais depuis un moment... c'est clair.{1205}{001e}
+{end}
+
+@40
+{ind}Kaoru Saga est mort en service il y a 5 ans...
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Katsuya{name:1}
+{ind}L'homme qui est devant moi...
+{ind}est un autre homme, du nom de Baofu.
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Katsuya{name:1}
+{ind}Un peu aigri, certes...{1205}{001e}
+{end}
+
+@43
+{ind}mais droit jusqu'à la bêtise au fond de lui...
+{ind}Un ivrogne attachant...
+{1107}{clr}{wait}{end}
+
+@44
+{name:11}Ulala{name:1}
+{ind}...T'oublies pas "tordu", aussi ?
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}Baofu{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@46
+{name:11}Baofu{name:1}
+{ind}Tss... Me mets pas dans le même sac
+{ind}qu'un pleurnichard au cœur tendre...
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Baofu{name:1}
+{ind}De toute façon, {tatsuya}, tes enquêtes, c'est pas ça.
+{end}
+
+@48
+{ind}Serizawa, dis-lui, toi aussi.
+{end}
+
+@49
+{ind}Une enquête, vois-tu...
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Au début, tu te rappelles quand je m'excitais
+{ind}pour cette soirée de rencontres ?
+{1107}{clr}{wait}{end}
+
+@51
+{name:11}Ulala{name:1}
+{ind}En fait... c'est parce que la divination Wang Long
+{ind}disait "aujourd'hui, rencontre du destin".
+{ind}Elle avait peut-être... raison...
+{1107}{clr}{wait}{end}
+
+@52
+{name:11}Ulala{name:1}
+{ind}Dis, Maya...
+{ind}Tu te rappelles la prédiction
+{ind}dont je t'ai parlé au tout début ?
+{end}
+
+@53
+{ind}Elle avait peut-être... raison...
+{1107}{clr}{wait}{end}
+
+@54
+{name:11}Katsuya{name:1}
+{ind}Vraiment, quel homme maladroit...
+{ind}Ce n'est pas facile pour vous, Serizawa-kun.
+{1107}{clr}{wait}{end}
+
+@55
+{name:11}Baofu{name:1}
+{ind}Bon... enfin... tu vois...{1205}{001e}
+{end}
+
+@56
+{ind}La vie, c'est... compliqué...{1205}{001e}
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}{1121}{name:1}
+{ind}Un vrai homme... hein...
+{1107}{clr}{wait}{end}

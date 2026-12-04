@@ -1,0 +1,747 @@
+# M0002 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Tu l'as peut-être oublié, mais... moi, je suis
+{ind}une civile. Une fille normale, quoi.
+{ind}Les cadavres et les meurtres, ça me plombe.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Alors un peu d'aromathérapie,
+{ind}pour me calmer, ça fait du bien.
+{ind}Inspiiiire... Expiiiire......{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Haa, ça sent bon...
+{ind}Rien à voir avec ta chambre qui sent le moisi.
+{ind}T'es une femme, range un peu ta chambre.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Et puis Baofu... non mais.
+{ind}Quel drôle de nom. S'il le dit sérieux, je ris.
+{ind}Tiens, si on l'appelait « Bao » ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Si la petite Noriko a été enlevée parce
+{ind}qu'elle est devenue Joker, ça aurait pu être moi...
+{ind}On peut pas la laisser tomber ! Pas question !
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Ces messieurs ont l'air bien remontés, ça fait peur.
+{ind}Pas besoin de s'énerver comme ça.
+{ind}Maya, méfie-toi de ce genre de type.
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Hmm... j'y comprends pas grand-chose, mais
+{ind}le Joker, c'est une Persona, au fond, non ?
+{ind}Ça se collectionne, un truc pareil ?
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Euh... d'abord, ils ont annoncé que ceux qui
+{ind}font le sort du Joker deviennent Joker, c'est ça ?
+{ind}Et moi, je l'ai payé cher...
+{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}...Et maintenant, si on va pas aux conférences
+{ind}se faire enlever la souillure, on devient Joker ?
+{ind}Ben alors, y a plus d'issue.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Le fameux bien-être... Je trouvais absurde
+{ind}de compter là-dessus, mais...
+{ind}pour une fois, ça fait du bien...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Les Persona, Philémon... Il s'est passé trop
+{ind}de choses impensables pour le sens commun...
+{ind}Franchement, j'en ai le tournis.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Le ministre des Affaires étrangères, Tatsuzô
+{ind}Sudô... Lui, dans les meurtres d'il y a dix ans...
+{ind}Non... dans ce cas...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}À ce stade, une enquête dans les règles ne
+{ind}résoudra pas l'affaire... Le commissaire
+{ind}ne le comprend donc pas !
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Depuis l'affaire de Seven Sisters,
+{ind}Serizawa-kun était bizarre.
+{ind}Je n'aurais jamais cru qu'elle avait fait le sort.
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Cette Noriko a fait le sort du Joker...
+{ind}...J'aurais dû m'en apercevoir plus tôt.
+{ind}L'enquête sur son entourage était bâclée...
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Des fonctionnaires de mèche avec un tueur...
+{ind}C'est absolument inadmissible !
+{ind}Toute cette pourriture... je la mettrai au jour !!
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}Le Nouvel Ordre recrutait surtout
+{ind}parmi les dirigeants des médias
+{ind}et du monde politique...
+{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}La mode de la voyance n'était donc qu'un pion
+{ind}pour répandre la malédiction du Joker et
+{ind}récupérer le pouvoir éveillé...
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Tss... ça pue le sucré, ici.
+{ind}On est dans des toilettes ?
+{ind}Ouvrez donc une fenêtre.
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Quand j'y repense... des rumeurs qui deviennent vraies,
+{ind}quelle plaie. Une émission, et la ville grouille de
+{ind}Joker... Comment va réagir la police, sans savoir ?
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}On a bien chopé Makimura, mais
+{ind}on fait quoi, maintenant ?
+{ind}Rien ne garantit qu'on rendra Serizawa normale.
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Quelle galère.
+{ind}On est des bénévoles du sauvetage de Joker ?
+{ind}Les gamins idiots comme ça, très peu pour moi.
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Pensez de moi ce que vous voulez.
+{ind}De toute façon, on vit pas dans le même monde.
+{ind}Faites-vous une raison, c'est tout.
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Votre mauvaise habitude, c'est de vous fier à
+{ind}n'importe qui. Ils sont apparus par une rumeur,
+{ind}mais ça veut pas dire qu'ils sont avec nous.
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Personne n'est propre, mais...
+{ind}en réunissant des gens normaux, combien de
+{ind}cette souillure ils comptent récolter...?
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Y a forcément anguille sous roche...
+{ind}Un autre but que collecter la souillure...
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}Vous êtes donc tous manieurs de Persona...
+{ind}Qui se ressemble s'assemble, en somme.
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Ce Kandori était sans aucun doute le vrai.
+{ind}Il se souvenait du combat de SEBEC, et de moi.
+{ind}...Alors... pourquoi...
+{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}Oh, just great !
+{ind}Je ne savais pas du tout qu'il y avait
+{ind}un si charmant shop à Sumaru !
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}C'est... le parfum du cananga odorata.
+{ind}Depuis le high school, l'aroma,
+{ind}c'est ma passion.
+{clr}{wait}{end}
+
+@31
+{name:11}Elly{name:1}
+{ind}Chizuru, du Wang Long, était liée au Nouvel Ordre...
+{ind}Et à Mr. Kandori aussi.
+{ind}Que compte-t-il donc faire de plus...
+{clr}{wait}{end}
+
+@32
+{name:11}Makimura{name:1}
+{ind}A-au fait, elle aimait les fleurs...
+{ind}N-non, c'était Jun-chan...
+{ind}Ou alors Shizuka-chan...
+{clr}{wait}{end}
+
+@33
+{name:11}Makimura{name:1}
+{ind}I-il faut que je la mette de bonne humeur...
+{ind}Sinon ma vie... Quand elle s'énerve,
+{ind}plus personne ne peut l'arrêter...
+{clr}{wait}{end}
+
+@34
+{name:11}Kaori-san{name:1}
+{ind}Bienvenue.
+{ind}J'ai préparé un nouveau soin parfumé,
+{ind}baptisé « parfum des rencontres ».
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Porter un parfum particulier change l'image
+{ind}qu'on donne et fait naître de nouvelles
+{ind}rencontres. Essayez-le, je vous en prie.
+{clr}{wait}{end}
+
+@35
+{name:11}Kaori-san{name:1}
+{ind}Bienvenue.
+{ind}J'ai préparé un nouveau soin parfumé,
+{ind}baptisé « parfum des rencontres ».
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Porter un parfum particulier change l'image
+{ind}qu'on donne et fait naître de nouvelles
+{ind}rencontres.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Et je baisse un peu le prix pour vous.
+{ind}Je sens un lien étrange entre nous...
+{ind}Essayez-le, je vous en prie.
+{clr}{wait}{end}
+
+@36
+{name:11}Kaori-san{name:1}
+{ind}Bienvenue.
+{ind}L'autre jour, je suis partie à l'étranger
+{ind}chercher de nouvelles huiles essentielles.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Mes efforts ont payé : j'ai trouvé
+{ind}les meilleurs parfums qui soient.
+{ind}Essayez-les, je vous en prie.
+{clr}{wait}{end}
+
+@37
+{name:11}Kaori-san{name:1}
+{ind}Bienvenue.
+{ind}L'autre jour, je suis partie à l'étranger
+{ind}chercher de nouvelles huiles essentielles.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Mes efforts ont payé : j'ai trouvé
+{ind}les meilleurs parfums qui soient.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Je vous les propose à prix d'ami.
+{ind}Je sens un lien étrange entre nous...
+{ind}Essayez-les, je vous en prie.
+{clr}{wait}{end}
+
+@38
+{name:11}Kaori-san{name:1}
+{ind}Excusez-moi... j'ai attrapé un rhume
+{ind}et je ne sens plus rien...
+{ind}Je dois suspendre les soins un moment...
+{clr}{wait}{end}
+
+@39
+{name:11}Kaori-san{name:1}
+{ind}Excusez-moi... j'ai attrapé un rhume
+{ind}et je ne sens plus rien...
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Je sens un lien étrange entre nous, mais...
+{ind}je ne peux pas vous proposer de bon parfum.
+{ind}Je dois suspendre les soins un moment...
+{clr}{wait}{end}
+
+@40
+{name:11}Kaori-san{name:1}
+{ind}Bienvenue.
+
+{clr}{wait}{end}
+
+@41
+{name:11}Kaori-san{name:1}
+{ind}Vous dégagez... un parfum étrange.
+{ind}Doux et apaisant... Nous devons bien nous
+{ind}entendre. Je vais donc baisser un peu mes prix.
+{clr}{wait}{end}
+
+@42
+{name:11}Kaori-san{name:1}
+{ind}Quel parfum désirez-vous aujourd'hui ?
+{1208}{0004}Se faire soigner
+Parler à Kaori-san
+Rien
+Sortir
+{1109}{wait}{end}
+
+@43
+{name:11}Kaori-san{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0002}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@44
+{name:11}Kaori-san{name:1}
+{ind}Quel parfum désirez-vous aujourd'hui ?
+{1208}{0004}Se faire soigner
+Aromathérapie
+Parler à Kaori-san
+Rien
+Sortir
+{1109}{wait}{end}
+
+@45
+{name:11}Kaori-san{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0002}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@46
+{name:11}Kaori-san{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{1208}{0004}Se faire soigner
+Parler à Kaori-san
+Rien
+Sortir
+{1109}{wait}{end}
+
+@47
+{name:11}Kaori-san{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0002}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@48
+{name:11}Kaori-san{name:1}
+{ind}Puis-je faire autre chose pour vous ?
+{1208}{0004}Se faire soigner
+Aromathérapie
+Parler à Kaori-san
+Rien
+Sortir
+{1109}{wait}{end}
+
+@49
+{name:11}Kaori-san{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0002}Bavarder
+La boutique
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@50
+{name:11}Kaori-san{name:1}
+{ind}Les parfums ont bien des effets.
+{ind}Ils apaisent l'esprit, mais aussi préviennent
+{ind}maladies et blessures, et désinfectent.
+{clr}{wait}{end}
+
+@51
+{name:11}Kaori-san{name:1}
+{ind}Un peu irritable ? Je vous conseille
+{ind}l'ylang-ylang, la lavande et le jasmin.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}L'ylang-ylang apaise, le jasmin chasse
+{ind}la mélancolie. Que votre journée
+{ind}soit belle.{clr}{wait}{end}
+
+@52
+{name:11}Kaori-san{name:1}
+{ind}Vous qui avez le moral en berne,
+{ind}je vous conseille la lavande et le romarin.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}La lavande vous stabilise, le romarin vous
+{ind}redonne de l'entrain et du cœur.
+{ind}Que votre journée soit belle.{clr}{wait}{end}
+
+@53
+{name:11}Kaori-san{name:1}
+{ind}Du mal à vous concentrer ? Je vous
+{ind}conseille la menthe poivrée et l'eucalyptus.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}La menthe vous réveille et vous éclaircit
+{ind}les idées, l'eucalyptus aide à se concentrer.
+{ind}Que votre journée soit belle.{clr}{wait}{end}
+
+@54
+{name:11}Kaori-san{name:1}
+{ind}Vous que l'inquiétude empêche d'être serein,
+{ind}je vous conseille le géranium et le néroli.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Le géranium rétablit l'équilibre,
+{ind}le néroli rend le cœur plus léger.
+{ind}Que votre journée soit belle.{clr}{wait}{end}
+
+@55
+{name:11}Kaori-san{name:1}
+{ind}Vous qui cherchez un bel amour, je vous
+{ind}conseille la sauge sclarée et le santal.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}La sauge emplit de plénitude et de bonheur,
+{ind}le santal apaise le cœur.
+{ind}Que votre journée soit belle.{clr}{wait}{end}
+
+@56
+{name:11}Kaori-san{name:1}
+{ind}Au plaisir de vous revoir.
+{clr}{wait}{end}
+
+@57
+{name:11}Kaori-san{name:1}
+{ind}Oh...{1205}{000f}
+{ind}Vous êtes tous en parfaite santé.{1205}{000f}
+{ind}Aucun soin n'est nécessaire.{clr}{wait}{end}
+
+@58
+{name:11}Kaori-san{name:1}
+{ind}Bien...
+{ind}Ce sera 3000 \ pour vous tous...
+{clr}{wait}{end}
+
+@59
+{name:11}Kaori-san{name:1}
+{ind}Comme vous êtes des clients spéciaux...
+{ind}la moitié suffira : 1500 \.{clr}{wait}{end}
+
+@60
+{name:11}Kaori-san{name:1}
+{ind}Cela vous convient ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@61
+{name:9}Maya et les autres ont récupéré.{name:1}
+{clr}{wait}{end}
+
+@62
+{name:11}Kaori-san{name:1}
+{ind}Excusez-moi...
+{ind}Il semble que vous n'ayez pas assez d'argent...
+{clr}{wait}{end}
+
+@63
+{name:11}Jeune homme{name:1}
+{ind}Haa...
+{ind}Je voudrais tant dire à Kaori-san ce que je
+{ind}ressens... Mais c'est sans espoir...
+{clr}{wait}{name:11}Jeune homme{name:1}
+{ind}Si elle tient cette boutique, c'est pour ne pas
+{ind}oublier son mari disparu...
+{ind}Un type comme moi n'a aucune chance...
+{clr}{wait}{end}
+
+@64
+{name:11}Jeune homme{name:1}
+{ind}Tiens... vous êtes encore là ?
+{ind}Vous me voulez quelque chose ?
+{clr}{wait}{end}
+
+@65
+{ind}Vous me voulez quelque chose ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@66
+TAKUYA MURATA
+{end}
+
+@67
+{name:11}Jeune homme{name:1}
+{ind}Hein ? C'est qui, ça ?
+{ind}C'est pas mon nom...
+{ind}Vous devez vous tromper.
+{clr}{wait}{end}
+
+@68
+{name:11}Jeune homme{name:1}
+{ind}Hein ?
+{ind}Comment vous connaissez mon nom ?
+{ind}Je me suis présenté ?
+{clr}{wait}{name:11}Takuya Murata{name:1}
+{ind}Un avis de recherche ? Pour moi ?
+{ind}Ah... c'est sûrement ma sœur...
+{ind}De quoi elle se mêle !
+{clr}{wait}{name:11}Takuya Murata{name:1}
+{ind}Ah... mais merci de m'avoir prévenu.
+{ind}Je contacterai Shiraishi et ma sœur.
+{ind}Merci pour la peine.
+{clr}{wait}{end}
+
+@69
+{name:11}Jeune homme{name:1}
+{end}
+
+@70
+{name:11}Takuya Murata{name:1}
+{end}
+
+@71
+{ind}Kaori-san a perdu son mari
+{ind}il y a cinq ans... Depuis, elle tient
+{ind}cette boutique toute seule.
+{clr}{wait}{end}
+
+@72
+{name:11}Jeune homme{name:1}
+{end}
+
+@73
+{name:11}Takuya Murata{name:1}
+{end}
+
+@74
+{ind}Hein ? Pourquoi je suis toujours ici ?
+{ind}B-ben, pour protéger Kaori-san, pardi.
+{ind}Avec ces histoires de Joker, c'est dangereux...
+{clr}{wait}{end}
+
+@75
+{name:11}Jeune homme{name:1}
+{end}
+
+@76
+{name:11}Takuya Murata{name:1}
+{end}
+
+@77
+{ind}Chizuru, du Wang Long... qu'elle était belle...
+{ind}Le mot « envoûtante » a été inventé
+{ind}pour des femmes comme elle...
+{clr}{wait}{end}
+
+@78
+{name:11}Jeune homme{name:1}
+{end}
+
+@79
+{name:11}Takuya Murata{name:1}
+{end}
+
+@80
+{ind}Hein !?
+{ind}N-non, non, moi, c'est Kaori-san et personne d'autre !!
+{ind}Pfff... Je n'ai aucune volonté...
+{clr}{wait}{end}
+
+@81
+{name:11}Jeune homme{name:1}
+{end}
+
+@82
+{name:11}Takuya Murata{name:1}
+{end}
+
+@83
+{ind}C'est une impression, ou depuis que Chizuru,
+{ind}du Wang Long, passe à la télé,
+{ind}les affaires de Joker ont augmenté ?
+{clr}{wait}{end}
+
+@84
+{name:11}Dame{name:1}
+{ind}Vous savez ? Ici, ils viennent de lancer
+{ind}un nouveau soin parfumé.
+{ind}Le « parfum des rencontres », paraît-il.
+{clr}{wait}{end}
+
+@85
+{name:11}Dame{name:1}
+{ind}La boutique a été fermée un moment.
+{ind}Kaori-san avait attrapé un rhume, paraît-il.
+{ind}Ce n'est pas trop tôt pour reprendre ?
+{clr}{wait}{end}
+
+@86
+{name:11}Dame{name:1}
+{ind}La boutique a été fermée un moment.
+{ind}Kaori-san était partie en voyage chercher
+{ind}de nouvelles huiles. Quelle passionnée.
+{clr}{wait}{end}
+
+@87
+{name:11}Dame{name:1}
+{ind}Les soins parfumés d'ici guérissent même
+{ind}blessures et maladies. Je croyais à une rumeur
+{ind}bidon, mais c'était vrai ! Ça m'a sidérée !
+{clr}{wait}{end}
+
+@88
+{name:11}Dame{name:1}
+{ind}Cette voyance du Wang Long à la mode,
+{ind}c'est vraiment juste ?
+{ind}À l'origine, ça s'appelait l'art du Dragon...
+{clr}{wait}{end}
+
+@89
+{name:11}Dame{name:1}
+{ind}D'après le Wang Long,
+{ind}je suis Dragon de Lumière.
+{ind}Un tempérament plutôt moral, il paraît...
+{clr}{wait}{end}
+
+@90
+{name:11}Dame{name:1}
+{ind}Au fait, le proviseur de Seven Sisters,
+{ind}c'est vrai qu'il a été tué par le Joker ?
+{ind}C'est tout près d'ici... Que fait la police !
+{clr}{wait}{end}
+
+@91
+{name:11}Dame{name:1}
+{ind}La malédiction du Joker, la rumeur, là...
+{ind}Tous ceux qui l'ont faite deviennent Joker ?
+{ind}Mais il doit y en avoir partout en ville !
+{clr}{wait}{end}
+
+@92
+{name:11}Dame{name:1}
+{ind}Dites, vous savez ?
+{ind}En ce moment, il y a des enlèvements
+{ind}un peu partout en ville !
+{clr}{wait}{end}
+
+@93
+{name:11}Kaori-san{name:1}
+{ind}Aujourd'hui, ce sera l'ylang-ylang...
+{ind}L'ylang-ylang, qu'on appelle l'arbre à parfum,
+{ind}apaise le cœur et rend corps et âme sains.
+{clr}{wait}{end}
+
+@94
+{name:11}Kaori-san{name:1}
+{ind}Aujourd'hui, ce sera l'asphodèle.
+{ind}Son parfum, qui enveloppe mort et deuil, vous
+{ind}mène à la libération éternelle et au voyage suivant.
+{clr}{wait}{end}
+
+@95
+{name:11}Kaori-san{name:1}
+{ind}Aujourd'hui, ce sera la mandragore.
+{ind}La mandragore tue par son cri d'agonie.
+{ind}La magie de son fruit vous donnera de la force.
+{clr}{wait}{end}
+
+@96
+{name:11}Kaori-san{name:1}
+{ind}Aujourd'hui, ce sera le lys.
+{ind}Le lys, symbole de renaissance et d'immortalité.
+{ind}Son parfum vous guidera vers la renaissance.
+{clr}{wait}{end}
+
+@97
+{name:11}Kaori-san{name:1}
+{ind}Aujourd'hui, ce sera le laurier.
+{ind}Le laurier, symbole de victoire et de paix.
+{ind}Son parfum vous mène à l'éternité.
+{clr}{wait}{end}
+
+@98
+{name:11}Kaori-san{name:1}
+{ind}Aujourd'hui, ce sera l'iris.
+{ind}L'iris, qu'on dit fleur de la Vierge Marie.
+{ind}Son parfum vous donnera la force de la lumière.
+{clr}{wait}{end}
+
+@99
+{name:11}Kaori-san{name:1}
+{ind}Que voulez-vous savoir ?
+{1208}{0003}Les soins
+{1428}{0001}{05d8}{0000}L'aromathérapie
+Rien
+{1109}{wait}{end}
+
+@100
+{name:11}Kaori-san{name:1}
+{ind}Les soins, donc.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Si vous choisissez « Se faire soigner », vos PV,
+{ind}vos PS et vos altérations, comme le poison,
+{ind}seront soignés par les parfums.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}C'est payant, mais comme ça soigne tout
+{ind}le monde à la fois, c'est avantageux.
+{clr}{wait}{end}
+
+@101
+{name:11}Kaori-san{name:1}
+{ind}L'aromathérapie ?
+{ind}Si vous choisissez « Aromathérapie »,
+{ind}vous recevrez un « parfum » spécial.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Il attirera ou éloignera
+{ind}certaines personnes.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}On dit que ce parfum agit aussi sur les
+{ind}démons. Je me demande si c'est vrai.
+{clr}{wait}{name:11}Kaori-san{name:1}
+{ind}Autre chose : pas de nouveau parfum
+{ind}tant que l'ancien ne s'est pas dissipé.
+{clr}{wait}{end}
+
+@102
+{name:11}Kaori-san{name:1}
+{ind}Entendu. Le tarif de groupe sera
+{ind}de \{120e}{0000}. Cela vous convient ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

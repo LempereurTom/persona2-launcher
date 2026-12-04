@@ -3,7 +3,7 @@
 
 @0
 {name:11}Nanjô{name:1}
-{ind}C'est donc ici... qu'on enferme les JOKER enlevés.
+{ind}C'est donc ici... qu'on enferme les Joker enlevés.
 {1107}{clr}{wait}{end}
 
 @1

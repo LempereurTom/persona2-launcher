@@ -1,0 +1,117 @@
+# E011c - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour était assis un Grand Ancien.{name:1}
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Kyaaaaaah !
+{ind}C'est immonde !!
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Dagon{name:1}
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ennemi en approche !
+{clr}{wait}{end}
+
+@4
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Ce Grand Ancien est le chef des immondes
+{ind}Profonds, serviteurs et parents du grand
+{ind}Cthulhu.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Contrairement aux autres, on ne peut
+{ind}pas discuter avec lui.
+{clr}{wait}{end}
+
+@5
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Il veut enlever le corps de Shiori Miyashiro
+{ind}à Ithaqua, de la lignée de son ennemi
+{ind}Hastur,
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}pour lui faire porter la répugnante
+{ind}progéniture de leur maître Cthulhu.
+{1107}{clr}{wait}{end}
+
+@6
+{name:9}Dans la sinistre main palmée du Grand Ancien
+brillait le Trapézoèdre de la Perception.{name:1}
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Quoi !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Dagon{name:1}
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Quelle voix... !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Kh...
+{ind}On dirait qu'il me secoue le cerveau... !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Dagon{name:1}
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Maya{name:1}
+{ind}...!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Lieutenant-général Zula{name:1}
+{ind}N'écoutez pas l'hymne à Cthulhu !
+{ind}Il dominera vos esprits, et vous deviendrez
+{ind}vous aussi des fidèles de son culte !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}Ahhh...!?
+{ind}Ia...
+{ind}Ia...
+{clr}{wait}{end}
+
+@15
+{name:11}Ulala{name:1}
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{ind}Ia!{ind}Ia!{ind}Cthulhu{ind}fhtagn!!
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Ia...{ind}Ia...!?
+{ind}Cthulhu{ind}fhtagn...!!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}C'est pas « Ia » qu'il faut dire.
+{ind}Ressaisissez-vous !
+{ind}Serizawa, {tatsuya} !!
+{1107}{clr}{wait}{end}

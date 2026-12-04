@@ -1,0 +1,253 @@
+# E00c5 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Nyarlathotep{name:1}
+{ind}Im... possible... !?
+{ind}C'est inconcevable... !!
+{ind}Une telle contradiction... je ne l'admets paaaaas !!
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Philémon{name:1}
+{ind}Résigne-toi, Chaos rampant...
+{ind}Voilà ce que signifie te combattre...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Nyarlathotep{name:1}
+{ind}Toi... Philémon... !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Philémon{name:1}
+{ind}Ils sont le potentiel humain lui-même...
+{ind}Toi, face sombre de l'inconscient collectif,
+{ind}tu es bien lié à tous les humains...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Philémon{name:1}
+{ind}C'est justement pour cela...
+{ind}Ils ont fait bouger le cœur des gens...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Tout possible naît du chaos...
+{ind}C'est vrai... c'est bien ça...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Nyarlathotep{name:1}
+{ind}Kh.........
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nyarlathotep{name:1}
+{ind}Hé hé hé hé... Ha ha ha ha !!
+{ind}Quelle... contradiction... !!
+{ind}Ce serait là mon destin... !?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nyarlathotep{name:1}
+{ind}Mais... n'oubliez pas... !
+{ind}La masse d'ignorance qui grouille au cœur
+{ind}de l'univers... c'est vous-mêmes... !!
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Nyarlathotep{name:1}
+{ind}Tant que vous existerez... je ne disparaîtrai pas... !!
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Tu radotes...
+{ind}Un humain sans ombre, ça existe pas...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Je retiendrai que ta place est là...
+{ind}Maintenant, dégage...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Ulala{name:1}
+{ind}C'est fini...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}Non...
+{ind}Il reste... encore à tout régler...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}Je reste une singularité...
+{ind}Tant que je serai là... "ce côté-ci" finira
+{ind}englouti par "l'autre côté"...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu/Katsuya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala/Maya{name:1}
+{ind}{1121}-kun... tu ne vas quand même pas...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}{1121}{name:1}
+{ind}Je rentre... de "l'autre côté"...
+{1107}{clr}{wait}{end}
+
+@18
+{ind}Je rentre... de "l'autre côté"...
+{1208}{0002}Pas question ! Emmène-moi avec toi !
+{1121}-kun... merci... pour tout...
+{1109}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}Nous sommes reliés à travers cet océan...
+{ind}On pourra... toujours se revoir...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}{1121}{name:1}
+{ind}Pardon... Maya...
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}{1121}{name:1}
+{ind}Frangin...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Ulala-san...
+{ind}Baofu-san...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}{1121}{name:1}
+{ind}Prenez soin... de Maya... et de tout le monde...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}{1121}{name:1}
+{ind}De "l'autre côté", il ne reste que notre ville, mais...
+{ind}je saurai en refaire un monde meilleur...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Katsuya{name:1}
+{ind}{1121}... tu avais...
+{ind}prévu ça depuis le début...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}J'ai fait une promesse à Jun...
+{ind}Lui, il a tenu la sienne...
+{ind}Maintenant, c'est mon tour...
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Baofu{name:1}
+{ind}{1121}...
+{ind}J'ai oublié de te dire un truc...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Baofu{name:1}
+{ind}Même adulte, il y a des bons côtés...
+{ind}Un peu, au moins...
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Oui... je sais...
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Katsuya{name:1}
+{ind}{1121}... !
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Ulala{name:1}
+{ind}{1121}-kun... !
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}{1121} de l'autre côté{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}J'ai fait une promesse à Jun...
+{ind}Lui, il a tenu la sienne...
+{ind}Maintenant, c'est mon tour...
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}De "l'autre côté", il ne reste que notre ville, mais...
+{ind}je saurai en refaire un monde meilleur...
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Katsuya{name:1}
+{ind}{1121}... tu...
+{1107}{clr}{wait}{end}
+
+@37
+{name:11}Baofu{name:1}
+{ind}{1121}...
+{ind}J'ai oublié de te dire un truc...
+{1107}{clr}{wait}{end}
+
+@38
+{name:11}Baofu{name:1}
+{ind}Même adulte, il y a des bons côtés...
+{ind}Un peu, au moins...
+{1107}{clr}{wait}{end}
+
+@39
+{name:11}{1121}{name:1}
+{ind}Oui... je sais...
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Katsuya{name:1}
+{ind}{1121}... !
+{1107}{clr}{wait}{end}
+
+@41
+{name:11}Ulala{name:1}
+{ind}{1121}-kun... !
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}{1121} de l'autre côté{name:1}
+{ind}Nous sommes reliés à travers cet océan...
+{ind}On pourra... toujours se revoir...
+{1107}{clr}{wait}{end}

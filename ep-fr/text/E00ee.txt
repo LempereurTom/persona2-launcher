@@ -1,0 +1,682 @@
+# E00ee - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+L'entrée s'ouvrit sans bruit, et une haute silhouette
+pénétra sur la piste plongée dans la pénombre.
+{clr}{wait}{end}
+
+@1
+Elle tenait à la main une arme recourbée,
+en forme de bâton. Un sabre, semblait-il.
+Cela correspondait aux blessures de plusieurs
+victimes du 501.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Shiori{name:1}
+{ind}Police !
+{ind}Lâchez votre arme !
+{1107}{clr}{wait}{end}
+
+@3
+Je visai la tête de l'ombre de côté et
+criai d'une voix éraillée.
+J'aurais voulu un thé vert bien chaud.
+{clr}{wait}{end}
+
+@4
+{name:11}Ombre{name:1}
+{ind}...Shiori Miyashiro, c'est ça ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Shiori{name:1}
+{ind}Je vise votre tête.
+{ind}Lâchez votre arme !
+{1107}{clr}{wait}{end}
+
+@6
+L'ombre resta un instant figée, puis,
+résignée, lâcha aussitôt son arme.
+{clr}{wait}J'envoyai l'arme valser d'un coup de pied,
+sans cesser de pointer mon arme et de crier.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Shiori{name:1}
+{ind}Je vous arrête en flagrant délit de port d'arme !
+{ind}Mains derrière la tête, à genoux !
+{1107}{clr}{wait}{end}
+
+@8
+L'ombre croisa les mains derrière la tête
+et s'agenouilla docilement.
+Je ne baissai pas ma garde.
+{clr}{wait}Certaines victimes n'avaient pas seulement été
+tailladées : on aurait dit qu'on les avait dévorées.
+Impossible de savoir quelle arme il cachait.
+{clr}{wait}{end}
+
+@9
+Au moindre signe de résistance, j'étais
+décidée à vider mon chargeur.
+{clr}{wait}Un policier japonais, qui ne tire qu'environ
+36 balles par an à l'entraînement, a du mal
+à toucher une cible mobile.
+{clr}{wait}{end}
+
+@10
+Et une balle blindée de calibre 32 n'arrêterait
+jamais quelqu'un insensibilisé par la drogue,
+ou un psychopathe violent.
+{clr}{wait}À l'étranger, même le 9 mm est jugé
+parfois insuffisant.
+{clr}{wait}{end}
+
+@11
+Bien sûr, on me reprocherait un usage excessif.
+{clr}{wait}{end}
+
+@12
+En réalité, je voulais que le 501 meure.
+C'était clairement un fou.
+{clr}{wait}Arrêté, il serait déclaré irresponsable,
+non poursuivi et interné d'office ; avec un peu
+de malchance, il ressortirait en quelques mois.
+{clr}{wait}{end}
+
+@13
+Sans être condamné pour rien,
+il retrouverait la liberté.
+{clr}{wait}{end}
+
+@14
+Ce pays n'a pas de système judiciaire pour
+les malades mentaux auteurs de crimes graves.
+{clr}{wait}L'internement d'office ne vise que
+les malades mentaux.
+Ils ne sont pas traités en criminels.
+{clr}{wait}{end}
+
+@15
+Dès qu'on juge qu'il n'y a plus de danger pour
+eux-mêmes ou pour autrui, ils doivent sortir
+sur-le-champ. Même si le médecin qui les a
+examinés craint lui-même la récidive.
+{clr}{wait}{end}
+
+@16
+On a souvent voulu instaurer des mesures
+de sûreté plus contraignantes.
+{clr}{wait}Mais la forte opposition de ceux qui défendent
+les droits de l'homme les a toujours
+fait repousser.
+{clr}{wait}{end}
+
+@17
+Et les droits des victimes, alors ?
+Ceux des victimes et de leurs proches,
+privés un jour, sans prévenir,
+d'une vie simple et heureuse ?
+{clr}{wait}{end}
+
+@18
+"L'agresseur n'était pas dans un état normal.
+Il n'était pas responsable de ses actes."
+On devrait s'en contenter ?
+{clr}{wait}{end}
+
+@19
+La vie et l'avenir d'un être cher sont volés
+sans raison, et celui qui les a volés est
+protégé au nom des "droits de l'homme".
+{clr}{wait}Voilà l'état de la justice
+dans ce pays.
+{clr}{wait}{end}
+
+@20
+{name:11}Ombre{name:1}
+{ind}...Tu pleures ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Shiori{name:1}
+{ind}Q-quand je suis tendue, j'ai les larmes
+{ind}qui montent, c'est comme ça !
+{1107}{clr}{wait}{end}
+
+@22
+Il voyait mes yeux, dans cette pénombre ?
+Quoi qu'il en soit, ça ne le regardait pas.
+{clr}{wait}{end}
+
+@23
+{name:11}Ombre{name:1}
+{ind}...C'est un sabre de bois.
+{clr}{wait}{end}
+
+@24
+Du menton, l'ombre désigna l'arme au sol.
+Sans détourner le visage, je vérifiai du regard.
+Un sabre de bois, éclairé par la lumière
+{clr}{wait}{end}
+
+@25
+du couloir qui passait par la porte.
+Pas de quoi l'inculper pour port d'arme.
+{clr}{wait}{end}
+
+@26
+{name:11}Ombre{name:1}
+{ind}...Je peux me lever ?
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Shiori{name:1}
+{ind}N-non. Il y a peut-être réunion
+{ind}en vue de commettre un crime.
+{ind}Votre nom !?
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}{1121}... {tatsuya}.
+{1107}{clr}{wait}{end}
+
+@29
+{1121} {tatsuya} ? Avec la télécommande, j'augmentai
+l'éclairage de la salle et regardai le visage de l'ombre.
+Des traits durs, mais encore un reste d'enfance :
+un tout jeune homme.
+{clr}{wait}{end}
+
+@30
+Dix-sept ou dix-huit ans, peut-être. Il ressemblait
+au brigadier {tatsuya}. Ce garçon, le fils de l'ancien
+inspecteur {tatsuya} ? Pourquoi ici ? Ce garçon,
+le Joker ? J'étais perdue.
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Shiori{name:1}
+{ind}Vous avez une pièce d'identité ?
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}{1121}{name:1}
+{ind}Mon permis doit être dans le portefeuille.
+{ind}Il allait au lycée à moto.
+{ind}Il devrait pas rouler sans permis.
+{1107}{clr}{wait}{end}
+
+@33
+Il parlait de lui comme d'un autre...
+Un drôle de garçon.
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Shiori{name:1}
+{ind}Le portefeuille ?
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Poche arrière.
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Shiori{name:1}
+{ind}Levez-vous doucement, mains contre le mur.
+{ind}Écartez les jambes.
+{1107}{clr}{wait}{end}
+
+@37
+Le garçon obéit et je le fouillai rapidement.
+Il ne portait pas d'autre arme.
+{clr}{wait}{end}
+
+@38
+Dans le portefeuille, il y avait un permis moto,
+catégorie intermédiaire.
+{clr}{wait}{end}
+
+@39
+La photo, le nom...
+C'était bien {1121} {tatsuya}.
+{1107}{clr}{wait}{end}
+
+@40
+{name:11}Shiori{name:1}
+{ind}Bon, retourne-toi.
+{ind}Garde les mains bien en vue.
+{1107}{clr}{wait}{end}
+
+@41
+Il obéit docilement.
+Je comparai encore la photo et son visage.
+{clr}{wait}Mais il différait du garçon de la photo,
+avec son sourire de défi, moqueur et blasé.
+{clr}{wait}{end}
+
+@42
+Les yeux. Qu'avait-il donc dans les yeux ?
+J'avais l'impression d'y être aspirée.
+{clr}{wait}Un enfant pouvait-il avoir ce regard ?
+Une sorte de détachement résigné, au-delà de tout...
+{1107}{clr}{wait}{end}
+
+@43
+{name:11}Shiori{name:1}
+{ind}Comment tu connais mon nom ?
+{ind}C'est toi qui as répondu au téléphone ?
+{ind}Ou c'est ton père qui te l'a dit ?
+{1107}{clr}{wait}{end}
+
+@44
+L'adresse du permis était bien celle que
+j'avais trouvée pour l'ancien inspecteur {tatsuya}.
+Ce garçon était sans aucun doute son fils,
+et le frère du brigadier {tatsuya}.
+{1107}{clr}{wait}{end}
+
+@45
+{name:11}{1121}{name:1}
+{ind}Mon père...?
+{ind}J'ai vu ta carte, en bas.
+{1107}{clr}{wait}{end}
+
+@46
+Surpris sans doute que je connaisse son père,
+il prit un air perplexe.
+{1107}{clr}{wait}{end}
+
+@47
+{name:11}Shiori{name:1}
+{ind}Bon, le club t'a demandé de me mettre dehors ?
+{ind}Ou tu es venu me tuer...
+{ind}Ce n'est quand même pas toi, le Joker ?
+{1107}{clr}{wait}{end}
+
+@48
+{name:11}{1121}{name:1}
+{ind}Le club n'y est pour rien.
+{ind}Yoshizaka m'a prévenu, je viens t'avertir.
+{ind}Si ça continue, le Joker va vraiment te tuer.
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Shiori{name:1}
+{ind}La carte de menace ?
+{ind}Si tu le sais, rentre vite chez toi.
+{1107}{clr}{wait}{end}
+
+@50
+{name:11}{1121}{name:1}
+{ind}Tu ne comprends rien.
+{ind}Avec un pistolet comme ça...
+{1107}{clr}{wait}{end}
+
+@51
+L'instant d'après, je me retrouvai, interdite,
+contre sa poitrine. Il me fallut quelques secondes
+pour comprendre qu'il m'avait saisi la main droite,
+{clr}{wait}pistolet compris, et attirée contre lui.
+Il avait bougé si vite que j'avais eu l'impression
+d'un saut dans le temps.
+{clr}{wait}{end}
+
+@52
+Mon petit pistolet automatique était fermement serré
+dans sa main gauche, une main bien grande
+pour un garçon.
+{clr}{wait}{end}
+
+@53
+La culasse était même un peu reculée.
+Ainsi, même par réflexe, la détente ne tirerait pas.
+Où avait-il appris ça ?
+{clr}{wait}{end}
+
+@54
+À travers sa combinaison de moto rouge vif,
+je sentais contre ma joue son cœur battre fort.
+{clr}{wait}Levant les yeux, je vis, dans le mur près de
+son visage, le manche d'un couteau à fruits
+ou d'une lame du genre, enfoncé jusqu'à la garde.
+Il n'y était pas l'instant d'avant.
+{clr}{wait}{end}
+
+@55
+Si je n'avais pas eu le visage enfoui contre lui,
+il m'aurait sans doute atteinte à l'arrière du crâne.
+{clr}{wait}Il lâcha ma tête, qu'il tenait de la main droite,
+et, le regard dur rivé vers le fond de la salle,
+arracha le couteau près de son visage.
+{clr}{wait}{end}
+
+@56
+Toute la lame, une dizaine de centimètres,
+était enfoncée dans le mur.
+{clr}{wait}Le lanceur était d'une force terrible,
+mais ce garçon, qui l'arrachait sans effort,
+l'était tout autant.
+{1107}{clr}{wait}{end}
+
+@57
+{name:11}{1121}{name:1}
+{ind}...Depuis quand t'es là ?
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Voix inconnue{name:1}
+{ind}Depuis le début, crétin.
+{clr}{wait}{end}
+
+@59
+À la question de {1121}-kun, une autre voix
+d'homme répondit, derrière moi.
+Assez loin, semblait-il.
+{clr}{wait}{end}
+
+@60
+{name:11}Voix inconnue{name:1}
+{ind}Ça faisait longtemps, l'alcool.
+{ind}Je sirotais tranquille en réfléchissant à comment
+{ind}découper cette nana, et tu viens tout gâcher.
+{clr}{wait}{end}
+
+@61
+Cette voix, c'était le 501.
+Avant l'arrivée de ce garçon,
+j'étais restée seule avec lui dans le noir.
+{clr}{wait}En arrivant, j'avais vérifié que la salle était vide.
+Depuis quand était-il là...
+Un frisson me remonta l'échine.
+{clr}{wait}{end}
+
+@62
+Je me dégageai pour chasser ma peur,
+et {1121}-kun me lâcha.
+{clr}{wait}Aussitôt, je pointai mon arme
+tour à tour vers la voix et vers lui.
+{1107}{clr}{wait}{end}
+
+@63
+{name:11}Shiori{name:1}
+{ind}Ne bougez pas, tous les deux !
+{ind}Lâchez vos armes !
+{1107}{clr}{wait}{end}
+
+@64
+{1121}-kun ne me regardait même pas.
+Je pointai à mon tour mon arme vers le fond
+en plissant les yeux.
+{clr}{wait}{end}
+
+@65
+Dix ans avaient passé, mais il n'avait pas changé.
+Aucun doute, c'était lui.
+{clr}{wait}Le garçon debout près du corps mutilé de Jinya...
+Ce sourire dément, inoubliable...
+{clr}{wait}{end}
+
+@66
+C'était donc bien lui, le 501.
+Tatsuya Sudô...
+Je l'avais enfin trouvé.
+{1107}{clr}{wait}{end}
+
+@67
+{name:11}Sudô{name:1}
+{ind}Hi hi... ! Ça fait une paye, pour une première fois.
+{ind}Toi, sale môme, et l'autre côté, je sais tout :
+{ind}les ondes m'ont tout raconté.
+{1107}{clr}{wait}{end}
+
+@68
+Sudô était avachi dans un canapé au fond,
+les jambes étalées.
+{clr}{wait}Il buvait au goulot une bouteille de gin sec,
+sûrement chipée au bar à côté.
+{clr}{wait}{end}
+
+@69
+Cheveux longs en bataille comme une crinière,
+barbe de plusieurs jours, une blouse d'hôpital
+et un manteau jeté sur les épaules :
+une allure étrange.
+{clr}{wait}{end}
+
+@70
+Il portait sur l'épaule gauche une arme allongée.
+Un sabre japonais, nu.
+Rien que ça suffisait pour l'arrêter.
+{clr}{wait}{end}
+
+@71
+{1121}-kun s'avança vers Sudô sans la moindre crainte.
+Il tenait le sabre de bois que j'avais pourtant
+envoyé valser d'un coup de pied.
+{clr}{wait}{end}
+
+@72
+Il était resté près de moi tout du long :
+comment l'avait-il ramassé !? Je le suivis en hâte.
+{1107}{clr}{wait}{end}
+
+@73
+{name:11}{1121}{name:1}
+{ind}C'est toi, le Joker d'ici... Tatsuya Sudô.
+{ind}Ça "lui" ressemble bien.
+{1107}{clr}{wait}{end}
+
+@74
+Ces deux-là se connaissaient.
+Pourtant, Sudô avait dit "pour la première fois".
+{clr}{wait}Qu'était "l'autre côté" ? Qui était "lui" ?
+Tatsuzô Sudô, toujours en proie aux rumeurs ?
+{1107}{clr}{wait}{end}
+
+@75
+{name:11}Sudô{name:1}
+{ind}Je remplace, je remplace. En attendant
+{ind}que le maître se réveille, quoi.
+{clr}{wait}{name:11}Sudô{name:1}
+{ind}Le vrai Joker, c'est pas moi.
+{ind}Ça, tu le sais mieux que personne,
+{ind}hein ?
+{1107}{clr}{wait}{end}
+
+@76
+{name:11}{1121}{name:1}
+{ind}...C'est vrai.
+{ind}Jun n'est pas un sale tueur comme toi.
+{clr}{wait}{end}
+
+@77
+{name:11}{1121}{name:1}
+{ind}Toi, t'es Tatsuya Sudô.
+{ind}Tu remplaceras jamais le Joker.
+{1107}{clr}{wait}{end}
+
+@78
+{name:11}Sudô{name:1}
+{ind}Hyahha !
+{ind}Ah ouais... c'est vrai.
+{ind}Le maître a pas une tronche aussi minable.
+{clr}{wait}{end}
+
+@79
+{name:11}Sudô{name:1}
+{ind}Merci, sale môme.
+{ind}Il me faut un masque, hein, le masque du Joker.
+{1107}{clr}{wait}{end}
+
+@80
+Sudô ricana grossièrement et but au goulot.
+L'alcool débordant de sa bouche coula sur sa gorge
+et trempa sa blouse souillée de sang.
+{clr}{wait}Le maître... le remplaçant du Joker...
+Que savaient donc ces deux-là ?
+{1107}{clr}{wait}{end}
+
+@81
+{name:11}{1121}{name:1}
+{ind}Sudô, il est encore temps de recommencer.
+{ind}N'écoute pas sa voix... !
+{1107}{clr}{wait}{end}
+
+@82
+{name:11}Shiori{name:1}
+{ind}Recommencer !?
+{ind}Je sais pas de quoi tu parles, mais il y a dix ans,
+{ind}ce type a tué des tas de gens !
+{clr}{wait}{name:11}Shiori{name:1}
+{ind}Il ne changera jamais !
+{1107}{clr}{wait}{end}
+
+@83
+Ce n'étaient pas les mots d'une policière.
+Mais je ne pouvais m'empêcher de crier.
+Même s'il devenait honnête, Jinya ne reviendrait pas.
+{clr}{wait}{end}
+
+@84
+{1121}-kun tourna légèrement la tête vers moi,
+l'air un peu surpris.
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Sudô{name:1}
+{ind}Tu connais le premier principe de la
+{ind}thermodynamique ? La chaleur, l'énergie, même
+{ind}transformées, la quantité totale change pas.
+{clr}{wait}{end}
+
+@86
+{name:11}Sudô{name:1}
+{ind}L'énergie de l'univers est constante.
+{ind}Seule sa forme change.
+{ind}C'est la règle.
+{clr}{wait}{end}
+
+@87
+{name:11}Sudô{name:1}
+{ind}Le destin, c'est pareil.
+{ind}Si quelqu'un est heureux, un autre est malheureux.
+{clr}{wait}{end}
+
+@88
+{name:11}Sudô{name:1}
+{ind}Toi, tu bouffes, non ?
+{ind}Si t'en peux plus, tu jettes, hein ?
+{clr}{wait}{end}
+
+@89
+{name:11}Sudô{name:1}
+{ind}Et pendant ce temps, il y en a qui crèvent de faim.
+{ind}Quelque part dans le monde.
+{clr}{wait}{end}
+
+@90
+{name:11}Sudô{name:1}
+{ind}Ouais, maintenant je comprends.
+{ind}Trop fortes, les ondes. Les ondes.
+{ind}Le petit frère de cette nana, c'est ton remplaçant.
+{1107}{clr}{wait}{end}
+
+@91
+{name:11}{1121}{name:1}
+{ind}Mon... remplaçant ?
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Sudô{name:1}
+{ind}Vous avez changé le destin de ce jour-là et filé,
+{ind}alors c'est lui que j'ai découpé à ta place.
+{ind}Tu piges ?
+{1107}{clr}{wait}{end}
+
+@93
+{1121}-kun, les yeux écarquillés, écoutait
+en me regardant. Moi non plus, je ne pouvais
+le quitter des yeux.
+Jinya... à la place de ce garçon...?
+{1107}{clr}{wait}{end}
+
+@94
+{name:11}Sudô{name:1}
+{ind}Ça sonne, le téléphone.
+{ind}On me demande de tuer Maya Amano.
+{1107}{clr}{wait}{end}
+
+@95
+À ces mots, une ombre humaine écarlate jaillit
+du corps de {1121}-kun et fondit sur Sudô.
+Une ombre noire surgit aussi du corps de Sudô.
+{clr}{wait}{end}
+
+@96
+Les deux ombres se livraient déjà un furieux
+corps à corps au-dessus des têtes de {1121}-kun
+et de Sudô, dans la même posture qu'eux.
+{1107}{clr}{wait}{end}
+
+@97
+Flammes pourpres et flammes noires s'enlacèrent
+et tourbillonnèrent dans la salle comme deux
+serpents cherchant à s'avaler.
+{clr}{wait}Plusieurs bouteilles restées sur le comptoir
+éclatèrent, et des flammes empestant l'alcool
+coururent sur le plateau.
+{1107}{clr}{wait}{end}
+
+@98
+{name:11}Sudô{name:1}
+{ind}Voilà le Joker, la Persona née de ton péché !
+{ind}Il te ressemble, hein !?
+{ind}Hyaaa ha ha ha ha !!
+{1107}{clr}{wait}{end}
+
+@99
+{name:11}{1121}{name:1}
+{ind}Touche à un seul cheveu de Maya, et je
+{ind}te retrouverai pour te tuer. Autant de fois
+{ind}qu'il faudra, dans n'importe quel monde... !
+{1107}{clr}{wait}{end}
+
+@100
+{name:11}Sudô{name:1}
+{ind}C'est la faute à qui si elle a crevé, hein ?
+{ind}Si l'autre côté a sauté, c'est la faute à qui !
+{1107}{clr}{wait}{end}
+
+@101
+{name:11}{1121}{name:1}
+{ind}Tais-toi... !
+{1107}{clr}{wait}{end}
+
+@102
+{name:11}Sudô{name:1}
+{ind}C'est toi qui les as tous tués.
+{ind}À côté, moi, je suis un enfant de chœur.
+{clr}{wait}{end}
+
+@103
+{name:11}Sudô{name:1}
+{ind}Regarde comme ma Persona a l'air contente !
+{ind}Loser ! Assassin !!
+{1107}{clr}{wait}{end}
+
+@104
+{name:11}{1121}{name:1}
+{ind}Sudôôôôô !
+{1107}{clr}{wait}{end}
+
+@105
+{name:11}Sudô{name:1}
+{ind}C'est ça, mets-toi en rogne !
+{ind}Encore plus, et fais-toi bouffer par les ondes !
+{ind}Les ondes, les ondes ! Les on-on-on-ondeuuuuh !!
+{1107}{clr}{wait}{end}

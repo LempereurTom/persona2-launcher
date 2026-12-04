@@ -1,0 +1,685 @@
+# M0035 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:5}À ce rythme, le jeu va se bloquer.{name:1}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Regarde, Maya.
+{ind}Cet homme aussi a un problème...
+{ind}Il est allé à une de ces conférences, tu crois ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Une psychothérapie...
+{ind}C'est vrai, même quand on comprend dans sa tête,
+{ind}y a des émotions qu'on arrive pas à retenir.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}On a besoin des autres
+{ind}même pour gérer son propre cœur ?
+{ind}C'est pour ça qu'on peut pas vivre seul ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Vouloir tuer quelqu'un parce qu'il a servi !
+{ind}En 24 ans, j'ai jamais vu ni entendu parler
+{ind}d'une ordure pareille que Tatsuzô !
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ce Kandori...
+{ind}Jusqu'au bout, j'ai rien compris à lui...
+{ind}Remarque, c'est pareil avec {1121}, en ce moment.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Maya ! La fille qui bossait ici
+{ind}serait sortie toute seule !
+{ind}En ce moment... ça va aller, tu crois ?
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Maya !
+{ind}Maki serait sortie toute seule !
+{ind}Ça va aller, tu crois ?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Les gens du Nouvel Ordre n'ont sans doute
+{ind}plus du tout les mêmes valeurs que nous.
+{ind}Côté criminels, c'est la pire espèce.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}D'après les gens du coin, plusieurs voitures
+{ind}suspectes sont entrées dans l'usine abandonnée.
+{ind}Sans doute celles de Yung Pao...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}On n'efface pas un crime par un autre crime.
+{ind}Ça ne fait qu'engendrer plus de malheur.
+{ind}Je ne laisserai pas faire ça sous mes yeux.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Dans mon métier,
+{ind}on assiste parfois à la mort de gens.
+{ind}Chaque fois, je mesure mon impuissance...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Ce qui s'est passé aux ruines sous-marines,
+{ind}tu l'as dit à Mlle Sonomura ?
+{ind}Sinon, va lui en parler.
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}D'après Mlle Kirishima, cette Mlle Sonomura
+{ind}a déjà combattu Kandori par le passé.
+{ind}Il faudrait lui parler des ruines sous-marines.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Vu la situation,
+{ind}certains vont tenter de fuir la ville.
+{ind}Alors qu'il n'y a aucune issue...
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}C'est vrai...
+{ind}Nous ne sommes pas les seuls à nous battre.
+{ind}Tout le monde se bat, sur cette ville.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}C'est ça, l'homme sans Kegare du Nouvel Ordre ?
+{ind}Sans blague...
+{ind}Même Tatsuya Sudô a l'air plus sain d'esprit.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Tatsuzô se sert même de son fils comme d'un outil...
+{ind}Et l'autre naïve dit qu'il faut pas le tuer, lui ?
+{ind}Avec ces types, ce raisonnement tient pas.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}J'arrive pas à me faire à l'ambiance, ici...
+{ind}Et puis, un type comme moi, ça détonne.
+{ind}Pour les autres, j'en sais rien.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}T'occupe pas de ce que dit Serizawa.
+{ind}C'est pas le moment de s'en faire pour les autres.
+{ind}Réfléchis bien à ce qui compte d'abord.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Hmph...
+{ind}Bah, elle, je m'en fais pas pour elle.
+{ind}Elle a l'air plus forte que nous, même...
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Une personne endoctrinée ne peut sans doute
+{ind}revenir à la normale qu'en récupérant
+{ind}le Kegare qu'on lui a pris.
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Sonomura aussi a souffert d'un cœur
+{ind}qu'elle ne maîtrisait pas... Si elle vise
+{ind}ce métier, c'est qu'elle connaît cette douleur.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Si je poursuis Kandori,
+{ind}ce n'est pas pour le tuer...
+{ind}Je veux seulement connaître ses intentions.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}Au sujet de Kandori,
+{ind}pourriez-vous, Mlle Amano,
+{ind}l'annoncer vous-même à Sonomura ?
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Pour qu'une personne endoctrinée redevienne normale,
+{ind}il faut sans doute lui rendre son Kegare...
+{ind}Mais au pire, elle finirait comme Ginji...
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Maki aussi a connu une époque où elle souffrait
+{ind}de ne pas pouvoir maîtriser son cœur.
+{ind}C'était quand nous étions au lycée.
+{clr}{wait}{name:11}Elly{name:1}
+{ind}Mais elle a surmonté cette souffrance... Elle veut
+{ind}maintenant aider ceux qui ont la même douleur.
+{ind}C'est sa force... et sa gentillesse...
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Ni Maki ni Kei ne haïssent
+{ind}Mr. Kandori.
+{ind}Ils veulent seulement savoir ce qu'il pensait.
+{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}Ce qui s'est passé aux ruines sous-marines,
+{ind}il faut le dire à Maki aussi...
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Kandori avait deviné qu'il existait.
+{ind}Alors pourquoi aider le Nouvel Ordre...
+{ind}Il serait devenu son pion de son plein gré ?
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Kandori avait deviné qu'il existait.
+{ind}Alors pourquoi aider le Nouvel Ordre...
+{ind}Il serait devenu son pion de son plein gré ?
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}De « l'autre côté » aussi,
+{ind}Maki nous a prêté main-forte...
+{ind}Si elle est partie... la ville ne craint rien.
+{clr}{wait}{end}
+
+@32
+{name:11}Dr Reiko{name:1}
+{ind}Bonjour. Bienvenue à Hiiragi Psychothérapie.
+{ind}Je suis Reiko, la conseillère du cabinet.
+{ind}Enchantée.
+{clr}{wait}{end}
+
+@33
+{name:11}Dr Reiko{name:1}
+{ind}Au fait... ne nous sommes-nous pas déjà vues ?
+{ind}Je me sens si proche de vous...
+{ind}Nous devons avoir de grandes affinités.
+{clr}{wait}{end}
+
+@34
+{name:11}Dr Reiko{name:1}
+{ind}Oh, bonjour.
+{clr}{wait}{end}
+
+@35
+{name:11}Dr Reiko{name:1}
+{ind}Vous ressemblez peut-être à une de mes amies...
+{ind}C'est la première fois que je me sens si proche
+{ind}de quelqu'un... Quelles affinités, hihi.
+{clr}{wait}{end}
+
+@36
+{name:11}Dr Reiko{name:1}
+{ind}Que puis-je pour vous aujourd'hui ?
+{1208}{0004}« Je veux être soignée. »
+« Je veux parler. »
+« Rien, en fait. »
+Partir
+{1109}{wait}{end}
+
+@37
+{name:11}Dr Reiko{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@38
+{name:11}Dr Reiko{name:1}
+{ind}Autre chose ?
+{clr}{wait}{end}
+
+@39
+{name:11}Dr Reiko{name:1}
+{ind}L'endoctrinement demande beaucoup de temps
+{ind}et une manipulation mentale intensive...
+{ind}Une simple conférence n'y suffit pas...
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Si les rumeurs sur les conférences sont vraies,
+{ind}les gens endoctrinés ont dû subir
+{ind}une sorte d'effondrement psychique...
+{clr}{wait}{end}
+
+@40
+{name:11}Dr Reiko{name:1}
+{ind}Il n'y a pas de cœur fort ou faible.
+{ind}Tout le monde a ses soucis et ses doutes,
+{ind}et il n'y a aucune raison de les nier.
+{clr}{wait}{end}
+
+@41
+{name:11}Dr Reiko{name:1}
+{ind}Il y a eu une fusillade à l'usine abandonnée ?
+{ind}Mes patients sont tous fragiles,
+{ind}le stress ne leur vaut rien... et pourtant...
+{clr}{wait}{end}
+
+@42
+{name:11}Dr Reiko{name:1}
+{ind}Ce garçon en rouge...
+{ind}C'est sa première visite, pourtant...
+{ind}Pourquoi ai-je l'impression de le connaître ?
+{clr}{wait}{end}
+
+@43
+{name:11}Dr Reiko{name:1}
+{ind}Maki, qui travaillait ici,
+{ind}est sortie toute seule...
+{ind}J'espère qu'il ne lui arrivera rien...
+{clr}{wait}{end}
+
+@44
+{name:11}Dr Reiko{name:1}
+{ind}Maki est sortie.
+{ind}Elle ne pouvait pas abandonner la ville, dit-elle...
+{ind}J'espère qu'il ne lui arrivera rien...
+{clr}{wait}{end}
+
+@45
+{name:11}Dr Reiko{name:1}
+{ind}On comprend toujours mal son propre cœur.
+{ind}Alors, en cas de difficulté, venez quand vous voulez.
+{ind}Je serai là pour vous écouter.
+{clr}{wait}{end}
+
+@46
+{name:11}Maki{name:1}
+{ind}Bonjour.
+{ind}Bienvenue à Hiiragi Psychothéra...
+{end}
+
+@47
+{ind}...Hein ?
+{clr}{wait}{end}
+
+@48
+{name:11}Maki{name:1}
+{ind}Dites... vous pouvez utiliser une Persona... ?
+{ind}Et cette résonance... Yukino ?
+{ind}Euh... vous connaissez Yukino ?
+{clr}{wait}{end}
+
+@49
+{ind}Vous connaissez Yukino Mayuzumi ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@50
+{name:11}Maki{name:1}
+{ind}J'en étais sûre ! Dans votre résonance,
+{ind}il y avait la présence de Yukino !
+{ind}Alors je me suis demandé...
+{clr}{wait}{end}
+
+@51
+{name:11}Maki{name:1}
+{ind}Hihi, inutile de mentir.
+{ind}Dans votre résonance, il y a sa présence.
+{ind}...Hmm, vous travaillez ensemble, peut-être ?
+{clr}{wait}{end}
+
+@52
+{name:11}Maki{name:1}
+{ind}Ah, pardon, je parle toute seule.
+{end}
+
+@53
+{ind}Je suis Maki Sonomura, la meilleure amie de Yukino.
+{ind}Et ! Je suis une utilisatrice de Persona, comme vous.
+{clr}{wait}{end}
+
+@54
+{name:11}Maki Sonomura{name:9}
+{ind}Amie de Yukino, elle veut devenir conseillère.
+{ind}Elle semble se sentir coupable de son passé.
+{ind}Son Persona s'est éveillé au lycée.{name:1}
+{clr}{wait}{end}
+
+@55
+{name:11}Maki{name:1}
+{ind}Maya... Amano ? Mlle Amano, d'accord, je retiens !
+{end}
+
+@56
+{ind}Les amis de Yukino sont aussi mes amis.
+{ind}Enchantée !
+{clr}{wait}{name:11}Maki{name:1}
+{ind}J'étudie la psychothérapie,
+{ind}alors j'aide le Dr Reiko.
+{end}
+
+@57
+{ind}Cette fois, c'est moi qui veux aider les autres...
+{clr}{wait}{end}
+
+@58
+{name:11}Maki{name:1}
+{ind}Alors, je suis toujours ici.
+{ind}Si vous avez un souci, parlez-m'en.
+{ind}Je vous aiderai.
+{clr}{wait}{end}
+
+@59
+{name:11}Maki{name:1}
+{ind}Ce patient, là-bas, est sorti sans que
+{ind}je m'en aperçoive, et quand je l'ai retrouvé,
+{ind}il était comme une autre personne...
+{clr}{wait}{name:11}Maki{name:1}
+{ind}Ces temps-ci, il y a beaucoup de gens comme ça,
+{ind}non ? Lui aussi est allé à une conférence... ?
+{ind}C'est pour ça qu'il est comme ça... ?
+{clr}{wait}{end}
+
+@60
+{name:11}Maki{name:1}
+{ind}En ville, de plus en plus de gens parlent de
+{ind}déjà-vu ou de rêves prémonitoires...
+{ind}Moi aussi, en fait. Qu'est-ce que ça veut dire...
+{clr}{wait}{end}
+
+@61
+{name:11}Maki{name:1}
+{ind}La fusillade à l'usine abandonnée,
+{ind}c'était vous, Mlle Amano, et les autres ?
+{ind}Il s'est passé quelque chose là-bas ?
+{clr}{wait}{end}
+
+@62
+{name:11}Maki{name:1}
+{ind}M. Kandori, dans les ruines sous-marines ?
+{end}
+
+@63
+{ind}Et... et alors ?
+{ind}M. Kandori, il...
+{clr}{wait}{end}
+
+@64
+{name:11}Maki{name:1}
+{ind}......Je vois...
+{clr}{wait}{end}
+
+@65
+{name:11}Maki{name:1}
+{ind}...Moi... je n'arrive pas à croire
+{ind}que c'était vraiment quelqu'un de mauvais...
+{end}
+
+@66
+{ind}Alors... j'aurais voulu lui parler encore une fois...
+{clr}{wait}{end}
+
+@67
+{name:11}Maki{name:1}
+{ind}Merci.
+{ind}De me l'avoir dit...
+{clr}{wait}{end}
+
+@68
+{name:11}Jeune homme{name:1}
+{ind}Vous avez déjà voulu effacer vos souvenirs... ?
+{ind}Tout le monde a des souvenirs pénibles...
+{ind}Vous n'avez pas envie de les effacer ?
+{clr}{wait}{name:11}Jeune homme{name:1}
+{ind}On ne peut rien changer au passé.
+{ind}Mais... la douleur reste dans mon cœur,
+{ind}tout le temps... C'est dur...
+{clr}{wait}{end}
+
+@69
+{name:11}Jeune homme{name:1}
+{ind}Vous me voulez encore quelque chose ?
+{ind}Laissez-moi tranquille...
+{ind}Les autres, ça n'apporte que des ennuis...
+{clr}{wait}{end}
+
+@70
+{ind}Qu'est-ce que vous me voulez ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@71
+JUN SAITO
+{end}
+
+@72
+{name:11}Jeune homme{name:1}
+{ind}Hein ? C'est qui, ça ?
+{ind}Je m'appelle pas comme ça.
+{ind}Bah... mon nom, on s'en fiche.
+{clr}{wait}{end}
+
+@73
+{name:11}Jeune homme{name:1}
+{ind}...!? Vous me connaissez ?
+{ind}Moi, je vous connais pas.
+{ind}Qui êtes-vous ?
+{clr}{wait}{end}
+
+@74
+{name:11}Jun Saitô{name:1}
+{ind}Un avis de recherche... pour moi...
+{ind}Je vois... C'est elle qui l'a lancé...
+{ind}De quoi elle se mêle...
+{clr}{wait}{name:11}Jun Saitô{name:1}
+{ind}Enfin, merci quand même...
+{ind}Je contacterai ce « Man Searcher ».
+{ind}Alors, laissez-moi tranquille...
+{clr}{wait}{end}
+
+@75
+{name:11}Jeune homme{name:1}
+{end}
+
+@76
+{name:11}Jun Saitô{name:1}
+{end}
+
+@77
+{ind}Ils endoctrinent vraiment les gens
+{ind}pendant les conférences ?
+{ind}Si ça permettait d'oublier mon passé... moi...
+{clr}{wait}{end}
+
+@78
+{name:11}Jeune homme{name:1}
+{end}
+
+@79
+{name:11}Jun Saitô{name:1}
+{end}
+
+@80
+{ind}Je pensais qu'en venant ici,
+{ind}j'échapperais un peu à mes souvenirs
+{ind}abominables... mais...
+{clr}{wait}{end}
+
+@81
+{name:11}Jeune homme{name:1}
+{end}
+
+@82
+{name:11}Jun Saitô{name:1}
+{end}
+
+@83
+{ind}Est-ce que... je peux continuer comme ça...
+{ind}Même Maki se démène pour faire quelque chose...
+{ind}Et moi, je traîne ici sans rien faire ?
+{clr}{wait}{end}
+
+@84
+{name:11}Homme qui était épuisé{name:1}
+{ind}« Let's positive thinking !! »
+{ind}Ça sert à rien de s'en faire, soyons positifs !!
+{ind}« Let's positive thinking !! »
+{clr}{wait}{end}
+
+@85
+{name:11}Homme qui était épuisé{name:1}
+{ind}« Let's positive thinking ! »
+{ind}Tous, purifiez votre Kegare !
+{ind}Bâtissons une ère nouvelle sur le Torifune !!
+{clr}{wait}{end}
+
+@86
+{name:11}Homme qui était épuisé{name:1}
+{ind}« Let's positive thinking !! »
+{ind}Le Torifune s'est enfin élevé !
+{ind}Notre grand vœu est sur le point de s'accomplir !!
+{clr}{wait}{end}
+
+@87
+{name:11}Homme qui était épuisé{name:1}
+{ind}« Let's positive thinking !! »
+{ind}Positivons, positivons !!
+{ind}Mais... positiver sur quoi, au juste ?
+{clr}{wait}{end}
+
+@88
+{name:11}Dr Reiko{name:1}
+{ind}Hihi... mais vous semblez en pleine santé.
+{ind}Si ça ne va pas, revenez quand vous voulez.
+{ind}Je serai toujours là à vous attendre...
+{clr}{wait}{end}
+
+@89
+{name:11}Dr Reiko{name:1}
+{ind}Entendu.
+{ind}Mais la séance coûte
+{ind}environ \3000...
+{clr}{wait}{end}
+
+@90
+{name:11}Dr Reiko{name:1}
+{ind}Normalement, la séance coûte \3000...
+{ind}Hihi... Bon.
+{ind}Pour vous, \1500 suffiront.
+{clr}{wait}{end}
+
+@91
+{name:11}Dr Reiko{name:1}
+{ind}D'accord ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@92
+{name:9}Maya et les autres ont récupéré.{name:1}{clr}{wait}{end}
+
+@93
+{name:11}Dr Reiko{name:1}
+{ind}Oh... il semble que vous n'ayez pas assez...
+{ind}Je suis désolée.{clr}{wait}{end}
+
+@94
+{name:11}Dr Reiko{name:1}
+{ind}Autre chose ?
+{1208}{0004}« Je veux être soignée. »
+« Je veux parler. »
+« Rien, en fait. »
+Partir
+{1109}{wait}{end}
+
+@95
+{name:11}Dr Reiko{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les soins
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@96
+{name:11}Dr Reiko{name:1}
+{ind}Vous souciez-vous trop du regard des autres ?
+{ind}Mais eux aussi se soucient du vôtre.
+{ind}Alors... inutile de vous mettre la pression.
+{clr}{wait}{end}
+
+@97
+{name:11}Dr Reiko{name:1}
+{ind}Personne ne se connaît vraiment soi-même.
+{ind}L'image que vous avez de vous-même
+{ind}n'est jamais tout ce que vous êtes.
+{clr}{wait}{end}
+
+@98
+{name:11}Dr Reiko{name:1}
+{ind}Accepter les autres, c'est difficile.
+{ind}Mais accepter ses propres qualités,
+{ind}c'est encore plus difficile.
+{clr}{wait}{end}
+
+@99
+{name:11}Dr Reiko{name:1}
+{ind}Qu'est-ce qui vous accable en ce moment ?
+{ind}Les événements extérieurs ne peuvent vous blesser.
+{ind}Vous seule pouvez vous blesser.
+{clr}{wait}{end}
+
+@100
+{name:11}Dr Reiko{name:1}
+{ind}En grandissant, on se bâtit un mur
+{ind}appelé fierté.
+{ind}Demander de l'aide, c'est aussi du courage.
+{clr}{wait}{end}
+
+@101
+{name:11}Dr Reiko{name:1}
+{ind}Vous voulez savoir en quoi consistent les soins ?
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}Si vous demandez à être soignée, la thérapie
+{ind}guérira vos PV, vos PS et les altérations
+{ind}comme le poison.
+{clr}{wait}{name:11}Dr Reiko{name:1}
+{ind}C'est un peu cher, mais mes séances de groupe
+{ind}vous soignent tous d'un coup, donc c'est
+{ind}moins cher au final.
+{clr}{wait}{end}

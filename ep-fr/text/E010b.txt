@@ -1,0 +1,181 @@
+# E010b - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{1132}Velvet Room{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}
+{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{1132}Aujourd'hui{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}{ind}
+{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Haa, je vois.
+{ind}{1121}-kun, t'as fait tout ça tout seul.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}Je n'aurais jamais cru que tu logeais chez
+{ind}Miyashiro-kun. Bien sûr, jusqu'ici, on n'avait
+{ind}presque pas eu l'occasion de se parler.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}On aurait dit que tu nous évitais.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Et je ne savais pas qu'elle avait un tel lien
+{ind}avec notre père et nous... Elle a dû beaucoup
+{ind}souffrir à cause de Sudô. Comme nous.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Et donc, ce monsieur...?
+{ind}C'est lui, M. Chandra-Nampla ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Chandraputra{name:1}
+{ind}ENCHANTÉ DE FAIRE
+{ind}VOTRE CONNAISSANCE.
+{ind}JE SUIS EN QUÊTE DE MYSTÈRES
+{clr}{wait}{name:11}Chandraputra{name:1}
+{ind}EN INDE. MON NOM EST
+{ind}SWAMI CHANDRAPUTRA.
+{clr}{wait}{end}
+
+@7
+{name:11}Chandraputra{name:1}
+{ind}JE SOUFFRE D'UNE MALADIE
+{ind}QUELQUE PEU DISGRACIEUSE...
+{clr}{wait}{name:11}Chandraputra{name:1}
+{ind}PARDONNEZ-MOI DE ME PRÉSENTER
+{ind}SOUS CETTE APPARENCE.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}J'ai une dette envers Shiori.
+{ind}Désolé, Maya-nee, mais j'y vais.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Toi alors...
+{ind}Pourquoi faut-il toujours que tu
+{ind}veuilles tout régler tout seul !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}C'est bien vrai.
+{ind}On a aussi une affaire à régler ici, et si
+{ind}tu y vas seul et que tu reviens pas ?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}...Je n'ai pas l'intention de perdre.
+{ind}Je reviendrai, c'est sûr.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Le sens des responsabilités, c'est ça ?
+{ind}Te monte pas la tête.
+{ind}Si tu te plantes, t'auras rien à assumer.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Ce n'est plus seulement ton problème.
+{ind}Je viens aussi.
+{ind}D'accord, Amano-kun ?
+{1107}{clr}{wait}{end}
+
+@15
+{name:9}Maya hocha la tête : évidemment !{name:1}
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Ulala{name:1}
+{ind}Voilà, donc, M. Nampla,
+{ind}vous nous envoyez là-bas en vitesse ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Chandraputra{name:1}
+{ind}ENTENDU.
+{ind}CEPENDANT...
+{clr}{wait}{name:11}Chandraputra{name:1}
+{ind}EN ÉCHANGE, J'AI
+{ind}UNE FAVEUR À VOUS DEMANDER.
+{clr}{wait}{end}
+
+@18
+{name:11}Chandraputra{name:1}
+{ind}JE VOUDRAIS QUE VOUS CHERCHIEZ
+{ind}AUSSI LE FRAGMENT DE L'ESPRIT
+{ind}DE MON DISCIPLE,
+{clr}{wait}{name:11}Chandraputra{name:1}
+{ind}RANDOLPH CARTER,
+{ind}QUE LE CHAOS RAMPANT A
+{ind}DÉROBÉ.
+{clr}{wait}{end}
+
+@19
+{name:11}Chandraputra{name:1}
+{ind}LE FEREZ-VOUS ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:9}Maya hocha la tête :
+comptez sur moi !{name:1}
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Chandraputra{name:1}
+{ind}ALORS, JE VAIS VOUS OUVRIR
+{clr}{wait}{name:11}Chandraputra{name:1}
+{ind}L'ULTIME PORTAIL
+{ind}QUI MÈNE À « KADATH ».
+{1107}{clr}{wait}{end}
+
+@22
+{name:9}Maître Chandraputra sortit de son vêtement une
+clé d'argent d'une quinzaine de centimètres,
+couverte d'arabesques.{name:1}
+{1107}{clr}{wait}{end}
+
+@23
+{name:9}Il récita une étrange formule et tourna
+la clé neuf fois : un trou apparut dans
+les ténèbres, où tourbillonnaient
+des couleurs argentées.{name:1}
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Chandraputra{name:1}
+{ind}ALLEZ, À PRÉSENT.
+{ind}FRANCHISSEZ CET ULTIME PORTAIL
+{ind}ET VOUS ATTEINDREZ « KADATH ».
+{clr}{wait}{end}
+
+@25
+{name:11}Chandraputra{name:1}
+{ind}POUR CERTAINES RAISONS,
+{ind}JE NE PUIS VOUS ACCOMPAGNER,
+{clr}{wait}{name:11}Chandraputra{name:1}
+{ind}MAIS UN AMI À MOI
+{ind}SERA VOTRE GUIDE.
+{1107}{clr}{wait}{end}
+
+@26
+{name:9}Maya et les autres franchirent l'Ultime Portail
+et partirent pour « Kadath ».{name:1}
+{1107}{clr}{wait}{end}

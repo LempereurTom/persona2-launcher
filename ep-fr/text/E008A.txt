@@ -1,0 +1,22 @@
+# E008A - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Qu'est-ce que cet endroit a de particulier... ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Maya{name:1}
+{ind}. . . . . . . . . !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Qu'est-ce qu'il y a, Maya !?
+{1107}{clr}{wait}{end}

@@ -1,0 +1,496 @@
+# M0032 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Maya, qu'est-ce qu'on fait ?
+{ind}Le patron d'ici m'a dit qu'il y avait plein
+{ind}d'écoliers au musée des sciences aujourd'hui !
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Et s'ils se retrouvent mêlés à cette histoire...
+{ind}N-non, non ! Justement, c'est à nous
+{ind}de tout faire pour que ça n'arrive pas !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ah ! Ça me revient, ce Makimura
+{ind}m'avait invitée à faire une croisière,
+{ind}alors qu'il a même pas de bateau !
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Grrrrr !!
+{ind}J'aurais dû lui en coller une, au moins !
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Au fait, Maya, tu as ton brevet
+{ind}de plongée sous-marine, c'est ça ?
+{ind}Ça me donne envie... je vais le passer, moi aussi.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Je sais pas pourquoi... ce {1121},
+{ind}j'ai l'impression de l'avoir déjà vu au GOLD...
+{ind}Alors que c'est impossible...
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Le garçon du déjà-vu, hein...
+{ind}Mais il n'y a pas que toi, Maya,
+{ind}moi aussi, je ressens ça...
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Ce patron est très bien informé.
+{ind}Beaucoup d'inspecteurs du commissariat
+{ind}comptent sur lui comme indic.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Ce n'est pas tout à fait légal,
+{ind}mais nous en sommes à peu près là, nous aussi.
+{ind}Pourquoi ne pas aller lui parler ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Je sais bien que ce que nous vivons
+{ind}est difficile à croire.
+{ind}Mais alors... qu'est-ce que je dois faire !?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Si même mon témoignage, à moi,
+{ind}un serviteur de l'État, n'est pas cru...
+{ind}comment faire bouger la police !?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Nous gardons la loi... mais la loi sert les gens !
+{ind}Faire respecter la loi, c'est protéger les gens.
+{ind}Sans cela... de quelle justice se vanter...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}À partir de maintenant, j'agis de mon chef.
+{ind}Je compte résoudre cette affaire
+{ind}en tant que simple être humain.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}C'était... vraiment {1121} ?
+{ind}Il a une Persona, il sait se battre...
+{ind}Il est si différent de celui que je connais...
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Hé... c'est plutôt classe, ici.
+{ind}Mais avec cette déco, c'est un café ?
+{ind}J'aurais juré un nouveau genre de bar.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Mensonge ou délire, une rumeur devient réalité.
+{ind}Je sais pas pourquoi, mais cette ville est comme ça.
+{ind}...Ce dirigeable a bel et bien volé, après tout.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Le déjà-vu, c'est qu'une illusion du cerveau.
+{ind}Ça arrive quand il confond un souvenir
+{ind}tout récent avec ce que tu vis en ce moment.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Alors, que plusieurs personnes
+{ind}vivent le même déjà-vu,
+{ind}y a pas une chance sur dix mille.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Si ça arrive quand même,
+{ind}c'est que c'est autre chose qu'un déjà-vu.
+{ind}...Quoi, au juste, j'en sais rien.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}En fait, en venant ici, j'ai eu des tas
+{ind}d'impressions de déjà-vu... Et à mon avis,
+{ind}le Nouvel Ordre y est pour rien.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Un pavillon pirate... le Jolly Roger, hein.
+{ind}Ce que nous faisons, vu de l'extérieur,
+{ind}ne diffère peut-être guère de la piraterie...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Ce garçon, {1121}...
+{ind}Il paraît que c'est le petit frère de {tatsuya}.
+{ind}Deux frères, tous deux utilisateurs de Persona...
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}GÔ... MA... DEN... ? Le Gôma-den...
+{ind}Je n'ai jamais entendu parler de ce navire.
+{ind}Peut-être la maquette d'un bateau imaginaire...{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}Ce garçon, {1121}...
+{ind}C'est donc le frère de Mr. Katsuya.
+{ind}D'ailleurs, ils ont un petit air de famille.
+{clr}{wait}{end}
+
+@25
+{name:11}Patron colporteur{name:1}
+{ind}Tiens... un nouveau client ?
+{ind}Bienvenue au Jolly Roger, le café pirate.
+{ind}J'en suis le patron et le cuisinier.
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}{name:9}Patron du café Jolly Roger.
+{ind}Il connaît toutes les rumeurs de la ville,
+{ind}d'où son surnom de « Patron colporteur ».{name:1}
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Au fait, tu es journaliste de magazine ?
+{ind}Je ne suis pas aveugle. Ça se voit.
+{ind}J'ai une proposition à te faire...
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Un marin à terre n'est qu'un homme.
+{ind}Derrière ce comptoir, tendre l'oreille aux
+{ind}rumeurs est devenu mon seul plaisir.
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Si tu partages tes infos avec moi, ce plaisir
+{ind}n'en sera que plus grand. En échange,
+{ind}je te donne mes rumeurs. Qu'en dis-tu ?
+{clr}{wait}{end}
+
+@26
+{name:11}Patron colporteur{name:1}
+{ind}Je n'insiste pas...
+{ind}On dirait qu'on va bien s'entendre, tous les deux,
+{ind}alors je te fais une remise sur l'addition.
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Réfléchis-y tranquillement
+{ind}en buvant un café.
+{clr}{wait}{end}
+
+@27
+{name:11}Patron colporteur{name:1}
+{ind}Bienvenue...
+
+{clr}{wait}{end}
+
+@28
+{name:11}Patron colporteur{name:1}
+{ind}Hmm... drôle d'impression.
+{ind}Je n'avais jamais pensé aux affinités entre gens...
+{ind}Tant pis. Je t'offre au moins le repas.
+{clr}{wait}{end}
+
+@29
+{name:11}Patron colporteur{name:1}
+{ind}Que prendras-tu ?
+{1208}{0004}Manger
+Discuter
+Rien
+Quitter le café
+{1109}{wait}{end}
+
+@30
+{name:11}Patron colporteur{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Discuter avec le patron
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@31
+{name:11}Patron colporteur{name:1}
+{ind}Autre chose ?
+{1208}{0004}Manger
+Discuter
+Rien
+Quitter le café
+{1109}{wait}{end}
+
+@32
+{name:11}Patron colporteur{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Discuter avec le patron
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@33
+{name:11}Patron colporteur{name:1}
+{ind}De quoi veux-tu parler ?
+{1208}{0003}Les rumeurs
+Bavarder
+Rien
+{1109}{wait}{end}
+
+@34
+{name:11}Patron colporteur{name:1}
+{ind}Des rumeurs... j'en ai bien quelques-unes...
+{ind}Mais d'abord, dis-moi ce que tu sais, toi.
+{clr}{wait}{end}
+
+@35
+{name:11}Patron colporteur{name:1}
+{ind}Justement,
+{ind}je viens d'apprendre quelque chose de neuf.
+{ind}Échangeons nos rumeurs sans tarder.
+{clr}{wait}{end}
+
+@36
+{name:11}Patron colporteur{name:1}
+{ind}Voyons... j'ai justement une bonne histoire.
+{ind}Mais d'abord, raconte-moi la tienne.
+{clr}{wait}{end}
+
+@37
+{name:11}Patron colporteur{name:1}
+{ind}...Je vois.
+{ind}C'était une histoire très intéressante.
+{ind}À mon tour, voici ce que je sais.
+{clr}{wait}{end}
+
+@38
+{name:11}Patron colporteur{name:1}
+{ind}Hé... digne d'une journaliste.
+{ind}Celle-là, je ne la connaissais pas.
+{ind}Je ne vais pas être en reste.
+{clr}{wait}{end}
+
+@39
+{name:11}Patron colporteur{name:1}
+{ind}Je vois... c'est un peu dur à croire...
+{ind}mais si c'est vrai, c'est une sacrée nouvelle.
+{ind}Bon, je te donne la mienne aussi.
+{clr}{wait}{end}
+
+@40
+{name:11}Patron colporteur{name:1}
+{ind}Tu connais le {name:13}Battle Master{name:1}, j'imagine ?
+{ind}On dit qu'en gagnant à son concours, on obtient
+{ind}{name:13}de vrais accessoires utiles au combat{name:1}.
+{clr}{wait}{end}
+
+@41
+{name:11}Patron colporteur{name:1}
+{ind}{name:13}Le Génie de Sumaru{name:1}, connu pour se tromper,
+{ind}se serait {name:13}mis à la divination
+{ind}Wang Long{name:1}. Depuis, tout ce qu'il prédit arrive.
+{clr}{wait}{end}
+
+@42
+{name:11}Patron colporteur{name:1}
+{ind}Tu connais {name:13}Toa Defense{name:1} ?
+{ind}On dit qu'ils {name:13}vendent des protections spéciales{name:1}.
+{ind}Il paraît qu'elles sont très dures à percer.
+{clr}{wait}{end}
+
+@43
+{name:11}Patron colporteur{name:1}
+{ind}Il y a une boutique à Yumezaki :
+{ind}{name:13}Chez Tony{name:1}. Le patron, un trafiquant de la mafia,
+{ind}{name:13}vendrait des objets étranges{name:1}.
+{clr}{wait}{end}
+
+@44
+{name:11}Patron colporteur{name:1}
+{ind}Tu connais le magazine {name:13}Fantasy World{name:1} ?
+{ind}On raconte qu'en gagnant à son concours,
+{ind}{name:13}on obtient une carte aux étranges pouvoirs{name:1}.
+{clr}{wait}{end}
+
+@45
+{name:11}Patron colporteur{name:1}
+{ind}{name:13}Le Génie de Sumaru{name:1} aurait commencé
+{ind}{name:13}les tests d'affinité{name:1}.
+{ind}Pour le meilleur ou pour le pire, il tombe juste.
+{clr}{wait}{end}
+
+@46
+{name:11}Patron colporteur{name:1}
+{ind}Il a fait des progrès, {name:13}le Génie de Sumaru{name:1} ?
+{ind}{name:13}Ses tests d'affinité trouvent bien
+{ind}plus de gens{name:1}. Tu devrais essayer.
+{clr}{wait}{end}
+
+@47
+{name:11}Patron colporteur{name:1}
+{ind}La {name:13}bijouterie Padparadscha{name:1}, à Narumi,
+{ind}{name:13}va bientôt rouvrir ici, à
+{ind}Kounan{name:1}. Le personnel s'en est sorti, on dirait.
+{clr}{wait}{end}
+
+@48
+{name:11}Patron colporteur{name:1}
+{ind}Désolé, je suis à court de nouvelles.
+{ind}Repasse quand j'aurai du neuf,
+{ind}je compte sur toi.
+{clr}{wait}{end}
+
+@49
+{name:11}Patron colporteur{name:1}
+{ind}Il paraît que des écoliers sont
+{ind}en sortie scolaire au musée des sciences.
+{ind}Depuis qu'il existe, la ville est plus animée.
+{clr}{wait}{end}
+
+@50
+{name:11}Patron colporteur{name:1}
+{ind}Les enfants du musée s'en sont tous sortis.
+{ind}Enfin... tant mieux, bien sûr...
+{ind}Mais ce genre d'accident, c'est déjà arrivé, non ?
+{clr}{wait}{end}
+
+@51
+{name:11}Patron colporteur{name:1}
+{ind}J'ai vu ce musée depuis sa construction.
+{ind}Et ce dirigeable n'était qu'un décor en carton.
+{ind}Les infos ne mentiraient pas... alors quoi...
+{clr}{wait}{end}
+
+@52
+{name:11}Patron colporteur{name:1}
+{ind}Il y a de plus en plus de gens bizarres,
+{ind}et maintenant, des enlèvements... L'incendie du musée...
+{ind}Finalement, on n'est pas plus en sûreté à terre...
+{clr}{wait}{end}
+
+@53
+{name:11}Patron colporteur{name:1}
+{ind}Merci.
+{ind}Reviens quand tu veux.
+{ind}Je ne retournerai plus jamais en mer...
+{clr}{wait}{end}
+
+@54
+{name:11}Makimura{name:1}
+{ind}Mince... j'avais promis à Ulala
+{ind}de l'emmener en croisière...
+{end}
+
+@55
+{ind}C'était un mensonge, ça aussi... elle s'en souvient ?
+{clr}{wait}{end}
+
+@56
+{name:11}Gros garçon{name:1}
+{ind}Puisque j'te dis que c'est vrai.
+{ind}Le dirigeable du musée, il vole pour de vrai.
+{ind}C'est pour s'enfuir en cas d'urgence.
+{clr}{wait}{end}
+
+@57
+{name:11}Salaryman{name:1}
+{ind}C'est une rumeur de gamins, ça, non ?
+{ind}À ton âge, faudrait faire la différence
+{ind}entre la réalité et les délires !
+{clr}{wait}{end}
+
+@58
+{name:11}Gros garçon{name:1}
+{ind}Tu vois bien !
+{ind}Je te l'avais dit, hein !
+{ind}Ce dirigeable, c'était un vrai.
+{clr}{wait}{end}
+
+@59
+{name:11}Salaryman{name:1}
+{ind}Mais non, c'est l'explosion de l'immeuble
+{ind}qui a projeté la maquette du dirigeable.
+{ind}Et elle est tombée droit dans la mer !!
+{clr}{wait}{end}
+
+@60
+{name:11}Gros garçon{name:1}
+{ind}Hein ? Même les infos l'ont dit, c'est sûr.
+{ind}Ce dirigeable, c'était un vrai.
+{ind}Tu pourrais l'admettre, maintenant, non ?
+{clr}{wait}{end}
+
+@61
+{name:11}Salaryman{name:1}
+{ind}Lâche-moi avec ton dirigeable.
+{ind}Le sujet du moment, c'est JOKER, non ?
+{ind}Remarque, ça non plus, j'y crois pas trop.
+{clr}{wait}{end}
+
+@62
+{name:11}Gros garçon{name:1}
+{ind}Dis, moi, j'ai peur, tu sais.
+{ind}Y a des enlèvements partout en ville, non ?
+{ind}À ce rythme, un de ces jours, moi aussi...
+{clr}{wait}{end}
+
+@63
+{name:11}Salaryman{name:1}
+{ind}Je te l'ai déjà dit cent fois, non ?
+{ind}Qui voudrait t'enlever, toi ?
+{ind}Et puis, rien dit que ce sont des enlèvements !
+{clr}{wait}{end}
+
+@64
+Choisir
+{1208}{0003}Histoire avancée
+Bonne affinité
+Sortir
+{1109}{wait}{end}
+
+@65
+{name:11}Patron colporteur{name:1}
+{ind}Ah, tu veux savoir pour les repas...
+{ind}Choisis « Manger » ici
+{ind}pour prendre un repas...
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Les repas augmentent un moment
+{ind}les capacités d'un personnage...
+{ind}L'effet dépend du plat.
+{clr}{wait}{name:11}Patron colporteur{name:1}
+{ind}Une fois que tu as mangé, pas d'autre
+{ind}repas tant que l'effet n'est pas dissipé...
+{ind}Voilà, à peu près...
+{clr}{wait}{end}
+
+@66
+{name:11}Patron colporteur{name:1}
+{ind}Ça fera \{120e}{0000}
+{ind}Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

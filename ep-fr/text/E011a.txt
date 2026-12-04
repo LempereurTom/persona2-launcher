@@ -1,0 +1,195 @@
+# E011a - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour était assis un Ancien.{name:1}
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Kyaaaaaah !
+{ind}Trop dégueu !
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Cet Ancien est d'une race venue jadis
+{ind}sur la Terre primitive.
+{clr}{wait}{name:11}Lieutenant-général Zula{name:1}
+{ind}Leur haute intelligence et leur civilisation
+{ind}les ont fait prospérer sur toute la Terre :
+{ind}ils ont créé toute la vie de cette planète.
+{1107}{clr}{wait}{end}
+
+@3
+{name:9}Les répugnants tentacules de l'Ancien
+serraient le Trapézoèdre de la Sagesse,
+étincelant.{name:1}
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Une race extraterrestre ?
+{ind}Dire que même ça est une facette de nous,
+{ind}c'est dur à comprendre...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Même dans le monde de l'éveil, il existe des
+{ind}êtres qui ne parlent pas votre langue, des
+{ind}peuples à la civilisation incompréhensible.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Ce serait l'image de notre peur et de notre
+{ind}angoisse face à l'étranger, à l'autre ?
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Si c'est une race civilisée, on pourra
+{ind}peut-être communiquer, mais...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ancien{name:1}
+{ind}{0003}{0003}{0003}---{0003}{0003}{0003}
+{ind}{0003}{0003}{0003}---{0003}{0003}{0003}
+{clr}{wait}{end}
+
+@8
+{name:9}L'Ancien émettait des sons de flûte
+en agitant ses tentacules.{name:1}
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Il essaie de dire quelque chose ?
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}{1121}{name:1}
+{ind}On fait quoi, Maya-nee ?
+{1107}{clr}{wait}{end}
+
+@11
+{ind}On fait quoi, Maya-nee ?
+{1208}{0002}Hmm, il a peut-être faim ?
+Hmm, il est peut-être en colère ?
+{1109}{wait}{end}
+
+@12
+{name:9}Maya sortit de son sac une boîte de crabe
+et s'approcha de l'Ancien.{name:1}
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}Hé, Amano, pourquoi tu te balades avec ça !?
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Ulala{name:1}
+{ind}C'est son déjeuner.
+{ind}Quand elle est débordée, Maya s'en fait
+{ind}des sandwichs, paraît-il.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Son déjeuner !?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Un sandwich au crabe ? Avec de la mayonnaise,
+{ind}des oignons et des olives noires,
+{ind}ça pourrait être assez bon, non ?
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Maya serait jamais capable d'un truc aussi
+{ind}élaboré. Elle le colle tel quel sur
+{ind}une tranche de pain de mie !
+{clr}{wait}{name:11}Ulala{name:1}
+{ind}Moi, j'ai pas pu. C'est sec,
+{ind}et ça n'a aucun goût.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}A-Amano-kun...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}Maya-nee...
+{ind}Ouvre au moins le couvercle.
+{1107}{clr}{wait}{end}
+
+@20
+{name:9}Quand Maya tendit la boîte de crabe, l'Ancien
+avança timidement un tentacule. Il semblait
+se demander ce que c'était.{name:1}
+{1107}{clr}{wait}{end}
+
+@21
+{name:9}Maya sourit, comme pour dire :
+c'est super bon !{name:1}
+{1107}{clr}{wait}{end}
+
+@22
+{name:9}L'Ancien prit la boîte de crabe des mains de
+Maya, la porta à sa grande bouche et
+la croqua bruyamment.{name:1}
+{clr}{wait}{end}
+
+@23
+{name:11}Ancien{name:1}
+{ind}{0003}{0003}-{ind}-{0003}{0003}-{ind}{0003}-{ind}-{0003}-{ind}----{ind}---
+{ind}-{0003}{ind}---{0003}-{ind}{0003}-{0003}{0003}{ind}{0003}--{0003}{ind}-{0003}{ind}
+{ind}----{ind}---{ind}{0003}--{ind}-{0003}--{0003}{ind}
+{clr}{wait}{end}
+
+@24
+{name:9}L'Ancien disparut, laissant
+le Trapézoèdre de la Sagesse.{name:1}
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}T'es vraiment quelque chose, Amano...
+{1107}{clr}{wait}{end}
+
+@26
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@27
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de la Sagesse de Shiori, et quittèrent
+la tour de la Sagesse.{name:1}
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Ulala{name:1}
+{ind}Quoi ?
+{ind}On le tue avant qu'il nous tue !?
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Ancien{name:1}
+{ind}{0003}-{0003}{ind}{0003}-{0003}-{0003}{ind}-{0003}{ind}{0003}{0003}{ind}----{ind}{0003}{0003}{0003}
+{clr}{wait}{end}
+
+@30
+{name:11}Ancien{name:1}
+{ind}{0003}-{0003}{0003}{0003}{ind}---{ind}-{0003}-{0003}-{ind}-{0003}{0003}-
+{ind}{0003}-{0003}{0003}{0003}{ind}-{0003}{0003}-{ind}-{0003}---
+{clr}{wait}{end}
+
+@31
+{name:11}Ancien{name:1}
+{ind}-{0003}{0003}-{ind}-{0003}--{0003}
+{ind}{0003}-{0003}{0003}{ind}--{0003}-{0003}{ind}{0003}{0003}{ind}--{0003}{ind}
+{1107}{clr}{wait}{end}

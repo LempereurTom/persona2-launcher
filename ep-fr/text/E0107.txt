@@ -1,0 +1,172 @@
+# E0107 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+De retour au labo où j'avais laissé Shiori,
+j'y trouvai Eikichi et Ozuki.
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Eikichi{name:1}
+{ind}Désolé, {tatsuya}.
+{ind}Je te dois encore une fière chandelle.
+{clr}{wait}{end}
+
+@2
+{name:11}Eikichi{name:1}
+{ind}Le type à lunettes noires m'a chopé au parking...
+{ind}Je suis vraiment nul.
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}T'en fais pas.
+{ind}T'es un type bien, toi.
+{ind}Et justement, je compte sur toi pour un truc...
+{1107}{clr}{wait}{end}
+
+@4
+C'est vrai, il n'avait pas à s'en faire.
+Ma dette envers lui était bien trop grande
+pour que je puisse un jour la rembourser.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Eikichi{name:1}
+{ind}Quoi ?
+{ind}Demande-moi ce que tu veux.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Ne dis rien à Maya... à Amano-san et
+{ind}aux autres sur notre rencontre ici,
+{ind}ni sur ce qu'on s'est dit.
+{clr}{wait}{name:11}{1121}{name:1}
+{ind}On s'est vus pour la première fois là-bas.
+{ind}Compris ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Eikichi{name:1}
+{ind}...T'as l'air d'avoir tes raisons.
+{ind}D'accord, je dirai rien.
+{1107}{clr}{wait}{end}
+
+@8
+Maya-nee essaierait forcément de tirer
+d'Eikichi des tas d'infos sur moi. Je voulais
+couper au maximum ce qui touchait à l'autre côté.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Eikichi{name:1}
+{ind}Mais tu sais, {tatsuya}...
+{ind}Si parler peut te soulager, je t'écoute.
+{ind}Je suis peut-être pas très fiable, mais bon.
+{clr}{wait}{end}
+
+@10
+{name:11}Eikichi{name:1}
+{ind}Passe quand tu veux à la Prison Sumaru.
+{ind}On y répète avec le groupe.
+{1107}{clr}{wait}{end}
+
+@11
+Il n'avait pas changé du tout. Un idiot, un
+étourdi, un narcissique, un type au grand cœur
+et fidèle en amitié comme pas deux.
+{clr}{wait}Entier, droit,
+et foncièrement bon.
+{clr}{wait}{end}
+
+@12
+Ce qu'il dit, il le tient toujours.
+Je me rappelai les derniers mots que
+je lui avais entendu dire, de l'autre côté.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}.........D'accord.
+{clr}{wait}{end}
+
+@14
+{name:11}{1121}{name:1}
+{ind}J'ai encore à faire ici.
+{ind}Je ne peux pas te raccompagner,
+{ind}mais retourne vite au parking.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Eikichi{name:1}
+{ind}Ouais, d'accord.
+{ind}Merci, {tatsuya} !
+{ind}Fais gaffe à toi.
+{1107}{clr}{wait}{end}
+
+@16
+Eikichi me tapa sur l'épaule et sortit.
+On ne se reverrait sans doute plus.
+Salut, Eikichi.
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}{1121}{name:1}
+{ind}Vous aussi, allez vite au parking.
+{ind}De toute façon, vous ne pouvez plus rester ici.
+{1107}{clr}{wait}{end}
+
+@18
+Je me tournai vers Ozuki.
+Pas le temps de m'attendrir.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}{1121}{name:1}
+{ind}D'autres gens que moi vont faire fuir ce type
+{ind}et les autres prisonniers. Sans doute vers
+{ind}l'hôpital de Nanjo.
+{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}Vous leur seriez utile.
+{ind}Vous voulez bien les aider ?
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ozuki{name:1}
+{ind}Je vois...
+{ind}Tu ne l'emmènes pas avec nous ?
+{1107}{clr}{wait}{end}
+
+@22
+Je m'accroupis près de Shiori, méconnaissable,
+et glissai les mains sous ses bras pour
+évaluer son poids.
+Je devrais pouvoir la porter.
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Je m'occupe d'elle.
+{ind}Partez vite.
+{1107}{clr}{wait}{end}
+
+@24
+Dans cet état, impossible de l'emmener dans
+un hôpital normal... Pour la ramener, il
+fallait trouver ce « lieu qui lui convient »
+dont avait parlé Kandori.
+{clr}{wait}{end}
+
+@25
+L'énigme ne semblait pas si simple, mais
+la seule piste qui me venait, c'était le
+vieillard au long nez de la chambre bleue.
+{1107}{clr}{wait}{end}
+
+@26
+À{ind}suivre...
+{1107}{clr}{wait}{end}

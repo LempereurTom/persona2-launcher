@@ -1,0 +1,94 @@
+# E00B2 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Tatsuzô{name:1}
+{ind}Égaré, moi...?
+{end}
+
+@1
+{ind}Ce qui est égaré, c'est ce monde !
+{end}
+
+@2
+{ind}Dites-moi donc ce qui tourbillonne dans ce pays !!
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Tatsuzô{name:1}
+{ind}Les faux-semblants, la lassitude, l'indifférence,
+{ind}et d'innombrables contradictions...
+{end}
+
+@4
+{ind}Personne ne songe à l'ensemble !!
+{ind}Voilà pourquoi je les punis, pour tout recommencer !!
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Tatsuzô{name:1}
+{ind}Ce monde est pourri...
+{ind}Les lois, les institutions, et tous ceux qui en vivent !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}...Et vous aussi !!
+{end}
+
+@7
+{ind}Belles paroles, mais vous ne valez pas mieux
+{ind}qu'un escroc de troisième zone !
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Ça, c'est sûr...
+{ind}Tromper les gens avec des malédictions à la noix...
+{end}
+
+@9
+{ind}C'est bien une idée de vieux gâteux !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Tatsuzô{name:1}
+{ind}Imbéciles... vous ne comprenez rien à l'être humain.
+{ind}Malédictions et divination, c'est vous qui les vouliez !
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Tatsuzô{name:1}
+{ind}Regardez en bas !
+{end}
+
+@12
+{ind}Aujourd'hui encore, les gens se tirent les cartes,
+{ind}craignent les superstitions, et prient pour la chance.
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Tatsuzô{name:1}
+{ind}On n'arrête pas un cœur qui désire sans le savoir
+{ind}le pouvoir maudit ! Ni la force qui en naît !
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Tatsuzô{name:1}
+{ind}Voyez, Gozen ! Je vous offre la souillure
+{ind}de mon frère, le plus coupable de tous !
+{end}
+
+@15
+{ind}Que s'accomplisse enfin le kotodama du peuple !!
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Sudô...!? Vous... !!
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}T'as fini par perdre la boule... Tatsuzô !!
+{1107}{clr}{wait}{end}

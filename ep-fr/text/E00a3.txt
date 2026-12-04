@@ -1,0 +1,79 @@
+# E00a3 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Ce sont... des hommes de l'armée Tenchû.
+{ind}On dirait qu'ils ont été pris par un piège...
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}C'est encore un coup de ce Nyarl-machin !?
+{ind}C'est pas logique, non ?
+{ind}Pourquoi il tue même ses propres sbires... !
+{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}La preuve que ceux de la JSM non plus
+{ind}n'ont pas compris le secret du Torifune...
+{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Pour "lui", tous les humains ne sont que des pions...
+{ind}Ils ignorent sans doute jusqu'à "son" existence...
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Je vais pas jouer les justicières, mais...
+{ind}Il y a eu tellement de morts jusqu'ici...
+{ind}Même moi, je me dis que ça suffit !
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Ma grand-mère disait : si tu veux faire quelque
+{ind}chose pour les autres, fais-le sans calculer.
+{ind}Je comprends enfin ce qu'elle voulait dire !
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}{1121} a dit, en substance, que cet endroit
+{ind}fait partie du monde de l'inconscient...
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Notre esprit est fait de plusieurs couches...
+{ind}Il y a le moi que nous percevons d'habitude comme
+{ind}"soi", et sous lui, l'inconscient personnel refoulé.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Plus bas encore, selon la société, s'étendent
+{ind}l'inconscient familial, l'inconscient culturel...
+{ind}et un abîme sans fond : l'inconscient collectif...
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}L'inconscient collectif est comme un océan
+{ind}que partage l'humanité tout entière...
+{ind}Le moi n'est qu'une petite île flottant dessus.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Si les rumeurs des gens ont fait naître ce vaisseau,
+{ind}cet endroit est peut-être l'inconscient social
+{ind}des habitants de Sumaru en personne...
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Chaos rampant ou je sais pas quoi...
+{ind}Il me barrera pas la route...
+{ind}Tatsuzô, c'est moi qui le tue...
+{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Ce vaisseau... et "lui"...
+{ind}Les humains ne devraient pas s'y frotter...
+{clr}{wait}{end}

@@ -1,0 +1,217 @@
+# E00a4 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Hé, attendez-moi, quoi~
+{ind}Marchez un peu moins vite~
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Baofu{name:1}
+{ind}Secoue-toi...
+{ind}Si tu suis pas, on te laisse là...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}J'y peux rien...
+{ind}Même en démarchage, je marche jamais autant.
+{ind}Il y a pas une source de soin dans le coin ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya{name:1}
+{ind}C'est vrai, ça fait longtemps qu'on est sous terre...
+{ind}S'il y avait une Velvet Room,
+{ind}on pourrait se remettre d'aplomb...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Il y en a une là...
+{ind}La source, et la Velvet Room aussi...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Sérieux... !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}C'est franchement suspect...
+{ind}Tu as dit que c'est ce Nyarlathotep qui décide
+{ind}lesquelles de nos idées deviennent réelles ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Pourquoi fait-il apparaître ce qui nous arrange ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}{1121}{name:1}
+{ind}Il s'amuse...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}J'ignore ce qu'il a en tête, mais
+{ind}ce qu'on peut utiliser, on va s'en servir...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Maya{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@14
+{ind}.........
+{1208}{0002}M-merci de m'avoir protégée jusqu'ici... !
+On se retrouve enfin, et tu es un peu froid...
+{1109}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}C'est donc ça... le poids du péché...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Pas besoin... de me ménager...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}{1121}{name:1}
+{ind}Qu-quoi... !?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Lisa métal{name:1}
+{ind}Pourquoi...
+{ind}Pourquoi c'est mon Chinyan à moi
+{ind}qui est aux côtés de Maya !?
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Eikichi métal{name:1}
+{ind}C'est dégueulasse...{1122}...
+{ind}On compte pour rien, nous, c'est ça ?
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}{1121}{name:1}
+{ind}Reculez... !!
+{ind}C'est... une illusion appelée par mon cœur... !!
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}{1121}{name:1}
+{ind}Ngh... !
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Jun métal{name:1}
+{ind}{1121}...
+{ind}La promesse de protéger Maya ensemble...
+{ind}c'était un mensonge...?
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Jun métal{name:1}
+{ind}Ce n'est rien...
+{ind}Tu n'as plus à souffrir seul...
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Katsuya{name:1}
+{ind}Quoi !?
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Tss... !
+{ind}On s'est fait avoir... On le cherche !
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}Ulala{name:1}
+{ind}Ah, Maya, quelle idiote !
+{ind}Qu'est-ce que tu fichais, t'étais avec lui !!
+{ind}Enfin... c'est moi la plus fautive, mais bon...
+{1107}{clr}{wait}{end}
+
+@28
+{name:11}Ulala{name:1}
+{ind}Maya...
+{ind}Je supporte pas de lui voir ce dos-là...
+{ind}Il faut faire quelque chose pour lui...
+{1107}{clr}{wait}{end}
+
+@29
+{name:11}Katsuya{name:1}
+{ind}{1121}, l'imbécile...
+{ind}Voilà ce qui arrive quand on veut
+{ind}tout porter seul... !!
+{1107}{clr}{wait}{end}
+
+@30
+{name:11}Katsuya{name:1}
+{ind}Bon sang... !
+{ind}On va arranger ça... Coûte que coûte... !
+{1107}{clr}{wait}{end}
+
+@31
+{name:11}Baofu{name:1}
+{ind}Sale coup qu'il nous a fait...
+{ind}Le gamin, je l'ai à la bonne...
+{ind}Je peux pas le laisser tomber...
+{1107}{clr}{wait}{end}
+
+@32
+{name:11}Baofu{name:1}
+{ind}Toi aussi, t'as bien une ou deux choses
+{ind}que tu peux dire à personne...
+{1107}{clr}{wait}{end}
+
+@33
+{name:11}Baofu{name:1}
+{ind}Pour l'instant, laisse-le tranquille...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}{1121}{name:1}
+{ind}Jun... Eikichi... Ginko...
+{1107}{clr}{wait}{end}
+
+@35
+{name:11}{1121}{name:1}
+{ind}Jun... Eikichi... Lisa...
+{1107}{clr}{wait}{end}
+
+@36
+{name:11}Ulala{name:1}
+{ind}Hein...?
+{ind}Où est {1121}-kun ?
+{1107}{clr}{wait}{end}

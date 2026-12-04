@@ -1,0 +1,42 @@
+# E00b7 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}M. Kashihara{name:1}
+{ind}{tatsuya}, tu es vraiment sûr...?
+{ind}De renoncer à ton rêve de devenir...
+{ind}euh... pâtissier-cuisinier ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya lycéen{name:1}
+{ind}"Pâtissier", tout court.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}M. Kashihara{name:1}
+{ind}Ah, c'est vrai.
+{ind}Alors... tu es vraiment sûr ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Katsuya lycéen{name:1}
+{ind}C'est ma décision...
+{ind}Droit dans une fac publique, puis la police.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}M. Kashihara{name:1}
+{ind}Avec tes notes, tu pourrais aller n'importe où...
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}M. Kashihara{name:1}
+{ind}C'est à cause de ton père... n'est-ce pas ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya lycéen{name:1}
+{ind}...Ça ne vous regarde pas, monsieur.
+{ind}Au revoir.
+{1107}{clr}{wait}{end}

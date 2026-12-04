@@ -1,0 +1,1232 @@
+# M001F - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Hôtesse{name:1}
+{ind}Oh là là, vous abandonnez~ ?
+{ind}Ou c'était juste un repérage ?
+{ind}Courage, courage, chère cliente !!
+{clr}{wait}{end}
+
+@2
+{name:11}Hôtesse{name:1}
+{ind}Oh là là, vous abandonnez~ ?
+{ind}Même pour vous, ce 2e round a l'air terrible.
+{ind}Mais mais, faites de votre mieux~ !!
+{clr}{wait}{end}
+
+@3
+{name:11}Hôtesse{name:1}
+{ind}Bravo~ !!
+{ind}Qui est bravo ? ...C'est vous, bravo~ !!
+{ind}Félicitations !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}J'aimerais vous remettre votre prix,
+{ind}mais ici, c'est le Mu...
+{ind}Ce serait trop ennuyeux.
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Le montant dépend entièrement de vous.
+{ind}Martelez la touche X pour faire
+{ind}grimper vos gains !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Vous n'avez que 10 secondes !!
+{ind}Vos doigts sont prêts... ?
+{ind}C'est parti !! ...START !!
+{clr}{wait}{end}
+
+@4
+{1205}{0000}{122f}{0000} \{120e}{0000}{clr}{wait}{end}
+
+@5
+{name:11}Hôtesse{name:1}
+{ind}{1205}{0002}{122f}{0002}C'est fini~ !!{end}
+
+@7
+{name:11}Hôtesse{name:1}
+{ind}Résultat de vos gains...
+{ind}C'est, c'est, c'est \{120e}{0001} !!
+{ind}Vous n'utilisez pas de tir auto, j'espère !?
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Tant pis !
+{ind}Le client est roi !
+{ind}Merci d'avoir joué avec nous !!
+{clr}{wait}{end}
+
+@8
+{name:11}Hôtesse{name:1}
+{ind}Youhou !!
+{ind}Félicitations !
+{ind}CONGRATULATIONS !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Vous êtes incroyable, absolument incroyable !!
+{ind}Même moi, une femme, je craque pour vous !!
+{ind}Excellent~ !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Vous avez rapporté l'objet,
+{ind}c'est l'heure de votre récompense !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}On y va... Combien vous gagnez dépend
+{ind}entièrement de vous ! Martelez la touche X
+{ind}pour empocher un max d'argent.
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Vous avez environ 10 secondes !!
+{ind}Prête à avoir des crampes... ?
+{ind}À vos marques... START !!
+{clr}{wait}{end}
+
+@9
+{1205}{0000}{122f}{0000} \{120e}{0000}{clr}{wait}{end}
+
+@10
+{name:11}Hôtesse{name:1}
+{ind}{1205}{0002}{122f}{0002}C'est fini~ !!{end}
+
+@12
+{name:11}Hôtesse{name:1}
+{ind}Résultat de vos gains...
+{ind}C'est, c'est, c'est \{120e}{0001} !!
+{ind}Vous n'utilisez pas de tir auto, j'espère !?
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Tant pis !
+{ind}Le client est roi !
+{ind}Merci d'avoir joué avec nous !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Au fait, aujourd'hui, c'est le dernier jour
+{ind}de la « campagne spéciale » !
+{ind}Merci pour tout ce temps !!
+{clr}{wait}{end}
+
+@13
+{name:11}Hôtesse{name:1}
+{ind}La campagne spéciale est terminée.
+{ind}Alors le fond est en préparation~
+{ind}Oui. Ça n'ouvrira plus.
+{clr}{wait}{end}
+
+@14
+{name:11}Hôtesse{name:1}
+{ind}Le round 2 est plus dur que le 1~ !
+{ind}Mais vous, ça ira sûrement~ !!
+{ind}Bon, c'est de la flatterie~{067e}{067e}
+{clr}{wait}{end}
+
+@15
+{name:11}Hôtesse{name:1}
+{ind}Donjon contre la montre,
+{ind}round 2 : la course à la casquette de taxi !!
+{ind}Encore plus folle, encore plus chaude !!
+{clr}{wait}{end}
+
+@16
+{ind}Vous relevez le défi~ ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@17
+{name:11}Hôtesse{name:1}
+{ind}Oh...
+{ind}Quelle triste histoire...
+{ind}Je suis toute triste~...
+{clr}{wait}{end}
+
+@18
+{name:11}Hôtesse{name:1}
+{ind}Oh !! You are nice body !!
+{end}
+
+@19
+{ind}Et maintenant, cette porte toujours ni sacrée
+{ind}ni effrayante... ouvre-toi !!
+{clr}{wait}{end}
+
+@20
+{name:11}Hôtesse{name:1}
+{ind}Voilà, c'est ouvert !
+{ind}Dès que vous entrez, la partie commence~ !!
+{ind}Donnez tout jusqu'à ne plus tenir debout~ !!
+{clr}{wait}{end}
+
+@21
+{name:11}Hôtesse{name:1}
+{ind}Tadaaa !!
+{ind}C'est quoi, tadaaa ? ...C'est vous, tadaaa !!
+{ind}Comment tadaaa ? ...Comme ça, tadaaa !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Enfin, le round 2 !
+{ind}Donjon contre la montre du Mu...
+{ind}la course à la casquette maudite commence !!
+{clr}{wait}{end}
+
+@22
+{ind}Si vous participez, écoutez les règles~ !!
+{1208}{0002}Écouter
+Ne pas écouter
+{1109}{wait}{end}
+
+@23
+{name:11}Hôtesse{name:1}
+{ind}Oh...
+{ind}Quel dommage~
+{clr}{wait}{end}
+
+@24
+{name:11}Hôtesse{name:1}
+{ind}Derrière cette porte, un dédale plus vaste
+{ind}qu'avant. Au bout, un boss bien plus
+{ind}féroce vous attend de pied ferme !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Si vous battez le monstre
+{ind}et rapportez le trésor secret...
+{ind}vous serez à nouveau récompensée !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Mais bien sûr, il y a un temps limite !!
+{ind}Pas revenue à temps, c'est perdu !!
+{ind}Même si vous avez battu le monstre !
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Dans ce cas, pas de récompense, et le trésor
+{ind}est confisqué. Pas de sauvegarde à l'intérieur,
+{ind}mais vous POUVEZ ressortir !!
+{clr}{wait}{end}
+
+@25
+{ind}En route pour l'ultime combat sacré, héroïne !!
+{1208}{0002}Relever le défi
+Renoncer
+{1109}{wait}{end}
+
+@26
+{name:11}Hôtesse{name:1}
+{ind}Oh...
+{ind}Quelle triste histoire...
+{ind}Je suis toute triste~...
+{clr}{wait}{end}
+
+@27
+{name:11}Hôtesse{name:1}
+{ind}Oh !! You are nice body !!
+{end}
+
+@28
+{ind}Et maintenant, cette porte toujours ni sacrée
+{ind}ni effrayante... ouvre-toi !!
+{clr}{wait}{end}
+
+@29
+{name:11}Hôtesse{name:1}
+{ind}Voilà, c'est ouvert !
+{ind}Dès que vous entrez, la partie commence~ !!
+{ind}Donnez tout jusqu'à ne plus tenir debout~ !!
+{clr}{wait}{end}
+
+@30
+{name:11}Hôtesse{name:1}
+{ind}La prochaine édition~
+{ind}n'est pas encore fixée~ !!
+{ind}Restez à l'écoute~ !!
+{clr}{wait}{end}
+
+@31
+{name:11}Hôtesse{name:1}
+{ind}On dit que de vrais monstres rôdent à l'intérieur~ !
+{ind}C'est sûrement des bobards, mais...
+{ind}dans ces cas-là, c'est souvent vrai~ !
+{clr}{wait}{end}
+
+@32
+{name:11}Hôtesse{name:1}
+{ind}Bienvenue~ !!
+{ind}Bienvenue~ !!
+{ind}En ce moment, le donjon est gratuit~ !!
+{clr}{wait}{end}
+
+@33
+{ind}Venez, héros ! Rassemblez-vous, héros~
+{1208}{0002}Relever le défi
+Renoncer
+{1109}{wait}{end}
+
+@34
+{name:11}Hôtesse{name:1}
+{ind}Quel dommage~ !!
+{ind}Si vous changez d'avis,
+{ind}come on, baby~ !!
+{clr}{wait}{end}
+
+@35
+{name:11}Hôtesse{name:1}
+{ind}Oh, you are nice girl~ !
+{end}
+
+@36
+{ind}Et maintenant ! Cette porte ni sacrée
+{ind}ni effrayante... s'ouvre~ !!
+{clr}{wait}{end}
+
+@37
+{name:11}Hôtesse{name:1}
+{ind}Dès que vous entrez, la partie commence~
+{ind}Bonne chance~ !!
+{clr}{wait}{end}
+
+@38
+{name:11}Hôtesse{name:1}
+{ind}Quelle chance~ !!
+{ind}Qui a de la chance ? ...C'est vous, la chance~ !!
+{ind}Quelle chance ? ...Cette chance-là~ !
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Ici, au Mu...
+{ind}nous organisons une « campagne spéciale » !!
+{ind}Découvrez-la vite~ !!
+{clr}{wait}{end}
+
+@39
+{ind}Vous écoutez les explications~ ?
+{1208}{0002}Écouter
+Ne pas écouter
+{1109}{wait}{end}
+
+@40
+{name:11}Hôtesse{name:1}
+{ind}Vous n'avez
+{ind}pas de chance~ !
+{clr}{wait}{end}
+
+@41
+{name:11}Hôtesse{name:1}
+{ind}Oh, you are lucky girl... !
+{ind}Derrière cette porte, un vaste donjon !! Au bout,
+{ind}un boss féroce vous attend de pied ferme !
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Si vous battez le monstre
+{ind}et rapportez le trésor secret...
+{ind}vous recevrez une récompense !!
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Mais bien sûr, il y a un temps limite !!
+{ind}Pas revenue à temps, c'est perdu !!
+{ind}Même si vous avez battu le monstre !
+{clr}{wait}{name:11}Hôtesse{name:1}
+{ind}Dans ce cas, pas de récompense, et le trésor
+{ind}est confisqué. Pas de sauvegarde à l'intérieur,
+{ind}mais vous POUVEZ ressortir !!
+{clr}{wait}{end}
+
+@42
+{ind}Venez, héros ! Rassemblez-vous, héros~
+{1208}{0002}Relever le défi
+Renoncer
+{1109}{wait}{end}
+
+@43
+{name:11}Hôtesse{name:1}
+{ind}Quel dommage~ !!
+{ind}Si vous changez d'avis,
+{ind}come on, baby~ !!
+{clr}{wait}{end}
+
+@44
+{name:11}Hôtesse{name:1}
+{ind}Oh, you are nice girl~ !
+{end}
+
+@45
+{ind}Et maintenant ! Cette porte ni sacrée
+{ind}ni effrayante... s'ouvre~ !!
+{clr}{wait}{end}
+
+@46
+{name:11}Hôtesse{name:1}
+{ind}Dès que vous entrez, la partie commence~
+{ind}Bonne chance~ !!
+{clr}{wait}{end}
+
+@47
+{name:11}Hôtesse{name:1}
+{ind}Le fond est en préparation pour l'instant~ !!
+{ind}Quoi ? Il est toujours en préparation ?
+{ind}Pas du tout~ !!
+{clr}{wait}{end}
+
+@48
+{name:11}Ulala{name:1}
+{ind}Oh oh~ des jeux d'argent~
+{ind}Moi, je craque pour les paris~
+{ind}Bon, je fais qu-oi, je fais qu-oi~
+{clr}{wait}{end}
+
+@49
+{name:11}Ulala{name:1}
+{ind}...Hein, y a pas le patron ?
+{ind}Alors on peut pas changer en jetons !
+{ind}C'est pas un casino, ici ?
+{clr}{wait}{end}
+
+@50
+{name:11}Ulala{name:1}
+{ind}Le casino, même là, c'est bien toi, Ma-ya.
+{ind}En toutes circonstances, let's positive thinking !!
+{ind}Moi non plus, je vais pas me laisser battre !
+{clr}{wait}{end}
+
+@51
+{name:11}Ulala{name:1}
+{ind}Bon...
+{ind}À quoi je joue aujourd'hui~
+{end}
+
+@52
+{ind}Objectif : milliardaire !
+{clr}{wait}{end}
+
+@53
+{name:11}Ulala{name:1}
+{ind}Pfff...
+{ind}J'avais un super bingo...
+{ind}J'aurais pas dû miser sur le rouge...
+{clr}{wait}{end}
+
+@54
+{name:11}Ulala{name:1}
+{ind}{1121} a l'air bien sérieux...
+{end}
+
+@55
+{ind}C'est... c'est mal de s'amuser ?
+{ind}Je vais me modérer, moi aussi...
+{clr}{wait}{end}
+
+@56
+{name:11}Ulala{name:1}
+{ind}Jouer au casino après avoir entendu
+{ind}une histoire pareille, t'es gonflée, Ma-ya.
+{ind}B... bon, moi aussi, cela dit.
+{clr}{wait}{end}
+
+@57
+{name:11}Ulala{name:1}
+{ind}Écoute, Ma-ya !!
+{ind}J'ai décroché le jackpot tout à l'heure~
+{ind}Trop de la chance !{clr}{wait}{end}
+
+@58
+{name:11}Ulala{name:1}
+{ind}...Pas malin de griller ma chance ici, peut-être ?
+{clr}{wait}{end}
+
+@59
+{name:11}Ulala{name:1}
+{ind}Au fond, la vie, c'est qu'une suite de paris.
+{ind}Ce qui va arriver...
+{ind}personne peut le savoir.
+{clr}{wait}{end}
+
+@60
+{name:11}Katsuya{name:1}
+{ind}La plupart de ces endroits interdisent
+{ind}l'entrée aux jeunes enfants après 18 h.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Mais... beaucoup d'enfants ne respectent pas
+{ind}la règle. Beaucoup mentent sur leur âge.
+{ind}Mais leur voix les trahit, en général.
+{clr}{wait}{end}
+
+@61
+{name:11}Katsuya{name:1}
+{ind}Amano,
+{ind}je comprends que tu sois à cran,
+{ind}mais fuir la réalité ne règle rien.
+{clr}{wait}{end}
+
+@62
+{name:11}Katsuya{name:1}
+{ind}Quoi que je dise,
+{ind}je doute que tu m'écoutes...
+{ind}Enfin... ne force pas trop.
+{clr}{wait}{end}
+
+@63
+{name:11}Katsuya{name:1}
+{ind}L'ancien {1121} devait souvent
+{ind}fréquenter ce genre d'endroit...
+{ind}Mais qu'est-ce qui lui arrive, maintenant ?
+{clr}{wait}{end}
+
+@64
+{name:11}Katsuya{name:1}
+{ind}Amano... le jeu t'intéresse plus
+{ind}que la suite du récit de {1121}... ?
+{clr}{wait}{end}
+
+@65
+{name:11}Katsuya{name:1}
+{ind}De « l'autre côté » aussi, Amano
+{ind}devait aimer le jeu...
+{ind}Pas besoin de demander à {1121} pour l'imaginer.
+{clr}{wait}{end}
+
+@66
+{name:11}Katsuya{name:1}
+{ind}Parfois, ton sang-froid me sidère, Amano.
+{ind}Moi, je ne pourrais pas m'amuser alors que
+{ind}la ville vole et que la terre court à sa perte.
+{clr}{wait}{end}
+
+@67
+{name:11}Katsuya{name:1}
+{ind}Il nous reste encore un gros travail.
+{ind}Ne joue pas trop.
+{clr}{wait}{end}
+
+@68
+{name:11}Baofu{name:1}
+{ind}La rumeur d'un casino ici, je l'ai entendue aussi.
+{ind}Les machines à sous paieraient, le bingo rapporterait,
+{ind}chacun racontait sa version, cela dit.
+{clr}{wait}{end}
+
+@69
+{name:11}Baofu{name:1}
+{ind}C'est le moment de jouer au casino ?
+{ind}Franchement... ce que t'as en commun
+{ind}avec Serizawa me saute aux yeux...
+{clr}{wait}{end}
+
+@70
+{name:11}Baofu{name:1}
+{ind}Hmph...
+{ind}Désolé, mais j'ai pas le cœur à jouer.
+{ind}Fais comme tu veux.
+{clr}{wait}{end}
+
+@71
+{name:11}Baofu{name:1}
+{ind}Les jeux d'aujourd'hui,
+{ind}c'est que des machines...
+{end}
+
+@72
+{ind}Ça fait vraiment toc.
+{clr}{wait}{end}
+
+@73
+{name:11}Baofu{name:1}
+{ind}C'est une question de caractère, sûrement,
+{ind}mais parier contre une machine, ça me dit rien.
+{ind}...Les machines à sous, à la rigueur.
+{clr}{wait}{end}
+
+@74
+{name:11}Baofu{name:1}
+{ind}Merde...
+{ind}Serizawa touche le jackpot, et moi...
+{ind}Je pige pas...
+{clr}{wait}{end}
+
+@75
+{name:11}Baofu{name:1}
+{ind}Le casino, même maintenant...
+{ind}Heh, bah, fais ce que tu veux.
+{ind}Je t'en empêcherai pas.
+{clr}{wait}{end}
+
+@76
+{name:11}Nanjo{name:1}
+{ind}Parmi mes anciens camarades, l'un d'eux voulait
+{ind}aller à la salle d'arcade au lieu d'enquêter...
+{ind}J'espère que vous n'en êtes pas là, Mlle Amano.
+{clr}{wait}{end}
+
+@77
+{name:11}Nanjo{name:1}
+{ind}Au milieu d'un combat éprouvant,
+{ind}un peu de détente a parfois du bon...
+{end}
+
+@78
+{ind}Mais ! Il faut savoir s'arrêter.
+{clr}{wait}{end}
+
+@79
+{name:11}Nanjo{name:1}
+{ind}Pour mener à bien ses ambitions...
+{ind}il faut parfois une sacrée chance... hein.
+{ind}S'y entraîner ici n'est peut-être pas idiot.
+{clr}{wait}{end}
+
+@80
+{name:11}Nanjo{name:1}
+{ind}Je n'ai vraiment pas le cœur à jouer.
+{ind}Laissez-moi tranquille.
+{clr}{wait}{end}
+
+@81
+{name:11}Elly{name:1}
+{ind}Hi hi, les bingo games récents
+{ind}ont des mécanismes amusants.
+{ind}Rien qu'à regarder, on s'amuse.
+{clr}{wait}{end}
+
+@82
+{name:11}Elly{name:1}
+{ind}Les gens d'ici ne sont-ils pas concernés
+{ind}par ce qui se passe dehors...
+{ind}J'en ai des sentiments mitigés...
+{clr}{wait}{end}
+
+@83
+{name:11}Elly{name:1}
+{ind}Avant de jouer, je me tire toujours
+{ind}les cartes pour connaître ma chance du jour.
+{ind}Quitte à jouer, autant gagner.
+{clr}{wait}{end}
+
+@84
+{name:11}Elly{name:1}
+{ind}Pardon...
+{ind}Pourriez-vous... me laisser seule un peu ?
+{ind}J'ai besoin de réfléchir.
+{clr}{wait}{end}
+
+@85
+{name:11}{1121}{name:1}
+{ind}Ici, ce n'est pas devenu un casino...
+{ind}Bah... c'est mieux comme ça.
+{clr}{wait}{end}
+
+@86
+{name:11}{1121}{name:1}
+{ind}Ici, ce n'est pas devenu un casino...
+{ind}Bah... c'est mieux comme ça.
+{clr}{wait}{end}
+
+@87
+{name:11}{1121}{name:1}
+{ind}En ce moment même,
+{ind}ce monde court à sa ruine...
+{ind}Je devrais vraiment... rester seul.
+{clr}{wait}{end}
+
+@88
+{name:11}{1121}{name:1}
+{ind}En ce moment même, ce monde
+{ind}disparaît peu à peu.
+{ind}Il ne faut pas traîner.
+{clr}{wait}{end}
+
+@89
+{name:11}{1121}{name:1}
+{ind}Baofu engloutit pas mal d'argent
+{ind}dans les machines à sous... Tu ne lui dis rien ?
+{clr}{wait}{end}
+
+@90
+{name:11}{1121}{name:1}
+{ind}Il nous attend toujours,
+{ind}là-bas, au fond.
+{ind}Allons-y vite, Maya-nee !
+{clr}{wait}{end}
+
+@91
+{name:11}Joueur invétéré{name:1}
+{ind}Le jeu, c'est le romantisme de l'homme !
+{ind}Le jeu, c'est toute ma vie !!
+{ind}Hmm... en ce moment, je rayonne.
+{clr}{wait}{end}
+
+@92
+{name:11}Joueur invétéré{name:1}
+{ind}Hm... ? Qu'y a-t-il ?
+{ind}Vous me voulez quelque chose ?
+{ind}J'accepte tout défi au jeu, à tout moment.
+{clr}{wait}{end}
+
+@93
+{ind}Je vous écoute.
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@94
+GONZO SATSUMA
+{end}
+
+@95
+{name:11}Joueur invétéré{name:1}
+{ind}Pardon ?
+{ind}De qui parlez-vous ?
+{ind}Je ne connais pas cette personne.
+{clr}{wait}{end}
+
+@96
+{name:11}Joueur invétéré{name:1}
+{ind}Argh !? C... comment connaissez-vous mon nom... ?
+{ind}Quoi ? Une recherche de personne ?
+{ind}On a signalé ma disparition ?
+{clr}{wait}{name:11}Gonzo Satsuma{name:1}
+{ind}A... alors, ce serait... ma femme...
+{ind}Mon Dieu !! Si elle apprend que je viens ici...
+{ind}elle va encore me rouer de coups.
+{clr}{wait}{name:11}Gonzo Satsuma{name:1}
+{ind}V... vous, merci de m'avoir prévenu.
+{ind}Mais surtout, pas un mot à ma femme !
+{ind}Je préviendrai Shiraishi moi-même !
+{clr}{wait}{name:11}Gonzo Satsuma{name:1}
+{ind}Le jeu est un monde d'hommes, rien que d'hommes...
+{ind}Les femmes et les enfants n'y comprennent rien.
+{ind}Ha... ha ha ha ha.
+{clr}{wait}{end}
+
+@97
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@98
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@99
+{ind}On m'a dit qu'on pouvait jouer au casino ici,
+{ind}alors je suis venu de loin, mais...
+{ind}apparemment, ce n'était qu'une rumeur infondée.
+{clr}{wait}{end}
+
+@100
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@101
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@102
+{ind}On joue avec des jetons spéciaux, paraît-il,
+{ind}mais... non seulement pas de jetons,
+{ind}mais même pas de gérant !
+{clr}{wait}{end}
+
+@103
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@104
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@105
+{ind}Le Nouvel Ordre récolterait les souillures des gens...
+{ind}Les humains aux lourds péchés sont certes
+{ind}le matériau idéal pour en récolter...
+{clr}{wait}{end}
+
+@106
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@107
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@108
+{ind}Cela dit, « souillures » n'est pas le bon mot.
+{ind}Tout homme vit avec le désir pour moteur.
+{ind}Le renier, c'est ôter tout sens à la vie.
+{clr}{wait}{end}
+
+@109
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@110
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@111
+{ind}Qui aspire à être le plus grand joueur du monde
+{ind}doit jouer sa vie à chaque pari.
+{ind}C'est ça, un vrai défi.
+{clr}{wait}{end}
+
+@112
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@113
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@114
+{ind}Le chaos qui trouble parfois la société
+{ind}naît toujours de l'indécision des hommes.
+{ind}Et je déteste cela.
+{clr}{wait}{end}
+
+@115
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@116
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@117
+{ind}J'ignore ce qui agite le monde en ce moment,
+{ind}mais ce n'est jamais que le fruit de l'indécision.
+{ind}Cela ne m'intéresse pas le moins du monde.
+{clr}{wait}{end}
+
+@118
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@119
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@120
+{ind}Le monde va-t-il vraiment finir...
+{ind}Si on pariait là-dessus ?
+{ind}Hé hé... c'était un peu déplacé ?
+{clr}{wait}{end}
+
+@121
+{name:11}Joueur invétéré{name:1}
+{end}
+
+@122
+{name:11}Gonzo Satsuma{name:1}
+{end}
+
+@123
+{ind}Dehors, j'ai vu une demoiselle bien hardie.
+{ind}Sabre en main, elle combattait l'armée Tenchû...
+{ind}À quoi bon faire une chose pareille...
+{clr}{wait}{end}
+
+@124
+{name:11}Gérant{name:1}
+{ind}Bienvenue au Mu.
+{ind}L'échange de jetons et de lots
+{ind}se fait par ici.
+{clr}{wait}{end}
+
+@125
+{name:11}Gérant{name:1}
+{ind}Bienvenue au Mu.
+{ind}L'échange de jetons et de lots
+{ind}se fait par ici.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}...Euh... toi... hein ?
+{ind}J'ai l'impression qu'on est faits pour s'entendre...
+{ind}Je suis bizarre, là ?
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Peut-être bizarre, mais on a l'air faits
+{ind}pour s'entendre... Alors faut bien que
+{ind}je te fasse un prix.
+{clr}{wait}{end}
+
+@126
+{name:11}Gérant{name:1}
+{ind}Dans les relations, l'affinité, ça compte.
+{ind}Mais nous deux, on est faits l'un pour l'autre, non ?
+{ind}Alors je te fais un prix spécial. ...Réjouis-toi.
+{clr}{wait}{end}
+
+@127
+{name:11}Gérant{name:1}
+{ind}Bon, te voilà !
+{ind}...Alors, qu'est-ce que tu veux ?
+{ind}Je m'en doute un peu.
+{clr}{wait}{end}
+
+@128
+{name:11}Gérant{name:1}
+{ind}Alors, ce sera quoi ?
+{1208}{0005}Acheter des jetons
+Échanger contre des lots
+Parler au gérant
+Rien
+Sortir
+{1109}{wait}{end}
+
+@129
+{name:11}Gérant{name:1}
+{ind}Quel genre de lots tu veux ?
+{1208}{0005}{1226}{02ac}Objets cachés
+Échanger : objets
+{1428}{0001}{02ac}{0000}Échanger : armes
+Échanger : accessoires
+Échanger : cartes
+{1109}{wait}{end}
+
+@130
+{name:11}Gérant{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Les jetons et les lots
+{1226}{02ac}Objets cachés
+{1109}{wait}{end}
+
+@131
+{name:11}Gérant{name:1}
+{ind}Quoi ? Tu veux encore un truc ?{1205}{000f}
+{ind}...Nan, je plaisante. Ce sera quoi ?
+{1208}{0005}Acheter des jetons
+Échanger contre des lots
+Parler au gérant
+Rien
+Sortir
+{1109}{wait}{end}
+
+@132
+{name:11}Gérant{name:1}
+{ind}Quel genre de lots tu veux ?
+{1208}{0005}{1226}{02ac}Objets cachés
+Échanger : objets
+{1428}{0001}{02ac}{0000}Échanger : armes
+Échanger : accessoires
+Échanger : cartes
+{1109}{wait}{end}
+
+@133
+{name:11}Gérant{name:1}
+{ind}De quoi tu veux parler ?
+{1208}{0003}Bavarder
+Les jetons et les lots
+{1226}{02ac}Objets cachés
+{1109}{wait}{end}
+
+@134
+{name:11}Gérant{name:1}
+{ind}...Quoi ? Au fond ? Mussie ?
+{ind}Ah, ça, c'est juste un décor en carton.
+{ind}Pour l'attraction.
+{clr}{wait}{end}
+
+@135
+{name:11}Gérant{name:1}
+{ind}Bien fait, hein ?
+{ind}Un gamin, ça le ferait pleurer, non ?
+{ind}...J'exagère ?
+{clr}{wait}{end}
+
+@136
+{name:11}Gérant{name:1}
+{ind}Hein ? C'est quoi, ce taxi maudit ?
+{ind}Un grave accident avec des morts et des blessés ?
+{ind}J'en sais rien, moi.
+{clr}{wait}{end}
+
+@137
+{name:11}Gérant{name:1}
+{ind}Un taxi a eu un accident dans la rue devant,
+{ind}tu confonds pas avec ça ?
+{ind}...Une voiture dans la salle, franchement.
+{clr}{wait}{end}
+
+@138
+{name:11}Gérant{name:1}
+{ind}Le couple du fond est allé à la conférence.
+{ind}Bah... c'est leur affaire.
+{ind}Mais moi, j'y vais pas. Je bosse, quand même.
+{clr}{wait}{end}
+
+@139
+{name:11}Gérant{name:1}
+{ind}La légende de la Torifune, le Nouvel Ordre...
+{ind}Elle est animée, cette ville...
+{ind}Ici aussi, remarque.
+{clr}{wait}{end}
+
+@140
+{name:11}Gérant{name:1}
+{ind}C'est vrai que le Bôryû va détruire le monde ?
+{ind}Le Bôryû, c'est de la divination, non ?
+{ind}La divination peut changer le monde ?
+{clr}{wait}{end}
+
+@141
+{name:11}Gérant{name:1}
+{ind}J'ai entendu une rumeur... je suis en mode
+{ind}déprime. C'est rien de grave, mais il paraît
+{ind}qu'ils déterrent la Torifune à Narumi.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}La rumeur de la fin du monde est vraie aussi ?
+{ind}Être sauvé en montant dans la Torifune,
+{ind}c'est un peu louche... J'aime pas ça.
+{clr}{wait}{end}
+
+@142
+{name:11}Gérant{name:1}
+{ind}Dis, t'as déjà rêvé d'une ville qui vole ?
+{ind}...Non, hein ? Et même, c'est qu'un rêve...
+{ind}Mais elle vole bel et bien... Un rêve prémonitoire ?
+{clr}{wait}{end}
+
+@143
+{name:11}Gérant{name:1}
+{ind}Je porte des lunettes,
+{ind}mais j'ai une assez bonne vue.
+{ind}Je regardais le ciel... et j'ai vu...
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Une route. Pas juste une route, une route
+{ind}dans le ciel, comme un labyrinthe...
+{ind}C'est vrai, c'est vrai, crois-moi !
+{clr}{wait}{end}
+
+@144
+{name:11}Gérant{name:1}
+{ind}Bon, t'as sûrement plein de soucis,
+{ind}mais reviens jouer.
+{ind}On t'accueillera comme il faut.
+{clr}{wait}{end}
+
+@145
+{name:11}Table de jeu{name:9}
+{ind}C'est une table de blackjack...{name:1}{clr}{wait}{end}
+
+@146
+{name:9}>Blackjack
+{ind}{name:9}Jouer à la machine « Join Forces » ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@147
+{name:11}Machine de jeu{name:9}
+{ind}C'est une machine de bingo...{name:1}{clr}{wait}{end}
+
+@148
+{name:9}>Bingo
+{ind}{name:9}Jouer au bingo « Fortune's Reel » ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@149
+{name:11}Machine de jeu{name:9}
+{ind}C'est la machine de poker numéro {120e}{0000}...{name:1}
+{clr}{wait}{end}
+
+@150
+{name:9}>Poker
+{ind}{name:9}Jouer à la machine Wild 9 numéro {120e}{0000} ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@151
+{name:11}Machine de jeu{name:9}
+{ind}C'est la machine à sous numéro {120e}{0000}...{name:1}
+{clr}{wait}{end}
+
+@152
+{name:9}>Machine à sous
+{ind}{name:9}Jouer à la machine Arouse Blank numéro {120e}{0000} ?{name:1}
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@153
+{name:9}Elle n'est pas allumée.{name:1}{clr}{wait}{end}
+
+@154
+{name:9}C'est fermé à clé.{name:1}{clr}{wait}{end}
+
+@155
+Choisissez !!
+{1208}{0005}Casino
+R1
+R2
+Récompenses
+Passer
+{1109}{wait}{end}
+
+@156
+{120e}{0005}{clr}{wait}{end}
+
+@157
+{120e}{0005}{clr}{wait}{end}
+
+@158
+{120e}{0005}{clr}{wait}{end}
+
+@159
+{name:11}Gérant{name:1}
+{ind}D'abord, ici, presque tout se fait en jetons.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Parle-moi et choisis « Acheter des jetons » :
+{ind}je te donne des jetons pour jouer
+{ind}en échange d'argent.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Mais ça marche que dans un sens. Tu peux
+{ind}pas échanger des jetons contre de l'argent.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Ce que tu peux faire, c'est les échanger contre
+{ind}des lots. Parle-moi et choisis « Échanger
+{ind}contre des lots » quand tu veux le faire.
+{clr}{wait}{name:11}Gérant{name:1}
+{ind}Les jetons gagnés ici servent qu'à nos lots,
+{ind}alors je te conseille de bien
+{ind}les utiliser.
+{clr}{wait}{end}
+
+@160
+{name:11}Gardien{name:1}
+{ind}Je suis en service. Ne me dérangez pas.
+{ind}Et pas d'histoires dans la salle, s'il vous plaît.
+{ind}...Les suites, c'est pénible à gérer.
+{clr}{wait}{end}
+
+@161
+{name:11}Gardien{name:1}
+{ind}Je surveillais le fond, mais...
+{ind}j'ai vu un monstre terrible.
+{ind}C'était le maître du {name:13}Mu{name:1}... {name:13}Mussie{name:1} !?
+{clr}{wait}{end}
+
+@162
+{name:11}Gardien{name:1}
+{ind}Avec un truc pareil, impossible de travailler !
+{ind}Et s'il arrive quelque chose, faut faire un rapport...
+{ind}Peu importe, que quelqu'un fasse quelque chose !
+{clr}{wait}{end}
+
+@163
+{name:11}Gardien{name:1}
+{ind}Si possible !! ...il me faudrait une preuve.
+{ind}Avec un simple rapport, personne ne me croira.
+{ind}Quelqu'un ! Par pitié !!
+{clr}{wait}{end}
+
+@164
+{name:11}Gardien{name:1}
+{ind}Je l'ai vu de mes yeux !
+{ind}C'était le maître du Mu...
+{ind}C'était Mussie !!
+{clr}{wait}{end}
+
+@165
+{name:11}Gardien{name:1}
+{ind}Qu'est-ce que c'est ?
+{ind}Un fossile de dinosaure ?
+{ind}...Hein, une dent de Mussie !?
+{clr}{wait}{end}
+
+@166
+{name:11}Gardien{name:1}
+{ind}Vous avez battu ce monstre !?
+{ind}Merci ! Vraiment merci !
+{ind}Je vais pouvoir travailler tranquille !
+{clr}{wait}{end}
+
+@167
+{name:11}Gardien{name:1}
+{ind}...Ça ne vous servira peut-être à rien,
+{ind}mais prenez ça. En guise de remerciement.
+{clr}{wait}{end}
+
+@168
+{name:9}Maya obtient {1235}{fffe}{name:1}.
+{clr}{wait}{end}
+
+@169
+{name:11}Gardien{name:1}
+{ind}Mussie n'a causé aucun incident...
+{ind}Hein, qu'est-ce que j'espérais ?
+{ind}Rien du tout, c'est le mieux ! ...Pas de rapport.
+{clr}{wait}{end}
+
+@170
+{name:11}Fuyuko{name:1}
+{ind}...Enchantée. Je suis Fuyuko Tsukikage.
+{ind}Une fille d'horreur qui va à Seven Sisters...{1205}{000f}
+{ind}KEKEKE... C'est vraiment notre première rencontre ?
+{clr}{wait}{end}
+
+@171
+{name:11}Fuyuko{name:1}
+{ind}...Peu importe. ...Au fait, tu sais ?
+{ind}Il y a quelques mois, un taxi a foncé dans le Mu :
+{ind}un grave accident, avec morts et blessés...
+{clr}{wait}{end}
+
+@172
+{name:11}Fuyuko{name:1}
+{ind}C'est sûrement l'œuvre du
+{ind}{name:13}taxi maudit{name:1}...
+{ind}Il se cache peut-être encore dans le {name:13}Mu{name:1} ?
+{clr}{wait}{end}
+
+@173
+{name:11}Fuyuko{name:1}
+{ind}Pour quoi faire ? {1205}{000f}KEKEKE...{1205}{000f}
+{ind}Pour écraser et tuer des gens !
+{ind}C'est ça, le taxi maudit !{1205}{000f} KEKEKEKE !
+{clr}{wait}{end}
+
+@174
+{name:11}Fuyuko{name:1}
+{ind}Je voudrais une preuve
+{ind}pour l'envoyer à « May », mon magazine préféré...
+{ind}Avec une preuve, je serais publiée, c'est sûr...
+{clr}{wait}{end}
+
+@175
+{name:11}Fuyuko{name:1}
+{ind}L'accident était forcément dû à ce taxi.
+{ind}Je le sens... le taxi maudit se cache
+{ind}dans le Mu, en ce moment ! {1205}{000f}KEKEKEKE !
+{clr}{wait}{end}
+
+@176
+{name:11}Fuyuko{name:1}
+{ind}Aah ! Ce que tu as là !
+{ind}C'est la preuve du taxi maudit...{1205}{000f}
+{ind}Hein... ? {1205}{000f}C'est juste une {1205}{000f}casquette de taxi ?
+{clr}{wait}{end}
+
+@177
+{name:11}Fuyuko{name:1}
+{ind}On dirait presque une casquette de marin...
+{ind}Mais si ! C'est la preuve irréfutable
+{ind}que le taxi maudit existe !
+{clr}{wait}{end}
+
+@178
+{name:11}Fuyuko{name:1}
+{ind}Tiens, voilà ta récompense.
+{ind}Merci, {1205}{000f}tantine !
+{ind}{1205}{001e}KEKEKEKEKE !
+{clr}{wait}{end}
+
+@179
+{name:9}Maya obtient {1235}{fffe}{name:1}.
+{clr}{wait}{end}
+
+@180
+{name:11}Fuyuko{name:1}
+{ind}KEKEKE, je vais pouvoir écrire
+{ind}à « May » au sujet du taxi maudit...
+{ind}Me voilà vraie lectrice de May...{1205}{000f}KEKEKEKEKE !
+{clr}{wait}{end}
+
+@181
+{name:11}Gérant{name:1}
+{ind}Ça fera \{120e}{0000}. Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@182
+{name:11}Gérant{name:1}
+{ind}Ça fera {120e}{0000} jetons. Ça te va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

@@ -88,8 +88,8 @@
 @14
 {name:11}Ulala{name:1}
 {ind}Mme Kurosu...
-{ind}Elle a pas fait le sort du JOKER, hein ?
-{ind}Tout le monde va vraiment devenir JOKER !?
+{ind}Elle a pas fait le sort du Joker, hein ?
+{ind}Tout le monde va vraiment devenir Joker !?
 {1107}{clr}{wait}{end}
 
 @15
@@ -101,7 +101,7 @@
 
 @16
 {name:11}Katsuya{name:1}
-{ind}Junko Kurosu serait devenue JOKER...
+{ind}Junko Kurosu serait devenue Joker...
 {ind}C'est ce que disait l'assistant du 6e étage.
 {ind}Qu'est-ce que ça veut dire ?
 {1107}{clr}{wait}{end}
@@ -113,7 +113,7 @@
 
 @18
 {name:11}Baofu{name:1}
-{ind}Tss, un JOKER qui débarque d'un coup...
+{ind}Tss, un Joker qui débarque d'un coup...
 {ind}Tout se passe comme l'a prédit cette femme...
 {ind}non, comme l'a prévu le Nouvel Ordre.
 {1107}{clr}{wait}{end}

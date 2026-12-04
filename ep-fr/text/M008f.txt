@@ -1,0 +1,22 @@
+# M008f - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Événement de debug : scénarios supplémentaires{clr}{wait}{end}
+
+@1
+Vous pouvez commencer n'importe quel scénario.
+{clr}{wait}{end}
+
+@2
+{name:9}{ind}Choix du scénario{name:1}
+{1208}{0009}Scénario 1 {ind} Depuis le début
+Scénario 1 {ind} Chapitre 2
+Scénario 1 {ind} Chapitre 3
+Scénario 2 {ind} Depuis le début
+Scénario 2 {ind} Chapitre 2
+Scénario 2 {ind} Chapitre 3
+Scénario 3 {ind} Depuis le début
+Scénario 3 {ind} Chapitre 2
+Scénario 3 {ind} Chapitre 3
+{1109}{wait}{end}

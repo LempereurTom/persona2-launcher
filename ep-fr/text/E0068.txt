@@ -1,0 +1,71 @@
+# E0068 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Elly{name:1}
+{ind}Damn...{1205}{001e}
+{end}
+
+@1
+{ind}Je trouvais ça trop facile...
+{ind}C'était un talisman de substitution.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Et {1121}... !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Lisa{name:1}
+{ind}Il m'a dit d'emmener cette personne
+{ind}dans un endroit appelé « Velvet Room »...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Lisa{name:1}
+{ind}Je vous en prie ! Aidez Chinyan !!
+{ind}Chinyan avait l'air vraiment tourmenté...
+{end}
+
+@5
+{ind}Je vous en supplie !
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Lisa{name:1}
+{ind}Chinyan... ?{1205}{001e}
+{end}
+
+@7
+{ind}Chinyan...
+{ind}Pourquoi j'appelle le senpai comme ça... ?
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Lisa{name:1}
+{ind}Je vous en prie ! Aidez {tatsuya}-senpai !!
+{ind}Il avait l'air vraiment tourmenté...
+{end}
+
+@9
+{ind}Je vous en supplie !
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Calme-toi... C'est mon petit frère.
+{end}
+
+@11
+{ind}Je ferai en sorte qu'il retourne au lycée...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Si on traîne ici, ça va mal tourner...
+{end}
+
+@13
+{ind}On se replie.
+{1107}{clr}{wait}{end}

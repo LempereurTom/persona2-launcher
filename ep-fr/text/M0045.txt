@@ -1,0 +1,340 @@
+# M0045 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Pff, le policier a dit « préjugés », t'as entendu ?
+{ind}C'était une blague ? Ou il était sérieux ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}D'accord, les gens du milieu sont
+{ind}un peu décalés par rapport au commun...
+{ind}Mais Baofu, là, il l'est carrément, non ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Kismet ne sort pas de magazine à concours ?
+{ind}Les gros lots dans les magazines, ça cartonne.
+{ind}...Tu devrais proposer l'idée, non ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Ah, ce sont des gens de l'extérieur qui font
+{ind}le magazine. C'est vrai, ton ex-partenaire n'est
+{ind}pas salarié, et la mise en page est sous-traitée.
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}...Hein ?
+{ind}Mais alors, c'est quoi, ton boulot, Maya ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}J'ai vraiment l'impression d'avoir déjà vu cette fille.
+{ind}Maya, elle a pas posé dans ton magazine ?
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Elly, elle pose dans des magazines de mode,
+{ind}non ? Moi, avoir une amie mannequin en activité...
+{ind}Jamais j'aurais imaginé ça.
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Les policiers sont un métier qu'on
+{ind}regarde forcément avec des préjugés.
+{ind}...J'ai fini par m'y habituer.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}...Le style vestimentaire de Baofu ?
+{ind}Je ne saurais dire s'il est élégant,
+{ind}mais il n'est pas conventionnel, c'est certain.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}...Hein, Wang Long Chizuru ?
+{ind}Je connais cette célèbre voyante, oui.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}...Quoi, elle t'a fait une prédiction en personne ?
+{ind}C'est impressionnant.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}La proposition de Baofu n'est pas mauvaise.
+{ind}Certains crimes échappent à la loi.
+{ind}Alors il faut que le peuple juge et punisse, non ?
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Le seul concours auquel j'ai participé,
+{ind}c'est une campagne de café en canette, je crois.
+{ind}...J'en bois souvent, vois-tu.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}À voir tout ça, il entre beaucoup de gens
+{ind}à l'identité floue dans une maison d'édition.
+{ind}...On ne remarquerait pas un intrus, si ?
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}Baofu, « pour les gamins », c'est un peu fort.
+{ind}Amano-kun travaille justement à sa rédaction.
+{ind}...Ne t'en fais pas, Amano-kun.
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Avec mon métier, je ne pensais pas rencontrer
+{ind}des gens d'un milieu aussi brillant.
+{clr}{wait}{end}
+
+@17
+{name:11}Katsuya{name:1}
+{ind}...De qui je parle ?
+{ind}Toi aussi, tu es du milieu, non ?
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Hé, l'hôtesse d'accueil là-bas
+{ind}nous fixe depuis tout à l'heure.
+{ind}...Mais c'est quoi, cette tête ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Les gens qui fréquentent les maisons d'édition
+{ind}s'habillent tous comme ça, non ?
+{ind}Y a rien d'étonnant.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Vous comprenez rien à la classe, hein.
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}Vu ce que vaut l'info à la télé, la presse aussi,
+{ind}je m'en méfie. Y a du journalisme, ici, d'abord ?
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Tiens, mettez donc la photo de ce type.
+{ind}« L'ennemi des femmes : Makimura démasqué !! »
+{ind}...Qu'est-ce que vous en dites ?
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Aujourd'hui, y a des vignettes sur les canettes,
+{ind}mais avant on collait les languettes sur une carte
+{ind}avec du scotch. ...Vous connaissez pas ?
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Y a plein d'extérieurs parce que le contenu
+{ind}du magazine est fait par des gens d'ailleurs.
+{ind}Une maison d'édition, c'est une « rédaction ».
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Coolest, c'est pas un magazine pour lycéens ?
+{ind}...Ça veut dire que Serizawa lit
+{ind}des bouquins pour gamins !?
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Serizawa considère Kirishima comme une amie,
+{ind}mais est-ce que c'est réciproque ?
+{ind}...Y a des gens qui disent « pote » à tout va.
+{clr}{wait}{end}
+
+@27
+{name:11}Nanjo{name:1}
+{ind}Voici donc les éditions Kismet...
+{ind}Et sur quel magazine travaillez-vous, Amano-san ?
+{clr}{wait}{end}
+
+@28
+{name:11}Nanjo{name:1}
+{ind}Coolest... dites-vous ?
+{ind}Désolé, je n'en ai jamais entendu parler.
+{clr}{wait}{end}
+
+@29
+{name:11}Elly{name:1}
+{ind}...Hein, Ms. Ulala me considère comme une amie ?
+{clr}{wait}{end}
+
+@30
+{name:11}Elly{name:1}
+{ind}J'en suis honorée. Et moi, je suis ravie
+{ind}de me rapprocher d'une career woman
+{ind}aussi formidable.
+{clr}{wait}{end}
+
+@31
+{name:11}Makimura{name:1}
+{ind}Ma photo dans un magazine !?
+{ind}...Pitié, laissez-moi tranquille.
+{clr}{wait}{end}
+
+@32
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Hé, Maya !
+{ind}T'étais pas en reportage à Seven Sisters ?
+{ind}Il y a eu un meurtre là-bas, non ?
+{clr}{wait}{end}
+
+@33
+{name:11}Hôtesse d'accueil{name:1}
+{ind}...Sans blague ! T'as vu le cadavre !?
+{ind}Alors la police t'a posé des questions ?
+{ind}...Hein, c'est un inspecteur, là-bas ?
+{clr}{wait}{end}
+
+@34
+{name:11}Hôtesse d'accueil{name:1}
+{ind}...Ça devient sérieux, dis donc.
+{clr}{wait}{end}
+
+@35
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Ah, oui ! ...Oh, c'est toi, Maya.
+{ind}Tu m'as fait peur.
+{ind}...Comment ça ? Je dormais pas !
+{clr}{wait}{end}
+
+@36
+{name:11}Hôtesse d'accueil{name:1}
+{ind}...Dis, Maya.
+{ind}Le type aux cheveux très longs et lunettes rondes,
+{ind}tu le connais ? Il fait quoi, dans la vie ?
+{clr}{wait}{end}
+
+@37
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Ah, oui ! ...Oh, c'est toi, Maya.
+{ind}Tu m'as fait peur.
+{ind}...Comment ça ? Je dormais pas !
+{clr}{wait}{end}
+
+@38
+{name:11}Hôtesse d'accueil{name:1}
+{ind}Dis, Maya... qu'est-ce qui t'arrive ?
+{ind}T'es toujours en reportage, jamais à la rédaction.
+{ind}On te laisse plus écrire d'articles ?
+{clr}{wait}{end}
+
+@39
+{name:11}Hôtesse d'accueil{name:1}
+{ind}...Hein, je me fais des idées ? Tant mieux.
+{ind}Mais quand même...
+{ind}c'est pas la vieille chef qui te met des bâtons ?
+{clr}{wait}{end}
+
+@40
+{name:11}Escalier de secours{name:1}
+{ind}{name:9}Accès interdit.{name:1}
+{1107}{clr}{wait}{end}
+
+@41
+MBIT{ind}AIS{ind}32
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@42
+EBIT{ind}E0015
+Seven Sisters terminé
+Bit On !!
+{clr}{wait}{end}
+
+@43
+EBIT{ind}E0018
+Bar fini, 1re arrivée de Baofu
+Bit On !!
+{clr}{wait}{end}
+
+@44
+EBIT{ind}E0033
+{0000}Baofu rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@45
+EBIT E0037
+Fin de l'accueil du commissariat
+Bit On !!
+{clr}{wait}{end}
+
+@46
+EBIT E0038
+Escroc arrêté
+Bit On !!
+{clr}{wait}{end}
+
+@47
+EBIT E003E
+GOLD terminé, Ulala rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@48
+EBIT E0043
+Club terminé
+Bit On !!
+{clr}{wait}{end}
+
+@49
+EBIT{ind}E0044
+{0000}Parc Aoba terminé
+Bit On !!
+{clr}{wait}{end}
+
+@50
+EBIT E0046
+Nanjo ou Elly rejoint l'équipe
+Bit On !!
+{clr}{wait}{end}
+
+@51
+EBIT E006F
+Labo de recherche / Chaîne TV terminés
+Bit On !!
+{clr}{wait}{end}
+
+@52
+{name:11}Sortie de secours{name:9}
+{ind}Impossible d'entrer ici.{name:1}
+{1107}{clr}{wait}{end}

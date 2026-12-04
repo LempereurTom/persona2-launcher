@@ -1,0 +1,173 @@
+# E00b6 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}C'est quoi... cet endroit... !?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Nyarlathotep{name:1}
+{ind}Mon domaine dans l'inconscient collectif... mon monde.
+{ind}Soyez les bienvenus.
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya/Maya/Baofu{name:1}
+{ind}{1121}... !?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}Ooooooooh !!
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Nyarlathotep{name:1}
+{ind}Hé hé... Ne t'emballe pas.
+{ind}Je t'aime bien, tu sais.
+{ind}Alors, elle me va bien, non ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}{1121}{name:1}
+{ind}Tais-toi... !!
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Nyarlathotep{name:1}
+{ind}Me voilà détesté.
+{ind}Tu voulais me voir, alors je suis venu...
+{ind}Tu te contredis, non ?
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Nyarlathotep{name:1}
+{ind}Au fait, connaissez-vous
+{ind}les "trois poisons" de l'existence ?
+{ind}À savoir : "colère", "ignorance", "attachement"...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Nyarlathotep{name:1}
+{ind}On les nomme de bien d'autres façons.
+{ind}Ces choses que vous portez tous naturellement
+{ind}sont la source de mon pouvoir.
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Nyarlathotep{name:1}
+{ind}Tu comprends ?
+{ind}Réfléchis bien, avec ta petite cervelle.
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Tu serais... l'ombre même de l'humanité !?
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Nyarlathotep{name:1}
+{ind}Bonne réponse, premier de la classe.
+{ind}Ici, elles se retournent telles quelles contre vous.
+{ind}Jouons donc une dernière partie.
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}Jun... Eikichi... Ginko !!
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}{1121}{name:1}
+{ind}Jun... Eikichi... Lisa !!
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Nyarlathotep{name:1}
+{ind}Tu te souviens de ce que je t'ai appris ?
+{ind}Si eux se rappellent "l'autre côté",
+{ind}la réinitialisation est annulée.
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Nyarlathotep{name:1}
+{ind}Pourquoi, tu le sais mieux que personne.
+{ind}N'est-ce pas, {1121}, la singularité ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}{1121}{name:1}
+{ind}Ngh...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Nyarlathotep{name:1}
+{ind}Parcourez ce monde et montrez la force de maîtriser
+{ind}les ombres : je vous rendrai vos jouets un par un.
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Nyarlathotep{name:1}
+{ind}Mais si vous en êtes incapables...
+{ind}je réveillerai leurs souvenirs un par un,
+{ind}et votre monde retournera au néant.
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Nyarlathotep{name:1}
+{ind}Débattez-vous de toutes vos forces.
+{ind}Et montrez-moi vos visages fous de désespoir.
+{ind}Hé hé hé...
+{1107}{clr}{wait}{end}
+
+@20
+{name:11}Ulala{name:1}
+{ind}Maya... t'as senti...?
+{ind}Cette énorme présence...
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Ulala{name:1}
+{ind}Si profonde...
+{ind}Un mélange de plein de sentiments sombres...
+{ind}On peut... battre un truc pareil...?
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}{1121}...
+{ind}a toujours combattu un monstre pareil...
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}Katsuya{name:1}
+{ind}Non...
+{ind}Ce ricanement... cette arrogance...
+{ind}C'est l'être humain... lui-même...
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Merde...
+{ind}Moi... j'ai les jetons...?
+{1107}{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}Du calme... T'es Kaoru Saga...
+{ind}Y a rien que tu peux pas faire...
+{ind}Du calme...
+{1107}{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Pardon... Jun... Eikichi... Ginko...
+{ind}Je vous sauverai... c'est promis...
+{1107}{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Pardon... Jun... Eikichi... Lisa...
+{ind}Je vous sauverai... c'est promis...
+{1107}{clr}{wait}{end}

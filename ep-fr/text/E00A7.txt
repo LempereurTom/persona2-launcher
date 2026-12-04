@@ -1,0 +1,92 @@
+# E00A7 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Je t'avais appris à tenir une lame par le manche...
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}{1121}{name:1}
+{ind}Pardon...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Ne dis rien.
+{end}
+
+@3
+{ind}Mon frère ne baisserait pas la tête pour si peu...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}{1121}{name:1}
+{ind}Non...
+{end}
+
+@5
+{ind}Le moi de "ce côté-ci" qui dort en moi...
+{ind}a l'air de ressentir la même chose...
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Vraiment, quels frères maladroits...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}Moi, je suis fille unique, je connais pas, mais
+{ind}c'est bien, d'avoir des frères...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Ulala{name:1}
+{ind}Katsuya-san me l'a glissé à mi-voix :
+{ind}{1121}-kun aurait mal tourné à cause de son père...
+{ind}Il l'admirait, sûrement...
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Ulala{name:1}
+{ind}Katsuya-san est devenu flic pour arranger ça.
+{ind}Il connaît son frère, il peut pas lui dire la vérité :
+{ind}c'est lui qui lavera l'honneur de leur père...
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Pourquoi ne m'en suis-je pas rendu compte plus tôt...
+{ind}"Ce côté-ci"... "l'autre côté"...
+{ind}Je suis lamentable... !
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Baofu{name:1}
+{ind}Toi, va pas te mettre en tête
+{ind}de l'arrêter...
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Baofu{name:1}
+{ind}À son âge, il porte ce monde minable sur son dos
+{ind}et il risque sa vie...
+{ind}Laisse-le faire comme il l'entend.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Et s'il échoue, prends-le dans tes bras.
+{ind}Ça suffira...
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}{1121}{name:1}
+{ind}Pardon, Maya... je t'ai causé des ennuis...
+{1107}{clr}{wait}{end}

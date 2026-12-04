@@ -1,0 +1,829 @@
+# M0013 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Waouh, ils sortent tous des proverbes !?
+{ind}Haa, on fait quoi, Ma-ya ?
+{ind}Faut qu'on dise un truc, nous aussi.
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Euh... ...allez : Poing Grand Chelem d'Ulala !!
+{ind}Allez, Ma-ya, balance un truc ! {1205}{001e}Quoi ?
+{ind}Échec et mat !? ...Pfff !
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Dis, Ma-ya...
+{ind}Ce chaos, c'est la faute du Nouvel Ordre, hein ?
+{ind}C'est pas notre faute... hein ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Il dit que le petit s'écoute trop ? Hmm.
+{ind}Venant d'un vieux qui s'écoute sans même
+{ind}être ado, c'est pas très convaincant~
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Hmm, de « l'autre côté » aussi,
+{ind}Satomi Tadashi avait du succès ?
+{ind}On lui demande ? Dis, Ma-ya.
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Alors, Ma-ya, fini les courses ?
+{ind}T'es prête ?
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Et si jamais l'Ame-no-Torifune
+{ind}arrêtait de voler, il se passerait quoi !?
+{ind}On... s'écraserait !?
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}...Je suis désolé. Ce n'était pas une conduite
+{ind}digne de quelqu'un censé se dévouer au public.
+{ind}Je le regrette sincèrement.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}La cause, c'est peut-être nous,
+{ind}mais c'est le Nouvel Ordre qui l'a orchestrée.
+{ind}...Ce n'est pas le moment de se laisser abattre.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}{1121}... Pourquoi m'évites-tu ?
+{ind}Que s'est-il passé à mon insu !?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Venu d'un autre monde...
+{ind}Mais de « l'autre côté » aussi,
+{ind}il était mon frère, n'est-ce pas... ?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Alors, de « ce côté-ci » aussi, il est mon frère... !
+{ind}Un aîné a le devoir de protéger son cadet.
+{ind}Peu importe que les mondes diffèrent...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Il y a peu d'écart avec « l'autre côté », mais
+{ind}il doit exister des mondes bien plus différents.
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Inutile de te presser, Amano.
+{ind}Qui va trop vite se fourvoie, dit-on.
+{ind}...Bon, moi, je prends lequel......
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}J'ignore ce que deviendra l'Ame-no-Torifune...
+{ind}mais si le Nouvel Ordre a voulu la piloter,
+{ind}nous devrions pouvoir y arriver aussi, non ?
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Déçu par {tatsuya}... ça, c'est bien Nanjo.
+{ind}Bah, pour lui, c'était une sacrée occasion, non ?
+{ind}Une chance sur mille, quoi.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Je comprends ce que ressent Serizawa, mais
+{ind}c'est nous, la cause du chaos.
+{ind}Ils ont été plus malins que nous, voilà tout.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Les ados, ça s'enferme dans son monde.
+{ind}Il se complaît peut-être juste
+{ind}dans son petit malheur, qui sait ?
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}Étudiant, j'ai lu pas mal de SF.
+{ind}Univers parallèles... mondes parallèles...
+{ind}Ça me rappelle des souvenirs.
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}Ce qu'il dit est juste, mais...
+{ind}{tatsuya}, il devient pas un peu comme Nanjo ?
+{ind}C'est moi qui me fais des idées ?
+{clr}{wait}{end}
+
+@21
+{name:11}Baofu{name:1}
+{ind}L'Ame-no-Torifune flotte toujours.
+{ind}Ça restera comme ça tant que ce type vivra ?
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Hélas, l'action du brigadier {tatsuya}
+{ind}m'a quelque peu déçu.
+{ind}Agir à la légère... le mot me parle.
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}...Le coupable, c'est le trompeur ou le trompé ?
+{ind}Le point de vue change selon le camp.
+{ind}On n'aime pas reconnaître ses torts.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}{tatsuya}... hein.
+{ind}Il ressemble à... l'un de nos camarades...
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Kei semble un peu déçu par
+{ind}l'action de Mr. Katsuya.
+{ind}« Agir à la légère », a-t-il dit.
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Nous n'avions pas compris le power des rumeurs,
+{ind}du Kotodama. Voilà la cause.
+{ind}But, on ne nous y reprendra plus.
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Ce cool boy...
+{ind}Il me donne le même feeling
+{ind}qu'une personne que nous connaissons bien...
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}...Je ne suis pas le {1121} qu'il connaît.
+{ind}Et toi...{1205}{001e}tu n'es pas celle que je connais.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Satomi Tadashi... ?
+{ind}Je ne sais pas si c'était populaire,
+{ind}mais j'y allais souvent.
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}Ce n'est plus du menu fretin comme avant...
+{ind}Il faut être parés à tout.
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}Ce que deviendra cette ville... je l'ignore.
+{ind}Ça ne devrait pas finir comme de « l'autre côté »...
+{clr}{wait}{end}
+
+@32
+{name:11}Employé de bureau{name:1}
+{ind}Ah ! {1205}{000f}Je ne supporte plus cette musique !{1205}{000f}
+{ind}Combien de temps vais-je devoir écouter
+{ind}cette chanson ?{1205}{000f}... Pour toujours !? Nooon !!
+{clr}{wait}{end}
+
+@33
+{name:11}Employé de bureau{name:1}
+{ind}Vous connaissez l'histoire de l'Ame-no-Torifune ?
+{ind}Elle serait au bout du tunnel du métro en travaux,
+{ind}et les gens n'arrêtent pas de s'y faufiler.
+{clr}{wait}{end}
+
+@34
+{name:11}Employé de bureau{name:1}
+{ind}Vous connaissez l'histoire de l'Ame-no-Torifune ?
+{ind}Elle serait au bout du tunnel du métro en travaux,
+{ind}et les gens s'y... Hein, vous y allez aussi ?
+{clr}{wait}{end}
+
+@35
+{name:11}Employé de bureau{name:1}
+{ind}...Moi ? Moi, j'écoute sagement la musique.
+{ind}Oui, je vais continuer à écouter cet air.
+{ind}Je serai sûrement encore là le jour de ma mort !!
+{clr}{wait}{end}
+
+@36
+{name:11}Employé de bureau{name:1}
+{ind}Snif ! Ma boîte a coulé...!
+{ind}Pas faillite, non, elle s'est vraiment écroulée...{1205}{000f}
+{ind}C'est quoi, cet anneau géant ? Je l'ai déjà vu...
+{clr}{wait}{end}
+
+@37
+{name:11}Employé de bureau{name:1}
+{ind}Hein ? La fin du monde ? Un dragon ? Peu importe,
+{ind}maintenant... {1205}{000f}Rien que pouvoir écouter cet air,
+{ind}ça me rend tellement heureux !
+{clr}{wait}{end}
+
+@38
+{name:11}Employé de bureau{name:1}
+{ind}Hein ? Ah, cet étranger, là ?
+{ind}Un milliardaire collectionneur de cartes, louche.
+{ind}En coulisses, on l'appelle le démon, non ?
+{clr}{wait}{end}
+
+@39
+{name:11}Employé de bureau{name:1}
+{ind}Mais pourquoi il est venu ici ?
+{ind}Peut-être qu'il aime la musique du magasin ?
+{ind}...On a peut-être les mêmes goûts !
+{clr}{wait}{end}
+
+@40
+{name:11}Homme blême{name:1}
+{ind}Ah, j'ai le corps léger, le cœur léger~
+{ind}J'étais bien souillé, en fait~
+{ind}Adieu les médocs~ Let's, un avenir radieux~
+{clr}{wait}{end}
+
+@41
+{name:11}Homme blême{name:1}
+{ind}Le Nouvel Ordre !! L'Ame-no-Torifune !!
+{ind}Nos nouveaux guides, mieux que les médocs. Hé hé.
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@42
+{name:11}Homme blême{name:1}
+{ind}L'humanité sans souillure s'envolera,
+{ind}et l'humanité souillée sera punie~ ! Hé hé.
+{ind}...Let's positive thinking !!
+{clr}{wait}{end}
+
+@43
+{name:11}Homme blême{name:1}
+{ind}Le dragon... est... parti...
+{ind}...Mais, let's positive thinking !!
+{ind}Merci, merci d'être en vie !
+{clr}{wait}{end}
+
+@44
+{name:11}Homme blême{name:1}
+{ind}Adieu le dragon~
+{ind}Adieu les médocs~
+{ind}Je vivrai, même tout seul ! ...Hé hé !
+{clr}{wait}{end}
+
+@45
+{name:11}Salam Ladeen{name:1}
+{ind}Haa, moi échappé de justesse.
+{ind}Si monsieur le barman avait pas prévenu moi,
+{ind}moi mourir avec le quartier Narumi.
+{clr}{wait}{end}
+
+@46
+{name:11}Salam Ladeen{name:1}
+{ind}Moi, plus intéressé par l'argent.
+{ind}Maintenant, seul plaisir : collection de plans.
+{ind}...Alors, aujourd'hui, quoi ?
+{clr}{wait}{end}
+
+@47
+{name:11}Salam Ladeen{name:1}
+{ind}Haa, moi échappé de justesse.
+{ind}Si monsieur le barman avait pas prévenu moi,
+{ind}moi mourir avec le quartier Narumi.
+{clr}{wait}{end}
+
+@48
+{name:11}Salam Ladeen{name:1}
+{ind}Ooh, jolie demoiselle !
+{ind}Toi revenue chez moi. Moi très contennnt.
+{ind}Alors, aujourd'hui, quoi ?
+{clr}{wait}{end}
+
+@49
+{name:11}Salam Ladeen{name:1}
+{ind}Alors, aujourd'hui, quoi ?
+{1208}{0004}{1428}{0000}{0001}{0000}Prendre une commande
+Parler
+Explications
+Rien
+{1109}{wait}{end}
+
+@50
+{name:11}Salam Ladeen{name:1}
+{ind}Alors, aujourd'hui, quoi ?
+{1208}{0004}{1428}{0000}{0001}{0000}Donner le plan
+Parler
+Explications
+Rien
+{1109}{wait}{end}
+
+@51
+{name:11}Salam Ladeen{name:1}
+{ind}Si toi accepter ma commande, moi donner
+{ind}plan vierge du lieu. Avec, quand toi entrer
+{ind}là-bas, toi voir plan pas comme d'habitude.
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Endroits pas encore parcourus sont gris.
+{ind}Toi marcher pour les effacer. Oublis, après
+{ind}c'est embêtant : alors fais bien attention.
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Tout effacé, plan fini ! Toi rapporter ici,
+{ind}et moi échanger contre bonne chose !
+{ind}Très, très bonne chose !
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Ah, et si toi plus pouvoir entrer là-bas,
+{ind}plan terminé. Rapporter plan pas fini...
+{clr}{wait}{name:11}Salam Ladeen{name:1}
+{ind}Moi échanger plans complets
+{ind}contre cartes spéciales.
+{clr}{wait}{end}
+
+@52
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Hein, ce plan, moi déjà l'avoir ?
+{ind}Moi vouloir plan d'un autre endroit.
+{clr}{wait}{end}
+
+@53
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Hein ? Parc Aoba ? Non merci.
+{ind}Un parc, ça a rien de rare, non ?
+{clr}{wait}{end}
+
+@54
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Bah, juste là-bas...
+{ind}Plan de là-bas... moi pas besoin.
+{clr}{wait}{end}
+
+@55
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Hein, sanctuaire ? Pas intéressé~
+{ind}Plan de là-bas... moi pas besoin.
+{clr}{wait}{end}
+
+@56
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}Château de Sumaru ? N-Non merci.
+{ind}Fâcher le seigneur, c'est hara-kiri, non ?
+{clr}{wait}{end}
+
+@57
+{name:11}Salam Ladeen{name:1}
+{ind}...Moi lassé de l'argent. Pas intéressé.
+{ind}Maintenant, seul plaisir : collection de plans.
+{ind}Demoiselle, toi aller où, maintenant ?
+{clr}{wait}{end}
+
+@58
+{name:11}Salam Ladeen{name:1}
+{ind}...{1205}{000a}...{1205}{000a}...{1205}{0001}Hmm, endroit moi pas connaître.
+{ind}Endroit rare ! Toi pas l'explorer pour moi ?
+{ind}Demoiselle, fais-moi le plan de là-bas !
+{clr}{wait}{end}
+
+@59
+{name:11}Salam Ladeen{name:1}
+{ind}Demoiselle, toi aller où, maintenant ?
+{ind}...{1205}{000a}...{1205}{000a}...{1205}{0001}Hmm, encore inconnu de moi.
+{ind}Demoiselle, fais-moi le plan de là-bas !
+{clr}{wait}{end}
+
+@60
+{name:11}Salam Ladeen{name:1}
+{ind}Toi faire le plan pour moi ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@61
+{name:11}Salam Ladeen{name:1}
+{ind}Bon ! Toi faire le plan pour moi !
+{ind}Moi compter vraiment sur toi, demoiselle.
+{ind}Alors moi donner ce plan vierge.
+{clr}{wait}{end}
+
+@62
+{name:11}Salam Ladeen{name:1}
+{ind}Toi marcher, marcher, et finir le plan.
+{ind}Si bien fait, moi l'échanger contre
+{ind}mes précieuses cartes.
+{clr}{wait}{end}
+
+@63
+{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@64
+{name:9}Maya obtient {1235}{fffe} et
+{1235}{fffd}.{name:1}
+{clr}{wait}{end}
+
+@65
+{name:11}Salam Ladeen{name:1}
+{ind}...Bon... toi pas faire le plan pour moi.
+{ind}Si bien fait, moi échanger contre cartes rares.
+{ind}Très dommaaage, demoiselle.
+{clr}{wait}{end}
+
+@66
+{name:11}Salam Ladeen{name:1}
+{ind}Ooh, toi apporter plan rare !
+{ind}Maintenant, seul plaisir : collection de plans.
+{ind}Voyons voir......
+{clr}{wait}{end}
+
+@67
+{name:11}Salam Ladeen{name:1}
+{ind}Plan rare, oui... mais... pas fini ?
+{ind}Moi pas pouvoir l'échanger contre cartes.
+{ind}...Toi le finir, s'il te plaît !
+{clr}{wait}{end}
+
+@68
+{name:11}Salam Ladeen{name:1}
+{ind}Plan rare, oui... mais pas fini...
+{ind}Moi pas pouvoir l'échanger contre cartes.
+{ind}...Mais ce plan, moi le garder !
+{clr}{wait}{end}
+
+@69
+{name:11}Salam Ladeen{name:1}
+{ind}Ça, c'est vraiment plan rare !
+{ind}Moi l'échanger contre cartes, oh oui !!
+{clr}{wait}{end}
+
+@70
+{name:11}Salam Ladeen{name:1}
+{ind}Bon ! Toi faire le plan pour moi !
+{ind}Alors moi donner ce plan vier......
+{ind}Quoi !? Toi déjà allée là-bas ?
+{clr}{wait}{end}
+
+@71
+{name:11}Salam Ladeen{name:1}
+{ind}Voyons voir......
+{ind}Ça, c'est vraiment plan rare !
+{ind}Moi l'échanger contre cartes, oh oui !!
+{clr}{wait}{end}
+
+@72
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes FINAL.{name:1}
+{1107}{clr}{wait}{end}
+
+@73
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes TAROT SPECIAL.{name:1}
+{1107}{clr}{wait}{end}
+
+@74
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : compétences 2.{name:1}
+{1107}{clr}{wait}{end}
+
+@75
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : compétences.{name:1}
+{1107}{clr}{wait}{end}
+
+@76
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : booster.{name:1}
+{1107}{clr}{wait}{end}
+
+@77
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes 2.{name:1}
+{1107}{clr}{wait}{end}
+
+@78
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes.{name:1}
+{1107}{clr}{wait}{end}
+
+@79
+{name:9}En récompense du plan, Maya obtient
+le Set Salam : cartes.{name:1}
+{1107}{clr}{wait}{end}
+
+@80
+{name:11}Salam Ladeen{name:1}
+{ind}Autre chose ?
+{ind}Dis-moi tout, hein.
+{clr}{wait}{end}
+
+@81
+{name:11}Salam Ladeen{name:1}
+{ind}Reviens, jolie demoiselle.
+{ind}Mais moi, c'est secret, d'accord ?
+{ind}Moi beaucoup d'ennemis dans la pègre... Ha ha ha.
+{clr}{wait}{end}
+
+@82
+{name:11}Salam Ladeen{name:1}
+{ind}Ville qui vole, c'est permis ? Dieu d'accord ?
+{ind}Non ! Moi pas pouvoir rester ici !
+{ind}...Mais en bas, encore plus dangereux......
+{clr}{wait}{end}
+
+@83
+{name:11}Salam Ladeen{name:1}
+{ind}Dragon... Une créature comme ça existe...
+{ind}Sur Terre, encore plein de mystères !
+{ind}Moi trouver peut-être nouveau passe-temps.
+{clr}{wait}{end}
+
+@84
+{name:11}Sœur Satomi 5{name:1}
+{ind}Oui oui, bienvenue !!
+{ind}Aujourd'hui encore, on conquiert le pays !
+{ind}Alors, qu'est-ce qu'il vous faut ?
+{clr}{wait}{end}
+
+@85
+{name:11}Sœur Satomi 5{name:1}
+{ind}Oui oui, bienvenue !!
+{ind}C'est votre première fois ? Ouhyohyohyo !!
+{ind}Je vous fais un prix, alors achetez beaucoup !
+{clr}{wait}{end}
+
+@86
+{name:11}Sœur Satomi 5{name:1}
+{ind}Bienven... Oh !!
+{ind}Merci de votre fidélité ! Ouhyohyohyo !!
+{ind}Je vous fais un prix, alors achetez beaucoup !
+{clr}{wait}{end}
+
+@87
+{name:11}Sœur Satomi 5{name:1}
+{ind}Je vous fais un prix, alors achetez beaucoup !
+{1208}{0006}Acheter
+Vendre
+Parler à la 5e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@88
+{name:11}Sœur Satomi 5{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@89
+{name:11}Sœur Satomi 5{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@90
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo !!{1205}{000a}
+{ind}Oui oui.
+{ind}Vous désirez autre chose ?
+{1208}{0006}Acheter
+Vendre
+Parler à la 5e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@91
+{name:11}Sœur Satomi 5{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@92
+{name:11}Sœur Satomi 5{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@93
+{name:11}Sœur Satomi 5{name:1}
+{ind}Les conférences de purification ont un succès fou~
+{ind}Franchement, qu'est-ce qu'une star peut y faire !
+{ind}...Qu'elle me laisse des clients... Snif !
+{clr}{wait}{end}
+
+@94
+{name:11}Sœur Satomi 5{name:1}
+{ind}Le Nouvel Ordre... j'aimerais bien m'en rapprocher !
+{ind}Enfin, s'il devient mécène de Satomi Tadashi,
+{ind}n'importe qui fera l'affaire ! Ouhyohyo !!
+{clr}{wait}{end}
+
+@95
+{name:11}Sœur Satomi 5{name:1}
+{ind}Snif, à quoi ça sert, une ville qui vole !{1205}{000f}
+{ind}Et en plus, c'est la fin du monde, hein ?{1205}{000f}
+{ind}Et notre rêve de conquérir le pays, alors !
+{clr}{wait}{end}
+
+@96
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo !!
+{ind}On dirait que le monde ne va pas finir,
+{ind}mais qu'est-ce qui se passe, au juste !
+{clr}{wait}{end}
+
+@97
+{name:11}Sœur Satomi 5{name:1}
+{ind}Mais comme ça, la conquête du pays, c'est fichu !
+{ind}Snif !
+{clr}{wait}{end}
+
+@98
+{name:11}Sœur Satomi 5{name:1}
+{ind}Satomi Tadashi est ouvert toute l'année !
+{ind}Revenez nous voir~ !
+{ind}Ouhyohyohyohyo !!
+{clr}{wait}{end}
+
+@99
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@100
+Rumeur du cartographe : fixée
+Bit On !!
+{clr}{wait}{end}
+
+@101
+Commande du cartographe acceptée
+Bit On !!
+{clr}{wait}{end}
+
+@102
+Commande du cartographe acceptée
+Bit Off !!
+Bit Off !!
+{clr}{wait}{end}
+
+@103
+MBIT{ind}AIS{ind}67
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@104
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@105
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@106
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@107
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@108
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@109
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@110
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@111
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@112
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@113
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 5{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@114
+{name:11}Sœur Satomi 5{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@115
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@116
+{name:11}Sœur Satomi 5{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

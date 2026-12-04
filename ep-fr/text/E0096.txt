@@ -1,0 +1,123 @@
+# E0096 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Alors quoi...
+{ind}Les déjà-vu d'Amano, c'étaient tous
+{ind}des souvenirs d'un autre monde... ?
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}Amano et Tatsuya Sudô viendraient
+{ind}du même monde que toi !?
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Ce n'est... pas exact...
+{ind}Sudô était un pur habitant « de ce côté-ci »...
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}{1121}{name:1}
+{ind}« Lui » lui a révélé l'existence de « l'autre côté »,
+{ind}et s'est servi de lui à sa guise...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Alors c'est quoi, l'histoire !?
+{ind}Maya non plus, elle vient pas
+{ind}de ce monde-là, si ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Pourquoi Maya serait la seule à avoir
+{ind}des souvenirs de « l'autre côté » ?
+{ind}Nous, on n'en a pas !?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Il y a plusieurs raisons...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Vraiment, mieux vaut ne pas en savoir plus...
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Idiot... !
+{ind}Je ne vais pas m'arrêter là !
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}{1121}{name:1}
+{ind}Ça pourrait devenir irréparable !
+{1107}{clr}{wait}{end}
+
+@10
+{ind}Ça pourrait devenir irréparable !
+{1208}{0002}{1121}-kun... j'ai le droit de savoir.
+{1121}-kun... ne souffre pas seul...
+{1109}{wait}{end}
+
+@11
+{name:11}{1121}{name:1}
+{ind}D'accord...
+{ind}Ce sera plus simple de vous montrer...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}{1121}{name:1}
+{ind}.........
+{1107}{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}« Lui »... ?
+{ind}Mais de qui s'agit-il...
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Le Chaos rampant...
+{ind}L'archétype qui est en nous aurait une volonté
+{ind}et interviendrait dans le monde réel... absurde... !
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Même dans l'autre monde, il y avait un Joker...
+{ind}Qu'est-ce qui s'est passé... de « l'autre côté » ?
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}De « l'autre côté », c'était le gamin, ce Jun,
+{ind}le Joker...
+{ind}J'en reviens pas...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Dis... Maya, c'est bien Maya, hein !?
+{ind}On est ensemble depuis le lycée, non !?
+{1107}{clr}{wait}{end}
+
+@18
+{name:11}Nanjô{name:1}
+{ind}Comme Sonomura... serait-ce possible...
+{ind}J'aimerais croire que c'est impossible, mais...
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Elly{name:1}
+{ind}Comme Maki... ?
+{ind}Non... ce n'est pas possible...
+{1107}{clr}{wait}{end}

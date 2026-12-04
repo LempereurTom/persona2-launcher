@@ -1,0 +1,606 @@
+# M0016 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Au fait, cette Anna, elle sait pas
+{ind}que c'est {1121} qui l'a sauvée,
+{ind}si ?
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Baofu, on sait jamais ce qu'il a en tête, hein.
+{ind}Avec ses lunettes rondes, on lit rien sur lui.
+{ind}Mais je crois pas que ce soit un sale type...
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ah, au fait.
+{ind}J'ai vu ton rédac' chef au bar, Ma-ya.
+{ind}Vous vous entendez pas du tout, vous deux.
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Une vente d'accessoires dans la rue...
+{ind}J'espère qu'elle a été déclarée ?
+{ind}Sinon, je la ferai démonter aussitôt.
+{clr}{wait}{end}
+
+@5
+{name:11}Katsuya{name:1}
+{ind}Le Zodiac, c'est ce club qu'on dit
+{ind}être un repaire de la mafia, ces temps-ci.
+{ind}Je comptais enquêter tôt ou tard...
+{clr}{wait}{end}
+
+@6
+{name:11}Katsuya{name:1}
+{ind}Juste avant de nous rejoindre, Baofu
+{ind}a invoqué son sens de l'honneur...
+{ind}Peut-on encore lui faire confiance ?
+{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}D'après Mlle Serizawa,
+{ind}ton rédacteur en chef ne t'aime pas beaucoup.
+{ind}Enfin, je ne suis pas mieux placé...
+{clr}{wait}{end}
+
+@8
+{name:11}Baofu{name:1}
+{ind}Un accessoire, c'est comme un vin vieilli :
+{ind}on y voit tout le soin de celui qui l'a fait.
+{ind}Le look seul, ça suffit pas.
+{clr}{wait}{end}
+
+@9
+{name:11}Baofu{name:1}
+{ind}Ce qui arrive à cette gamine, Noriko,
+{ind}c'est pas mon problème, mais...
+{ind}si ça nous révèle leur but, tant mieux.
+{clr}{wait}{end}
+
+@10
+{name:11}Baofu{name:1}
+{ind}Désolé, mais à l'avenir aussi,
+{ind}je ferai les choses à ma façon.
+{ind}Ménager les gens, j'ai jamais su.
+{clr}{wait}{end}
+
+@11
+{name:11}Baofu{name:1}
+{ind}Les étals de rue, avant, on y vendait
+{ind}des photos, des dessins, de tout...
+{ind}Maintenant, c'est partout pareil, aucune personnalité.
+{clr}{wait}{end}
+
+@12
+{name:11}Nanjo{name:1}
+{ind}Hmm...
+{ind}Aucun accessoire marqué « 1 » ?
+{ind}S'il y en avait eu, je l'aurais acheté...
+{clr}{wait}{end}
+
+@13
+{name:11}Elly{name:1}
+{ind}Les accessories d'ici ont tous
+{ind}un design bien criard.
+{ind}Un peu plus cute ne ferait pas de mal.
+{clr}{wait}{end}
+
+@14
+{name:11}Makimura{name:1}
+{ind}Au fait, j'offrais souvent les accessoires
+{ind}d'ici à Ulala.
+{ind}C'était pas cher... euh, non, rien...
+{clr}{wait}{end}
+
+@15
+{name:11}Tony{name:1}
+{ind}Ciao, ciao.
+{ind}Bienvenouto, cliente.
+
+{clr}{wait}{end}
+
+@16
+{name:11}Tony{name:1}
+{ind}Ma, ma, ma ? Mon cœur, il bat bizarrement.
+{ind}Tou es mon destin ? Faits l'oun pour l'autre !!
+{ind}Hmm, je vais te faire oun petit cadeau~
+{clr}{wait}{end}
+
+@17
+{name:11}Tony{name:1}
+{ind}Hé, moi, je souis passeur pour la mafia sicilienne.
+{ind}Au fait, c'est quoi, la mafia sicilienne... ?
+{ind}Je sais pas trop, ma c'est ce que je souis.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Passeur, alors je peux tout faire, il paraît.
+{ind}Là, je vends des objets très rares... je crois.
+{ind}...Tou achètes ?
+{clr}{wait}{end}
+
+@18
+{name:11}Tony{name:1}
+{ind}Hé, moi, je souis passeur pour la mafia sicilienne.
+{ind}Au fait, c'est quoi, la mafia sicilienne... ?
+{ind}Je sais pas trop, ma c'est ce que je souis.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Passeur, alors je peux tout faire, il paraît.
+{ind}Là, je vends des objets très rares... je crois.
+{ind}...Tou achètes ?
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Hmm, pour toi, je fais oun gros cadeau.
+{ind}Parce qu'on est faits l'oun pour l'autre, non ?
+{ind}Cadeau, cadeau !
+{clr}{wait}{end}
+
+@19
+{name:11}Tony{name:1}
+{ind}Hé, moi, je souis passeur pour la mafia sicilienne.
+{ind}Au fait, c'est quoi, la mafia sicilienne... ?
+{ind}Je sais pas trop, ma c'est ce que je souis.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Passeur, alors je peux tout faire, il paraît.
+{ind}Là, je vends des accessoires spéciaux... je crois.
+{ind}...Tou achètes ?
+{clr}{wait}{end}
+
+@20
+{name:11}Tony{name:1}
+{ind}Hé, moi, je souis passeur pour la mafia sicilienne.
+{ind}Au fait, c'est quoi, la mafia sicilienne... ?
+{ind}Je sais pas trop, ma c'est ce que je souis.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Passeur, alors je peux tout faire, il paraît.
+{ind}Là, je vends des accessoires spéciaux... je crois.
+{ind}...Tou achètes ?
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Hmm, pour toi, je fais oun gros cadeau.
+{ind}Parce qu'on est faits l'oun pour l'autre, non ?
+{ind}Cadeau, cadeau !
+{clr}{wait}{end}
+
+@21
+{name:11}Tony{name:1}
+{ind}Ciao, ciao, bienvenouto, cliente.
+{ind}Moi, je souis oun honnête étudiant étranger. Je vends
+{ind}mes accessoires pour vivre. Courageux, hein.
+{clr}{wait}{end}
+
+@22
+{name:11}Tony{name:1}
+{ind}Ciao, ciao, bienvenouto, cliente.
+{ind}Moi, je souis oun honnête étudiant étranger.
+{ind}Je vends mes accessoires pour vivre.{clr}{wait}{name:11}Tony{name:1}
+{ind}Alors je te fais oun prix !
+{ind}Parce que tou n'es pas oune étrangère pour moi.
+{ind}On est faits l'oun pour l'autre... Felice !{clr}{wait}{end}
+
+@23
+{name:11}Tony{name:1}
+{ind}Tou achètes quelque chose ?
+{1208}{0006}{1429}{0001}{0000}{0000}Acheter des accessoires
+{1428}{0001}{0000}{0000}Acheter des objets spéciaux
+Vendre
+Parler à Tony
+Rien
+Sortir
+{1109}{wait}{end}
+
+@24
+{name:11}Tony{name:1}
+{ind}Qu'est-ce que tou me vends ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@25
+{name:11}Tony{name:1}
+{ind}De quoi tou veux parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@26
+{name:11}Tony{name:1}
+{ind}Alors, autre chose ?
+{ind}Dis-moi tout...
+{1208}{0006}{1429}{0001}{0000}{0000}Acheter des accessoires
+{1428}{0001}{0000}{0000}Acheter des objets spéciaux
+Vendre
+Parler à Tony
+Rien
+Sortir
+{1109}{wait}{end}
+
+@27
+{name:11}Tony{name:1}
+{ind}Qu'est-ce que tou me vends ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@28
+{name:11}Tony{name:1}
+{ind}De quoi tou veux parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@29
+{name:11}Tony{name:1}
+{ind}Cliente, tou connais le club Zodiac ?
+{ind}Il paraît que c'est le repaire de la mafia taïwanaise.
+{ind}Alors très dangereux, fais attention.
+{clr}{wait}{end}
+
+@30
+{name:11}Tony{name:1}
+{ind}Que des articles de première qualité !
+{ind}Achète tranquille, cliente !
+{clr}{wait}{end}
+
+@31
+{name:11}Tony{name:1}
+{ind}Grazie, cliente.
+{ind}Reviens, cliente.
+{ind}Moi, je souis toujours là~ !
+{clr}{wait}{end}
+
+@32
+{name:11}Loulou{name:1}
+{ind}C'est pour ça qu'on s'est enfuis tous les deux !
+{ind}Ça va aller. Mes parents et ceux
+{ind}de Pupuce finiront par comprendre.
+{clr}{wait}{end}
+
+@33
+{name:11}Pupuce{name:1}
+{ind}Oui... ça va aller, hein...
+{ind}......Mmh...
+{1107}{clr}{wait}{end}
+
+@34
+{name:11}Loulou{name:1}
+{ind}Euh... qu'est-ce qu'il y a ?
+{ind}Depuis tout à l'heure...
+{clr}{wait}{end}
+
+@35
+{name:11}Pupuce{name:1}
+{ind}Vous nous voulez...
+{ind}quelque chose ?
+{1107}{clr}{wait}{end}
+
+@36
+{ind}Qu'est-ce que vous voulez ?
+{1208}{0003}Deviner les noms
+Parler
+Rien
+{1109}{wait}{end}
+
+@37
+SHOICHI SHIMIZU
+SHIZUE TANAKA
+{end}
+
+@38
+{name:11}Loulou{name:1}
+{ind}C'est... qui ?
+{ind}On ne connaît personne de ce nom.
+{ind}Vous pouvez demander ailleurs ?
+{clr}{wait}{end}
+
+@39
+{name:11}Shoichi Shimizu{name:1}
+{ind}Hein !?
+{ind}Comment vous connaissez mon nom !?
+{ind}Al... alors, le nom de Pupuce aussi ?
+{clr}{wait}{end}
+
+@40
+SHIZUE TANAKA
+{end}
+
+@41
+{name:11}Pupuce{name:1}
+{ind}...Euh...
+{ind}Je... ne m'appelle pas comme ça...
+{ind}Vous vous trompez de personne...
+{1107}{clr}{wait}{end}
+
+@42
+{name:11}Shoichi Shimizu{name:1}
+{ind}Non... Même le nom de Pupuce...
+{ind}J-Je vois, ce sont mes parents qui vous envoient !
+{ind}Vous voulez nous ramener à la maison !
+{clr}{wait}{end}
+
+@43
+{name:11}Loulou{name:1}
+{ind}Hein !?
+{ind}Comment vous connaissez le nom de Pupuce...
+{ind}Vous connaissez aussi le mien, peut-être...
+{clr}{wait}{end}
+
+@44
+SHOICHI SHIMIZU
+{end}
+
+@45
+{name:11}Loulou{name:1}
+{ind}Hein ? Non...
+{ind}Je ne m'appelle pas comme ça.
+{ind}Vous ne vous trompez pas de personne ?
+{clr}{wait}{end}
+
+@46
+{name:11}Pupuce{name:1}
+{ind}Non... Même le nom de Loulou...
+{ind}C-Ce serait... nos mères qui vous envoient ?
+{ind}Vous venez nous ramener à la maison ?
+{clr}{wait}{end}
+
+@47
+{name:11}Shoichi Shimizu{name:1}
+{ind}A-Ah bon...
+{ind}On a signalé notre disparition...
+{clr}{wait}{end}
+
+@48
+{name:11}Shizue Tanaka{name:1}
+{ind}...D'accord.
+{ind}Je vais au moins... prévenir
+{ind}chez moi...
+{1107}{clr}{wait}{end}
+
+@49
+{name:11}Shoichi Shimizu{name:1}
+{ind}Je préviendrai aussi Mme Shiraishi.
+{ind}...On vous a causé du souci, on dirait.
+{ind}Merci d'avoir pris cette peine.
+{clr}{wait}{end}
+
+@50
+{name:11}Loulou{name:1}
+{ind}Si vous ne voulez rien de spécial,
+{ind}vous pouvez nous laisser tranquilles ?
+{ind}On veut être seuls, tous les deux.
+{clr}{wait}{end}
+
+@51
+{name:11}Pupuce{name:1}
+{ind}Euh...
+{ind}Désolée...
+{ind}...Mmh...
+{1107}{clr}{wait}{end}
+
+@52
+{name:11}Loulou{name:1}
+{end}
+
+@53
+{name:11}Shoichi Shimizu{name:1}
+{end}
+
+@54
+{ind}Je l'ai entendu dire aussi, ce Tony,
+{ind}en fait, c'est un passeur de la mafia sicilienne,
+{ind}il vendrait des objets bizarres en douce.
+{clr}{wait}{end}
+
+@55
+{name:11}Pupuce{name:1}
+{end}
+
+@56
+{name:11}Shizue Tanaka{name:1}
+{end}
+
+@57
+{ind}Ah bon...
+{ind}......Mmh......
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Loulou{name:1}
+{end}
+
+@59
+{name:11}Shoichi Shimizu{name:1}
+{end}
+
+@60
+{ind}Je l'ai entendu dire aussi, ce Tony,
+{ind}en fait, c'est un passeur de la mafia sicilienne,
+{ind}il vendrait des accessoires de combat en douce.
+{clr}{wait}{end}
+
+@61
+{name:11}Pupuce{name:1}
+{end}
+
+@62
+{name:11}Shizue Tanaka{name:1}
+{end}
+
+@63
+{ind}Ah bon...
+{ind}......Mmh......
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Loulou{name:1}
+{end}
+
+@65
+{name:11}Shoichi Shimizu{name:1}
+{end}
+
+@66
+{ind}J'ai enfin réussi à l'inviter à sortir.
+{ind}Elle est assez timide, alors
+{ind}ça a été dur d'avoir un oui.{clr}{wait}{end}
+
+@67
+{name:11}Loulou{name:1}
+{end}
+
+@68
+{name:11}Shoichi Shimizu{name:1}
+{end}
+
+@69
+{ind}Mais maintenant, on a des surnoms.
+{ind}Elle, c'est Pupuce, et moi, Loulou.
+{ind}Mignon, non ? C'est elle qui les a trouvés.{clr}{wait}{end}
+
+@70
+{name:11}Pupuce{name:1}
+{end}
+
+@71
+{name:11}Shizue Tanaka{name:1}
+{end}
+
+@72
+{ind}...Euh... je...
+{ind}suis en plein premier rendez-vous...
+{ind}......Mmh...... j'ai honte.
+{1107}{clr}{wait}{end}
+
+@73
+{name:11}Loulou{name:1}
+{end}
+
+@74
+{name:11}Shoichi Shimizu{name:1}
+{end}
+
+@75
+{ind}L'an prochain, on ira à la fête de Seven Sisters.
+{ind}C'est plus marrant que celle de Kasugayama.
+{ind}Hein ? D'accord ?
+{clr}{wait}{end}
+
+@76
+{name:11}Pupuce{name:1}
+{end}
+
+@77
+{name:11}Shizue Tanaka{name:1}
+{end}
+
+@78
+{ind}...Oui... d'accord...
+{ind}...Mmh...
+{1107}{clr}{wait}{end}
+
+@79
+{name:11}Loulou{name:1}
+{end}
+
+@80
+{name:11}Shoichi Shimizu{name:1}
+{end}
+
+@81
+{ind}Si on va pas à la conférence,
+{ind}on va devenir le Joker tous les deux !
+{ind}Je veux pas de ça. Allons-y ensemble !
+{clr}{wait}{end}
+
+@82
+{name:11}Pupuce{name:1}
+{end}
+
+@83
+{name:11}Shizue Tanaka{name:1}
+{end}
+
+@84
+{ind}...Oui... d'accord...
+{ind}...Mmh...
+{1107}{clr}{wait}{end}
+
+@85
+{name:11}Tony{name:1}
+{ind}Bon, je t'explique les achats.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}D'abord, acheter. Tou commences
+{ind}par choisir « Acheter des accessoires ».
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Ma tout le monde peut pas porter tout,
+{ind}capito ?
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Ensuite, vendre. Choisis « Vendre », puis
+{ind}le type d'objet. Après, tou choisis
+{ind}ce que tou veux me vendre.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Je rachète à la moitié du prix d'achat environ.
+{ind}Et tou peux pas vendre ce que tou portes,
+{ind}ni les trucs trop spéciaux.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Voilà, c'est tout.
+{clr}{wait}{end}
+
+@86
+{name:11}Tony{name:1}
+{ind}Bon, je t'explique les achats.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}D'abord, acheter. Tou commences
+{ind}par choisir « Acheter des objets spéciaux »,
+{ind}et après, tou choisis quoi acheter.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Ensuite, vendre. Choisis « Vendre », puis
+{ind}le type d'objet. Après, tou choisis
+{ind}ce que tou veux me vendre.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Je rachète à la moitié du prix d'achat environ.
+{ind}Et tou peux pas vendre ce que tou portes,
+{ind}ni les trucs trop spéciaux.
+{clr}{wait}{name:11}Tony{name:1}
+{ind}Voilà, c'est tout.
+{clr}{wait}{end}
+
+@87
+{name:11}Tony{name:1}
+{ind}Hmm ? Je peux rien te racheter,
+{ind}on dirait ?{clr}{wait}{end}
+
+@88
+{name:11}Tony{name:1}
+{ind}Ça fait \{120e}{0000}. Ça te va, hein ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@89
+{name:11}Tony{name:1}
+{ind}Ça fait \{120e}{0000}. Ça te va, hein ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

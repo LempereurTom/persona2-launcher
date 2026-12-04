@@ -1,0 +1,560 @@
+# M001D - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Tiens ?
+{ind}Des bonbons qui font pas grossir...
+{end}
+
+@2
+{ind}Plutôt caloriques pour ça, hein... ceux-là.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Haa... Ma-ya, ça, tu t'en fiches, hein.
+{ind}Comment tu restes mince en mangeant autant ?
+{ind}Un estomac relié à une autre dimension...
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Aïe aïe aïe...
+{ind}J'ai mal à l'estomac...
+{ind}Un médicament... un médicament...
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Tout à l'heure, {1121} m'a conseillé
+{ind}un super produit minceur.
+{ind}Il paraît qu'un de ses amis s'y connaît !
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}N'empêche,
+{ind}le monstre qu'on a vu dans la Torifune...
+{ind}il était trop dégoûtant...
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}Ma-ya, ça va pour les objets ?
+{ind}Achetons-en plus que d'habitude.
+{ind}On sait pas ce qui nous attend là-dedans...
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Mlle Serizawa m'a parlé
+{ind}d'un « estomac relié à une autre dimension »...
+{ind}Ça veut dire quoi ? Tu avales des sabres ?
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Le stress de Mlle Serizawa lui est monté à l'estomac.
+{ind}Enfin, la situation ne fait qu'empirer...
+{ind}Je la comprends un peu...
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}À vrai dire,
+{ind}je ne connais pas bien les amis de {1121}...
+{ind}Il semblait connaître cette Anna, cela dit...
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Je vois...
+{ind}Des inconnus de « ce côté-ci » peuvent être
+{ind}amis intimes de « l'autre côté »...
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Le monstre combattu dans la Torifune...
+{ind}Il guérissait aussitôt de toutes ses blessures.
+{ind}Il doit sûrement... être encore en vie...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}L'ombre immense dont parlait Kandori,
+{ind}c'était donc lui...
+{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}C'est vrai qu'en buvant du lait,
+{ind}on est moins vite saoul ?
+{ind}Non... j'ai jamais essayé...
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}J'ai fait une promesse à Yung Pao...
+{ind}Tatsuzô, je le liquiderai de mes propres mains.
+{ind}...Moi, je tiens toujours mes promesses.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}À bien le regarder,
+{ind}le gamin ressemble un peu à {tatsuya}.
+{ind}Quoi qu'on dise, ils sont frères...
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}Voilà ce que deviennent
+{ind}des cadres qui se sont tant dévoués...
+{ind}Il est écœurant, ce Nouvel Ordre.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Si tout suit le scénario de ce type,
+{ind}depuis quand il a commencé, ce scénario ?
+{ind}L'avoir perdue... c'était aussi son scénario !?
+{clr}{wait}{end}
+
+@19
+{name:11}Nanjo{name:1}
+{ind}Mieux vaut acheter beaucoup de remèdes.
+{ind}Si on en manque en chemin,
+{ind}on fera une proie idéale pour Trish...
+{clr}{wait}{end}
+
+@20
+{name:11}Nanjo{name:1}
+{ind}N'y aurait-il pas un CD de la musique d'ici ?
+{end}
+
+@21
+{ind}...N-Non,
+{ind}ce n'est pas que je le veuille...
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}Où {1120} a-t-il acquis de telles techniques...
+{ind}Il maîtrise aussi parfaitement sa Persona...
+{ind}Sans grande expérience, impossible d'en arriver là.
+{clr}{wait}{end}
+
+@23
+{name:11}Elly{name:1}
+{ind}Achetons beaucoup de remèdes.
+{ind}Trish doit nous attendre de pied ferme...
+{clr}{wait}{end}
+
+@24
+{name:11}Elly{name:1}
+{ind}N'y aurait-il pas un CD de la musique d'ici...
+{ind}J'en ferais un present à Kei.
+{ind}Hi hi hi.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Depuis quand {1121}
+{ind}sait-il se servir d'une PERSONA...
+{ind}Il semble très entraîné...
+{clr}{wait}{end}
+
+@26
+{name:11}{1121}{name:1}
+{ind}Des bonbons qui font pas grossir... hein.
+{ind}Elle en voulait, elle.
+{clr}{wait}{end}
+
+@27
+{name:11}{1121}{name:1}
+{ind}Normalement,
+{ind}je n'ai pas le droit d'être ici.
+{ind}Je le sais bien...
+{clr}{wait}{end}
+
+@28
+{name:11}{1121}{name:1}
+{ind}Ce monstre aussi... était humain, à l'origine...
+{ind}Une seule personne peut faire
+{ind}une chose pareille.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Peut-être...
+{ind}non, son scénario a sûrement commencé
+{ind}avant même notre naissance...
+{clr}{wait}{end}
+
+@30
+{name:11}Pleurnichard{name:1}
+{ind}Elle est bizarre, ma copine...
+{ind}Quand je lui parle, elle dit seulement...
+{ind}« Let's positive thinking ! »
+{clr}{wait}{name:11}Pleurnichard{name:1}
+{ind}Ça veut dire que je dois l'oublier ?
+{ind}Ouiiin !! C'est pas vrai... !
+{clr}{wait}{end}
+
+@31
+{name:11}Pleurnichard{name:1}
+{ind}Oh là là... qu'est-ce que je fais... ?
+{ind}Si je vais pas à la conférence de purification,
+{ind}je pourrai pas monter dans la Torifune...
+{clr}{wait}{name:11}Pleurnichard{name:1}
+{ind}Mais si j'y vais, on me lave le cerveau,
+{ind}c'est ça ? Je veux pas de ça...
+{ind}Qu'est-ce que je dois faire !! ...Ouiiin !!
+{clr}{wait}{end}
+
+@32
+{name:11}Pleurnichard{name:1}
+{ind}Ces séismes...
+{ind}ça annonce que la Torifune va partir, alors...
+{ind}Alors le monde va vraiment... Ouiiin !!
+{clr}{wait}{end}
+
+@33
+{name:11}Pleurnichard{name:1}
+{ind}Hmph ! Je vais pas pleurer éternellement !
+{ind}Avec la ville dans cet état, faut assumer !
+{ind}Qu'ils viennent, je les attends de pied ferme !!
+{clr}{wait}{end}
+
+@34
+{name:11}Petite observatrice{name:1}
+{ind}Le tant du tant... à l'école, on doit faire
+{ind}un journal d'observation pour les devoirs,
+{ind}alors je l'écris... Point.
+{clr}{wait}{end}
+
+@35
+{name:11}Petite observatrice{name:1}
+{ind}Une drôle de dame m'a parlé,
+{ind}alors j'ai dit bonjour... Point.
+{end}
+
+@36
+{ind}Vous voulez quoi ?
+{clr}{wait}{end}
+
+@37
+{ind}Vous voulez quoi... Point.
+{1208}{0003}Deviner le nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@38
+KEIKO YOKOYAMA
+{end}
+
+@39
+{name:11}Petite observatrice{name:1}
+{ind}La dame inconnue
+{ind}m'a prise pour quelqu'un d'autre.
+{ind}Elle a l'air un peu gourde... Point.
+{clr}{wait}{end}
+
+@40
+{name:11}Petite observatrice{name:1}
+{ind}La drôle de dame
+{ind}connaissait mon nom, je sais pas pourquoi.
+{ind}Ça fait un peu peur... Point.
+{clr}{wait}{end}
+
+@41
+{name:11}Keiko Yokoyama{name:1}
+{ind}Hein ?
+{ind}Maman cherche Kei-chan ?
+{ind}Oui, d'accord. Je vais téléphoner à la maison.
+{clr}{wait}{end}
+
+@42
+{name:11}Keiko Yokoyama{name:1}
+{ind}La dame bizarre
+{ind}me cherchait, on dirait.
+{ind}Heureusement qu'elle m'a trouvée... Point.
+{clr}{wait}{end}
+
+@43
+{name:11}Petite observatrice{name:1}
+{ind}La maîtresse a dit qu'il faut pas
+{ind}parler aux inconnus,
+{ind}alors j'ai fait comme si de rien... Point.
+{clr}{wait}{end}
+
+@44
+{name:11}Petite observatrice{name:1}
+{end}
+
+@45
+{name:11}Keiko Yokoyama{name:1}
+{end}
+
+@46
+{ind}Le tant du tant... le monsieur pleure sans arrêt.
+{ind}Sa copine lui a dit « Let's quelque chose ».
+{ind}C'est très pitoyable... Point.
+{clr}{wait}{end}
+
+@47
+{name:11}Petite observatrice{name:1}
+{end}
+
+@48
+{name:11}Keiko Yokoyama{name:1}
+{end}
+
+@49
+{ind}Le tant du tant... la dame du magasin monte
+{ind}le volume de la musique chaque fois
+{ind}qu'un client arrive. Pourquoi... Point.
+{clr}{wait}{end}
+
+@50
+{name:11}Petite observatrice{name:1}
+{end}
+
+@51
+{name:11}Keiko Yokoyama{name:1}
+{end}
+
+@52
+{ind}Le tant du tant... ce monsieur pleure toute sa vie.
+{ind}Pleurer, ça change pas le monde, pourtant...
+{ind}C'est vraiment... pitoyable... Point.
+{clr}{wait}{end}
+
+@53
+{name:11}Petite observatrice{name:1}
+{end}
+
+@54
+{name:11}Keiko Yokoyama{name:1}
+{end}
+
+@55
+{ind}Le tant du tant... il y a déjà eu 8 séismes.
+{ind}C'est l'effet de la Torifune, comme dit la rumeur ?
+{ind}C'est moi qui ai envie de pleurer... Point.
+{clr}{wait}{end}
+
+@56
+{name:11}Petite observatrice{name:1}
+{end}
+
+@57
+{name:11}Keiko Yokoyama{name:1}
+{end}
+
+@58
+{ind}Le tant du tant... le pleurnichard s'est ressaisi.
+{ind}Il est un peu en colère, aussi.
+{ind}Est-ce que c'est bien comme ça ?... Point.
+{clr}{wait}{end}
+
+@59
+{name:11}Sœur Satomi 7{name:1}
+{ind}Ouhyohyohyo !
+{ind}Je vais vous expliquer les achats.
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}D'abord, acheter.
+{ind}Si vous choisissez « Acheter », vous
+{ind}pouvez choisir parmi nos consommables.
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Ah, et le nombre d'exemplaires d'un même
+{ind}objet que vous pouvez porter est limité.
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Ensuite, vendre.
+{ind}Choisissez d'abord « Vendre », puis
+{ind}le type d'objet à vendre.
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Choisissez ensuite l'objet. On le reprend
+{ind}à environ la moitié de son prix. Impossible
+{ind}de vendre ce que vous avez équipé,
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}et certains objets spéciaux ne se vendent pas.
+{ind}Voilà, c'est à peu près tout.
+{ind}Ouhyohyohyo !
+{clr}{wait}{end}
+
+@60
+{name:11}Sœur Satomi 7{name:1}
+{ind}Ooh~ mon cœur s'emballe, c'est bizarre~
+{ind}C'est peut-être à cause de vous~
+{ind}Alors je vous fais un petit prix~
+{clr}{wait}{end}
+
+@61
+{name:11}Sœur Satomi 7{name:1}
+{ind}Oui oui~ Enchantée~
+{ind}Enfin voici l'ultime guerrière des sœurs
+{ind}Satomi : moi, la 7e sœur~
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Moi aussi, avec mes sœurs, je réaliserai
+{ind}le rêve du clan Satomi : conquérir le pays~
+{ind}Prenez ça, le Satomi Sound... !!
+{clr}{wait}{end}
+
+@62
+{name:11}Sœur Satomi 7{name:1}
+{ind}Oui oui~ Enchantée~
+{ind}Enfin voici l'ultime guerrière des sœurs
+{ind}Satomi : moi, la 7e sœur~
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Moi aussi, avec mes sœurs, je réaliserai
+{ind}le rêve du clan Satomi : conquérir le pays~
+{ind}Prenez ça, le Satomi Sound... !!
+{clr}{wait}{name:11}Sœur Satomi 7{name:1}
+{ind}Je vous fais un prix, on est faits pour
+{ind}s'entendre... Je trahis déjà le clan,
+{ind}quelle pécheresse... Ouhyohyohyo !!
+{clr}{wait}{end}
+
+@63
+{name:11}Sœur Satomi 7{name:1}
+{ind}Oui oui~
+{ind}Bienvenue au magasin de la 7e~
+{ind}Que puis-je pour vous~ ?
+{clr}{wait}{end}
+
+@64
+{name:11}Sœur Satomi 7{name:1}
+{ind}Bienvenuuue~
+{ind}Ouhyohyohyo.
+{1208}{0006}Acheter
+Vendre
+Parler à la 7e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@65
+{name:11}Sœur Satomi 7{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@66
+{name:11}Sœur Satomi 7{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@67
+{name:11}Sœur Satomi 7{name:1}
+{ind}Allez, on y va, on y va~
+{ind}Autre chose~ ?
+{ind}Même si non, réfléchissez~
+{1208}{0006}Acheter
+Vendre
+Parler à la 7e sœur
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Sortir
+{1109}{wait}{end}
+
+@68
+{name:11}Sœur Satomi 7{name:1}
+{ind}Alors, que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@69
+{name:11}Sœur Satomi 7{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les achats
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@70
+{name:11}Sœur Satomi 7{name:1}
+{ind}Notre musique vous plaît~ ?
+{ind}Vous pouvez l'écouter encore, si vous voulez~
+{ind}Et achetez, achetez à volonté~ !
+{clr}{wait}{end}
+
+@71
+{name:11}Sœur Satomi 7{name:1}
+{ind}Snif !! J'ai vu les infos~
+{ind}Le monde va finir, paraît-il~
+{ind}Fini, la conquête du pays~
+{clr}{wait}{end}
+
+@72
+{name:11}Sœur Satomi 7{name:1}
+{ind}Ça tremble terriblement depuis tout à l'heure~ !
+{ind}C'est la Torifune, alors ?
+{ind}La rumeur était vraie~ !?
+{clr}{wait}{end}
+
+@73
+{name:11}Sœur Satomi 7{name:1}
+{ind}Ouhyohyohyo !! Ah, mes sœurs~ !
+{ind}Satomi Tadashi va s'installer dans la Torifune~
+{ind}Toujours aussi positives~ !!
+{clr}{wait}{end}
+
+@74
+{name:11}Sœur Satomi 7{name:1}
+{ind}C'est grave~
+{ind}L'armée Tenchû sème le chaos partout en ville~
+{ind}Qu'est-ce qu'elle va devenir, cette ville~
+{clr}{wait}{end}
+
+@75
+{name:11}Sœur Satomi 7{name:1}
+{ind}Toute rencontre annonce un adieu,
+{ind}c'est ce qu'on dit, mais c'est triste~
+{ind}Alors revenez me voir~ Ouhyohyohyo !
+{clr}{wait}{end}
+
+@76
+{name:11}Sœur Satomi 7{name:1}
+{ind}Vous n'avez rien à vendre !{clr}{wait}{end}
+
+@77
+{name:11}Sœur Satomi 7{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@78
+{name:11}Sœur Satomi 7{name:1}
+{ind}Ça fait \{120e}{0000} en tout.
+{ind}Ça vous va ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

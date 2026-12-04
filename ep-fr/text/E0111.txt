@@ -1,0 +1,129 @@
+# E0111 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour, un être immense,
+brillant comme la lune, était assis.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:11}Shakya{name:1}
+{ind}Je suis Shakya... celui qui s'est éveillé de
+{ind}« Maya ». Si ce monde est une illusion liée au jiva...
+{clr}{wait}{name:11}Shakya{name:1}
+{ind}prêchons l'éveil, pour délivrer
+{ind}les êtres de leurs égarements.
+{clr}{wait}{end}
+
+@2
+{name:11}Shakya{name:1}
+{ind}Vous qui portez le nom de ma mère, comme
+{ind}l'illusion qui me tourmente, je vous le demande :
+{ind}qu'est-ce que le « soi », pour chacun ?
+{1107}{clr}{wait}{end}
+
+@3
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Garde-à-vous ! Ce grand être est l'Éveillé
+{ind}qui a fondé le bouddhisme.
+{ind}Voyons ce que vous allez répondre.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Un bon à rien, et personne d'autre.
+{ind}Pas vrai, Serizawa ?
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}...Si je le savais, ce serait trop facile.
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Un bon à rien...
+{ind}C'est bien vrai.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}Katsuya{name:1}
+{ind}Ce qu'on est pour soi-même,
+{ind}cela dépend de chacun.
+{clr}{wait}{name:11}Katsuya{name:1}
+{ind}Mais quel que soit ce qu'on est,
+{ind}se contenter de le nier
+{ind}n'aide pas à avancer.
+{1107}{clr}{wait}{end}
+
+@8
+{ind}Qu'est-ce que le « soi », pour chacun ?
+{1208}{0002}Un trésor unique au monde, non ?
+Ce qui amène doute et souffrance...
+{1109}{wait}{end}
+
+@9
+{name:11}Shakya{name:1}
+{ind}Je vois.
+{ind}Comme votre nom l'indique,
+{ind}vous êtes encore prisonnière de Maya.
+{clr}{wait}{end}
+
+@10
+{name:11}Shakya{name:1}
+{ind}Normalement, le non-soi est un état que
+{ind}l'on doit découvrir et atteindre seul,
+{ind}mais je vais vous tendre la main.
+{1107}{clr}{wait}{end}
+
+@11
+{name:11}Shakya{name:1}
+{ind}C'est exact. L'attachement à un « moi »,
+{ind}illusion qui n'existe pas, est la première
+{ind}source de souffrance pour vous et le monde.
+{clr}{wait}{end}
+
+@12
+{name:11}Shakya{name:1}
+{ind}Tous les dharmas sont sans soi.
+{clr}{wait}{end}
+
+@13
+{name:11}Shakya{name:1}
+{ind}Sachez accepter que tout en ce monde est sans
+{ind}substance, et que les choses et leurs changements
+{ind}naissent de la coproduction conditionnée.
+{clr}{wait}{name:11}Shakya{name:1}
+{ind}Voilà ce qui met fin
+{ind}à la souffrance.
+{clr}{wait}{end}
+
+@14
+{name:11}Shakya{name:1}
+{ind}La femme que vous cherchez est encore
+{ind}prisonnière d'un fort attachement au soi.
+{clr}{wait}{end}
+
+@15
+{name:11}Shakya{name:1}
+{ind}Je vous confie la « Persévérance »,
+{ind}source de son caractère et de son énergie.
+{clr}{wait}{name:11}Shakya{name:1}
+{ind}Dites-lui de polir en elle l'aptitude
+{ind}à comprendre l'enseignement
+{ind}du Bouddha.
+{clr}{wait}{end}
+
+@16
+{name:9}Le grand être disparut.{name:1}
+{1107}{clr}{wait}{end}
+
+@17
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@18
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de la Persévérance de Shiori, et quittèrent
+la tour de la Persévérance.{name:1}
+{1107}{clr}{wait}{end}

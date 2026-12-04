@@ -1,0 +1,118 @@
+# E010f - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:9}Au centre de la tour, un être immense,
+brillant comme le soleil, était assis.{name:1}
+{clr}{wait}{end}
+
+@1
+{name:11}Virochana{name:1}
+{ind}Assis sur la fleur de lotus du mandala qui est
+{ind}en toi, formant toute la création, je suis le
+{ind}Grand Illuminateur. Je suis toi... Tu es Virochana...
+{clr}{wait}{end}
+
+@2
+{name:11}Virochana{name:1}
+{ind}Je te le demande donc :
+{ind}qu'est-ce que le vrai soi, l'« Atman » ?
+{ind}Y a-t-il en toi un « soi » qui fait de toi toi ?
+{clr}{wait}{end}
+
+@3
+{name:11}Lieutenant-général Zula{name:1}
+{ind}Saluez ! Ce grand être est le roi des Asura,
+{ind}ennemis des dieux hindous.
+{ind}Voyons ce que vous allez répondre.
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Les anciennes Upanishad,
+{ind}à la source de la philosophie indienne.
+{1107}{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Euh... Si je suis là à réfléchir, c'est que
+{ind}j'existe, sans doute, mais...
+{ind}alors, moi, je suis quoi ?
+{1107}{clr}{wait}{end}
+
+@6
+{name:11}Baofu{name:1}
+{ind}Qu'est-ce que c'est que cette question...
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Bien sûr que j'existe.
+{1107}{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Pas si sûr. On peut dire aussi que
+{ind}l'attachement au soi engendre la souffrance.
+{ind}Il nous interroge sur notre rapport à nous-mêmes.
+{1107}{clr}{wait}{end}
+
+@9
+{ind}Y a-t-il en toi un « soi »
+{ind}qui fait de toi toi ?
+{1208}{0002}Oui, il y a bien un « moi », un soi.
+En fait, le soi n'existe peut-être pas...
+{1109}{wait}{end}
+
+@10
+{name:11}Virochana{name:1}
+{ind}Juste !
+{clr}{wait}{end}
+
+@11
+{name:11}Virochana{name:1}
+{ind}Ton reflet à la surface de l'eau : voilà le vrai
+{ind}soi, l'« Atman », qui est aussi la vérité de
+{ind}l'univers, le « Brahman ».
+{clr}{wait}{name:11}Virochana{name:1}
+{ind}Tu es toi-même l'univers,
+{ind}et ton soi est la lumière
+{ind}qui éclaire l'âme.
+{clr}{wait}{end}
+
+@12
+{name:11}Virochana{name:1}
+{ind}Je soutiens ta quête et te donne la lumière
+{ind}de votre amie, qui relie son monde intérieur
+{ind}au monde extérieur.
+{clr}{wait}{name:11}Virochana{name:1}
+{ind}N'oublie pas la vérité de l'unité
+{ind}de l'Atman et du Brahman...
+{clr}{wait}{end}
+
+@13
+{name:9}Le grand être disparut.{name:1}
+{1107}{clr}{wait}{end}
+
+@14
+{name:9}Maya et les autres obtinrent 200 cartes {120e}{0000}.{name:1}
+{1107}{clr}{wait}{end}
+
+@15
+{name:9}Maya et les autres obtinrent le Trapézoèdre
+de la Raison de Shiori, et quittèrent
+la tour de la Raison.{name:1}
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Virochana{name:1}
+{ind}Alors, qui es-tu, toi qui te tiens devant moi ?
+{ind}Nier l'unité de l'Atman et du Brahman,
+{ind}c'est réduire à néant et toi et l'univers.
+{clr}{wait}{end}
+
+@17
+{name:11}Virochana{name:1}
+{ind}Maya, femme-illusion qui voile la vérité,
+{ind}disparais !
+{1107}{clr}{wait}{end}

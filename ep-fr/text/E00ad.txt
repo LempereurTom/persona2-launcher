@@ -1,0 +1,249 @@
+# E00ad - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Baofu{name:1}
+{ind}Lui aussi, on dirait qu'il a fait son dernier voyage...
+{clr}{wait}{end}
+
+@1
+{name:11}Faille dimensionnelle{name:1}
+{ind}{name:9}Il y a une faille dimensionnelle.
+{ind}Retourner au Torifune ?{name:1}
+{clr}{wait}{end}
+
+@2
+{ind}{name:9}Retourner au Torifune ?{name:1}
+{1208}{0002}Il est temps d'y retourner.
+Pas encore.
+{1109}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Je voulais prier, mais j'ai laissé tomber.
+{ind}On peut pas toujours compter sur la bonne aventure
+{ind}et les dieux...
+{clr}{wait}{end}
+
+@4
+{name:11}Katsuya{name:1}
+{ind}Amano-kun, préparons-nous rapidement.
+{ind}Nous avons perdu pas mal de temps...
+{clr}{wait}{end}
+
+@5
+{name:11}Baofu{name:1}
+{ind}On revient toujours à ce sanctuaire...
+{ind}Bon, vu son histoire avec, ça se comprend...
+{clr}{wait}{end}
+
+@6
+{name:11}{1121}{name:1}
+{ind}Nous et Maya... on s'est rencontrés
+{ind}pour la première fois dans ce sanctuaire, là-bas...
+{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Ça remonte déjà... à 10 ans...
+{ind}Mais pour moi... c'est tout ce que j'ai de précieux...
+{clr}{wait}{end}
+
+@8
+{name:11}Vieille dame{name:1}
+{ind}Moi, je sais pas pourquoi, mais j'avais
+{ind}le sentiment qu'il fallait que je vienne ici.
+{ind}Comme si... quelqu'un avait été là...
+{clr}{wait}{name:11}Vieille dame{name:1}
+{ind}Je suis partie sans rien dire, alors ma fille
+{ind}et mon gendre doivent se faire du souci...
+{ind}Mais ça me travaillait, va savoir pourquoi.
+{clr}{wait}{end}
+
+@9
+{name:11}Vieille dame{name:1}
+{ind}Oui, oui.
+{ind}Je peux faire quelque chose pour toi ?
+{ind}Dis-moi donc.
+{clr}{wait}{end}
+
+@10
+{ind}Que veux-tu ?
+{1208}{0003}Deviner son nom
+Lui parler
+Rien
+{1109}{wait}{end}
+
+@11
+SETSU NISHITANI
+{end}
+
+@12
+{name:11}Vieille dame{name:1}
+{ind}Hein...
+{ind}Jamais entendu un nom pareil...
+{ind}Tu ferais mieux de demander à quelqu'un d'autre.
+{clr}{wait}{end}
+
+@13
+{name:11}Vieille dame{name:1}
+{ind}Oui, oui, c'est bien moi, Setsu Nishitani.
+{ind}Mais est-ce qu'on s'est déjà vues quelque part...
+{ind}Comment tu connais mon nom ?
+{clr}{wait}{end}
+
+@14
+{name:11}Setsu Nishitani{name:1}
+{ind}Ah... on t'a demandé de me retrouver... Je vois.
+{ind}Ma fille et son mari ont dû signaler ma disparition.
+{ind}Je leur ai fait du souci...
+{clr}{wait}{name:11}Setsu Nishitani{name:1}
+{ind}Entendu. Je vais prévenir moi-même ma fille
+{ind}et cette personne qui cherche les gens.
+{ind}Ne t'en fais pas.
+{clr}{wait}{name:11}Setsu Nishitani{name:1}
+{ind}J'en ai pas l'air, mais j'ai un portable, tu sais.
+{ind}Ça ira.
+{clr}{wait}{end}
+
+@15
+{name:11}Vieille dame{name:1}
+{end}
+
+@16
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@17
+{ind}Oh, oh...
+{ind}Je croyais qu'un dieu allait apparaître,
+{ind}et c'est une humaine.
+{clr}{wait}{end}
+
+@18
+{name:11}Vieille dame{name:1}
+{end}
+
+@19
+{name:11}Setsu Nishitani{name:1}
+{end}
+
+@20
+{ind}Mais tu as un bon visage...
+{ind}Une déesse, ça doit ressembler à toi...
+{clr}{wait}{end}
+
+@21
+{name:11}Dai-je-sais-tout{name:1}
+{ind}Grande sœur, tu sais quoi ?
+{ind}Il y a un forgeron légendaire en ville.
+{ind}Ah ! Tu me crois pas, hein !?
+{clr}{wait}{end}
+
+@22
+{name:11}Dai-je-sais-tout{name:1}
+{ind}Mon papa a dit qu'il existait !!
+{ind}Tant pis si tu me crois pas.
+{ind}Je demanderai à la dame de chez Shiraishi !
+{clr}{wait}{end}
+
+@23
+{name:11}Dai-je-sais-tout{name:1}
+{ind}Il va me faire une épée, à moi !
+{ind}...Mais un pistolet, ce serait bien aussi.
+{clr}{wait}{end}
+
+@24
+{name:11}Homme mal fagoté{name:1}
+{ind}Pfff~
+{ind}Le travail de bureau, c'est pas pour moi...
+{clr}{wait}{end}
+
+@25
+{name:11}Homme mal fagoté{name:1}
+{ind}...Oui, qui êtes-vous ?
+{ind}Vous me voulez quelque chose ?
+{clr}{wait}{end}
+
+@26
+{ind}Vous me voulez quelque chose ?
+{1208}{0003}Deviner son nom
+Lui parler
+Rien
+{1109}{wait}{end}
+
+@27
+TAKUMI ASANO
+{end}
+
+@28
+{name:11}Homme mal fagoté{name:1}
+{ind}...Hein ?
+{ind}C'est de moi que vous parlez ?
+{ind}Vous devez me confondre avec quelqu'un.
+{clr}{wait}{end}
+
+@29
+{name:11}Homme mal fagoté{name:1}
+{ind}...Euh, Takumi Asano, c'est bien moi.
+{ind}On s'est déjà rencontrés quelque part ?
+{clr}{wait}{end}
+
+@30
+{name:11}Takumi Asano{name:1}
+{ind}Ah... vous cherchez le forgeron légendaire.
+{ind}C'est vrai, ma famille fabriquait des armes
+{ind}et des armures depuis des générations.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}Mais ça s'est arrêté avec la génération d'avant.
+{ind}À la mort de mon père, j'ai arrêté... Pourquoi ?
+{ind}Parce que ça ne nourrit pas son homme.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}...Premier emploi de bureau, passé 35 ans.
+{ind}C'est dur, le commercial.
+{clr}{wait}{end}
+
+@31
+{name:11}Takumi Asano{name:1}
+{ind}...Désolé, mais je ne peux pas vous aider.
+{ind}Je me suis habitué au bureau...
+{ind}Regardez ! Mes mains ne suivent plus.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}Il me faudrait du temps pour me rééduquer...
+{ind}Tenez, je vous cède ce livre de secrets.
+{clr}{wait}{name:11}Takumi Asano{name:1}
+{ind}..."C'est précieux, non ?", vous dites ?
+{ind}Pas d'inquiétude. J'ai tout en tête.
+{ind}Et puis, aujourd'hui, je n'en ai plus besoin...
+{clr}{wait}{end}
+
+@32
+{name:9}Maya obtient {1235}{fffe}.{name:1}
+{clr}{wait}{end}
+
+@33
+{name:11}Takumi Asano{name:1}
+{ind}...Le livre de secrets, n'y pensez plus.
+{ind}Je n'en ai plus besoin aujourd'hui.
+{ind}Donnez-le à un bon artisan, si vous en trouvez un.
+{clr}{wait}{end}
+
+@34
+{name:11}Takumi Asano{name:1}
+{ind}Tiens ? Il y a quelque chose de bizarre...
+{ind}Mon père était artisan, vraiment ?
+{ind}J'ai l'impression que c'était un employé ordinaire...?
+{clr}{wait}{end}
+
+@35
+{name:11}Homme mal fagoté{name:1}
+{ind}Vous voulez bien m'écouter ?
+{ind}J'ai eu mon premier emploi de bureau passé 35 ans.
+{ind}Eh bien, le commercial, c'est pas facile.
+{clr}{wait}{end}
+
+@36
+{name:11}Homme mal fagoté{name:1}
+{ind}Avant, je travaillais chez moi.
+{ind}En... free-lance, comme on dit ?
+{clr}{wait}{end}

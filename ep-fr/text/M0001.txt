@@ -1,0 +1,840 @@
+# M0001 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+{ind}Le jeu va se bloquer.
+{ind}Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Dis, t'as pas l'impression que plein de gens
+{ind}ont des déjà-vu, en ce moment ?
+{ind}Un hasard ? Ça fait beaucoup, pour un hasard...
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Moi aussi, j'en ai souvent... des déjà-vu...
+{ind}...Mais c'est un peu différent...
+{ind}Comme juste avant de se rappeler un truc.
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}{1121}-kun...
+{ind}On dirait qu'il veut enfin tout raconter, mais...
+{ind}qu'est-ce qu'il compte faire dans un sanctuaire ?
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}C'est sûr, {1121}-kun essaie de
+{ind}te faire comprendre quelque chose, Maya !
+{ind}Dis, ça te dit rien du tout ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Un monde parallèle...
+{ind}Je croyais que ça n'existait que dans
+{ind}les livres et les films... ça existe vraiment...
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Pff... La ville vole, sérieux...
+{ind}On va vraiment s'en sortir à nous seuls ?
+{ind}On aura beau faire, avec ça...
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}!? Oh là là, stop !
+{ind}C'est pas le moment de flancher !
+{ind}À 25 ans, c'est mon grand sursaut !
+{clr}{wait}{end}
+
+@8
+{name:11}Ulala{name:1}
+{ind}C'est lui qui a déclenché toute cette affaire.
+{ind}Alors ! Le poing de la justice que j'ai pas
+{ind}utilisé sur Makimura, c'est maintenant ou jamais !
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}Si on détruit les machines à souillure sans
+{ind}réfléchir, ce sera comme Ginji Sasaki...
+{ind}Comment rendre la souillure aux gens ?
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Les gens souillés seront éliminés par le Nouvel
+{ind}Ordre... alors autant se faire purifier ?
+{ind}Pourquoi compter toujours sur les autres ?
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}Le sanctuaire d'Alaya...
+{ind}Quand il était petit, je l'y emmenais
+{ind}souvent pour la fête.
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Mais c'est du passé...
+{ind}Ça faisait des années que je n'avais pas
+{ind}entendu ce nom dans sa bouche...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Je me posais la question : vous connaissiez
+{ind}{1121} avant de me rencontrer ?
+{ind}C'est du moins l'impression qu'il donne...
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}{1121} vous connaissait depuis longtemps...
+{ind}Mais dans un autre monde parallèle...
+{ind}Quelle histoire... vraiment...
+{clr}{wait}{end}
+
+@15
+{name:11}Katsuya{name:1}
+{ind}La femme qui vous a poignardée là-bas...
+{ind}C'est l'enseignante que j'ai vue à Seven Sisters.
+{ind}Autre monde, autres gens, sans doute.
+{clr}{wait}{end}
+
+@16
+{name:11}Katsuya{name:1}
+{ind}Question saugrenue, mais...
+{ind}Trouvez-vous que {1121} et moi... on se ressemble ?
+{ind}Au feeling, ça suffit.
+{clr}{wait}{end}
+
+@17
+{ind}Alors ?
+{1208}{0002}On se ressemble
+On ne se ressemble pas
+{1109}{wait}{end}
+
+@18
+{name:11}Katsuya{name:1}
+{ind}J-je vois... on se ressemble...
+{ind}Alors... plus besoin d'hésiter.
+{ind}Pardon, n'y faites pas attention.
+{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}...Je vois...
+{ind}C'est vrai. Je suis moi.
+{ind}Pas besoin d'être frères pour ça.
+{clr}{wait}{end}
+
+@20
+{name:11}Katsuya{name:1}
+{ind}Le cadet grandit en regardant l'aîné. Mais
+{ind}l'aîné aussi change en regardant le cadet.
+{ind}Un aîné qui admire son cadet, rien d'étrange.
+{clr}{wait}{end}
+
+@21
+{name:11}Katsuya{name:1}
+{ind}Un monstre qui traite les gens comme des pions,
+{ind}prendre l'apparence de mon frère...
+{ind}Il y a des limites à la moquerie !
+{clr}{wait}{end}
+
+@22
+{name:11}Baofu{name:1}
+{ind}Ginji Sasaki avait le même regard
+{ind}que la femme là-bas.
+{ind}Ils étaient déjà conditionnés...
+{clr}{wait}{end}
+
+@23
+{name:11}Baofu{name:1}
+{ind}Au bout du compte, ces gens endormis par la paix
+{ind}n'ont même plus la force de défendre leur vie.
+{ind}Ils ont oublié que la mort, c'est réel.
+{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Je dis pas que c'est mal.
+{ind}La paix, y a rien de mieux.
+{ind}Mais c'est aussi ça qui a mené à tout ça.
+{clr}{wait}{end}
+
+@25
+{name:11}Baofu{name:1}
+{ind}L'histoire de {1121} m'intrigue aussi,
+{ind}mais le plan du Nouvel Ordre avance pendant ce
+{ind}temps. On a pas le temps de traîner.
+{clr}{wait}{end}
+
+@26
+{name:11}Baofu{name:1}
+{ind}Le monde de « l'autre côté » et ce qui s'y est
+{ind}passé... Le salaud qui tirait les ficelles,
+{ind}c'était le même ici, hein...
+{clr}{wait}{end}
+
+@27
+{name:11}Baofu{name:1}
+{ind}Arrêter le rituel, hein...
+{ind}Vu sous un certain angle, c'est osé...
+{ind}Un rôle taillé pour moi.
+{clr}{wait}{end}
+
+@28
+{name:11}Baofu{name:1}
+{ind}Hmpf, semer un tel chaos, et appeler ça
+{ind}un jeu... Il est pas ordinaire, lui.
+{clr}{wait}{end}
+
+@29
+{name:11}Nanjo{name:1}
+{ind}Ceux qui assistent aux conférences ne perdent
+{ind}pas que leur souillure : on les conditionne
+{ind}à obéir aveuglément au Nouvel Ordre...
+{clr}{wait}{end}
+
+@30
+{name:11}Nanjo{name:1}
+{ind}Du conditionnement...
+{ind}Étrange...
+{ind}J'ai l'impression d'avoir déjà vu une affaire pareille...
+{clr}{wait}{end}
+
+@31
+{name:11}Nanjo{name:1}
+{ind}...Ce patron...
+{ind}Il se fait appeler le Comte, c'est ça ?
+{ind}Il m'intrigue.
+{clr}{wait}{end}
+
+@32
+{name:11}Nanjo{name:1}
+{ind}Les mots de Kandori, dans les ruines sous-marines...
+{ind}Cherchait-il quelque chose en {1121}...
+{ind}ou voulait-il... lui confier quelque chose ?
+{clr}{wait}{end}
+
+@33
+{name:11}Elly{name:1}
+{ind}Ces conférences servaient à multiplier, par le
+{ind}conditionnement, les gens soumis au Nouvel
+{ind}Ordre. À ce rythme, tôt ou tard...
+{clr}{wait}{end}
+
+@34
+{name:11}Elly{name:1}
+{ind}Ce patron...
+{ind}Pourquoi... je sens en lui quelque chose d'anormal...
+{ind}Cette sensation qui donne la chair de poule...
+{clr}{wait}{end}
+
+@35
+{name:11}Elly{name:1}
+{ind}Peut-être que M. Kandori voulait confier
+{ind}quelque chose à {1121}...
+{ind}Étrangement, c'est ce que je ressens.
+{clr}{wait}{end}
+
+@36
+{name:11}{1121}{name:1}
+{ind}Les gens de la ville commencent à être
+{ind}touchés, eux aussi...
+{ind}On n'a plus de temps à perdre.
+{clr}{wait}{end}
+
+@37
+{name:11}{1121}{name:1}
+{ind}Maintenant que Maya-nee se souvient de tout,
+{ind}l'oscillation qui sépare « l'autre côté » et
+{ind}« ce côté-ci » a dû s'amplifier... Plus de temps...
+{clr}{wait}{end}
+
+@38
+{name:11}{1121}{name:1}
+{ind}Pendant ce temps, il nous observe
+{ind}forcément quelque part.
+{ind}Le sourire aux lèvres...
+{clr}{wait}{end}
+
+@39
+{name:11}{1121}{name:1}
+{ind}Maya-nee... tu ne le sens pas...?
+{ind}Cet homme... ce ne serait pas...
+{clr}{wait}{end}
+
+@40
+{name:11}Comte{name:1}
+{ind}Je vois... Refusant votre destin, vous avez
+{ind}de nouveau fait tourner à l'envers les rouages
+{ind}du temps... L'homme est vraiment pitoyable...
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Mais il semble que je n'aie pas encore de rôle
+{ind}à jouer. Qu'on me donne vite ma raison
+{ind}d'être en ce monde...
+{clr}{wait}{end}
+
+@41
+{name:11}Comte{name:1}
+{ind}Je vois... Refusant votre destin, vous avez
+{ind}de nouveau fait tourner à l'envers les rouages
+{ind}du temps... L'homme est vraiment pitoyable...
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Mais il semble que je n'aie pas encore de rôle
+{ind}à jouer. Qu'on me donne vite ma raison
+{ind}d'être en ce monde...
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Même avec la meilleure affinité,
+{ind}sans rôle, je ne puis rien.
+{clr}{wait}{end}
+
+@42
+{name:11}Comte{name:1}
+{ind}Revenez autant que vous voudrez, rien ne change.
+{ind}Tel que je suis, je ne vous serai d'aucune aide.
+{ind}Allez donc répandre une rumeur.
+{clr}{wait}{end}
+
+@43
+{name:11}Comte{name:1}
+{ind}Revenez autant que vous voudrez, rien ne change.
+{ind}Tel que je suis, je ne vous serai d'aucune aide.
+{ind}Allez donc répandre une rumeur.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Affinité ou pas,
+{ind}tout dépend de cela.
+{clr}{wait}{end}
+
+@44
+{name:11}Comte{name:1}
+{ind}Ha ha ha... Je vois.
+{ind}Il semble que mon rôle soit décidé.
+{ind}Me voilà de nouveau marionnette du temps...
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Bienvenue au château du Temps.
+{ind}Nous proposons ici de nombreuses cartes
+{ind}de compétence. Que désirez-vous...?
+{clr}{wait}{end}
+
+@45
+{name:11}Comte{name:1}
+{ind}Ha ha ha... Je vois.
+{ind}Il semble que mon rôle soit décidé.
+{ind}Me voilà de nouveau marionnette du temps...
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Bienvenue au château du Temps.
+{ind}Nous proposons ici de nombreuses cartes
+{ind}de compétence. Que désirez-vous...?
+{clr}{wait}{name:11}Comte{name:1}
+{ind}...Ha ha... Un test d'affinité, habile.
+{ind}Soit. Il y a bien un lien entre nous.
+{ind}Je vous accorde vingt pour cent de remise.
+{clr}{wait}{end}
+
+@46
+{name:11}Comte{name:1}
+{ind}Bienvenue au château du Temps.
+{ind}Que désirez-vous...?
+{clr}{wait}{end}
+
+@47
+{name:11}Comte{name:1}
+{ind}Notre affinité serait bonne ?
+{ind}Ha ha... On peut le dire, en un sens...
+{ind}Soit. Vingt pour cent de remise.
+{clr}{wait}{end}
+
+@48
+{name:11}Comte{name:1}
+{ind}Ha ha ha... Copier des cartes, maintenant...
+{ind}Vous me divertissez fort bien.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Mon château peut enfin copier des cartes.
+{ind}Si vous trouvez une carte rare, apportez-la.
+{ind}J'en ferai autant que vous voudrez, à vendre.
+{clr}{wait}{end}
+
+@49
+{name:11}Comte{name:1}
+{ind}Ha ha ha... Copier des cartes, maintenant...
+{ind}Vous me divertissez fort bien.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Mon château peut enfin copier des cartes.
+{ind}Si vous trouvez une carte rare, apportez-la.
+{ind}J'en ferai autant que vous voudrez, à vendre.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Bien sûr... avec vingt pour cent de remise.
+{ind}Un petit geste pour un client
+{ind}avec qui j'ai tant d'affinité...
+{clr}{wait}{end}
+
+@50
+{name:11}Comte{name:1}
+{ind}Que puis-je pour vous ?
+{1208}{0006}Acheter des cartes
+Vendre
+Parler au Comte
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Quitter la boutique
+{1109}{wait}{end}
+
+@51
+{name:11}Comte{name:1}
+{ind}Que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@52
+{name:11}Comte{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les cartes
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@53
+{name:11}Comte{name:1}
+{ind}Que puis-je pour vous ?
+{1208}{0007}Acheter des cartes
+Enregistrer une carte
+Vendre
+Parler au Comte
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Quitter la boutique
+{1109}{wait}{end}
+
+@54
+{name:11}Comte{name:1}
+{ind}Que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@55
+{name:11}Comte{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les cartes
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@56
+{name:11}Comte{name:1}
+{ind}Autre chose ?
+{1208}{0006}Acheter des cartes
+Vendre
+Parler au Comte
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Quitter la boutique
+{1109}{wait}{end}
+
+@57
+{name:11}Comte{name:1}
+{ind}Que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@58
+{name:11}Comte{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les cartes
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@59
+{name:11}Comte{name:1}
+{ind}Autre chose ?
+{1208}{0007}Acheter des cartes
+Enregistrer une carte
+Vendre
+Parler au Comte
+{1428}{0001}{02ac}{0000}Voir les objets
+Rien
+Quitter la boutique
+{1109}{wait}{end}
+
+@60
+{name:11}Comte{name:1}
+{ind}Que voulez-vous vendre ?
+{1208}{0007}{1130}{1428}{0001}{02ac}{0000}Objets cachés
+{1130}Consommables
+{1130}Armes
+{1130}{1428}{0001}{02ac}{0000}Casques
+{1130}Armures
+{1130}{1428}{0001}{02ac}{0000}Jambières
+{1130}Accessoires
+{1109}{wait}{end}
+
+@61
+{name:11}Comte{name:1}
+{ind}De quoi voulez-vous parler ?
+{1208}{0003}Bavarder
+Les cartes
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@62
+{name:11}Comte{name:1}
+{ind}Cette femme avait disparu quelque temps...
+{ind}Elle vient de revenir, saine et sauve.
+{ind}Devenue une personne sans souillure.
+{clr}{wait}{end}
+
+@63
+{name:11}Comte{name:1}
+{ind}Vos actions sèment le chaos en ville
+{ind}et aggravent encore la situation...
+{ind}Tout est pareil. Tout se répète.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Ne voyez-vous pas qu'à quelques détails près,
+{ind}vous voilà dans la même situation
+{ind}qu'en un passé déjà révolu ?
+{clr}{wait}{end}
+
+@64
+{name:11}Comte{name:1}
+{ind}Ha ha... L'équilibre de ce monde vacille.
+{ind}Même la décision ultime où l'on joue sa vie
+{ind}n'est rien face au karma des hommes...
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Alors...
+{ind}Qui rompra l'équilibre en dernier ?
+{ind}Il semble que vous en teniez la clé...
+{clr}{wait}{end}
+
+@65
+{name:11}Comte{name:1}
+{ind}Vous devez tout savoir, à présent.
+{ind}L'existence de « l'autre côté »,
+{ind}et même le sens de « ce côté-ci ».
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Pourquoi vous débattre encore ?
+{ind}Quel sens a donc une paix provisoire ?
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Contradiction.
+{ind}L'homme continue de vivre en portant
+{ind}ses contradictions : une vie imparfaite.
+{clr}{wait}{end}
+
+@66
+{name:11}Comte{name:1}
+{ind}Bien... Voici la dernière partie.
+{ind}Montrez-moi la réponse que vous m'opposerez.
+{ind}La scène est désormais toute prête.
+{clr}{wait}{end}
+
+@67
+{name:11}Comte{name:1}
+{ind}Le cercle du temps s'est remis en marche.
+{ind}Pécheurs qui poursuivez le temps passé...
+{ind}À bientôt.
+{clr}{wait}{end}
+
+@68
+{name:11}Dame d'âge mûr{name:1}
+{ind}Let's positive thinking !!
+{ind}Le peuple sans souillure est un peuple merveilleux !
+{ind}Le peuple qui ouvrira une ère nouvelle !
+{clr}{wait}{end}
+
+@69
+{name:11}Dame d'âge mûr{name:1}
+{ind}Let's positive thinking !!
+{ind}Le Torifune va nous mener vers une ère nouvelle !
+{ind}Let's positive thinking !!
+{clr}{wait}{end}
+
+@70
+{name:11}Dame d'âge mûr{name:1}
+{ind}Let's positive thinking !!
+{ind}Il démarre ! Le Torifune démarre !
+{ind}Fin du monde et aube nouvelle sont proches !!
+{clr}{wait}{end}
+
+@71
+{name:11}Dame d'âge mûr{name:1}
+{ind}Let's positive thinking !!
+{ind}Bientôt, le monde va être détruit !!
+{ind}Seuls les purs, les meilleurs, survivront !!
+{clr}{wait}{end}
+
+@72
+{name:11}Dame d'âge mûr{name:1}
+{ind}Let's positive thinking !!
+{ind}Mais le dragon a disparu !?
+{ind}Et la destruction ? Et l'ère nouvelle, alors !?
+{clr}{wait}{end}
+
+@73
+{name:11}Gentleman discret{name:1}
+{ind}Huit ans que je suis employé de bureau...
+{ind}Pour quelqu'un d'aussi réservé que moi, la
+{ind}société s'est montrée bien dure... et froide.
+{clr}{wait}{name:11}Gentleman discret{name:1}
+{ind}Aujourd'hui, mon seul plaisir est de
+{ind}contempler en silence ces antiquités...
+{ind}Ma sœur s'inquiète peut-être, pourtant...
+{clr}{wait}{end}
+
+@74
+{name:11}Gentleman discret{name:1}
+{ind}Euh...
+{ind}Vous me voulez encore quelque chose ?
+{clr}{wait}{end}
+
+@75
+{ind}Que voulez-vous ?
+{1208}{0003}Deviner son nom
+Parler
+Rien
+{1109}{wait}{end}
+
+@76
+RYOICHI HONDA
+{end}
+
+@77
+{name:11}Gentleman discret{name:1}
+{ind}Pardon ?
+{ind}N-non, ce n'est pas mon nom...
+{ind}Vous devez faire erreur.
+{clr}{wait}{end}
+
+@78
+{name:11}Ryoichi Honda{name:1}
+{ind}Quoi !?
+{ind}Comment connaissez-vous mon nom ?
+{ind}Hein !? On avait lancé un avis de recherche ?
+{clr}{wait}{name:11}Ryoichi Honda{name:1}
+{ind}A-ah bon...
+{ind}C'est sûrement ma sœur qui l'a fait...
+{ind}Je l'ai inquiétée.
+{clr}{wait}{name:11}Ryoichi Honda{name:1}
+{ind}Entendu. Je vais prévenir ma sœur et Shiraishi.
+{ind}Désolé pour le dérangement.
+{clr}{wait}{end}
+
+@79
+{name:11}Gentleman discret{name:1}
+{end}
+
+@80
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@81
+{ind}Qu'est-ce qu'elle a, la dame là-bas ?
+{ind}Elle est revenue saine et sauve, mais elle
+{ind}ne fait que répéter les mêmes mots...
+{clr}{wait}{end}
+
+@82
+{name:11}Gentleman discret{name:1}
+{end}
+
+@83
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@84
+{ind}Le Nouvel Ordre veut effacer les gens souillés,
+{ind}quitte à détruire le monde. Beaucoup vont aux
+{ind}conférences par peur, semble-t-il.
+{clr}{wait}{end}
+
+@85
+{name:11}Gentleman discret{name:1}
+{end}
+
+@86
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@87
+{ind}Vous connaissez un livre... euh, « In »... quelque
+{ind}chose ? Je ne sais pourquoi, je viens
+{ind}de repenser à ce livre...
+{clr}{wait}{end}
+
+@88
+{name:11}Gentleman discret{name:1}
+{end}
+
+@89
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@90
+{ind}Effacer la souillure mènerait l'humanité à sa perte...
+{ind}C'est bien triste...
+{ind}Les hommes... et moi... peut-on rester ainsi ?
+{clr}{wait}{end}
+
+@91
+{name:11}Gentleman discret{name:1}
+{end}
+
+@92
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@93
+{ind}Que va devenir cette ville...
+{ind}J'ai si peur que je n'arrête pas de trembler,
+{ind}mais je réfléchis à ce que je peux faire.
+{clr}{wait}{end}
+
+@94
+{name:11}Gentleman discret{name:1}
+{end}
+
+@95
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@96
+{ind}Moi qui n'ai jamais fait que fuir...
+{ind}Au moins à la fin, je veux mourir
+{ind}en ayant fait quelque chose de toutes mes forces.
+{clr}{wait}{end}
+
+@97
+{name:11}Gentleman discret{name:1}
+{end}
+
+@98
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@99
+{ind}Ce château du Temps vend même
+{ind}des cartes magiques.
+{ind}J'ai été surpris d'entendre la rumeur.
+{clr}{wait}{end}
+
+@100
+{name:11}Gentleman discret{name:1}
+{end}
+
+@101
+{name:11}Ryoichi Honda{name:1}
+{end}
+
+@102
+{ind}Ce Comte copierait même
+{ind}des cartes magiques.
+{ind}Ce n'est vraiment pas n'importe qui.
+{clr}{wait}{end}
+
+@103
+{name:11}Comte{name:1}
+{ind}Que voulez-vous savoir ?
+{1208}{0003}Les achats et ventes
+{1428}{0001}{05d4}{0000}L'enregistrement des cartes
+Rien
+{1109}{wait}{end}
+
+@104
+{name:11}Comte{name:1}
+{ind}Les achats et ventes ?
+{ind}Commençons par l'achat.
+{ind}Choisissez « Acheter des cartes »
+{clr}{wait}{name:11}Comte{name:1}
+{ind}pour acheter des cartes de compétence.
+{ind}Plus une carte est utile,
+{ind}plus elle est chère.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Réfléchissez bien avant d'acheter.
+{ind}Passons à la vente. Choisissez « Vendre »,
+{ind}puis le type d'objet.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Choisissez ensuite l'objet à vendre.
+{ind}Je le rachète environ à moitié prix.
+{ind}Les objets équipés ne peuvent être vendus.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}...Voilà, en somme.
+{clr}{wait}{end}
+
+@105
+{name:11}Comte{name:1}
+{ind}L'enregistrement des cartes ?
+{ind}Vous pouvez enrichir mon catalogue
+{ind}en enregistrant des cartes rares.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Choisissez « Enregistrer une carte »
+{ind}et donnez-moi la carte à enregistrer.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Une carte sera consommée pour
+{ind}l'enregistrement. Ensuite, je pourrai
+{ind}la copier à l'infini.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}Une fois la carte enregistrée,
+{ind}achetez-en autant qu'il vous faut.
+{clr}{wait}{name:11}Comte{name:1}
+{ind}...N'est-ce pas profitable à tous ?
+{clr}{wait}{end}
+
+@106
+{name:11}Comte{name:1}
+{ind}Vous n'avez rien que je puisse racheter.
+{ind}Revenez plus tard.{clr}{wait}{end}
+
+@107
+{name:11}Comte{name:1}
+{ind}Cela vous coûtera \{120e}{0000}
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@108
+{name:11}Comte{name:1}
+{ind}Je vous le rachète \{120e}{0000}{0002}
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}
+
+@109
+{name:11}Comte{name:1}
+{ind}En échange de l'enregistrement,
+{ind}je prendrai cette carte.
+{ind}Cela vous convient-il ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

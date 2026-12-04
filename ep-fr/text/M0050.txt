@@ -1,0 +1,54 @@
+# M0050 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Ulala{name:1}
+{ind}Cette femme disait avoir vu « un groupe
+{ind}armé mystérieux qui combat des démons »...
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}Elle parlait des mafieux
+{ind}morts là-bas, tu crois ?
+{clr}{wait}{end}
+
+@2
+{name:11}Katsuya{name:1}
+{ind}Cette employée a l'air très confuse, mais vu
+{ind}ce carnage... il faut croire que tout est vrai.
+{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}Apparemment, Tatsuzô a fait
+{ind}d'énormes dons à cet hôpital.
+{clr}{wait}{end}
+
+@4
+{name:11}Baofu{name:1}
+{ind}Sans doute pour acheter le silence sous couvert
+{ind}de charité... Mais elle a vite craché le morceau.
+{ind}Bah, dans ces conditions, ça se comprend.
+{clr}{wait}{end}
+
+@5
+{name:11}Employée cachée{name:1}
+{ind}V-vous êtes... humains... hein ?
+{ind}A-a-aidez-moi !
+{ind}Des démons... des démons sont apparus !!
+{clr}{wait}{end}
+
+@6
+{name:11}Employée cachée{name:1}
+{ind}...C'est lui... c'est lui qui a fait venir les démons...
+{ind}Le patient de la chambre 303...
+{ind}Tatsuya Sudô a appelé les démons !
+{clr}{wait}{end}
+
+@7
+{name:11}Employée cachée{name:1}
+{ind}Les démons ont attaqué patients et collègues...
+{ind}Je ne mens pas ! Vous les avez vus aussi, non !?
+{ind}Les cadavres partout !
+{clr}{wait}{end}

@@ -1,0 +1,123 @@
+# E0081 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Soldat de l'armée Tenchû{name:1}
+{ind}Vite... !
+{1107}{clr}{wait}{end}
+
+@1
+{name:11}Tatsuzô{name:1}
+{ind}Hm...
+{1107}{clr}{wait}{end}
+
+@2
+{name:11}{1121}{name:1}
+{ind}Tatsuzô... Sudô, c'est ça... ?{1205}{001e}
+{end}
+
+@3
+{ind}Ce en quoi tu crois n'est qu'une illusion...
+{ind}Ne te laisse pas manipuler...
+{1107}{clr}{wait}{end}
+
+@4
+{name:11}Tatsuzô{name:1}
+{ind}Imbécile...
+{end}
+
+@5
+{ind}L'illusion, c'est ce monde sans idéal, souillé de péché.
+{end}
+
+@6
+{ind}C'est pourquoi je le châtie.
+{1107}{clr}{wait}{end}
+
+@7
+{name:11}{1121}{name:1}
+{ind}Non...{1205}{001e}
+{end}
+
+@8
+{ind}Le châtiment, il me suffit de le subir seul...
+{1107}{clr}{wait}{end}
+
+@9
+{name:11}Katsuya, Baofu{name:1}
+{ind}Tatsuzô... Sudô !!
+{1107}{clr}{wait}{end}
+
+@10
+{name:11}Tatsuzô{name:1}
+{ind}Dommage... vraiment dommage.
+{end}
+
+@11
+{ind}Dans ce monde, combien de jeunes gens
+{ind}ont un but comme le vôtre...
+{1107}{clr}{wait}{end}
+
+@12
+{name:11}Tatsuzô{name:1}
+{ind}Rejoignez-moi.
+{end}
+
+@13
+{ind}Bâtissons ensemble un paradis radieux,
+{ind}pur de tout péché.
+{1107}{clr}{wait}{end}
+
+@14
+{name:11}Baofu{name:1}
+{ind}Quoi...{1205}{001e}
+{1107}{clr}{wait}{end}
+
+@15
+{name:11}Elly{name:1}
+{ind}Quel culot...
+{1107}{clr}{wait}{end}
+
+@16
+{name:11}Nanjô{name:1}
+{ind}Sans vergogne...
+{1107}{clr}{wait}{end}
+
+@17
+{name:11}Ulala{name:1}
+{ind}Tu rigoles !
+{end}
+
+@18
+{ind}On va pas suivre les délires d'un vieux !
+{1107}{clr}{wait}{end}
+
+@19
+{name:11}Katsuya{name:1}
+{ind}Tes crimes relèvent même de l'insurrection...
+{ind}Tu connais la peine ?
+{end}
+
+@20
+{ind}La mort ou la prison à perpétuité !
+{1107}{clr}{wait}{end}
+
+@21
+{name:11}Tatsuzô{name:1}
+{ind}Je vois... Dommage.
+{1107}{clr}{wait}{end}
+
+@22
+{name:11}Katsuya{name:1}
+{ind}Attends ! Tatsuzô !!
+{1107}{clr}{wait}{end}
+
+@23
+{name:11}{1121}{name:1}
+{ind}Je m'occupe d'un des deux... !
+{1107}{clr}{wait}{end}
+
+@24
+{name:11}Baofu{name:1}
+{ind}Dégaaagez !!
+{1107}{clr}{wait}{end}

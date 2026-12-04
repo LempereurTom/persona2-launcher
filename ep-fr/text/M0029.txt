@@ -1,0 +1,938 @@
+# M0029 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+Plus de quatre personnes dans l'équipe.
+Le jeu va se bloquer.
+Prévenez Kaneda et Kataoka.
+{clr}{wait}{end}
+
+@1
+{name:11}Ulala{name:1}
+{ind}{tatsuya} y est allé seul, mais
+{ind}c'est pas un piège, des fois~ ?
+{ind}Moi, je pense que c'est un piège~
+{clr}{wait}{end}
+
+@2
+{name:11}Ulala{name:1}
+{ind}Le frère de {tatsuya} a l'air d'en savoir long,
+{ind}mais il sait, pour son père ?
+{clr}{wait}{end}
+
+@3
+{name:11}Ulala{name:1}
+{ind}Ma-ya, les rumeurs sur le Nouvel Ordre
+{ind}font parler sur le Net aussi.
+{ind}On est mal, hein.
+{clr}{wait}{end}
+
+@4
+{name:11}Ulala{name:1}
+{ind}Ce que ce gamin cache, on dirait
+{ind}que ça a un rapport avec Ma-ya.
+{ind}...Le déjà-vu, ça existe peut-être vraiment ?
+{clr}{wait}{end}
+
+@5
+{name:11}Ulala{name:1}
+{ind}Dis, Ma-ya, il s'est passé quoi, « là-bas » ?
+{ind}C'était quoi, ta relation avec ce gamin ?
+{ind}Dis... tu te souviens pas ?
+{clr}{wait}{end}
+
+@6
+{name:11}Ulala{name:1}
+{ind}Je vois, la différence avec « là-bas »,
+{ind}c'est juste le Nouvel Ordre... hein !?{1205}{001e}
+{ind}Hé, {1121} ! Ça change tout, ça !!
+{clr}{wait}{end}
+
+@7
+{name:11}Ulala{name:1}
+{ind}OK, Ma-ya ! Je suis prête !
+{ind}Ma vie actuelle est plutôt excitante, mais
+{ind}on peut pas rester comme ça !
+{clr}{wait}{end}
+
+@8
+{name:11}Katsuya{name:1}
+{ind}Si notre père n'avait pas été mêlé à tout ça,
+{ind}{1121} ne serait pas devenu ainsi.
+{clr}{wait}{end}
+
+@9
+{name:11}Katsuya{name:1}
+{ind}...Notre père, moi, {1121}...
+{ind}nous avons été pris dans le plan du Nouvel Ordre.
+{clr}{wait}{end}
+
+@10
+{name:11}Katsuya{name:1}
+{ind}Le Nouvel Ordre manipulerait-il aussi
+{ind}l'information sur le Net !?
+{ind}C'est bien possible... je n'y avais pas pensé.
+{clr}{wait}{end}
+
+@11
+{name:11}Katsuya{name:1}
+{ind}...Pourquoi ?
+{ind}Pourquoi {1121} m'évite-t-il ?
+{clr}{wait}{end}
+
+@12
+{name:11}Katsuya{name:1}
+{ind}Même s'il vient d'un autre monde,
+{ind}{1121} reste mon frère...
+{ind}Rien n'a changé entre nous... rien ne changera...
+{clr}{wait}{end}
+
+@13
+{name:11}Katsuya{name:1}
+{ind}Qu'y a-t-il, Amano ?
+{ind}...Ce que dit {1121} est... bizarre ?
+{ind}Hein, qu'est-ce qui est bizarre ?
+{clr}{wait}{end}
+
+@14
+{name:11}Katsuya{name:1}
+{ind}Ma carte de police... j'aurais dû la rendre.
+{ind}Je ne peux plus revenir en arrière.
+{ind}Je continue comme ça.
+{clr}{wait}{end}
+
+@15
+{name:11}Baofu{name:1}
+{ind}Serizawa, si tu crois que c'est un piège,
+{ind}propose pas de suivre {tatsuya} !
+{ind}...Franchement, épargne-moi les ennuis.
+{clr}{wait}{end}
+
+@16
+{name:11}Baofu{name:1}
+{ind}Les victimes des manigances du Nouvel Ordre,
+{ind}on peut même plus les compter, hein ?
+{ind}Croyez pas être les seules victimes.
+{clr}{wait}{end}
+
+@17
+{name:11}Baofu{name:1}
+{ind}En gros, les gens connectés au Net
+{ind}adorent les rumeurs. Surtout un sujet aussi louche,
+{ind}personne va le laisser passer.
+{clr}{wait}{end}
+
+@18
+{name:11}Baofu{name:1}
+{ind}Ce gamin a bien l'intention de parler, hein ?
+{ind}Bah, c'est pas le genre à mentir.
+{clr}{wait}{end}
+
+@19
+{name:11}Baofu{name:1}
+{ind}{1121}~ tu te fiches des adultes ?
+{ind}Le Nouvel Ordre ou pas, c'est énorme, comme écart.
+{ind}Dis-moi... t'es pas {1205}{001e}un peu benêt, quand même !?
+{clr}{wait}{end}
+
+@20
+{name:11}Baofu{name:1}
+{ind}J'aimerais boire un verre tranquille.
+{ind}Amano, on y va tous, quand ce sera fini ?
+{ind}...Oups, {1121}, on peut pas l'emmener.
+{clr}{wait}{end}
+
+@21
+{name:11}Nanjo{name:1}
+{ind}Piège ou non,
+{ind}se donner deux fois rendez-vous au même endroit,
+{ind}n'est-ce pas dangereux ?
+{clr}{wait}{end}
+
+@22
+{name:11}Nanjo{name:1}
+{ind}On exige toujours d'un fils qu'il dépasse son père.
+{ind}Quels que soient les faits, ce garçon et son père
+{ind}n'auraient pu éviter de s'affronter, non ?
+{clr}{wait}{end}
+
+@23
+{name:11}Nanjo{name:1}
+{ind}Le Nouvel Ordre, si prévoyant, manipule sûrement
+{ind}le Net. Avec de quoi faire en sorte que tout le
+{ind}monde en parle... Ce n'est que mon idée, cela dit.
+{clr}{wait}{end}
+
+@24
+{name:11}Nanjo{name:1}
+{ind}On dirait que ma place est ailleurs.
+{ind}...Non, c'est juste une impression.
+{clr}{wait}{end}
+
+@25
+{name:11}Elly{name:1}
+{ind}Trap ou non,
+{ind}se donner deux fois rendez-vous au même endroit,
+{ind}n'est-ce pas dangereux ?
+{clr}{wait}{end}
+
+@26
+{name:11}Elly{name:1}
+{ind}Ce commissaire est une victime, lui aussi...
+{ind}Vivre avec ce péché a dû être dur.
+{ind}La mort n'efface pas le péché, mais... c'était digne.
+{clr}{wait}{end}
+
+@27
+{name:11}Elly{name:1}
+{ind}Le Nouvel Ordre, si prévoyant, manipule sûrement
+{ind}l'information sur le Network.
+{ind}...Cela fait sûrement partie du plan.
+{clr}{wait}{end}
+
+@28
+{name:11}Elly{name:1}
+{ind}Je vois une « séparation » dans mon avenir.
+{ind}...Nos liens actuels sont temporaires, semble-t-il.
+{clr}{wait}{end}
+
+@29
+{name:11}{1121}{name:1}
+{ind}Je n'obtiendrai pas la vérité ici.
+{ind}Allons-y... au lieu du rendez-vous...
+{clr}{wait}{end}
+
+@30
+{name:11}{1121}{name:1}
+{ind}« Là-bas » et « ici » ne diffèrent guère.
+{ind}À la rigueur... la présence du Nouvel Ordre.
+{clr}{wait}{end}
+
+@31
+{name:11}{1121}{name:1}
+{ind}Je ne fuirai plus la réalité.
+{ind}...Allons-y, Maya-nee.
+{clr}{wait}{end}
+
+@32
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Il y a plein de forums sur Internet,
+{ind}mais en ce moment, ce sont les avis de recherche.
+{ind}...Tu savais que les disparitions se multiplient ?
+{clr}{wait}{end}
+
+@33
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}L'Amenotorifune, la clé pour comprendre l'époque !
+{ind}Voilà pourquoi les travaux du métro traînaient tant !
+{ind}...En fait, j'adore l'histoire antique et ses mystères.
+{clr}{wait}{end}
+
+@34
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}L'Amenotorifune... à quoi ressemble l'intérieur~ ?
+{ind}Et si je me glissais sur le chantier du métro~
+{clr}{wait}{end}
+
+@35
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}...Mais il paraît qu'une fois là-bas,
+{ind}on n'en revient pas vivant.
+{ind}Hmm, quel dilemme.
+{clr}{wait}{end}
+
+@36
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Hiii, je suis sur l'Amenotorifune ?
+{ind}Quelle joie !! Mais quelle peur !!
+{ind}Le dragon va venir, hein ? L'axe, l'axe terrestre !
+{clr}{wait}{end}
+
+@37
+{name:11}Salaryman d'âge mûr{name:1}
+{ind}Je suis tout ému...
+{ind}J'ai appris l'informatique, l'histoire antique était vraie.
+{ind}Quoi d'autre ? ...Prendre soin de ma famille, tiens.
+{clr}{wait}{end}
+
+@38
+{name:11}Gros garçon{name:1}
+{ind}Hé, me dérange pas !
+{ind}J'écris sur la page Internet
+{ind}des témoignages sur JOKER.
+{clr}{wait}{end}
+
+@39
+{name:11}Gros garçon{name:1}
+{ind}Alors...
+{ind}« Je l'ai vu à la télé{067e}Hi hi{067e} »
+{ind}...Et voilà. Hé hé... le mode fille interdit.
+{clr}{wait}{end}
+
+@40
+{name:11}Gros garçon{name:1}
+{ind}Le jour où on a parlé du Nouvel Ordre, j'ai cherché
+{ind}sur le Net : à peine 5 résultats.
+{ind}...Et là, plus de 30 000 !!
+{clr}{wait}{end}
+
+@41
+{name:11}Gros garçon{name:1}
+{ind}Avec l'inversion des pôles et l'Amenotorifune,
+{ind}ça augmente à toute vitesse chaque jour.
+{ind}Le sujet du moment, normal !!
+{clr}{wait}{end}
+
+@42
+{name:11}Gros garçon{name:1}
+{ind}Sur le Net, tout semble concerner les autres.
+{ind}Au début, je trouvais juste ça marrant...
+{ind}Je pensais pas que ça finirait comme ça !!
+{clr}{wait}{end}
+
+@43
+{name:11}Gros garçon{name:1}
+{ind}Euh~ leçon du jour !!
+{ind}Apprendre à distinguer le vrai du faux !
+{ind}...Internet est encore debout, au fait ?
+{clr}{wait}{end}
+
+@44
+{name:11}Ordinateur{name:1}
+{ind}Cette page est actuellement fermée
+{ind}suite à une erreur du serveur...
+{ind}Le forum des rumeurs reste ouvert.
+{clr}{wait}{end}
+
+@45
+{ind}Choisissez dans le menu.
+{1208}{0002}Voir le forum des rumeurs
+Quitter
+{1109}{wait}{end}
+
+@46
+{ind}Choisissez dans le menu.
+{1208}{0002}Voir le forum des rumeurs
+Quitter
+{1109}{wait}{end}
+
+@47
+{name:11}Posté par : Sumaru King{name:1}
+{ind}Des ruines trouvées sur le chantier du métro ?
+{ind}Un bobard pour cacher le retard des travaux,
+{ind}d'après mon oncle. Salut !
+{clr}{wait}{end}
+
+@48
+{name:11}Posté par : Bien informé{name:1}
+{ind}Vous savez que le Wang Long a été présenté
+{ind}d'abord sur Sumaru TV ? Entre nous, la chaîne
+{ind}serait liée en douce au Nouvel Ordre.
+{clr}{wait}{end}
+
+@49
+{name:11}Posté par : (sur le plancher des vaches){name:1}
+{ind}Les gens de Sumaru, vous lisez ça ?
+{ind}Vous êtes vraiment dans le ciel ?
+{ind}...Les lignes téléphoniques marchent encore ?
+{clr}{wait}{end}
+
+@50
+{name:11}Posté par : Sumaru King{name:1}
+{ind}Le dragon a disparu : le chef de l'Ordre a été tué.
+{ind}Une organisation combattrait le Nouvel Ordre.
+{ind}(Le cousin d'un ami d'un ami.) Salut !
+{clr}{wait}{end}
+
+@51
+{name:11}Posté par : Ça aussi, c'est vrai !{name:1}
+{ind}Cet automne, {name:13}de vraies armures{name:1} seront en vente chez
+{ind}{name:13}Rosa Candida{name:1}. Comme d'hab chez eux,
+{ind}des armures au style complètement déjanté.
+{clr}{wait}{end}
+
+@52
+{name:11}Posté par : (anonyme){name:1}
+{ind}Vous connaissez le mensuel {name:13}Battle Master{name:1} ?
+{ind}{name:13}De vraies armures{name:1} seraient à gagner au concours.
+{ind}Si quelqu'un en sait plus, merci de répondre.
+{clr}{wait}{end}
+
+@53
+{name:11}Posté par : Sumaru King{name:1}
+{ind}{name:13}Mu{name:1}, la salle d'arcade, serait en fait
+{ind}un vrai {name:13}casino{name:1} (d'après un correspondant).
+{ind}Il paraît que {name:13}les rouleaux s'alignent bien{name:1}. Salut !
+{clr}{wait}{end}
+
+@54
+{name:11}Posté par : KAY{name:1}
+{ind}Trouvé le mag qui offre des {name:13}objets
+{ind}spéciaux{name:1} ! C'est {name:13}Fantasy World{name:1}. Mais il
+{ind}faut participer au concours et gagner.
+{clr}{wait}{end}
+
+@55
+{name:11}Posté par : C'est vrai ?{name:1}
+{ind}La vendeuse de {name:13}Rosa Candida{name:1} aurait été
+{ind}{name:13}emportée par une vague{name:1} en voyage...
+{ind}Rien de sûr, mais il lui est arrivé quelque chose !
+{clr}{wait}{end}
+
+@56
+{name:11}Posté par : C'est du sérieux !{name:1}
+{ind}Il paraît que {name:13}le Clair de Lune a rouvert{name:1}
+{ind}{name:13}dans le quartier Aoba{name:1}. Il n'a pas sombré
+{ind}avec le quartier Narumi !
+{clr}{wait}{end}
+
+@57
+{name:11}Ordinateur{name:1}
+{ind}Arrêt en cours. Veuillez patienter.
+{ind}{1205}{000f}. . . {1205}{000f}. . . {1205}{000f}. . .{1205}{000f}
+{ind}Vous pouvez éteindre l'ordinateur.
+{1107}{clr}{wait}{end}
+
+@58
+{name:11}Fan de Wang Long{name:1}
+{ind}Dis, dis, t'es de quel dragon, toi ?
+{ind}...Quoi, tu sais pas !? C'est le Wang Long, enfin !
+{ind}T'es trop à la ramasse, trop dépassée !!
+{clr}{wait}{end}
+
+@59
+{name:11}Fan de Wang Long{name:1}
+{ind}Soit... Moi qui maîtrise le Wang Long et touche
+{ind}à sa source, le Feng shui, je vais te le prédire !
+{ind}Hum hum !! En quel mois es-tu née ?
+{clr}{wait}{end}
+
+@60
+{name:11}Fan de Wang Long{name:1}
+{ind}Ah, toi ! Quoi ? Tu veux une prédiction ?
+{ind}Hmm... Tout s'écoule, le Wang Long aussi !
+{ind}Le résultat peut changer. Ça te va quand même ?
+{clr}{wait}{end}
+
+@61
+{name:11}Fan de Wang Long{name:1}
+{ind}...Ah bon. Alors... moi qui maîtrise le Wang Long
+{ind}et touche à sa source, je vais te le prédire !
+{ind}Hum hum !! En quel mois es-tu née ?
+{1107}{clr}{wait}{end}
+
+@62
+1
+Jan
+JAN
+Janvier
+JANVIER
+2
+Fev
+FEV
+Fevrier
+FEVRIER
+3
+Mar
+MAR
+Mars
+MARS
+4
+Avr
+AVR
+Avril
+AVRIL
+avr
+avril
+5
+Mai
+MAI
+MAI
+mai
+6
+Juin
+JUIN
+Juin
+juin
+7
+Juil
+JUIL
+Juillet
+JUILLET
+juil
+juillet
+8
+Aout
+AOUT
+Août
+aout
+9
+Sep
+SEP
+Septembre
+SEPTEMBRE
+sep
+septembre
+10
+Oct
+OCT
+Octobre
+OCTOBRE
+11
+Nov
+NOV
+Novembre
+NOVEMBRE
+12
+Dec
+DEC
+Decembre
+DECEMBRE
+HASTURCOMEFORTH
+IAIAHASTUR
+{end}
+
+@63
+{name:11}Fan de Wang Long{name:1}
+{ind}Hein ? ...Quoi ?
+{ind}Si tu me dis pas, je peux rien prédire.
+{ind}Reprenons. ...En quel mois es-tu née ?
+{1107}{clr}{wait}{end}
+
+@64
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en janvier, ton gardien parmi les douze est
+{ind}le Dragon Jaune, gardien de la stabilité.
+{clr}{wait}{end}
+
+@65
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es responsable et persévérante,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@66
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en février, ton gardien parmi les douze est
+{ind}le Dragon Bleu, ami du changement.
+{clr}{wait}{end}
+
+@67
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es réfléchie et calme,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@68
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en mars, ton gardien parmi les douze est
+{ind}le Dragon Blanc, maître des émotions.
+{clr}{wait}{end}
+
+@69
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es chaleureuse et sensible,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@70
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en avril, ton gardien parmi les douze est
+{ind}le Dragon Écarlate, guide des combats.
+{clr}{wait}{end}
+
+@71
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es téméraire, impatiente et têtue,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@72
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en mai, ton gardien parmi les douze est
+{ind}le Dragon d'Or, gardien du monde.
+{clr}{wait}{end}
+
+@73
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es réaliste et n'aimes pas forcer,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@74
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en juin, ton gardien parmi les douze est
+{ind}le Dragon Marine, source d'ouverture.
+{clr}{wait}{end}
+
+@75
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es active et vive d'esprit,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@76
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en juillet, ton gardien parmi les douze est
+{ind}le Dragon de Lumière, ami de la morale.
+{clr}{wait}{end}
+
+@77
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es sensible et compatissante,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@78
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en août, ton gardien parmi les douze est
+{ind}le Dragon Rouge, maître de la passion.
+{clr}{wait}{end}
+
+@79
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es sûre de toi et aventureuse,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@80
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en septembre, ton gardien parmi les douze est
+{ind}le Dragon Noir, donneur de savoir.
+{clr}{wait}{end}
+
+@81
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es sérieuse et zélée en tout,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@82
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en octobre, ton gardien parmi les douze est
+{ind}le Dragon d'Argent, gardien de la mesure.
+{clr}{wait}{end}
+
+@83
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es artiste et n'aimes pas le conflit,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@84
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en novembre, ton gardien parmi les douze est
+{ind}le Dragon Nacré, source de mystère.
+{clr}{wait}{end}
+
+@85
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui caches une passion en ton cœur,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@86
+{name:11}Fan de Wang Long{name:1}
+{ind}Née en décembre, ton gardien parmi les douze est
+{ind}le Dragon Pourpre, ami de la justice.
+{clr}{wait}{end}
+
+@87
+{name:11}Fan de Wang Long{name:1}
+{ind}Toi qui es honnête et cherches toujours la liberté,
+{ind}voici ta fortune du jour...
+{1107}{clr}{wait}{end}
+
+@88
+{name:11}Fan de Wang Long{name:1}
+{ind}...!!!!!!!
+{clr}{wait}{end}
+
+@89
+{name:11}Fan de Wang Long{name:1}
+{ind}Dragon vif et protection de Fukki : journée idéale.
+{ind}N'aie pas peur d'échouer, ose tout !
+{ind}Un homme Dragon Noir t'apportera la chance.
+{1107}{clr}{wait}{end}
+
+@90
+{name:11}Fan de Wang Long{name:1}
+{ind}Aimée du dragon vif, ta journée sera saine.
+{ind}Mais prends garde à ta santé !
+{ind}Pour études et travail, allie-toi à un Dragon Nacré.
+{1107}{clr}{wait}{end}
+
+@91
+{name:11}Fan de Wang Long{name:1}
+{ind}Soutenue par le dragon vif, tu goûteras au bonheur.
+{ind}Mais le vrai bonheur exige des efforts.
+{ind}Un dragon d'autre famille t'attaquera peut-être ?
+{1107}{clr}{wait}{end}
+
+@92
+{name:11}Fan de Wang Long{name:1}
+{ind}Trois dragons de ta famille font monter ta chance.
+{ind}Sois active, c'est le moment !
+{ind}Un porte-clés tête de mort t'amènera une rencontre.
+{1107}{clr}{wait}{end}
+
+@93
+{name:11}Fan de Wang Long{name:1}
+{ind}Bercée par le souffle du dragon vif, journée paisible.
+{ind}Mais méfie-toi de tes amis Dragon Bleu.
+{ind}Dire ce que tu aimes ou non : bon présage !
+{1107}{clr}{wait}{end}
+
+@94
+{name:11}Fan de Wang Long{name:1}
+{ind}Égarée par un dragon de ta famille, journée confuse.
+{ind}Sors peu, travaille chez toi avec patience.
+{ind}L'odeur de citronnelle sera la clé de ta sérénité.
+{1107}{clr}{wait}{end}
+
+@95
+{name:11}Fan de Wang Long{name:1}
+{ind}Mêlée aux intrigues d'un dragon opposé, journée bof.
+{ind}Attire le dragon vif par le sport et le jeu,
+{ind}et tout s'inversera ! Coupe-toi les ongles !
+{1107}{clr}{wait}{end}
+
+@96
+{name:11}Fan de Wang Long{name:1}
+{ind}L'ombre du dragon mort plane, journée pénible.
+{ind}L'aide d'un dragon d'autre famille l'adoucira.
+{ind}Prends garde près de l'école. Passe en courant !
+{1107}{clr}{wait}{end}
+
+@97
+{name:11}Fan de Wang Long{name:1}
+{ind}Un dragon opposé t'en veut : journée très risquée.
+{ind}Tout risque de rater, mais l'appel d'un Dragon d'Or
+{ind}de l'autre sexe pourrait retourner ta chance ?
+{1107}{clr}{wait}{end}
+
+@98
+{name:11}Fan de Wang Long{name:1}
+{ind}Le dragon mort est furieux : journée triste.
+{ind}Même l'aide d'un dragon opposé n'y fera rien.
+{ind}La jalousie aggravera la situation !
+{1107}{clr}{wait}{end}
+
+@99
+{name:11}Fan de Wang Long{name:1}
+{ind}Aimée du dragon mort, journée pénible.
+{ind}Tout ira à l'encontre de tes souhaits. Ne fais rien.
+{ind}Rien à faire, c'est presque une chance, non ?
+{1107}{clr}{wait}{end}
+
+@100
+{name:11}Fan de Wang Long{name:1}
+{ind}Maudite par Joka, dragon mort du Kegare : pire jour.
+{ind}Les douze dragons seront tous tes ennemis.
+{ind}Je ne dirai rien... reste couchée chez toi...
+{1107}{clr}{wait}{end}
+
+@101
+{name:11}Fan de Wang Long{name:1}
+{ind}...Voilà, en gros ?
+{1107}{clr}{wait}{end}
+
+@102
+{name:11}Fan de Wang Long{name:1}
+{ind}Hé hé hé...
+{ind}Tu regretteras d'avoir prononcé ce mot.
+{clr}{wait}{end}
+
+@103
+{name:11}Fan de Wang Long{name:1}
+{ind}Ne t'en mêle pas davantage.
+{ind}...Tu comprends ? C'est un avertissement !
+{clr}{wait}{end}
+
+@104
+{name:11}Fan de Wang Long{name:1}
+{ind}...Je t'avais prévenue...
+{ind}Ne te moque pas de moi !!
+{clr}{wait}{end}
+
+@105
+{name:11}Serveur blasé{name:1}
+{ind}Bienvenue, mais... Internet à cette heure-ci
+{ind}de la journée ? T'as rien d'autre à faire ?
+{ind}...Bon, c'est pas mes oignons.
+{1208}{0004}Manger
+Parler au serveur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@106
+{name:11}Serveur blasé{name:1}
+{ind}Ah, bienvenue.
+{ind}Franchement, t'as vraiment rien à faire, toi.
+{ind}...Ça me rend triste pour toi.
+{clr}{wait}{end}
+
+@107
+{name:11}Serveur blasé{name:1}
+{ind}Pourquoi t'installes pas Internet chez toi ?
+{ind}...Hein !? C'est facile ! ...Tiens, je te fais
+{ind}une remise, t'es trop pitoyable.
+{1208}{0004}Manger
+Parler au serveur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@108
+{name:11}Serveur blasé{name:1}
+{ind}Ouais, quoi ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@109
+{name:11}Serveur blasé{name:1}
+{ind}Bon... Autre chose ?
+{1208}{0004}Manger
+Parler au serveur
+Rien
+Sortir
+{1109}{wait}{end}
+
+@110
+{name:11}Serveur blasé{name:1}
+{ind}Ouais, quoi ?
+{1208}{0003}Bavarder
+Les repas
+{1428}{0001}{02ac}{0000}Objets cachés
+{1109}{wait}{end}
+
+@111
+{name:11}Serveur blasé{name:1}
+{ind}Et maintenant, c'est quoi, les MUSES ?
+{ind}Produites par Ginji Sasaki, donc populaires.
+{ind}Ce qui se vend, c'est que ses chansons à lui.
+{clr}{wait}{end}
+
+@112
+{name:11}Serveur blasé{name:1}
+{ind}Tout le monde s'excite sur le Feng shui,
+{ind}mais c'est ça qui leur fait plaisir, à ces types.
+{ind}Vaut mieux les ignorer, ces trucs-là.
+{clr}{wait}{end}
+
+@113
+{name:11}Serveur blasé{name:1}
+{ind}Si le dragon vient, c'est la fin de la ville.
+{ind}Laisse tomber. Trop débile, j'ai plus envie de bosser.
+{ind}...L'inversion des pôles, ça fait mal ?
+{clr}{wait}{end}
+
+@114
+{name:11}Serveur blasé{name:1}
+{ind}Vivre, ça a pas de sens, mais bon,
+{ind}avoir mal, c'est nul. Le suicide aussi, ça sert à rien.
+{ind}...Hé, mais je suis positif, en fait.
+{clr}{wait}{end}
+
+@115
+{name:11}Serveur blasé{name:1}
+{ind}Genre, on est un peu comme morts une fois, non ?
+{ind}Quand j'y pense, moi qui parlais de vie et de mort...
+{ind}...Je suis vraiment positif, hein !!
+{clr}{wait}{end}
+
+@116
+{name:11}Serveur blasé{name:1}
+{ind}De toute façon, je m'ennuie, alors repasse.
+{ind}Si tu veux, je t'offrirai à manger.
+{ind}Bon, je blague... laisse tomber.
+{clr}{wait}{end}
+
+@117
+MBIT{ind}HI{ind}NANJOTOUJO
+Rumeur apparition de Nanjo : diffusée{0435}{00b1}{001e}
+Bit On !!
+{clr}{wait}{end}
+
+@118
+MBIT{ind}AIS{ind}12
+Divination d'affinité
+Bit On !!
+{clr}{wait}{end}
+
+@119
+EBIT E006F
+Labo de recherche / Chaîne TV terminés{04eb}{00c4}{00c1}{00dd}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@120
+EBIT{ind}E0077
+{0000}Smile Hirasaka terminé, Katsuya part{02e3}{03e9}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@121
+EBIT{ind}E007A
+{0000}Amphithéâtre terminé, Katsuya revient{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@122
+EBIT{ind}E007B
+{0000}Appel Tatsuzô-tueur écouté
+Bit On !!
+{clr}{wait}{end}
+
+@123
+EBIT{ind}E007F
+{0000}Usine terminée, Baofu rejoint{0139}{0259}{0001}
+Bit On !!
+{clr}{wait}{end}
+
+@124
+EBIT{ind}E008C
+{0000}Ruines sous-marines terminées
+Bit On !!
+{clr}{wait}{end}
+
+@125
+EBIT{ind}E009F
+{0000}Mont Iwato terminé, Nanjo/Elly part, Tatsuya rejoint
+Bit On !!
+{clr}{wait}{end}
+
+@126
+EBIT{ind}E00AF
+{0000}Ame no Torifune terminé
+Bit On !!
+{clr}{wait}{end}
+
+@127
+EBIT{ind}E00B8
+{0000}Château de Sumaru terminé
+Bit On !!
+{clr}{wait}{end}
+
+@128
+{name:11}Serveur blasé{name:1}
+{ind}Tu veux savoir comment manger.
+{ind}Bon... choisis « Manger ».
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}La nourriture booste tes stats un moment.
+{ind}Chaque plat a un effet différent.
+{ind}Tu suis ?
+{clr}{wait}{name:11}Serveur blasé{name:1}
+{ind}Une fois que t'as mangé, tu peux plus
+{ind}remanger avant la fin de l'effet. Voilà.
+{clr}{wait}{end}
+
+@129
+{name:11}Serveur blasé{name:1}
+{ind}Ça fait, genre, \{120e}{0000}. Ouais ?
+{1208}{0002}Oui
+Non
+{1109}{wait}{end}

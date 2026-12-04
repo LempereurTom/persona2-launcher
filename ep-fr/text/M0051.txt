@@ -1,0 +1,73 @@
+# M0051 - Persona 2: Eternal Punishment, texte français (format : ep-fr/README.md)
+# Généré depuis tools/ep_fr_text (session chantier H) : ne pas éditer à la main.
+
+@0
+{name:11}Katsuya{name:1}
+{ind}Je voulais sonder la psychologie
+{ind}d'un criminel, mais...
+{ind}il ne faisait que se trouver des excuses.
+{clr}{wait}{end}
+
+@1
+{name:11}Katsuya{name:1}
+{ind}...Hein ? Un haltère !?
+{ind}Tu ne l'as pas confondu avec autre chose ?
+{clr}{wait}{end}
+
+@2
+{name:11}Baofu{name:1}
+{ind}Elle avait pas la clé, la fille, non ?
+{ind}...Allez, on file.
+{clr}{wait}{end}
+
+@3
+{name:11}Baofu{name:1}
+{ind}On n'a rien à faire ici, non ? On file.
+{ind}...Quoi ? Si je m'inquiète pour Serizawa ?
+{ind}Je veux juste en finir vite avec ces bêtises...
+{clr}{wait}{end}
+
+@4
+{name:11}Employée{name:1}
+{ind}Pardon ? La clé de la salle de boxe ?
+{ind}Je ne l'ai pas...
+{ind}Ah, c'est ma collègue qui l'a !
+{clr}{wait}{end}
+
+@5
+{name:11}Employée{name:1}
+{ind}...Où elle est ?
+{ind}Hmm, la connaissant...
+{clr}{wait}{end}
+
+@6
+{name:11}Employée{name:1}
+{ind}Peut-être dans le vestiaire !?
+{ind}La salle du personnel féminin, qui sait !?
+{ind}...Kyahahaha !
+{clr}{wait}{end}
+
+@7
+{name:11}Employée{name:1}
+{ind}Pardon ? Un haltère... ?
+{ind}Il n'y en a pas ici...
+{clr}{wait}{end}
+
+@8
+{name:11}Employée{name:1}
+{ind}Pardon !?
+{ind}Elle était vraiment dans le vestiaire ?
+{ind}...Beurk, ça me dégoûte.
+{clr}{wait}{end}
+
+@9
+{name:11}Makimura{name:1}
+{ind}Ce flic, c'est vraiment un homme ?
+{ind}Un vrai homme
+{ind}comprendrait ce que je ressens !!
+{clr}{wait}{end}
+
+@10
+Euh, elle ne devrait pas être là !?
+{ind} (Kataoka)
+{clr}{wait}{end}
