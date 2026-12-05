@@ -109,16 +109,21 @@ int cli_prepare(const Args& a) {
     req.force_rebuild = a.has("force");
     req.stage_only = a.has("stage-only");  // dev/CI: build the game folder only
     std::thread t([&] { run_prepare(job, req); });
-    int last_step = -1;
+    int last_step = -1, last_setup = 0;
     double last_p = -1;
     while (!job.done) {
       Sleep(250);
       double p = (i + job.progress()) / n;
       int st = job.step;
-      if (st != last_step || p - last_p >= 0.01) {
+      if (st != last_step || p - last_p >= 0.01 || job.setup != last_setup) {
+        last_setup = job.setup;
         char buf[32];
         snprintf(buf, sizeof buf, "%.3f", std::min(p, 0.999));
-        std::string what = st < 6 ? kStepNames[st] : "Finishing";
+        int su = job.setup;
+        std::string what = su == 1   ? "First setup: downloading the recompilation"
+                           : su == 2 ? "First setup: installing the build tools (MSYS2, about 3 GB, a few minutes)"
+                           : st < 6  ? kStepNames[st]
+                                     : "Finishing";
         cli_out(std::string("progress ") + buf + " " + (n > 1 ? std::string(gid_str(req.game)) + ": " : "") + what);
         last_step = st;
         last_p = p;
@@ -135,7 +140,7 @@ int cli_prepare(const Args& a) {
       cli_out("error " + human);
       for (auto& l : split(job.last_log(12), '\n'))
         if (!l.empty()) cli_out("log " + l);
-      return 1;
+      return job.exit_code == 14 ? 14 : 1;
     }
   }
   cli_out("progress 1 Done");

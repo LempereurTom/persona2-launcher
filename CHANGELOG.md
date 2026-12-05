@@ -2,6 +2,22 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](https://semver.org/).
 
+## [1.0.1] - 2026-12-05
+
+### Added
+- **Automatic first setup** (RecompLauncher and standalone): when no recompilation or MSYS2 is
+  found, `--prepare` and the wizard download the official Persona2-PSP-Recomp v1.1 release
+  (pinned in `upstream/upstream.json`, SHA-256 checked), apply the launcher's fixes
+  (`upstream/fixes`, each original file checked first), then install MSYS2 from its official base
+  archive with the build packages, all inside the data folder (about 3 GB). Progress is shown, an
+  interrupted setup resumes (downloads continue, steps run again), and an existing recompilation or
+  MSYS2 is never modified.
+- Exit code 14 with a clear message when this setup fails (network, disk space, unexpected file).
+
+### Fixed
+- Build tools (`cmake`) are now taken from the MSYS2 the launcher found, even when MSYS2 is not in
+  the Windows `PATH`: the preparation used to fail with "cannot start cmake" on such PCs.
+
 ## [1.0.0] - 2026-12-05
 
 > Still in development: the project evolves with community feedback.

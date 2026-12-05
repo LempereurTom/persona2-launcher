@@ -36,6 +36,7 @@ cp "$ROOT/THIRD-PARTY.md" "$STAGE/licenses/"
 cp "$ROOT"/launcher/assets/fonts/OFL-*.txt "$STAGE/licenses/"
 cp "$ROOT/ep-fr/README.md" "$STAGE/licenses/ep-fr-README.md"
 cp "$ROOT/ep-fr/text/LICENSE" "$STAGE/licenses/ep-fr-text-LICENSE.txt"
+cp "$ROOT/upstream/fixes/LICENSE-Persona2-PSP-Recomp.txt" "$STAGE/licenses/Persona2-PSP-Recomp-LICENSE.txt"
 cp "$BUILD/_deps/libchdr-src/LICENSE.txt" "$STAGE/licenses/libchdr-LICENSE.txt"
 # libraries linked statically into the exe (MSYS2 packages)
 for p in SDL3 SDL3_ttf freetype harfbuzz brotli bzip2 libpng zlib zstd graphite2; do

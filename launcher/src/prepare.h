@@ -29,6 +29,7 @@ struct PrepareJob {
   static constexpr double kWeights[kSteps] = {8, 10, 6, 52, 20, 4};
 
   std::atomic<int> step{0};
+  std::atomic<int> setup{0};  // before step 0: 1 downloading the recomp, 2 installing MSYS2 (bootstrap.h)
   std::atomic<double> step_progress{0};
   std::atomic<bool> done{false};
   std::atomic<bool> ok{false};
@@ -40,7 +41,7 @@ struct PrepareJob {
   std::deque<std::string> log;   // last lines
   std::string error;             // i18n key or text
   std::string result_dir;
-  int exit_code = 0;             // 10 wrong game, 11 wrong edition
+  int exit_code = 0;             // 10 wrong game, 11 wrong edition, 14 recomp / MSYS2 setup
 
   double progress() const;
   void add_log(const std::string& line);

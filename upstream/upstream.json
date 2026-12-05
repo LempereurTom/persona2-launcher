@@ -2,9 +2,36 @@
   "repo": "Saumayd/Persona2-PSP-Recomp",
   "tag": "v1.1",
   "asset": "Persona2-PSP-Recompiler-v1.1-win64.zip",
+  "url": "https://github.com/Saumayd/Persona2-PSP-Recomp/releases/download/v1.1/Persona2-PSP-Recompiler-v1.1-win64.zip",
   "sha256": "72b51aebe712d7bbbf331c8cb24fcba77caa091403c5563c7d042f7fae7545d6",
-  "local_fixes": [
-    "p2_discord_rpc.cpp (exit crash, PR #4)",
-    "p2_texture_pack.cpp (PPSSPP pack keys)"
-  ]
+  "size": 7831473,
+  "folder": "Persona2-Recompiler-v1.1",
+  "fixes": {
+    "profiles/p2_common/host/p2_d3d11_gpu.cpp": "1e2824f190b904e4876bcd464e6a1ea03b47d4f40d647af0ccd2a8849e1a129e",
+    "profiles/p2_common/host/p2_discord_rpc.cpp": "acf5ae3c9d2a47b320b0052affec22dd0737852210b1b39cdd03b84231672770",
+    "profiles/p2_common/host/p2_prompt_glyphs.cpp": "4b756b517077601bd3e8277e837375d6a63d4ab9cf7d9b40cccb32be34d1fb10",
+    "profiles/p2_common/host/p2_sdl_gpu.cpp": "b0aa499532310b20bb148f76a099632d86ad94f988db3fda234d0a139e4a1b6e",
+    "profiles/p2_common/host/p2_sdl_host.cpp": "69677892cf1a70854c66ccf39ec231a37b05f4274ac8586b317c38416b399621",
+    "profiles/p2_common/host/p2_sdl_host.hpp": "d2a42f2164e04aca54cbf3ce81185c4e239601320ef561ba8e6cf1bf58deef4a",
+    "profiles/p2_common/host/p2_texture_pack.cpp": "52437d12a33e7836e71585f475cd8649b3189f873e50b8926421042f8c73e8b8",
+    "profiles/p2_common/host/p2_texture_pack.hpp": "00b2c247d45de62157a9c9ae7c5b6c1464e92b3879212682ce882f09174dda3a"
+  },
+  "msys2": {
+    "url": "https://github.com/msys2/msys2-installer/releases/download/2026-11-20/msys2-base-x86_64-20261120.sfx.exe",
+    "sha256": "4f6dadfdb2c9be5fc1938e30b635cb72bb4344c35e8b6fd225bc3250fcab5897",
+    "size": 42938808,
+    "packages": [
+      "mingw-w64-ucrt-x86_64-gcc",
+      "mingw-w64-ucrt-x86_64-cmake",
+      "mingw-w64-ucrt-x86_64-ninja",
+      "mingw-w64-ucrt-x86_64-pkgconf",
+      "mingw-w64-ucrt-x86_64-ffmpeg",
+      "mingw-w64-ucrt-x86_64-sdl3",
+      "mingw-w64-ucrt-x86_64-ccache",
+      "mingw-w64-ucrt-x86_64-python",
+      "mingw-w64-ucrt-x86_64-python-pillow",
+      "xdelta3"
+    ]
+  },
+  "local_fixes": "upstream/fixes/README.md"
 }

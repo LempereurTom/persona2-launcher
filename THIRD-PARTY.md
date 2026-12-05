@@ -10,7 +10,8 @@ trademark of Atlus / SEGA; this project is neither affiliated with nor endorsed 
 
 | Work | Authors | Licence | How it is used |
 | --- | --- | --- | --- |
-| Persona2-PSP-Recomp | Saumayd (with TeamGDB / Yakumo's research) | MIT | Recompilation driven by the launcher, downloaded from its releases |
+| Persona2-PSP-Recomp | Saumayd (with TeamGDB / Yakumo's research) | MIT (`Persona2-PSP-Recomp-LICENSE.txt`) | Recompilation driven by the launcher. When none is installed, its official v1.1 release is downloaded into the data folder (SHA-256 checked) and 8 host files are replaced by the launcher's fixes, embedded in the exe (`upstream/fixes`, same licence) |
+| MSYS2 and its packages (GCC, CMake, Ninja, SDL3, FFmpeg, Python, Pillow, xdelta3…) | MSYS2 project and each package's authors | Each package's own licence | Build tools for the recompilation. When none is found, the official MSYS2 base archive (SHA-256 checked) and the packages from MSYS2's repositories are installed into the data folder; nothing is redistributed |
 | *Innocent Sin* French patch | Grimoire du Cœur | CC BY-NC-SA 4.0 | Downloaded from their releases, checked by SHA-256, never redistributed |
 | *Eternal Punishment* English patch | sayucchin (eiowlta, Sayucchi, DarTisD) | Their own terms | Downloaded from its official repository, checked by SHA-256, never redistributed |
 | *Eternal Punishment* French translation (text) | persona2-launcher contributors, translated from the Japanese with an AI (Claude), following Grimoire du Cœur's glossary | CC BY-NC-SA 4.0 (`ep-fr-text-LICENSE.txt`) | Text embedded in the exe; awaits community proofreading |

@@ -37,6 +37,14 @@ set(P2L_EMBED
   theme_ep              ${CMAKE_CURRENT_SOURCE_DIR}/themes/ep.json
   catalogue             ${P2L_ROOT}/patches/catalogue.json
   upstream              ${P2L_ROOT}/upstream/upstream.json
+  fix_d3d11_gpu_cpp     ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_d3d11_gpu.cpp
+  fix_discord_rpc_cpp   ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_discord_rpc.cpp
+  fix_prompt_glyphs_cpp ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_prompt_glyphs.cpp
+  fix_sdl_gpu_cpp       ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_sdl_gpu.cpp
+  fix_sdl_host_cpp      ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_sdl_host.cpp
+  fix_sdl_host_hpp      ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_sdl_host.hpp
+  fix_texture_pack_cpp  ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_texture_pack.cpp
+  fix_texture_pack_hpp  ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_texture_pack.hpp
 )
 
 set(_asm "")
@@ -123,6 +131,7 @@ add_executable(P2Launcher WIN32
   src/epfr.cpp
   src/verify.cpp
   src/updates.cpp
+  src/bootstrap.cpp
   ${CMAKE_CURRENT_BINARY_DIR}/epfr_files.cpp
   ${CMAKE_CURRENT_BINARY_DIR}/assets.S
 )

@@ -5,6 +5,7 @@
 #include <algorithm>
 #include <ctime>
 
+#include "bootstrap.h"
 #include "catalogue.h"
 #include "iso.h"
 #include "paths.h"
@@ -32,6 +33,7 @@ RecompInfo locate_recomp(const std::string& configured) {
     cands.push_back(up / "Persona2-Recompiler");
     up = up.parent_path();
   }
+  cands.push_back(bundled_recomp_dir());  // installed by --prepare (RecompLauncher)
   for (auto& c : cands)
     if (looks_like_recomp(c)) {
       r.root = fs::weakly_canonical(c);
@@ -39,11 +41,20 @@ RecompInfo locate_recomp(const std::string& configured) {
     }
   if (!r.ok()) return r;
   std::error_code ec;
-  for (auto& m : {r.root / "msys64", r.root.parent_path() / "msys64", fs::path(L"C:\\msys64")})
-    if (fs::exists(m / "ucrt64" / "bin" / "g++.exe", ec)) {
+  // the first complete MSYS2, else the first with a compiler
+  std::vector<fs::path> ms = {r.root / "msys64", r.root.parent_path() / "msys64", bundled_msys_dir(),
+                              fs::path(L"C:\\msys64")};
+  for (auto& m : ms)
+    if (msys_complete(m)) {
       r.msys = m;
       break;
     }
+  if (r.msys.empty())
+    for (auto& m : ms)
+      if (fs::exists(m / "ucrt64" / "bin" / "g++.exe", ec)) {
+        r.msys = m;
+        break;
+      }
   std::string readme;
   r.version = "?";
   if (read_file(r.root / "README.txt", readme)) {

@@ -342,7 +342,9 @@ void App::draw_wizard() {
         if (on) g.stripes(sx, sy - 4, 370, 34, t.c, t.c2, 28, (float)(reduced() ? 0 : now() / 40));
         if (done) g.star(sx + 14, sy + 13, 18, 0, t.ink);
         else g.circle(sx + 14, sy + 13, 4, on ? Col{255, 255, 255, 255} : grey);
-        draw(g, BC_SB, 19, tr(kPrepSteps[i]), sx + 34, sy, on ? Col{255, 255, 255, 255} : done ? dark : grey);
+        int su = job->setup;
+        std::string label = i == 0 && su ? tr(su == 1 ? "pst_recomp" : "pst_msys") : tr(kPrepSteps[i]);
+        draw(g, BC_SB, 19, label, sx + 34, sy, on ? Col{255, 255, 255, 255} : done ? dark : grey);
         sy += 44;
       }
       if (job->done && !job->ok) {

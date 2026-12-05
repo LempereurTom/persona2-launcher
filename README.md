@@ -73,6 +73,7 @@ En jeu, *Innocent Sin* (patch du Grimoire du Cœur) et *Eternal Punishment* (tra
   - *Innocent Sin* : ULES-01557 (Europe) pour le français ; ULUS-10584 (USA) ou les éditions japonaises en version originale ;
   - *Eternal Punishment* : ULJM-06081 (Japon) ; les traductions anglaise et française sont construites à partir de cette image.
 - **La recompilation de Saumayd**, [Persona2-PSP-Recomp v1.1](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1), et la chaîne de compilation **MSYS2 UCRT64** qu'elle demande (voir son README). Le launcher cherche MSYS2 dans `C:\msys64` ou dans un dossier `msys64` placé à côté de la recompilation.
+  - **Sinon, rien à installer à la main** : la première préparation télécharge la release v1.1 officielle (vérifiée par SHA-256, avec les correctifs du launcher, voir [upstream/fixes](upstream/fixes/README.md)), puis installe MSYS2 et ses paquets dans le dossier de données (environ 3 Go, quelques minutes). Si elle est interrompue, elle reprend où elle s'était arrêtée. Une recompilation ou un MSYS2 déjà installés ne sont jamais modifiés.
 - **Pour *Eternal Punishment* en français seulement** : Python 3 et Pillow de MSYS2. Dans le terminal *MSYS2 UCRT64* :
   ```sh
   pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow
@@ -82,7 +83,7 @@ En jeu, *Innocent Sin* (patch du Grimoire du Cœur) et *Eternal Punishment* (tra
 
 ## Installation pas à pas
 
-1. Téléchargez la recompilation de Saumayd et décompressez-la dans un dossier fixe, par exemple `C:\Jeux\Persona2-Recompiler-v1.1`. Installez MSYS2 comme l'explique son README.
+1. *(Facultatif, sinon le launcher s'en charge.)* Téléchargez la recompilation de Saumayd et décompressez-la dans un dossier fixe, par exemple `C:\Jeux\Persona2-Recompiler-v1.1`. Installez MSYS2 comme l'explique son README.
 2. Téléchargez `P2Launcher-vX.Y.Z-Windows-x64.zip` depuis les [releases](../../releases) et, si vous le souhaitez, vérifiez son empreinte (`.sha256`).
 3. Décompressez-le **à côté** de la recompilation, par exemple dans `C:\Jeux\P2Launcher\`. Le launcher trouve seul un dossier `Persona2-Recompiler-v1.1` placé jusqu'à quatre niveaux au-dessus de lui ; sinon, indiquez son dossier dans *Paramètres › Recompilateur*.
 4. Lancez `P2Launcher.exe`. L'assistant s'ouvre :
@@ -251,6 +252,7 @@ Screenshots: see the [French section](#captures) above (the launcher is shown in
   - *Innocent Sin*: ULES-01557 (Europe) for French; ULUS-10584 (USA) or the Japanese editions untranslated;
   - *Eternal Punishment*: ULJM-06081 (Japan); the English and French translations are built from that image.
 - **Saumayd's recompilation**, [Persona2-PSP-Recomp v1.1](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1), and the **MSYS2 UCRT64** toolchain it needs (see its README). The launcher looks for MSYS2 in `C:\msys64` or in an `msys64` folder next to the recompilation.
+  - **Otherwise, nothing to install by hand**: the first preparation downloads the official v1.1 release (SHA-256 checked, with the launcher's fixes, see [upstream/fixes](upstream/fixes/README.md)), then installs MSYS2 and its packages in the data folder (about 3 GB, a few minutes). If interrupted, it resumes where it stopped. An existing recompilation or MSYS2 is never modified.
 - **For *Eternal Punishment* in French only**: MSYS2's Python 3 and Pillow. In the *MSYS2 UCRT64* terminal:
   ```sh
   pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow
@@ -260,7 +262,7 @@ Screenshots: see the [French section](#captures) above (the launcher is shown in
 
 ### Step-by-step installation
 
-1. Download Saumayd's recompilation and unzip it into a permanent folder, e.g. `C:\Games\Persona2-Recompiler-v1.1`. Install MSYS2 as its README explains.
+1. *(Optional, the launcher does it otherwise.)* Download Saumayd's recompilation and unzip it into a permanent folder, e.g. `C:\Games\Persona2-Recompiler-v1.1`. Install MSYS2 as its README explains.
 2. Download `P2Launcher-vX.Y.Z-Windows-x64.zip` from the [releases](../../releases) and check its hash (`.sha256`) if you like.
 3. Unzip it **next to** the recompilation, e.g. into `C:\Games\P2Launcher\`. The launcher finds a `Persona2-Recompiler-v1.1` folder up to four levels above itself; otherwise set it in *Settings › Recompiler*.
 4. Start `P2Launcher.exe`. The wizard opens:

@@ -10,6 +10,7 @@
 #include <nlohmann/json.hpp>
 #include <regex>
 
+#include "bootstrap.h"
 #include "epfr.h"
 #include "i18n.h"
 #include "paths.h"
@@ -110,6 +111,7 @@ static long long now_ms() {
 double PrepareJob::progress() const {
   double total = 0, sum = 0;
   for (double w : kWeights) total += w;
+  if (setup.load()) return std::clamp(step_progress.load(), 0.0, 1.0);
   int s = step.load();
   for (int i = 0; i < s && i < kSteps; ++i) sum += kWeights[i];
   if (s < kSteps) sum += kWeights[s] * std::clamp(step_progress.load(), 0.0, 1.0);
@@ -234,6 +236,9 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     job.add_log("error: " + job.error);
     return false;
   };
+  if (std::string e = ensure_toolchain(job, req.allow_download); !e.empty())
+    return fail(e, e == "w_cancelled" || e == "e_norecomp" || e == "e_nomsys" ? 1 : 14);
+  job.started_ms = now_ms();  // the ETA covers the preparation itself
   const RecompInfo& rc = recomp();
   if (!rc.ok()) return fail("e_norecomp");
   GameId g = req.game;

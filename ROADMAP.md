@@ -12,7 +12,6 @@ Le projet est **toujours en développement** et évolue selon les retours de la 
 ## Plus tard (idées)
 
 - Passage à la version 1.2 de la recompilation de Saumayd une fois publiée en version stable.
-- Installation dans RecompLauncher sans préparation manuelle de la recompilation et de MSYS2.
 
 ---
 
@@ -28,4 +27,3 @@ The project is **still in development** and evolves with community feedback: thi
 ### Later (ideas)
 
 - Move to version 1.2 of Saumayd's recompilation once it is a stable release.
-- Installing from RecompLauncher without setting up the recompilation and MSYS2 by hand.

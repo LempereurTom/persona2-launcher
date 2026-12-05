@@ -565,7 +565,8 @@
     "2": "Pick only one translation per game, then set the game up again.",
     "10": "This disc image isn't the game it was picked for. Pick the right copy on the game's page.",
     "11": "This is another release of the game. Innocent Sin needs ULES-01557 (or ULUS-10584), Eternal Punishment ULJM-06081 (or NPJH-50581).",
-    "13": "This game is already running."
+    "13": "This game is already running.",
+    "14": "The first setup could not download or install the recompilation and its build tools (MSYS2). Check the internet connection and that about 4 GB are free, then set the game up again: it resumes where it stopped."
   },
   "actions": [
     {

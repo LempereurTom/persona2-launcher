@@ -198,6 +198,22 @@ static std::vector<wchar_t> build_env(const ProcOptions& opt) {
   return env;
 }
 
+// CreateProcess looks a bare program name up in the launcher's own PATH, not in the child's: look
+// in path_prepend (MSYS2) first, so a player without MSYS2 in PATH still gets cmake from it.
+static std::vector<std::string> resolve_program(std::vector<std::string> argv, const ProcOptions& opt) {
+  if (argv.empty() || argv[0].find_first_of("/\\:") != std::string::npos) return argv;
+  std::error_code ec;
+  for (auto& d : opt.path_prepend) {
+    fs::path c = u8path(d) / u8path(argv[0]);
+    if (!c.has_extension()) c += L".exe";
+    if (fs::is_regular_file(c, ec)) {
+      argv[0] = pathstr(c);
+      break;
+    }
+  }
+  return argv;
+}
+
 ProcResult run_process(const std::vector<std::string>& argv, const ProcOptions& opt, const LineFn& on_line) {
   ProcResult res;
   SECURITY_ATTRIBUTES sa{sizeof sa, nullptr, TRUE};
@@ -213,7 +229,7 @@ ProcResult run_process(const std::vector<std::string>& argv, const ProcOptions& 
   si.hStdOutput = wr;
   si.hStdError = wr;
   PROCESS_INFORMATION pi{};
-  std::wstring cmd = build_cmdline(argv);
+  std::wstring cmd = build_cmdline(resolve_program(argv, opt));
   auto env = build_env(opt);
   std::wstring cwd = opt.cwd.wstring();
   BOOL ok = CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, TRUE,
@@ -278,7 +294,7 @@ Spawned spawn_logged(const std::vector<std::string>& argv, const ProcOptions& op
   si.hStdOutput = log;
   si.hStdError = log;
   PROCESS_INFORMATION pi{};
-  std::wstring cmd = build_cmdline(argv);
+  std::wstring cmd = build_cmdline(resolve_program(argv, opt));
   auto env = build_env(opt);
   std::wstring cwd = opt.cwd.wstring();
   BOOL ok = CreateProcessW(nullptr, cmd.data(), nullptr, nullptr, TRUE, CREATE_UNICODE_ENVIRONMENT | CREATE_NO_WINDOW,
