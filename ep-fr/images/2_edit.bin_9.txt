@@ -1,0 +1,85 @@
+# Éditeur de quêtes (Theater Quest) : atlas de libellés JP, non traduit par l'EN.
+# Cases repérées sur le JP (lignes de 16 px) ; stats comme le statut (Fo Vi Dx Ag Ch).
+erase 0 1 223 15 clear
+erase 0 17 179 31 clear
+erase 197 17 223 31 clear
+erase 0 33 223 47 clear
+erase 0 49 50 63 clear
+erase 70 49 223 63 clear
+erase 0 65 223 79 clear
+erase 0 81 223 95 clear
+erase 0 97 223 111 clear
+erase 0 113 223 127 clear
+erase 0 129 167 143 clear
+erase 201 129 223 143 clear
+erase 0 145 223 159 clear
+erase 0 161 223 175 clear
+erase 0 177 178 191 clear
+erase 207 177 223 191 clear
+erase 0 193 223 207 clear
+erase 0 209 223 223 clear
+erase 0 225 223 239 clear
+box 0 3 69 13 | Nom carte
+box 72 3 111 13 | Étage
+box 115 3 157 13 | Dir. départ
+box 162 3 204 13 | Événement
+box 208 3 223 13 | Son
+box 3 19 31 29 | Nom
+box 37 19 78 29 | Visuel
+box 83 19 124 29 | Nom salle
+box 130 19 174 29 | Cond. départ
+box 4 35 75 45 | Capacité évén.
+box 78 35 137 45 | Type scène
+box 146 35 190 45 | Coord. départ
+box 194 35 222 45 | Attrib.
+box 2 51 41 61 | Autre
+box 73 51 127 61 | Point départ
+box 137 51 190 61 | Rencontres
+box 194 51 222 61 | Arme
+box 3 67 67 77 | Groupe enreg.
+box 76 67 116 77 | Attaque
+box 122 67 150 77 | Nombre
+box 156 67 180 77 | Armure
+box 185 67 222 77 | Défense
+box 2 83 28 93 | Sexe
+box 34 83 96 93 | Accessoire
+box 99 83 140 93 | Consom.
+box 147 83 172 93 | Musique
+box 178 83 222 93 | Position
+box 2 99 14 109 | Fo
+box 17 99 30 109 | Vi
+box 32 99 46 109 | Dx
+box 49 99 62 109 | Ag
+box 65 99 79 109 | Ch
+box 82 99 110 109 | Scène
+box 117 99 157 109 | Auteur
+box 166 99 204 109 | Titre
+box 2 115 28 125 | Résumé
+box 33 115 87 125 | Carte utilisée
+box 91 115 134 125 | Phase
+box 140 115 189 125 | Étage départ
+box 2 131 28 141 | Coord.
+box 34 131 61 141 | Activation
+box 67 131 110 141 | Rencontres
+box 114 131 149 141 | Niv. ennemis
+box 4 147 45 157 | Nb placés
+box 50 147 76 157 | Figurant
+box 83 147 125 157 | Nb enreg.
+box 135 147 169 157 | Attente
+box 177 147 214 157 | Couleur
+box 1 163 53 173 | Étage placé
+box 57 163 110 173 | Orientation
+box 114 163 161 173 | Dir. départ
+box 162 163 222 173 | Cond. activation
+box 2 179 56 189 | Groupe
+box 61 179 140 189 | Liste scènes
+box 146 179 174 189 | Enreg.
+box 10 195 87 205 | Liste phases
+box 98 195 149 205 | Niv. apparition
+box 156 195 204 205 | Résumé œuvre
+box 3 211 43 221 | Salle
+box 83 211 157 221 | Niv. ennemi max
+box 164 211 197 221 | Scène
+box 3 227 45 237 | Bonus
+box 50 227 105 237 | Cond. départ
+box 106 227 190 237 | Réglage affichage

@@ -1,0 +1,3 @@
+# Éditeur de quêtes : « Nページ目 » (le numéro est dessiné à gauche) -> « Ne page ».
+erase 62 0 103 15 clear
+text 62 0 103 15 13 l D2D2D2 | e page

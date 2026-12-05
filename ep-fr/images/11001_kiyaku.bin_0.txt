@@ -1,0 +1,15 @@
+# Conditions d'utilisation des quêtes, page 1/6 (généré par tools/gen_kiyaku.py).
+font segoeui.ttf
+erase 0 0 463 231 clear
+text 16 14 448 25 12 l 000000 | Avant d'utiliser le système « Theater Quest » de ce logiciel (ci-après « le Système
+text 16 26 448 37 12 l 000000 | »), vous devez accepter les conditions ci-dessous (ci-après « les Conditions »).
+text 16 38 448 49 12 l 000000 | Toute utilisation du Système vaut acceptation des Conditions.
+text 16 56 448 67 12 l 000000 | 1. Licence d'utilisation des Images
+text 16 68 448 79 12 l 000000 | (1) Les droits d'auteur et tous autres droits sur les images, vidéos, musiques et
+text 30 80 448 91 12 l 000000 | autres contenus utilisés par le Système (ci-après « les Images ») sont gérés ou
+text 30 92 448 103 12 l 000000 | détenus par Index Corporation (ci-après « la Société »).
+text 16 104 448 115 12 l 000000 | (2) Les Images font l'objet d'une licence d'utilisation accordée par la Société.
+text 30 116 448 127 12 l 000000 | Tous les droits non concédés par cette licence restent réservés à la Société.
+text 16 128 448 139 12 l 000000 | (3) La Société vous concède un droit non exclusif et non cessible d'utiliser les
+text 30 140 448 151 12 l 000000 | Images afin de créer des jeux ou autres contenus avec le Système (ci-après «
+text 30 152 448 163 12 l 000000 | l'Objet »).

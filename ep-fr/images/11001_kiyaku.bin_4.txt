@@ -1,0 +1,17 @@
+# Conditions d'utilisation des quêtes, page 5/6 (généré par tools/gen_kiyaku.py).
+font segoeui.ttf
+erase 0 0 463 231 clear
+text 16 14 448 25 12 l 000000 | 3. Limitation de responsabilité
+text 16 26 448 37 12 l 000000 | (1) Vous utilisez le Système sous votre propre responsabilité. La Société
+text 30 38 448 49 12 l 000000 | n'assume aucune responsabilité envers vous ou des tiers pour les conséquences
+text 30 50 448 61 12 l 000000 | de l'utilisation du Système et des Images, quelle qu'en soit la cause.
+text 16 62 448 73 12 l 000000 | (2) La Société ne garantit en rien l'exactitude, la pertinence, la légalité, la
+text 30 74 448 85 12 l 000000 | moralité ou la fiabilité des informations fournies par le Système (Quêtes
+text 30 86 448 97 12 l 000000 | comprises).
+text 16 98 448 109 12 l 000000 | (3) En cas de litige avec d'autres utilisateurs ou des tiers, vous le réglez à vos
+text 30 110 448 121 12 l 000000 | frais et sous votre responsabilité, sans causer de préjudice à la Société.
+text 16 122 448 133 12 l 000000 | (4) La Société ne prend aucune part aux litiges entre utilisateurs liés à
+text 30 134 448 145 12 l 000000 | l'utilisation du Système.
+text 16 146 448 157 12 l 000000 | (5) La Société n'est pas tenue de surveiller ni de conserver les informations
+text 30 158 448 169 12 l 000000 | relatives aux Quêtes.
+text 16 176 448 187 12 l 000000 | Fin.

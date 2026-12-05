@@ -1,0 +1,17 @@
+# Conditions d'utilisation des quêtes, page 3/6 (généré par tools/gen_kiyaku.py).
+font segoeui.ttf
+erase 0 0 463 231 clear
+text 16 14 448 25 12 l 000000 | 2. Actes interdits
+text 16 26 448 37 12 l 000000 | Lors de l'utilisation du Système, vous vous engagez à ne pas commettre les actes
+text 16 38 448 49 12 l 000000 | ci-dessous. En cas d'infraction, la Société pourra prendre des mesures telles que
+text 16 50 448 61 12 l 000000 | l'interdiction d'utiliser le Système ou la suppression de la Quête.
+text 16 68 448 79 12 l 000000 | (1) Calomnier, insulter ou porter atteinte à l'honneur d'autres utilisateurs ou de
+text 30 80 448 91 12 l 000000 | tiers.
+text 16 92 448 103 12 l 000000 | (2) Porter atteinte à la vie privée d'autres utilisateurs ou de tiers.
+text 16 104 448 115 12 l 000000 | (3) Porter atteinte aux droits d'auteur ou autres droits de propriété intellectuelle
+text 30 116 448 127 12 l 000000 | de la Société, notamment en modifiant ses programmes.
+text 16 128 448 139 12 l 000000 | (4) Pour toute information obscène, pédopornographique ou relevant de la
+text 30 140 448 151 12 l 000000 | maltraitance d'enfants (ci-après dans ce point « ces informations ») :
+text 30 152 448 163 12 l 000000 | (a) utiliser ou afficher ces informations ;
+text 30 164 448 175 12 l 000000 | (b) utiliser ou afficher des publicités évoquant la transmission, l'affichage ou la
+text 44 176 448 187 12 l 000000 | vente de supports contenant ces informations.

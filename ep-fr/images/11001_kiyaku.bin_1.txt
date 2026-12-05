@@ -1,0 +1,11 @@
+# Conditions d'utilisation des quêtes, page 2/6 (généré par tools/gen_kiyaku.py).
+font segoeui.ttf
+erase 0 0 463 231 clear
+text 16 14 448 25 12 l 000000 | (4) Les droits d'auteur (y compris ceux des articles 27 et 28 de la loi japonaise
+text 30 26 448 37 12 l 000000 | sur le droit d'auteur) et tous autres droits de propriété intellectuelle (y compris
+text 30 38 448 49 12 l 000000 | le droit de les obtenir) sur les jeux ou autres contenus que vous créez en vertu
+text 30 50 448 61 12 l 000000 | de la licence ci-dessus (ci-après « la Quête ») appartiennent à la Société, et vous
+text 30 62 448 73 12 l 000000 | renoncez à exercer tout droit moral d'auteur.
+text 16 74 448 85 12 l 000000 | (5) Sauf autorisation écrite préalable de la Société, il est interdit d'utiliser les
+text 30 86 448 97 12 l 000000 | Images au-delà de l'Objet (reproduction, modification, exposition,
+text 30 98 448 109 12 l 000000 | transmission, distribution, publication, vente, etc.).

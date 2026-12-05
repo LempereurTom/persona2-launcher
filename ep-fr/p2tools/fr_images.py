@@ -161,6 +161,15 @@ def ink_color(region):
     return Counter(px).most_common(1)[0][0]
 
 
+def load_font(path, size):
+    """path may end with @Variation_Name (variable fonts, e.g. bahnschrift.ttf@Bold_Condensed)."""
+    path, _, var = path.partition("@")
+    f = ImageFont.truetype(path, size)
+    if var:
+        f.set_variation_by_name(var.replace("_", " "))
+    return f
+
+
 def render(text, font_path, band_h, mode, color, max_w, stroke=None):
     """Text image with ink exactly band_h high (mode hg) or caps = band_h (mode caps).
     stroke: colour of a 1-pixel outline (outlined labels), the band then includes it."""
@@ -168,12 +177,12 @@ def render(text, font_path, band_h, mode, color, max_w, stroke=None):
     inner = band_h - (2 if stroke else 0)
     size = inner * 2
     for _ in range(3):
-        f = ImageFont.truetype(font_path, size)
+        f = load_font(font_path, size)
         bb = f.getbbox(ref)
         size = max(4, round(size * inner / (bb[3] - bb[1])))
     big = 8
     sw = big if stroke else 0
-    f = ImageFont.truetype(font_path, size * big)
+    f = load_font(font_path, size * big)
     rb = f.getbbox(ref)
     tb = f.getbbox(text, stroke_width=sw)
     W = tb[2] - tb[0] + 2 * big
@@ -324,7 +333,7 @@ def draw_text(im, args, text, font_path):
     stroke = hexc(args[7]) if len(args) > 7 else None
     big = 8
     sw = big if stroke else 0
-    f = ImageFont.truetype(font_path, size * big)
+    f = load_font(font_path, size * big)
     tb = f.getbbox(text, stroke_width=sw)
     asc, desc = f.getmetrics()
     W, H = tb[2] - tb[0] + 2 * big, asc + desc + 2 * sw
@@ -337,7 +346,7 @@ def draw_text(im, args, text, font_path):
         drop = max(3, (y1 - y0 + 1) - h)
         parts = []
         for i, ch in enumerate(text):
-            g = ImageFont.truetype(font_path, size * big)
+            g = load_font(font_path, size * big)
             bb = g.getbbox(ch)
             c = Image.new("RGBA", (bb[2] - bb[0] + big, H), color[:3] + (0,))
             ImageDraw.Draw(c).text((-bb[0], 0), ch, font=g, fill=color)
@@ -372,7 +381,11 @@ def build_files(get_en, get_base):
         files.setdefault(f, []).append((k, sp))
     out = {}
     for f, lst in files.items():
-        en, d = get_en(f), get_base(f)
+        d = get_base(f)
+        try:
+            en = get_en(f)
+        except KeyError:      # file left alone by the English patch (2_edit, 11001_kiyaku): Japanese one
+            en = d
         for k, sp in lst:
             d = write_image(d, offsets(d)[k], apply(en, offsets(en)[k], sp))
         out[f] = d
@@ -385,15 +398,21 @@ def fonts_missing():
         for line in open(sp, encoding="utf-8"):
             m = re.match(r"font\s+(\S+)", line)
             if m:
-                names.add(m.group(1))
+                names.add(m.group(1).partition("@")[0])
     return sorted(n for n in names if not os.path.exists(os.path.join(FONTS, n)))
+
+
+def source(work, f):
+    """The English file, or the Japanese one for files the English patch left alone."""
+    p = os.path.join(work, "en", "cpk", f)
+    return p if os.path.exists(p) else os.path.join(work, "jp", "cpk", f)
 
 
 def main():
     cmd = sys.argv[1]
     if cmd == "show":
         f, k, outp = sys.argv[2], int(sys.argv[3]), sys.argv[4]
-        d = open(os.path.join(HERE, "..", "work", "en", "cpk", f), "rb").read()
+        d = open(source(os.path.join(HERE, "..", "work"), f), "rb").read()
         show(d, offsets(d)[k], outp)
     elif cmd in ("build", "preview"):
         work = sys.argv[2]
@@ -403,9 +422,9 @@ def main():
         for f, lst in files.items():
             src = os.path.join(work, "fr", "cpk", f)
             if not os.path.exists(src) or cmd == "preview":
-                src = os.path.join(work, "en", "cpk", f)
+                src = source(work, f)
             d = open(src, "rb").read()
-            en = open(os.path.join(work, "en", "cpk", f), "rb").read()
+            en = open(source(work, f), "rb").read()
             for k, sp in lst:
                 at = offsets(en)[k]
                 fr = apply(en, at, sp)

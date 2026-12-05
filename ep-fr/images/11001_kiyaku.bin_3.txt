@@ -1,0 +1,21 @@
+# Conditions d'utilisation des quêtes, page 4/6 (généré par tools/gen_kiyaku.py).
+font segoeui.ttf
+erase 0 0 463 231 clear
+text 16 14 448 25 12 l 000000 | (5) Utiliser ou afficher des informations :
+text 30 26 448 37 12 l 000000 | (a) incitant ou poussant, ou risquant d'inciter, au meurtre ou à des blessures ;
+text 30 38 448 49 12 l 000000 | (b) incitant ou poussant, ou risquant d'inciter, au suicide ;
+text 30 50 448 61 12 l 000000 | (c) contraires à l'ordre public et aux bonnes mœurs ;
+text 30 62 448 73 12 l 000000 | (d) de publicité, promotion ou sollicitation à but commercial ;
+text 30 74 448 85 12 l 000000 | (e) de ventes pyramidales, chaînes de lettres, MLM ou autres sollicitations ;
+text 30 86 448 97 12 l 000000 | (f) liées ou risquant d'être liées à des crimes : escroquerie, stupéfiants,
+text 44 98 448 109 12 l 000000 | prostitution de mineurs, vente illégale de comptes bancaires ou de téléphones,
+text 44 110 448 121 12 l 000000 | etc. ;
+text 30 122 448 133 12 l 000000 | (g) personnelles sur d'autres utilisateurs ou des tiers.
+text 16 134 448 145 12 l 000000 | (6) Utiliser la Quête ou les Images à des fins commerciales.
+text 16 146 448 157 12 l 000000 | (7) Tout acte contraire à la loi, à l'ordre public et aux bonnes mœurs.
+text 16 158 448 169 12 l 000000 | (8) Tout acte causant gêne ou préjudice à la Société, à d'autres utilisateurs ou à
+text 30 170 448 181 12 l 000000 | des tiers.
+text 16 182 448 193 12 l 000000 | (9) Offrir à d'autres utilisateurs des contreparties (argent, cadeaux, réductions,
+text 30 194 448 205 12 l 000000 | points, etc.) ou diffuser des publicités pour des collectes de fonds.
+text 16 206 448 217 12 l 000000 | (10) Créer des quêtes contraires à la loi, à l'ordre public et aux bonnes mœurs.
+text 16 218 448 229 12 l 000000 | (11) Tout acte que la Société juge inapproprié.

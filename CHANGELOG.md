@@ -2,7 +2,7 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](https://semver.org/).
 
-## [Unreleased]
+## [1.1.0] - 2026-12-05
 
 ### Eternal Punishment, French
 - Title menu in French (NEW GAME, LOAD GAME, QUEST MENU, GALLERY, CONFIG, difficulty, extra
@@ -10,6 +10,8 @@ Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](http
 - 14 more ENG.BIN strings that sat after pointer tables (save import, music player, Mutation help…).
 - The 16 system messages of the PSP dialog (saving, loading, Memory Stick, install, sleep mode,
   quest data), Japanese in the English patch too, now in French.
+- Theater Quest editor (labels left in Japanese by the English patch) and its six pages of terms
+  of use, redrawn in French.
 
 ## [1.0.1] - 2026-12-05
 

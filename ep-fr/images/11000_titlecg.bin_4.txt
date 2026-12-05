@@ -1,16 +1,17 @@
 # Écran-titre : menu (identique dans le JP, en anglais). Puce gardée, mots redessinés.
-font tahomabd.ttf caps
-box 9 2 111 10 caps | NOUVELLE PARTIE
-box 9 18 111 26 caps | CHARGER
-box 9 34 111 42 caps | MENU QUÊTES
-box 9 50 111 58 caps | GALERIE
-box 9 66 111 74 caps | OPTIONS
-box 9 82 111 90 caps | INSTALLATION
-box 9 98 111 106 caps | FACILE
-box 9 114 111 122 caps | NORMAL
-box 9 130 111 138 caps | DIFFICILE
-box 9 146 111 154 caps | RECOMMENCER
-box 9 162 111 170 caps | DONJON EXTRA
-box 9 178 111 186 caps | ORIGINALE
-box 9 194 111 202 caps | REMIX
-box 9 210 111 218 caps | DONJON EXTRA
+# Le jeu découpe chaque libellé à la largeur du mot anglais : chaque mot FR tient dans cette largeur.
+font bahnschrift.ttf@Bold_Condensed caps
+box 9 2 82 10 caps | NOUVELLE PARTIE
+box 9 18 88 26 caps | CHARGER
+box 9 34 97 42 caps | MENU QUÊTES
+box 9 50 68 58 caps | GALERIE
+box 9 66 59 74 caps | OPTIONS
+box 9 82 103 90 caps | INSTALLATION
+box 9 98 42 106 caps | FACILE
+box 9 114 66 122 caps | NORMAL
+box 9 130 46 138 caps | DIFFICILE
+box 9 146 69 154 caps | RECOMMENCER
+box 9 162 109 170 caps | DONJON EXTRA
+box 9 178 72 186 caps | ORIGINALE
+box 9 194 49 202 caps | REMIX
+box 9 210 109 218 caps | DONJON EXTRA

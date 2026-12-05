@@ -5,7 +5,7 @@
 > [!NOTE]
 > **Toujours en développement : le projet évolue selon les retours de la communauté.**
 > Un bug, une faute de traduction, une idée ? [Ouvrez une issue](../../issues/new/choose) ou passez par les [Discussions](../../discussions).
-> Prochaine version : traduction du menu d'*Eternal Punishment*, voir la [feuille de route](ROADMAP.md).
+> Version 1.1 : menus d'*Eternal Punishment* en français. Prochaine étape : les corrections de la relecture, voir la [feuille de route](ROADMAP.md).
 
 Un launcher PC pour les deux recompilations PSP de *Persona 2* réalisées par **Saumayd**,
 *Innocent Sin* et *Eternal Punishment*, réunies dans une seule application jouable à la manette.
@@ -223,7 +223,7 @@ Licence du launcher et du code : [MIT](LICENSE). Texte français d'*Eternal Puni
 > [!NOTE]
 > **Still in development: the project evolves with community feedback.**
 > Found a bug, a translation mistake, have an idea? [Open an issue](../../issues/new/choose) or use the [Discussions](../../discussions).
-> Next version: translation of the *Eternal Punishment* menu, see the [roadmap](ROADMAP.md#english).
+> Version 1.1: *Eternal Punishment* menus in French. Next: fixes from proofreading, see the [roadmap](ROADMAP.md#english).
 
 A PC launcher for **Saumayd**'s two *Persona 2* PSP recompilations, *Innocent Sin* and
 *Eternal Punishment*, in a single controller-friendly app. You provide your own game image; the
