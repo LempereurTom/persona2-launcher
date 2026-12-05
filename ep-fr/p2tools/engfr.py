@@ -54,6 +54,32 @@ def strings(eng):
     return out
 
 
+def inner_targets(eng, elf):
+    """ENG.BIN offsets reached by a pointer (ENG.BIN, EBOOT data) or by code that are not
+    string starts: strings that begin after pointer tables or other data inside a block."""
+    starts = {s for s, e, n in strings(eng)}
+    out = set()
+    for buf, lo in ((eng, 0), (elf, 0x440000)):   # EBOOT below 0x440000 is code
+        for i in range(lo, len(buf) - 3, 4):
+            v = struct.unpack_from("<I", buf, i)[0] - BASE
+            if 0 <= v < SIZE and v not in starts:
+                out.add(v)
+    return out | {v for v in code_refs(elf) if v not in starts}
+
+
+def split_strings(eng, elf, keep=()):
+    """strings() with blocks cut at their inner targets (blocks whose start is in keep stay whole)."""
+    inner = sorted(inner_targets(eng, elf))
+    out = []
+    for s, e, n in strings(eng):
+        cuts = [v for v in inner if s < v < e - 2 and v % 2 == 0] if s not in keep else []
+        pts = [s] + cuts
+        for a, b in zip(pts, pts[1:]):
+            out.append((a, b, b))
+        out.append((pts[-1], e, n))
+    return out
+
+
 def glyph_maps(elf):
     """glyph -> char and char -> glyph, from the (French) EBOOT glyph table."""
     tab = lambda c: struct.unpack_from("<H", elf, frtext.GLYPH_TABLE + 2 * c)[0]  # noqa: E731
@@ -166,7 +192,10 @@ def build(eng, elf, fr=None):
     """-> (new ENG.BIN, new EBOOT.ELF, report dict). elf = glyph-patched EBOOT."""
     fr = load_text() if fr is None else fr
     g2c, c2g = glyph_maps(elf)
-    slots = {s: (e, n) for s, e, n in strings(eng)}
+    blocks = strings(eng)
+    keep = {s for s, e, n in blocks if s in fr}      # translated blocks are never cut
+    split = split_strings(eng, elf, keep)
+    slots = {s: (e, n) for s, e, n in split}
     bad = [o for o in fr if o not in slots]
     if bad:
         raise ValueError(f"not a string start: {bad[:10]}")
@@ -177,7 +206,7 @@ def build(eng, elf, fr=None):
             v = struct.unpack_from("<I", buf, i)[0] - BASE
             if 0 <= v < SIZE and v not in slots:
                 inner[v] = True
-    bad = sorted(o for o in fr if any(o < v < slots[o][0] for v in inner))
+    bad = sorted(o for o in fr if any(o < v < slots[o][0] - 2 for v in inner))
     if bad:
         raise ValueError(f"pointed to inside, keep in English: {bad}")
     eng2, elf2 = bytearray(eng), bytearray(elf)
@@ -193,7 +222,7 @@ def build(eng, elf, fr=None):
     report = {"in_place": len(fr) - len(moved), "moved": len(moved), "tail_bytes": 0}
     if not moved:
         return bytes(eng2), bytes(elf2), report
-    order = [s for s, e, n in strings(eng)]
+    order = [s for s, e, n in split]
     s_elf = ptr_sites(elf2, set(order))
     s_eng = ptr_sites(eng2, set(order))
     refd = set(s_elf) | set(s_eng)
@@ -281,7 +310,7 @@ def check(eng, elf, fr):
     """Width / line-count problems: FR lines vs EN, with the neighbours' box size for text boxes."""
     g2c, c2g = glyph_maps(elf)
     lines = widths_fn(eng)
-    order = strings(eng)
+    order = split_strings(eng, elf, {s for s, e, n in strings(eng) if s in fr})
     en = {}
     for s, e, n in order:
         en[s] = lines(struct.unpack(">%dH" % ((e - s) // 2 - 1), eng[s:e - 2]))
@@ -320,7 +349,9 @@ if __name__ == "__main__":
     if cmd == "dump":
         g2c, _ = glyph_maps(elf)
         with open(sys.argv[3], "w", encoding="utf-8") as f:
-            for s, e, n in strings(eng):
+            for s, e, n in split_strings(eng, elf):
+                if eng[e - 2:e] != bytes([255, 255]):
+                    continue        # data before an inner string
                 toks = struct.unpack(">%dH" % ((e - s) // 2 - 1), eng[s:e - 2])
                 f.write(f"{s}\t{render(toks, g2c)}\n")
     elif cmd == "check":

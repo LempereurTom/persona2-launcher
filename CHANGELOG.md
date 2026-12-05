@@ -2,6 +2,15 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](https://semver.org/).
 
+## [Unreleased]
+
+### Eternal Punishment, French
+- Title menu in French (NEW GAME, LOAD GAME, QUEST MENU, GALLERY, CONFIG, difficulty, extra
+  dungeon…) and the *Innocent Sin* save import notice, redrawn from the player's own image.
+- 14 more ENG.BIN strings that sat after pointer tables (save import, music player, Mutation help…).
+- The 16 system messages of the PSP dialog (saving, loading, Memory Stick, install, sleep mode,
+  quest data), Japanese in the English patch too, now in French.
+
 ## [1.0.1] - 2026-12-05
 
 ### Added

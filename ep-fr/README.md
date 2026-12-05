@@ -27,10 +27,12 @@ python -I -B build_ep.py --iso JP.iso --en-zip p2ep_en_v1.0.zip --work DIR --fr 
 4. French only:
    - compose the missing accented glyphs into the player's font (`fr_glyphs.py`, syscg images 5/6/43);
    - point the EBOOT text codes at them (`frtext.patch_glyph_table`) and set their widths in ENG.BIN;
-   - redraw the 26 images with English words (10 CPK files) in French, from the player's own images
+   - redraw the 28 images with English or Japanese words (10 CPK files, title menu included) in French, from the player's own images
      (`fr_images.py`, one spec per image in `images/`: rectangles, font, French word);
-   - write the French menu strings into ENG.BIN (`engfr.py`, `menus/`: 2 905 strings; a string longer than
+   - write the French menu strings into ENG.BIN (`engfr.py`, `menus/`: 2 919 strings; a string longer than
      its English slot moves to a new EBOOT segment);
+   - rewrite in place the 16 Japanese system messages of the EBOOT shown in the PSP message dialog
+     (saving, Memory Stick, install, sleep mode, quest data) (`eboot_fr.py`, `eboot/`);
    - re-encode every message of `text/` into its event script (`rebuild_event.py`).
 5. Rebuild the event archive and its table in the EBOOT, then the CPK, then the ISO
    (`isobuild.py`; `UPDATE/`, `BOOT.BIN` and the I020 movie are dropped as the English patch does).

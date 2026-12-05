@@ -64,7 +64,7 @@ endforeach()
 # ep-fr/: the EP build tools (Python, our code) and the French text, extracted at run time.
 file(GLOB_RECURSE P2L_EPFR RELATIVE ${P2L_ROOT}/ep-fr CONFIGURE_DEPENDS
      ${P2L_ROOT}/ep-fr/*.py ${P2L_ROOT}/ep-fr/text/*.txt ${P2L_ROOT}/ep-fr/menus/*.txt
-     ${P2L_ROOT}/ep-fr/images/*.txt ${P2L_ROOT}/ep-fr/README.md)
+     ${P2L_ROOT}/ep-fr/images/*.txt ${P2L_ROOT}/ep-fr/eboot/*.txt ${P2L_ROOT}/ep-fr/README.md)
 list(FILTER P2L_EPFR EXCLUDE REGEX "__pycache__")
 list(SORT P2L_EPFR)
 set(_epfr_decl "")

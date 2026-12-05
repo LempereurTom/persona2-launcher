@@ -31,6 +31,7 @@ import zipfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "p2tools"))
 import cpkwrite  # noqa: E402
+import eboot_fr  # noqa: E402
 import engfr  # noqa: E402
 import eventarc  # noqa: E402
 import fr_glyphs  # noqa: E402
@@ -313,6 +314,13 @@ def main():
         mprobs = engfr.check(eng, elf, menus)
         for p in mprobs:
             print("ENG.BIN " + p)
+        sysmsg = eboot_fr.load()
+        try:
+            eboot_fr.patch(elf, sysmsg)
+        except ValueError as e:
+            mprobs += [str(e)]
+            for p in str(e).splitlines():
+                print("EBOOT " + p)
         events = {mem[0]: mem[2] for mem in members}
         unknown = [n for n in text if n not in events]
         if unknown:
@@ -322,7 +330,9 @@ def main():
             print(f"problems: {bad}")
             return 1 if bad else 0
         eng, elf, mrep = engfr.build(eng, elf, menus)
-        log(f"French menus: {len(menus)} ENG.BIN strings {mrep}; {len(imgs)} image files")
+        elf = eboot_fr.patch(elf, sysmsg)
+        log(f"French menus: {len(menus)} ENG.BIN strings {mrep}; {len(sysmsg)} EBOOT system messages; "
+            f"{len(imgs)} image files")
         for mem in members:
             if mem[0] in text:
                 mem[2], _ = encode_script(mem[2], text[mem[0]], mem[0])

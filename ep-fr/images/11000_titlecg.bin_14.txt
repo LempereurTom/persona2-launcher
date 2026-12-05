@@ -1,0 +1,7 @@
+# Écran-titre : avis d'import de sauvegarde IS (JP, laissé tel quel par l'EN).
+font segoeuib.ttf
+erase 0 0 377 61 clear
+text 0 -1 377 12 13 c 000000 | Si vous avez une sauvegarde de « Persona 2: Innocent Sin »
+text 0 14 377 27 13 c 000000 | sur PSP® (PlayStation®Portable), vous pouvez l'importer
+text 0 29 377 42 13 c 000000 | avant de commencer : certains événements
+text 0 44 377 57 13 c 000000 | de ce jeu pourront alors changer.

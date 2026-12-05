@@ -1,0 +1,29 @@
+# v1.1 : chaînes placées après des tables de pointeurs (import IS, galerie, aide Mutation bis, debug).
+@ 189016
+ORIGINALE
+@ 371196
+Super
+@ 374920
+Tout en boucle
+@ 375104
+Les mutations sont des changements spéciaux qui{n}surviennent avec les sorts Fusion. Plus l'affinité
+@ 375324
+est forte, plus elles sont fréquentes.{n}
+@ 375400
+L'effet dépend de votre rang. Plus il est élevé,{n}plus les mutations rares sont probables.
+@ 375600
+Dans certains cas, une Persona prend une autre forme{n}via la Mutation de la Velvet Room. Certaines Personae ne
+@ 375836
+s'obtiennent que de cette façon.{n}
+@ 375928
+Valider.
+@ 59804
+Débogage sorts
+@ 59828
+Débog.
+@ 347652
+Si vous avez une sauvegarde de Persona 2: Innocent Sin PSP{04b2} {n}   vous pouvez l'importer avant de commencer.{n}     Certains événements pourront alors changer.
+@ 347988
+Test sous-titre 123
+@ 348044
+Tu sais, je suis content qu'on se revoie...

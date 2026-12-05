@@ -1,0 +1,34 @@
+# Messages système de l'EBOOT (UTF-8, boîte de dialogue PSP), traduits du JP. « @ OFFSET_FICHIER »,
+# puis le texte ; « \n » = retour à la ligne. Écrits en place (même début, fin complétée de zéros).
+@ 0x478fda
+Les données de l'histoire n'ont pas été sauvegardées.\nRéessayer la sauvegarde ?
+@ 0x479034
+Impossible de charger les données installées.\nElles ne seront plus utilisées.\n\nL'option « Installation »\nde la configuration est passée sur OFF.
+@ 0x479124
+Votre compte PlayStation®Network est soumis au contrôle\nparental : les services en ligne sont indisponibles.
+@ 0x4791cc
+Des données de quête sont corrompues.\nRéessayer le chargement ?
+@ 0x479228
+Les données de quête sont corrompues.\nRéessayer le chargement ?
+@ 0x47927c
+Aucune donnée de quête.\nRéessayer le chargement ?
+@ 0x4792cc
+Aucun Memory Stick™ n'est inséré.\nRéessayer le chargement ?
+@ 0x47932c
+Les données de fin de partie n'ont pas été sauvegardées.\nRéessayer la sauvegarde ?
+@ 0x479390
+Échec de l'installation.\nEspace libre insuffisant sur le support.\nIl faut encore au moins %s pour installer.
+@ 0x479434
+Installation terminée.
+@ 0x479460
+Relancer l'installation ?
+@ 0x479490
+Installation interrompue.
+@ 0x4794bc
+Interrompre ?
+@ 0x4794d4
+La mise en veille pendant l'installation\na interrompu l'installation.
+@ 0x479540
+Échec de la sauvegarde.\nEspace libre insuffisant sur le support.\nIl faut au moins %d Ko pour sauvegarder.
+@ 0x4795d0
+La mise en veille pendant la sauvegarde\na fait échouer la sauvegarde.
