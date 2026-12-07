@@ -3,6 +3,7 @@
 #include <windows.h>
 #include <shellapi.h>
 
+#include "bootstrap.h"
 #include "cli.h"
 #include "i18n.h"
 #include "paths.h"
@@ -23,6 +24,7 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
   set_paths(resolve_paths(a.get("data")));
   store().load();
   i18n_init(store().launcher.lang.empty() ? system_lang() : store().launcher.lang);
+  settle_recomp_version();
   recomp() = locate_recomp(store().launcher.recomp_dir);
   adopt_existing_variants(GameId::IS);
   adopt_existing_variants(GameId::EP);

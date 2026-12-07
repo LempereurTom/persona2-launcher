@@ -2,6 +2,22 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/). Versions: [SemVer](https://semver.org/).
 
+## [1.1.1] - 2026-12-07
+
+### Added
+- **Choice of the recompilation version** in *Advanced › Recompilation version*: Saumayd's
+  **v1.2** (prerelease, now the default: bug fixes, built-in cheats, and our fixes merged upstream)
+  or **v1.1** (stable). Both are pinned by tag and SHA-256 in `upstream/upstream.json`. Switching
+  warns, shows the compile time, downloads the release if needed and recompiles; saves are kept.
+  `--prepare` (RecompLauncher) uses the default.
+- If the pinned v1.2 prerelease zip is replaced upstream (hash mismatch), the first setup falls back
+  to v1.1 instead of failing.
+
+### Changed
+- Launcher fixes are now per recomp version (`upstream/fixes/v1.1`, `upstream/fixes/v1.2`). For v1.2
+  only the F1-menu d-pad auto-repeat remains; the others are in v1.2.
+- Existing installs keep the version their games were compiled with (no rebuild on update).
+
 ## [1.1.0] - 2026-12-05
 
 ### Eternal Punishment, French

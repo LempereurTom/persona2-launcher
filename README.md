@@ -72,20 +72,20 @@ En jeu, *Innocent Sin* (patch du Grimoire du Cœur) et *Eternal Punishment* (tra
 - **Votre propre copie des jeux PSP**, sous forme d'image ISO, CSO ou CHD :
   - *Innocent Sin* : ULES-01557 (Europe) pour le français ; ULUS-10584 (USA) ou les éditions japonaises en version originale ;
   - *Eternal Punishment* : ULJM-06081 (Japon) ; les traductions anglaise et française sont construites à partir de cette image.
-- **La recompilation de Saumayd**, [Persona2-PSP-Recomp v1.1](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1), et la chaîne de compilation **MSYS2 UCRT64** qu'elle demande (voir son README). Le launcher cherche MSYS2 dans `C:\msys64` ou dans un dossier `msys64` placé à côté de la recompilation.
-  - **Sinon, rien à installer à la main** : la première préparation télécharge la release v1.1 officielle (vérifiée par SHA-256, avec les correctifs du launcher, voir [upstream/fixes](upstream/fixes/README.md)), puis installe MSYS2 et ses paquets dans le dossier de données (environ 3 Go, quelques minutes). Si elle est interrompue, elle reprend où elle s'était arrêtée. Une recompilation ou un MSYS2 déjà installés ne sont jamais modifiés.
+- **La recompilation de Saumayd**, [Persona2-PSP-Recomp](https://github.com/Saumayd/Persona2-PSP-Recomp/releases) : **v1.2** (préversion, par défaut) ou **v1.1** (stable), au choix dans *Avancé › Version de la recompilation* (en changer recompile les jeux), et la chaîne de compilation **MSYS2 UCRT64** qu'elle demande (voir son README). Le launcher cherche MSYS2 dans `C:\msys64` ou dans un dossier `msys64` placé à côté de la recompilation.
+  - **Sinon, rien à installer à la main** : la première préparation télécharge la release officielle choisie (vérifiée par SHA-256, avec les correctifs du launcher, voir [upstream/fixes](upstream/fixes/README.md)), puis installe MSYS2 et ses paquets dans le dossier de données (environ 3 Go, quelques minutes). Si elle est interrompue, elle reprend où elle s'était arrêtée. Une recompilation ou un MSYS2 déjà installés ne sont jamais modifiés.
 - **Pour *Eternal Punishment* en français seulement** : Python 3 et Pillow de MSYS2. Dans le terminal *MSYS2 UCRT64* :
   ```sh
   pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow
   ```
 - Une connexion internet au premier lancement, pour télécharger les patchs.
-- Environ 15 minutes par jeu pour la première compilation (selon le processeur).
+- Environ 20 à 30 minutes par jeu pour la première compilation avec la v1.2 (15 avec la v1.1), selon le processeur.
 
 ## Installation pas à pas
 
-1. *(Facultatif, sinon le launcher s'en charge.)* Téléchargez la recompilation de Saumayd et décompressez-la dans un dossier fixe, par exemple `C:\Jeux\Persona2-Recompiler-v1.1`. Installez MSYS2 comme l'explique son README.
+1. *(Facultatif, sinon le launcher s'en charge.)* Téléchargez la recompilation de Saumayd et décompressez-la dans un dossier fixe, par exemple `C:\Jeux\Persona2-Recompiler-v1.2` (ou `-v1.1`). Installez MSYS2 comme l'explique son README.
 2. Téléchargez `P2Launcher-vX.Y.Z-Windows-x64.zip` depuis les [releases](../../releases) et, si vous le souhaitez, vérifiez son empreinte (`.sha256`).
-3. Décompressez-le **à côté** de la recompilation, par exemple dans `C:\Jeux\P2Launcher\`. Le launcher trouve seul un dossier `Persona2-Recompiler-v1.1` placé jusqu'à quatre niveaux au-dessus de lui ; sinon, indiquez son dossier dans *Paramètres › Recompilateur*.
+3. Décompressez-le **à côté** de la recompilation, par exemple dans `C:\Jeux\P2Launcher\`. Le launcher trouve seul un dossier `Persona2-Recompiler-v1.2` (ou `-v1.1`, selon la version choisie) placé jusqu'à quatre niveaux au-dessus de lui ; sinon, indiquez son dossier dans *Paramètres › Recompilateur*.
 4. Lancez `P2Launcher.exe`. L'assistant s'ouvre :
    - choisissez votre image d'*Innocent Sin* et/ou d'*Eternal Punishment* ;
    - choisissez la langue du jeu (le patch correspondant est proposé) ;
@@ -251,20 +251,20 @@ Screenshots: see the [French section](#captures) above (the launcher is shown in
 - **Your own copy of the PSP games**, as an ISO, CSO or CHD image:
   - *Innocent Sin*: ULES-01557 (Europe) for French; ULUS-10584 (USA) or the Japanese editions untranslated;
   - *Eternal Punishment*: ULJM-06081 (Japan); the English and French translations are built from that image.
-- **Saumayd's recompilation**, [Persona2-PSP-Recomp v1.1](https://github.com/Saumayd/Persona2-PSP-Recomp/releases/tag/v1.1), and the **MSYS2 UCRT64** toolchain it needs (see its README). The launcher looks for MSYS2 in `C:\msys64` or in an `msys64` folder next to the recompilation.
-  - **Otherwise, nothing to install by hand**: the first preparation downloads the official v1.1 release (SHA-256 checked, with the launcher's fixes, see [upstream/fixes](upstream/fixes/README.md)), then installs MSYS2 and its packages in the data folder (about 3 GB, a few minutes). If interrupted, it resumes where it stopped. An existing recompilation or MSYS2 is never modified.
+- **Saumayd's recompilation**, [Persona2-PSP-Recomp](https://github.com/Saumayd/Persona2-PSP-Recomp/releases): **v1.2** (prerelease, default) or **v1.1** (stable), picked in *Advanced › Recompilation version* (switching recompiles the games), and the **MSYS2 UCRT64** toolchain it needs (see its README). The launcher looks for MSYS2 in `C:\msys64` or in an `msys64` folder next to the recompilation.
+  - **Otherwise, nothing to install by hand**: the first preparation downloads the chosen official release (SHA-256 checked, with the launcher's fixes, see [upstream/fixes](upstream/fixes/README.md)), then installs MSYS2 and its packages in the data folder (about 3 GB, a few minutes). If interrupted, it resumes where it stopped. An existing recompilation or MSYS2 is never modified.
 - **For *Eternal Punishment* in French only**: MSYS2's Python 3 and Pillow. In the *MSYS2 UCRT64* terminal:
   ```sh
   pacman -S mingw-w64-ucrt-x86_64-python mingw-w64-ucrt-x86_64-python-pillow
   ```
 - An internet connection on first run, to download the patches.
-- About 15 minutes per game for the first build (depends on the CPU).
+- About 20 to 30 minutes per game for the first build with v1.2 (15 with v1.1), depending on the CPU.
 
 ### Step-by-step installation
 
-1. *(Optional, the launcher does it otherwise.)* Download Saumayd's recompilation and unzip it into a permanent folder, e.g. `C:\Games\Persona2-Recompiler-v1.1`. Install MSYS2 as its README explains.
+1. *(Optional, the launcher does it otherwise.)* Download Saumayd's recompilation and unzip it into a permanent folder, e.g. `C:\Games\Persona2-Recompiler-v1.2` (or `-v1.1`). Install MSYS2 as its README explains.
 2. Download `P2Launcher-vX.Y.Z-Windows-x64.zip` from the [releases](../../releases) and check its hash (`.sha256`) if you like.
-3. Unzip it **next to** the recompilation, e.g. into `C:\Games\P2Launcher\`. The launcher finds a `Persona2-Recompiler-v1.1` folder up to four levels above itself; otherwise set it in *Settings › Recompiler*.
+3. Unzip it **next to** the recompilation, e.g. into `C:\Games\P2Launcher\`. The launcher finds a `Persona2-Recompiler-v1.2` (or `-v1.1`, per the chosen version) folder up to four levels above itself; otherwise set it in *Settings › Recompiler*.
 4. Start `P2Launcher.exe`. The wizard opens:
    - pick your *Innocent Sin* and/or *Eternal Punishment* image;
    - pick the game language (the matching patch is offered);

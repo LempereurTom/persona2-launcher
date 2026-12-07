@@ -1,4 +1,5 @@
 // Game hub: one per game, own palette, independent settings (UI-SPEC §4).
+#include "bootstrap.h"
 #include "catalogue.h"
 #include "i18n.h"
 #include "paths.h"
@@ -311,9 +312,50 @@ std::vector<Row> App::hub_rows(int c) {
         };
         rows.push_back(r);
       }
-      rows.push_back(info_row(p + "ad_ver", tr("ad_ver"),
-                              recomp().ok() ? "Saumayd " + recomp().version : tr("e_norecomp_s"),
-                              recomp().ok() ? pathstr(recomp().root) : tr("e_norecomp")));
+      if (!store().launcher.recomp_dir.empty() || !getenv_str("P2_RECOMP_DIR").empty()) {
+        // a folder chosen by hand: its own version, no choice
+        rows.push_back(info_row(p + "ad_ver", tr("ad_ver"),
+                                recomp().ok() ? "Saumayd " + recomp().version : tr("e_norecomp_s"),
+                                recomp().ok() ? pathstr(recomp().root) : tr("e_norecomp")));
+      } else {
+        // Recomp release, for both games (one recomp folder builds both). Switching recompiles.
+        std::vector<std::string> vers = recomp_versions();
+        std::string cur = wanted_recomp_version();
+        auto label = [](const std::string& v) {
+          return "Saumayd " + v + " · " + tr(recomp_prerelease(v) ? "v_prerelease" : "v_stable") +
+                 (v == default_recomp_version() ? " · " + tr("v_default") : "");
+        };
+        Row r;
+        r.kind = Row::Choice;
+        r.id = p + "ad_recompver";
+        r.label = tr("ad_ver");
+        r.n = (int)vers.size();
+        for (int i = 0; i < r.n; ++i)
+          if (vers[i] == cur) r.cur = i;
+        r.value = label(cur);
+        r.desc = trf("d_recompver", {{"t", mins(compile_estimate_s(g, lvl))}}) +
+                 (recomp().ok() && recomp().version == cur ? " · " + pathstr(recomp().root) : "");
+        auto pick = [this, vers, cur, g, lvl, mins](int d) {
+          if (vers.size() < 2) return nudge(foc);
+          int i = 0;
+          for (int k = 0; k < (int)vers.size(); ++k)
+            if (vers[k] == cur) i = k;
+          std::string next = vers[((i + d) % (int)vers.size() + (int)vers.size()) % (int)vers.size()];
+          confirm(tr("ad_ver"), trf("q_recompver", {{"v", next}, {"t", mins(compile_estimate_s(g, lvl))}}),
+                  {{tr("yes"), [this, next] {
+                      store().launcher.recomp_version = next;
+                      store().save_launcher();
+                      recomp() = locate_recomp(store().launcher.recomp_dir);
+                      modals.pop_back();
+                      if (store().st(game).cur()) start_wizard(true);  // installs the release if needed
+                      else toast(trf("t_recompver", {{"v", next}}));
+                    }},
+                   {tr("no"), [this] { modals.pop_back(); }}});
+        };
+        r.adjust = pick;
+        r.act = [pick] { pick(1); };
+        rows.push_back(std::move(r));
+      }
       rows.push_back(toggle_row(g, p + "ad_discord", "ad_discord", "d_discord", "discord_rpc"));
       {
         Row r = action_row(p + "ad_reset", "ad_reset", "d_reset", [this, g] {

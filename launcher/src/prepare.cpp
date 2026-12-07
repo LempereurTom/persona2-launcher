@@ -28,9 +28,9 @@ static int build_jobs() {
 }
 
 // Default compile times (s) per game and level at 14 jobs, scaled to this machine's jobs, replaced by
-// the last measured one (cache/compile_times.json). -O2 measured (chantier G, 2026-12-05): IS 12 min
-// (197 units), EP about 15 min (253 units); -Og and -O1 are estimates.
-static const int kCompileEstimate[2][3] = {{300, 480, 720}, {360, 600, 900}};
+// the last measured one (cache/compile_times.json). -O2 measured with recomp v1.2 (2026-12-07, 14 jobs):
+// IS 22 min, EP 28 min (v1.1: 12 and 15 min); -Og and -O1 are estimates.
+static const int kCompileEstimate[2][3] = {{540, 860, 1350}, {650, 1080, 1650}};
 
 std::string opt_flag(int level) { return level == 1 ? "1" : level == 2 ? "2" : "g"; }
 

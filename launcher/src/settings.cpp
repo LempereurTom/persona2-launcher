@@ -110,6 +110,7 @@ void Store::load() {
     launcher.win_h = to_int(m["win_h"], 0);
     launcher.fullscreen = to_int(m["fullscreen"], 0) != 0;
     launcher.recomp_dir = m["recomp_dir"];
+    launcher.recomp_version = m["recomp_version"];
     launcher.last_game = m["last_game"] == "ep" ? "ep" : "is";
   }
   for (int g = 0; g < 2; ++g) game[g] = default_game_settings((GameId)g);
@@ -150,6 +151,7 @@ void Store::save_launcher() const {
   m["win_h"] = std::to_string(launcher.win_h);
   m["fullscreen"] = launcher.fullscreen ? "1" : "0";
   m["recomp_dir"] = launcher.recomp_dir;
+  m["recomp_version"] = launcher.recomp_version;
   m["last_game"] = launcher.last_game;
   write_file_atomic(paths().launcher_ini(), ini_dump(ini));
 }

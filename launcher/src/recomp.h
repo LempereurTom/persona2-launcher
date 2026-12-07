@@ -20,7 +20,9 @@ struct RecompInfo {
   std::vector<std::string> msys_path() const;  // ucrt64/bin, usr/bin
 };
 
-RecompInfo locate_recomp(const std::string& configured);
+// configured (settings) or P2_RECOMP_DIR win; otherwise a folder near the exe holding the wanted version
+// (want, default: wanted_recomp_version()), then the one the launcher installs in {data}/recomp.
+RecompInfo locate_recomp(const std::string& configured, const std::string& want = "");
 RecompInfo& recomp();
 
 // Finds game folders already prepared next to the recomp (profiles/<p>/game*) and in {data}/build/<g>/*,

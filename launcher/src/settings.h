@@ -27,6 +27,7 @@ struct LauncherSettings {
   int win_w = 0, win_h = 0;
   bool fullscreen = false;
   std::string recomp_dir;  // empty = auto-detect
+  std::string recomp_version;  // "v1.2", "v1.1"; empty = upstream.json default (bootstrap.h)
   std::string last_game = "is";
 };
 

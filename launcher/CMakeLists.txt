@@ -37,14 +37,16 @@ set(P2L_EMBED
   theme_ep              ${CMAKE_CURRENT_SOURCE_DIR}/themes/ep.json
   catalogue             ${P2L_ROOT}/patches/catalogue.json
   upstream              ${P2L_ROOT}/upstream/upstream.json
-  fix_d3d11_gpu_cpp     ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_d3d11_gpu.cpp
-  fix_discord_rpc_cpp   ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_discord_rpc.cpp
-  fix_prompt_glyphs_cpp ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_prompt_glyphs.cpp
-  fix_sdl_gpu_cpp       ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_sdl_gpu.cpp
-  fix_sdl_host_cpp      ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_sdl_host.cpp
-  fix_sdl_host_hpp      ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_sdl_host.hpp
-  fix_texture_pack_cpp  ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_texture_pack.cpp
-  fix_texture_pack_hpp  ${P2L_ROOT}/upstream/fixes/profiles/p2_common/host/p2_texture_pack.hpp
+  fix11_d3d11_gpu_cpp        ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_d3d11_gpu.cpp
+  fix11_discord_rpc_cpp      ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_discord_rpc.cpp
+  fix11_prompt_glyphs_cpp    ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_prompt_glyphs.cpp
+  fix11_sdl_gpu_cpp          ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_sdl_gpu.cpp
+  fix11_sdl_host_cpp         ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_sdl_host.cpp
+  fix11_sdl_host_hpp         ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_sdl_host.hpp
+  fix11_texture_pack_cpp     ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_texture_pack.cpp
+  fix11_texture_pack_hpp     ${P2L_ROOT}/upstream/fixes/v1.1/profiles/p2_common/host/p2_texture_pack.hpp
+  fix12_sdl_host_cpp         ${P2L_ROOT}/upstream/fixes/v1.2/profiles/p2_common/host/p2_sdl_host.cpp
+  fix12_sdl_host_hpp         ${P2L_ROOT}/upstream/fixes/v1.2/profiles/p2_common/host/p2_sdl_host.hpp
 )
 
 set(_asm "")

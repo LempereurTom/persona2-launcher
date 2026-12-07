@@ -4,6 +4,7 @@
 
 #include <algorithm>
 #include <ctime>
+#include <regex>
 
 #include "bootstrap.h"
 #include "catalogue.h"
@@ -20,25 +21,48 @@ static bool looks_like_recomp(const fs::path& p) {
   return fs::is_directory(p / "source" / "profiles" / "p2_common", ec);
 }
 
-RecompInfo locate_recomp(const std::string& configured) {
+// "v1.1", "v1.2"... from the launcher's install marker, the folder name, then the README; "?" if unknown.
+static std::string recomp_version_of(const fs::path& root) {
+  std::string v = installed_recomp_version(root);
+  if (!v.empty()) return v;
+  static const std::regex re(R"(v1\.[0-9]+)");
+  std::smatch m;
+  std::string t = pathstr(root.filename());
+  if (std::regex_search(t, m, re)) return m.str();
+  for (auto f : {"README.txt", "Start here.md"})
+    if (read_file(root / f, t)) {
+      t = t.substr(0, 4096);
+      if (std::regex_search(t, m, re)) return m.str();
+    }
+  return "?";
+}
+
+RecompInfo locate_recomp(const std::string& configured, const std::string& want_in) {
   RecompInfo r;
-  std::vector<fs::path> cands;
-  if (!configured.empty()) cands.push_back(u8path(configured));
-  if (auto e = getenv_str("P2_RECOMP_DIR"); !e.empty()) cands.push_back(u8path(e));
+  const std::string want = want_in.empty() ? wanted_recomp_version() : want_in;
+  std::vector<fs::path> forced, nearby;
+  if (!configured.empty()) forced.push_back(u8path(configured));
+  if (auto e = getenv_str("P2_RECOMP_DIR"); !e.empty()) forced.push_back(u8path(e));
   const fs::path& x = paths().exe_dir;
-  cands.push_back(x / "recomp");
+  nearby.push_back(x / "recomp");
   fs::path up = x;
   for (int i = 0; i < 4; ++i) {
-    cands.push_back(up / "Persona2-Recompiler-v1.1");
-    cands.push_back(up / "Persona2-Recompiler");
+    nearby.push_back(up / ("Persona2-Recompiler-" + want));
+    nearby.push_back(up / "Persona2-Recompiler");
     up = up.parent_path();
   }
-  cands.push_back(bundled_recomp_dir());  // installed by --prepare (RecompLauncher)
-  for (auto& c : cands)
+  nearby.push_back(bundled_recomp_dir(want));  // installed by --prepare (RecompLauncher)
+  for (auto& c : forced)
     if (looks_like_recomp(c)) {
       r.root = fs::weakly_canonical(c);
       break;
     }
+  if (!r.ok())  // auto-detected folders only count when they hold the chosen version
+    for (auto& c : nearby)
+      if (looks_like_recomp(c) && recomp_version_of(c) == want) {
+        r.root = fs::weakly_canonical(c);
+        break;
+      }
   if (!r.ok()) return r;
   std::error_code ec;
   // the first complete MSYS2, else the first with a compiler
@@ -55,13 +79,7 @@ RecompInfo locate_recomp(const std::string& configured) {
         r.msys = m;
         break;
       }
-  std::string readme;
-  r.version = "?";
-  if (read_file(r.root / "README.txt", readme)) {
-    auto pos = readme.find(" v1.");
-    if (pos != std::string::npos) r.version = trim(readme.substr(pos + 1, 5));
-  }
-  if (r.version == "?" && pathstr(r.root.filename()).find("v1.1") != std::string::npos) r.version = "v1.1";
+  r.version = recomp_version_of(r.root);
   return r;
 }
 

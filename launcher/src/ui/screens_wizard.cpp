@@ -49,6 +49,7 @@ void App::start_wizard(bool rebuild, const std::string& patch) {
     req.patch_id = v->patch;
     req.existing_dir = u8path(v->dir);
     req.force_rebuild = true;
+    req.allow_download = true;  // after a recomp version switch: installs the chosen release
     start_prepare(wiz.job, req);
   } else {
     wiz.patch_id = patch;

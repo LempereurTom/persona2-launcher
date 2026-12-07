@@ -14,14 +14,16 @@
 
 // upstream/fixes, embedded by launcher/CMakeLists.txt
 #define P2_FIX(sym) extern "C" const char p2a_##sym[], p2a_##sym##_end[];
-P2_FIX(fix_d3d11_gpu_cpp)
-P2_FIX(fix_discord_rpc_cpp)
-P2_FIX(fix_prompt_glyphs_cpp)
-P2_FIX(fix_sdl_gpu_cpp)
-P2_FIX(fix_sdl_host_cpp)
-P2_FIX(fix_sdl_host_hpp)
-P2_FIX(fix_texture_pack_cpp)
-P2_FIX(fix_texture_pack_hpp)
+P2_FIX(fix11_d3d11_gpu_cpp)
+P2_FIX(fix11_discord_rpc_cpp)
+P2_FIX(fix11_prompt_glyphs_cpp)
+P2_FIX(fix11_sdl_gpu_cpp)
+P2_FIX(fix11_sdl_host_cpp)
+P2_FIX(fix11_sdl_host_hpp)
+P2_FIX(fix11_texture_pack_cpp)
+P2_FIX(fix11_texture_pack_hpp)
+P2_FIX(fix12_sdl_host_cpp)
+P2_FIX(fix12_sdl_host_hpp)
 #undef P2_FIX
 
 namespace p2 {
@@ -29,16 +31,24 @@ namespace p2 {
 namespace {
 
 struct Fix {
-  const char* path;  // relative to source/
+  const char* version;  // recomp release the file belongs to
+  const char* path;     // relative to source/
   const char* begin;
   const char* end;
 };
-#define F(file, sym) {"profiles/p2_common/host/" file, p2a_##sym, p2a_##sym##_end}
+#define F(ver, file, sym) {ver, "profiles/p2_common/host/" file, p2a_##sym, p2a_##sym##_end}
 const Fix kFixes[] = {
-    F("p2_d3d11_gpu.cpp", fix_d3d11_gpu_cpp),     F("p2_discord_rpc.cpp", fix_discord_rpc_cpp),
-    F("p2_prompt_glyphs.cpp", fix_prompt_glyphs_cpp), F("p2_sdl_gpu.cpp", fix_sdl_gpu_cpp),
-    F("p2_sdl_host.cpp", fix_sdl_host_cpp),       F("p2_sdl_host.hpp", fix_sdl_host_hpp),
-    F("p2_texture_pack.cpp", fix_texture_pack_cpp), F("p2_texture_pack.hpp", fix_texture_pack_hpp),
+    F("v1.1", "p2_d3d11_gpu.cpp", fix11_d3d11_gpu_cpp),
+    F("v1.1", "p2_discord_rpc.cpp", fix11_discord_rpc_cpp),
+    F("v1.1", "p2_prompt_glyphs.cpp", fix11_prompt_glyphs_cpp),
+    F("v1.1", "p2_sdl_gpu.cpp", fix11_sdl_gpu_cpp),
+    F("v1.1", "p2_sdl_host.cpp", fix11_sdl_host_cpp),
+    F("v1.1", "p2_sdl_host.hpp", fix11_sdl_host_hpp),
+    F("v1.1", "p2_texture_pack.cpp", fix11_texture_pack_cpp),
+    F("v1.1", "p2_texture_pack.hpp", fix11_texture_pack_hpp),
+    // v1.2 has every v1.1 fix upstream (PRs #4, #21-#24) except the F1-menu d-pad auto-repeat
+    F("v1.2", "p2_sdl_host.cpp", fix12_sdl_host_cpp),
+    F("v1.2", "p2_sdl_host.hpp", fix12_sdl_host_hpp),
 };
 #undef F
 
@@ -51,9 +61,17 @@ const nlohmann::json& pin() {
   return j;
 }
 
-std::string fixes_stamp() {
+// One pinned release of upstream.json ("versions"), or an empty object.
+const nlohmann::json& release(const std::string& ver) {
+  static const nlohmann::json none = nlohmann::json::object();
+  const auto& v = pin().contains("versions") ? pin()["versions"] : none;
+  return v.contains(ver) && v[ver].is_object() ? v[ver] : none;
+}
+
+std::string fixes_stamp(const std::string& ver) {
   Sha256 s;
   for (auto& f : kFixes) {
+    if (ver != f.version) continue;
     s.update(f.path, strlen(f.path));
     s.update(f.begin, size_t(f.end - f.begin));
   }
@@ -122,9 +140,12 @@ std::string fetch(PrepareJob& job, const std::string& url, const fs::path& out, 
 
 // Writes the embedded fixes over the recomp sources. check_originals: first install, every file
 // must be the pinned upstream one.
-std::string apply_fixes(PrepareJob& job, const fs::path& root, bool check_originals) {
-  const auto& want = pin().value("fixes", nlohmann::json::object());
+std::string apply_fixes(PrepareJob& job, const std::string& ver, const fs::path& root, bool check_originals) {
+  const auto& want = release(ver).value("fixes", nlohmann::json::object());
+  int n = 0;
   for (auto& f : kFixes) {
+    if (ver != f.version) continue;
+    ++n;
     fs::path p = root / "source" / u8path(f.path);
     if (check_originals) {
       std::string h = sha256_of(p);
@@ -135,15 +156,16 @@ std::string apply_fixes(PrepareJob& job, const fs::path& root, bool check_origin
     }
     if (!write_file_atomic(p, std::string_view(f.begin, size_t(f.end - f.begin)))) return "e_setup";
   }
-  write_file_atomic(root / kFixStamp, fixes_stamp() + "\n");
-  job.add_log("Launcher fixes applied (" + std::to_string(std::size(kFixes)) + " files)");
+  write_file_atomic(root / kFixStamp, fixes_stamp(ver) + "\n");
+  job.add_log("Launcher fixes for " + ver + " applied (" + std::to_string(n) + " files)");
   return {};
 }
 
-std::string install_recomp(PrepareJob& job) {
-  const auto& j = pin();
+std::string install_recomp(PrepareJob& job, const std::string& ver) {
+  const auto& j = release(ver);
+  if (j.empty()) return "e_setup";
   std::error_code ec;
-  fs::path dest = bundled_recomp_dir();
+  fs::path dest = bundled_recomp_dir(ver);
   fs::path zip = paths().cache() / "recomp" / j.value("asset", "recomp.zip");
   std::string e = fetch(job, j.value("url", ""), zip, j.value("sha256", ""), j.value("size", (uint64_t)0), 0, .8);
   if (!e.empty()) return e;
@@ -158,18 +180,26 @@ std::string install_recomp(PrepareJob& job) {
   if (job.cancel) return "w_cancelled";
   if (!r.started || r.exit_code != 0) return "e_setup";
   job.step_progress = .9;
-  // the zip holds one top folder (Persona2-PSP-Recompiler-v1.1-win64) with source/
+  // v1.1: one top folder (Persona2-PSP-Recompiler-v1.1-win64) with source/; v1.2: source/ at the root
   fs::path top;
-  for (auto& d : fs::directory_iterator(tmp, ec))
-    if (fs::is_directory(d.path() / "source", ec)) top = d.path();
+  if (fs::is_directory(tmp / "source", ec)) {
+    top = dest.parent_path() / ".partial-root";
+    fs::remove_all(top, ec);
+    fs::rename(tmp, top, ec);
+    if (ec) return "e_setup";
+    tmp = top;
+  } else {
+    for (auto& d : fs::directory_iterator(tmp, ec))
+      if (fs::is_directory(d.path() / "source", ec)) top = d.path();
+  }
   if (top.empty()) return "e_setup";
-  std::string fe = apply_fixes(job, top, true);
+  std::string fe = apply_fixes(job, ver, top, true);
   if (!fe.empty()) return fe;
   write_file_atomic(top / kInstalled, j.value("repo", "") + " " + j.value("tag", "") + "\n");
   fs::remove_all(dest, ec);
   fs::rename(top, dest, ec);
   if (ec) return "e_setup";
-  fs::remove_all(tmp, ec);
+  if (tmp != top) fs::remove_all(tmp, ec);
   job.add_log("Recomp installed in " + pathstr(dest));
   return {};
 }
@@ -263,7 +293,47 @@ std::string install_msys(PrepareJob& job) {
 
 }  // namespace
 
-fs::path bundled_recomp_dir() { return paths().data / "recomp" / pin().value("folder", "Persona2-Recompiler-v1.1"); }
+std::vector<std::string> recomp_versions() {
+  std::vector<std::string> v;
+  if (pin().contains("versions"))
+    for (auto& [k, _] : pin()["versions"].items()) v.push_back(k);
+  std::sort(v.rbegin(), v.rend());  // newest first
+  return v;
+}
+std::string default_recomp_version() { return pin().value("default", "v1.1"); }
+bool recomp_prerelease(const std::string& ver) { return release(ver).value("status", "") == "prerelease"; }
+std::string wanted_recomp_version() {
+  const std::string& s = store().launcher.recomp_version;
+  return !s.empty() && !release(s).empty() ? s : default_recomp_version();
+}
+
+fs::path bundled_recomp_dir(const std::string& ver) {
+  const std::string v = ver.empty() ? wanted_recomp_version() : ver;
+  return paths().data / "recomp" / release(v).value("folder", "Persona2-Recompiler-" + v);
+}
+
+std::string installed_recomp_version(const fs::path& root) {
+  std::string m;
+  if (read_file(root / kInstalled, m)) {
+    auto sp = trim(m).find_last_of(' ');
+    if (sp != std::string::npos) return trim(m).substr(sp + 1);
+  }
+  return {};
+}
+
+void settle_recomp_version() {
+  auto& l = store().launcher;
+  if (!l.recomp_version.empty()) return;
+  // Launchers before 1.1.1 knew only v1.1: keep the version whose games are already compiled.
+  for (const auto& v : recomp_versions()) {
+    RecompInfo r = locate_recomp(l.recomp_dir, v);
+    if (r.ok() && r.version == v && (r.built(GameId::IS) || r.built(GameId::EP))) {
+      l.recomp_version = v;
+      store().save_launcher();
+      return;
+    }
+  }
+}
 fs::path bundled_msys_dir() { return paths().data / "msys64"; }
 
 bool msys_complete(const fs::path& m) {
@@ -277,7 +347,8 @@ bool msys_complete(const fs::path& m) {
 std::string ensure_toolchain(PrepareJob& job, bool allow_download) {
   std::error_code ec;
   RecompInfo r = recomp();
-  fs::path own_root = bundled_recomp_dir(), own_msys = bundled_msys_dir();
+  std::string want = wanted_recomp_version();
+  fs::path own_msys = bundled_msys_dir();
   std::string stamp;
   bool own_msys_ready = read_file(own_msys / kMsysReady, stamp) && trim(stamp) == msys_packages() && msys_complete(own_msys);
   bool need_recomp = !r.ok();
@@ -285,18 +356,28 @@ std::string ensure_toolchain(PrepareJob& job, bool allow_download) {
   // No MSYS2 at all, or our recomp with an incomplete one. A player's own setup is left as it is.
   bool need_msys = !own_msys_ready && (r.msys.empty() || (ours && !msys_complete(r.msys)));
   // our recomp, but fixes from an older launcher
-  bool refix = r.ok() && fs::exists(r.root / kInstalled, ec) &&
-               (!read_file(r.root / kFixStamp, stamp) || trim(stamp) != fixes_stamp());
+  std::string own_ver = r.ok() ? installed_recomp_version(r.root) : "";
+  bool refix = !own_ver.empty() && (!read_file(r.root / kFixStamp, stamp) || trim(stamp) != fixes_stamp(own_ver));
   if (!need_recomp && !need_msys && !refix) return {};
   if (!allow_download && (need_recomp || need_msys)) return need_recomp ? "e_norecomp" : "e_nomsys";
   if (need_recomp) {
     job.setup = 1;
     job.step_progress = 0;
-    std::string e = install_recomp(job);
+    std::string e = install_recomp(job, want);
+    // The pinned prerelease zip was replaced upstream (hash changed): fall back to the stable release.
+    std::string fb = pin().value("fallback", "");
+    if (e == "e_setuphash" && store().launcher.recomp_version.empty() && !fb.empty() && fb != want) {
+      job.add_log("Recomp " + want + " no longer matches its pinned SHA-256: using " + fb);
+      e = install_recomp(job, fb);
+      if (e.empty()) {
+        store().launcher.recomp_version = fb;
+        store().save_launcher();
+      }
+    }
     if (!e.empty()) return e;
   } else if (refix) {
     job.setup = 1;
-    std::string e = apply_fixes(job, r.root, false);
+    std::string e = apply_fixes(job, own_ver, r.root, false);
     if (!e.empty()) return e;
     for (GameId g : {GameId::IS, GameId::EP}) fs::remove(r.exe(g), ec);  // rebuilt on the next preparation
   }

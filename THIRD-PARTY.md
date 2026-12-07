@@ -10,7 +10,7 @@ trademark of Atlus / SEGA; this project is neither affiliated with nor endorsed 
 
 | Work | Authors | Licence | How it is used |
 | --- | --- | --- | --- |
-| Persona2-PSP-Recomp | Saumayd (with TeamGDB / Yakumo's research) | MIT (`Persona2-PSP-Recomp-LICENSE.txt`) | Recompilation driven by the launcher. When none is installed, its official v1.1 release is downloaded into the data folder (SHA-256 checked) and 8 host files are replaced by the launcher's fixes, embedded in the exe (`upstream/fixes`, same licence) |
+| Persona2-PSP-Recomp | Saumayd (with TeamGDB / Yakumo's research) | MIT (`Persona2-PSP-Recomp-LICENSE.txt`) | Recompilation driven by the launcher. When none is installed, the chosen official release (v1.2 by default, or v1.1) is downloaded into the data folder (SHA-256 checked) and a few host files are replaced by the launcher's fixes for that version, embedded in the exe (`upstream/fixes`, same licence) |
 | MSYS2 and its packages (GCC, CMake, Ninja, SDL3, FFmpeg, Python, Pillow, xdelta3…) | MSYS2 project and each package's authors | Each package's own licence | Build tools for the recompilation. When none is found, the official MSYS2 base archive (SHA-256 checked) and the packages from MSYS2's repositories are installed into the data folder; nothing is redistributed |
 | *Innocent Sin* French patch | Grimoire du Cœur | CC BY-NC-SA 4.0 | Downloaded from their releases, checked by SHA-256, never redistributed |
 | *Eternal Punishment* English patch | sayucchin (eiowlta, Sayucchi, DarTisD) | Their own terms | Downloaded from its official repository, checked by SHA-256, never redistributed |

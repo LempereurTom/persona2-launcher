@@ -4,12 +4,22 @@
 // Never touches a recomp or an MSYS2 the player installed.
 #pragma once
 #include <string>
+#include <vector>
 
 #include "prepare.h"
 
 namespace p2 {
 
-fs::path bundled_recomp_dir();  // {data}/recomp/Persona2-Recompiler-v1.1
+// Pinned recomp releases (upstream/upstream.json): "v1.2" (prerelease, default), "v1.1" (stable).
+std::vector<std::string> recomp_versions();  // newest first
+std::string default_recomp_version();
+bool recomp_prerelease(const std::string& ver);
+// The player's choice (launcher.ini recomp_version), else the default.
+std::string wanted_recomp_version();
+// Older launchers: pins the version whose games are already compiled, so updating rebuilds nothing.
+void settle_recomp_version();
+fs::path bundled_recomp_dir(const std::string& ver = "");  // {data}/recomp/Persona2-Recompiler-<ver>
+std::string installed_recomp_version(const fs::path& root);  // "" unless the launcher installed it
 fs::path bundled_msys_dir();    // {data}/msys64
 // MSYS2 has everything the recomp build and the EP tools need.
 bool msys_complete(const fs::path& msys);
