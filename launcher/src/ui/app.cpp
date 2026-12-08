@@ -624,7 +624,8 @@ void App::draw_rows(const std::string& list, std::vector<Row>& rows, Rect a, Zon
         if (listening && !reduced() && std::fmod(now() - listen_t0, 700) > 350) vc = with_a(vc, .35f), clock().busy = true;
         if (listening) clock().busy = true;
         float tw = width(g, BC_B, 20, v);
-        if (r.kind == Row::Choice) {
+        const bool arrows = r.kind == Row::Choice && r.adjust;  // a choice with a single option shows no arrows
+        if (arrows) {
           g.fill_poly({{vx, y + 26}, {vx - 8, y + 18}, {vx - 8, y + 34}}, arrow);
           vx -= 18;
         }
@@ -633,7 +634,7 @@ void App::draw_rows(const std::string& list, std::vector<Row>& rows, Rect a, Zon
         g.alpha = std::max(0.f, 1 - std::fabs(off) / 18.f);
         draw(g, BC_B, 20, v, vx - tw + off, y + 14, vc);
         g.alpha = 1;
-        if (r.kind == Row::Choice) g.fill_poly({{vx - tw - 18, y + 26}, {vx - tw - 10, y + 18}, {vx - tw - 10, y + 34}}, arrow);
+        if (arrows) g.fill_poly({{vx - tw - 18, y + 26}, {vx - tw - 10, y + 18}, {vx - tw - 10, y + 34}}, arrow);
         break;
       }
       case Row::Toggle: {
@@ -817,6 +818,9 @@ void App::frame() {
       found = true;
       foc_zone = w.zone;
     }
+  // A dialog is opening: its buttons are only registered once its pop-in animation is done. Until then keep the
+  // focus on them (mdl_0) instead of letting it jump to a widget hidden behind the dialog, which A would activate.
+  if (!found && !modals.empty() && foc.rfind("mdl_", 0) == 0) found = true;
   if (!found) {
     Zone z = foc_zone;
     for (auto& w : live)
@@ -873,6 +877,17 @@ void App::navigate(Act a) {
   else nudge(foc);
 }
 
+void App::close_tester() {
+  if (modals.empty() || modals.back().kind != Modal::Tester) return;
+  modals.pop_back();
+  foc = saved_focus["modal_ret"];
+  foc_zone = Zone::Pan;
+  for (auto& w : live)
+    if (w.id == foc) foc_zone = w.zone;
+  audio::play("back");
+  dirty = true;
+}
+
 void App::on_action(Act a) {
   dirty = true;
   if (launching.active) return;  // the game has the hand; the overlay closes when it exits
@@ -886,7 +901,12 @@ void App::on_action(Act a) {
   }
   if (!modals.empty()) {
     Modal& m = modals.back();
-    if (m.kind == Modal::Tester) return;  // handled by the tester (hold B)
+    if (m.kind == Modal::Tester) {
+      // A gamepad leaves by holding B (draw_modal). Without one (keyboard, mouse) Esc / Backspace / right click
+      // would otherwise leave the player stuck in the tester.
+      if (a == Act::B && (in.pads.empty() || in.last == Device::Keyboard)) close_tester();
+      return;
+    }
     if (a == Act::B) {
       auto fn = m.on_back;
       modals.pop_back();
@@ -1042,7 +1062,8 @@ void App::handle_mouse(const SDL_Event& e) {
     return;
   }
   if (e.type == SDL_EVENT_MOUSE_BUTTON_DOWN && e.button.button == SDL_BUTTON_RIGHT) {
-    on_action(Act::B);
+    if (modal && modals.back().kind == Modal::Tester) close_tester();  // the mouse always leaves the tester
+    else on_action(Act::B);
     return;
   }
   if (e.type == SDL_EVENT_MOUSE_BUTTON_DOWN && e.button.button == SDL_BUTTON_LEFT && hit) {
@@ -1125,6 +1146,12 @@ void App::launch_game(GameId gid) {
     return;
   }
   const GameState& s = store().st(gid);
+  if (!exe_matches_variant(gid, u8path(s.cur()->dir))) {  // one exe per game: it was built for another variant's EBOOT
+    confirm(tr("ad_recomp"), tr("vf_code") + ".\n" + trf("q_recomp", {{"g", th[(int)gid].name}}),
+            {{tr("yes"), [this, gid] { modals.pop_back(); game = gid; start_wizard(true); }},
+             {tr("no"), [this] { modals.pop_back(); }}});
+    return;
+  }
   apply_recomp_config(gid);
   {  // automatic save backup: each launch (0) or once a day (1)
     int mode = store().cfg(gid).get("l_backup_mode");
@@ -1222,7 +1249,7 @@ int App::shots(SDL_Window* w, SDL_Renderer* r, const std::string& dir) {
   wiz.job->step_progress = .55;
   wiz.job->funcs_done = 9412;
   wiz.job->funcs_total = 15876;
-  wiz.job->started_ms = (long long)SDL_GetTicks() - 300000;
+  wiz.job->started_ms = now_ms() - 300000;
   settle(1500);
   shot("launcher-preparation");
   return 0;

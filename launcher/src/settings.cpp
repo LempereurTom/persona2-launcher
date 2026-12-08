@@ -122,18 +122,24 @@ void Store::load() {
   if (read_file(P.games_json(), text)) {
     auto j = nlohmann::json::parse(text, nullptr, false);
     for (int g = 0; g < 2 && j.is_object(); ++g) {
-      auto& o = j[gid_str((GameId)g)];
+      if (!j.contains(gid_str((GameId)g))) continue;
+      const auto& o = j.at(gid_str((GameId)g));
       if (!o.is_object()) continue;
       GameState& s = state[g];
-      s.iso = o.value("iso", "");
-      s.disc_id = o.value("disc_id", "");
-      s.iso_sha1 = o.value("iso_sha1", "");
-      s.iso_size = o.value("iso_size", (uint64_t)0);
-      s.active = o.value("active", -1);
-      s.last_session = o.value("last_session", (int64_t)0);
-      s.playtime = o.value("playtime", (int64_t)0);
-      if (o.contains("variants"))
-        for (auto& v : o["variants"]) s.variants.push_back({v.value("dir", ""), v.value("patch", "")});
+      try {  // a hand-edited or damaged games.json must not stop the launcher from starting
+        s.iso = o.value("iso", "");
+        s.disc_id = o.value("disc_id", "");
+        s.iso_sha1 = o.value("iso_sha1", "");
+        s.iso_size = o.value("iso_size", (uint64_t)0);
+        s.active = o.value("active", -1);
+        s.last_session = o.value("last_session", (int64_t)0);
+        s.playtime = o.value("playtime", (int64_t)0);
+        if (o.contains("variants") && o["variants"].is_array())
+          for (auto& v : o["variants"])
+            if (v.is_object()) s.variants.push_back({v.value("dir", ""), v.value("patch", "")});
+      } catch (const nlohmann::json::exception&) {
+      }
+      if (s.active >= (int)s.variants.size()) s.active = s.variants.empty() ? -1 : 0;
     }
   }
 }

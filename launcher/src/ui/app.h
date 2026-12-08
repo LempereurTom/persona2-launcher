@@ -193,6 +193,7 @@ class App {
  private:
   void frame();
   void on_action(Act a);
+  void close_tester();
   void navigate(Act a);
   void handle_mouse(const SDL_Event& e);
   void poll_launch();

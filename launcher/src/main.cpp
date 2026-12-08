@@ -43,11 +43,25 @@ int WINAPI wWinMain(HINSTANCE, HINSTANCE, PWSTR, int) {
     SDL_Quit();
     return rc;
   }
-  if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD | SDL_INIT_AUDIO)) return 1;
+  // A windowed app has no console: say why it cannot start instead of closing without a word.
+  auto fatal = [](const char* what) {
+    std::string msg = std::string(what) + "\n\n" + SDL_GetError();
+    SDL_ShowSimpleMessageBox(SDL_MESSAGEBOX_ERROR, "Persona 2 Launcher", msg.c_str(), nullptr);
+  };
+  if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD | SDL_INIT_AUDIO)) {
+    // no sound card / audio service must not prevent the launcher from opening
+    if (!SDL_Init(SDL_INIT_VIDEO | SDL_INIT_GAMEPAD)) {
+      fatal("SDL could not start.");
+      return 1;
+    }
+  }
   SDL_Window* win = SDL_CreateWindow("Persona 2 Launcher", 1280, 720,
                                      SDL_WINDOW_RESIZABLE | SDL_WINDOW_HIDDEN | SDL_WINDOW_HIGH_PIXEL_DENSITY);
   SDL_Renderer* r = win ? SDL_CreateRenderer(win, nullptr) : nullptr;
-  if (!r) return 2;
+  if (!r) {
+    fatal(win ? "The graphics renderer could not start (update your graphics driver)." : "The window could not be created.");
+    return 2;
+  }
   int rc = ui::app().run(win, r);
   SDL_DestroyRenderer(r);
   SDL_DestroyWindow(win);

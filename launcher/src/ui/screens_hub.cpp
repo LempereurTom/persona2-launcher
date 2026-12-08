@@ -33,6 +33,15 @@ std::string pad_button_name(int b) {
   return "#" + std::to_string(b);
 }
 
+// Names of the "confirm" and "reset" buttons on the player's current device, for the d_remap hint.
+static std::pair<std::string, std::string> remap_keys(Device d) {
+  switch (d) {
+    case Device::Keyboard: return {tr("k_enter"), "R"};
+    case Device::PlayStation: return {"✕", "□"};
+    case Device::Nintendo: return {"B", "Y"};
+    default: return {"A", "X"};
+  }
+}
 static Row choice_row(GameId g, const std::string& id, const std::string& label, const std::string& desc,
                       const std::string& key, std::vector<std::pair<int, std::string>> opts) {
   Row r;
@@ -195,7 +204,7 @@ std::vector<Row> App::hub_rows(int c) {
         r.kind = Row::Bind;
         r.id = p + "bind_" + std::to_string(i);
         r.label = tr("b_" + std::to_string(i));
-        r.desc = tr("d_remap");
+        r.desc = trf("d_remap", {{"a", remap_keys(glyph_device()).first}, {"x", remap_keys(glyph_device()).second}});
         std::string key = "bind_pad_" + std::to_string(i);
         r.value = pad_button_name(store().cfg(g).get(key));
         r.act = [this, i] {
@@ -255,7 +264,7 @@ std::vector<Row> App::hub_rows(int c) {
       int lvl = std::clamp(store().cfg(g).get("l_optlevel"), 0, 2);
       {
         Row r = action_row(p + "ad_recomp", "ad_recomp", "d_recomp", [this] {
-          confirm(tr("ad_recomp"), tr("q_recomp"),
+          confirm(tr("ad_recomp"), trf("q_recomp", {{"g", th[(int)game].name}}),
                   {{tr("yes"), [this] { modals.pop_back(); start_wizard(true); }}, {tr("no"), [this] { modals.pop_back(); }}});
         });
         r.desc = trf("d_recomp", {{"t", mins(compile_estimate_s(g, lvl))}});
@@ -270,7 +279,7 @@ std::vector<Row> App::hub_rows(int c) {
           r.desc = trf("d_opt_pending", {{"o", "-O" + built}});
         r.act = [this, built, lvl] {
           if (built.empty() || built == opt_flag(lvl)) return nudge(foc);
-          confirm(tr("ad_recomp"), tr("q_recomp"),
+          confirm(tr("ad_recomp"), trf("q_recomp", {{"g", th[(int)game].name}}),
                   {{tr("yes"), [this] { modals.pop_back(); start_wizard(true); }}, {tr("no"), [this] { modals.pop_back(); }}});
         };
         rows.push_back(std::move(r));
@@ -359,7 +368,7 @@ std::vector<Row> App::hub_rows(int c) {
       rows.push_back(toggle_row(g, p + "ad_discord", "ad_discord", "d_discord", "discord_rpc"));
       {
         Row r = action_row(p + "ad_reset", "ad_reset", "d_reset", [this, g] {
-          confirm(tr("ad_reset"), trf("q_reset", {{"g", th[(int)g].name}}),
+          confirm(tr("ad_reset"), trf("q_reset", {{"g", th[(int)game].name}}),
                   {{tr("yes"), [this, g] {
                       store().cfg(g) = default_game_settings(g);
                       store().save_games();
