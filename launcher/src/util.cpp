@@ -243,6 +243,17 @@ ProcResult run_process(const std::vector<std::string>& argv, const ProcOptions& 
     return res;
   }
   res.started = true;
+  // A job object, so that cancelling (or leaving) also stops the children: bash -> pacman, ninja -> g++...
+  HANDLE job = CreateJobObjectW(nullptr, nullptr);
+  if (job) {
+    JOBOBJECT_EXTENDED_LIMIT_INFORMATION li{};
+    li.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+    SetInformationJobObject(job, JobObjectExtendedLimitInformation, &li, sizeof li);
+    if (!AssignProcessToJobObject(job, pi.hProcess)) {
+      CloseHandle(job);
+      job = nullptr;
+    }
+  }
   std::string pending;
   char buf[4096];
   for (;;) {
@@ -250,7 +261,8 @@ ProcResult run_process(const std::vector<std::string>& argv, const ProcOptions& 
     if (!PeekNamedPipe(rd, nullptr, 0, nullptr, &avail, nullptr)) break;  // closed
     if (avail == 0) {
       if (opt.cancel && *opt.cancel) {
-        TerminateProcess(pi.hProcess, 1);
+        if (job) TerminateJobObject(job, 1);
+        else TerminateProcess(pi.hProcess, 1);
       }
       if (WaitForSingleObject(pi.hProcess, 30) == WAIT_OBJECT_0) {
         // drain what is left
@@ -273,6 +285,7 @@ ProcResult run_process(const std::vector<std::string>& argv, const ProcOptions& 
   DWORD code = 0;
   GetExitCodeProcess(pi.hProcess, &code);
   res.exit_code = (int)code;
+  if (job) CloseHandle(job);  // KILL_ON_JOB_CLOSE: nothing started by the command outlives it
   CloseHandle(pi.hProcess);
   CloseHandle(pi.hThread);
   CloseHandle(rd);
