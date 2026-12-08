@@ -37,6 +37,77 @@ static std::string recomp_version_of(const fs::path& root) {
   return "?";
 }
 
+static bool is_msys_root(const fs::path& m) {
+  std::error_code ec;
+  // pacman tells MSYS2 from Git for Windows, which also has usr\bin\bash.exe and shows up in the PATH
+  return !m.empty() && fs::exists(m / "usr" / "bin" / "bash.exe", ec) && fs::exists(m / "usr" / "bin" / "pacman.exe", ec);
+}
+
+// Install folders of MSYS2 from its installer's uninstall entries (custom install paths).
+static std::vector<fs::path> msys_from_registry() {
+  std::vector<fs::path> out;
+  for (HKEY hive : {HKEY_CURRENT_USER, HKEY_LOCAL_MACHINE}) {
+    HKEY un;
+    if (RegOpenKeyExW(hive, L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall", 0, KEY_READ, &un) != ERROR_SUCCESS)
+      continue;
+    wchar_t name[256];
+    for (DWORD i = 0;; ++i) {
+      DWORD n = 256;
+      if (RegEnumKeyExW(un, i, name, &n, nullptr, nullptr, nullptr, nullptr) != ERROR_SUCCESS) break;
+      wchar_t disp[256], loc[MAX_PATH];
+      DWORD ds = sizeof disp, ls = sizeof loc;
+      if (RegGetValueW(un, name, L"DisplayName", RRF_RT_REG_SZ, nullptr, disp, &ds) != ERROR_SUCCESS) continue;
+      if (std::wstring(disp).rfind(L"MSYS2", 0) != 0) continue;
+      if (RegGetValueW(un, name, L"InstallLocation", RRF_RT_REG_SZ, nullptr, loc, &ls) == ERROR_SUCCESS)
+        out.push_back(fs::path(loc));
+    }
+    RegCloseKey(un);
+  }
+  return out;
+}
+
+// The player's MSYS2 roots, in the order they are tried: next to the recomp, env, PATH, installer, usual folders.
+static std::vector<fs::path> msys_candidates(const fs::path& recomp_root) {
+  std::vector<fs::path> c;
+  if (!recomp_root.empty()) c.insert(c.end(), {recomp_root / "msys64", recomp_root.parent_path() / "msys64"});
+  for (const char* e : {"P2_MSYS_DIR", "MSYS2_ROOT"})
+    if (auto v = getenv_str(e); !v.empty()) c.push_back(u8path(v));
+  // PATH entries such as C:\msys64\ucrt64\bin or C:\msys64\usr\bin
+  std::string path = getenv_str("PATH");
+  for (size_t a = 0; a <= path.size();) {
+    size_t b = path.find(';', a);
+    if (b == std::string::npos) b = path.size();
+    fs::path p = u8path(path.substr(a, b - a));
+    if (lower(pathstr(p.filename())) == "bin") {
+      fs::path up = p.parent_path();
+      std::string env = lower(pathstr(up.filename()));
+      if (env == "usr" || env == "ucrt64" || env == "mingw64" || env == "clang64") c.push_back(up.parent_path());
+    }
+    a = b + 1;
+  }
+  for (auto& m : msys_from_registry()) c.push_back(m);
+  c.push_back(fs::path(L"C:\\msys64"));
+  c.push_back(fs::path(L"C:\\tools\\msys64"));  // Chocolatey
+  if (auto h = getenv_str("USERPROFILE"); !h.empty()) c.push_back(u8path(h) / "scoop" / "apps" / "msys2" / "current");
+  c.push_back(fs::path(L"D:\\msys64"));
+  return c;
+}
+
+// The player's own complete MSYS2 first, then the launcher's copy in {data} when it is complete, then whatever
+// MSYS2 exists (ensure_toolchain decides what to do with an incomplete one). Needs no recomp folder.
+fs::path locate_msys(const fs::path& recomp_root) {
+  auto ms = msys_candidates(recomp_root);
+  std::error_code ec;
+  fs::path own = bundled_msys_dir();
+  auto is_own = [&](const fs::path& m) { return fs::exists(m, ec) && fs::exists(own, ec) && fs::equivalent(m, own, ec); };
+  for (auto& m : ms)
+    if (msys_complete(m) && !is_own(m)) return m;
+  if (msys_complete(own)) return own;
+  for (auto& m : ms)
+    if (is_msys_root(m) && !is_own(m)) return m;
+  return is_msys_root(own) ? own : fs::path();
+}
+
 RecompInfo locate_recomp(const std::string& configured, const std::string& want_in) {
   RecompInfo r;
   const std::string want = want_in.empty() ? wanted_recomp_version() : want_in;
@@ -63,22 +134,8 @@ RecompInfo locate_recomp(const std::string& configured, const std::string& want_
         r.root = fs::weakly_canonical(c);
         break;
       }
+  r.msys = locate_msys(r.root);  // also without a recomp: the first setup then reuses the player's MSYS2
   if (!r.ok()) return r;
-  std::error_code ec;
-  // the first complete MSYS2, else the first with a compiler
-  std::vector<fs::path> ms = {r.root / "msys64", r.root.parent_path() / "msys64", bundled_msys_dir(),
-                              fs::path(L"C:\\msys64")};
-  for (auto& m : ms)
-    if (msys_complete(m)) {
-      r.msys = m;
-      break;
-    }
-  if (r.msys.empty())
-    for (auto& m : ms)
-      if (fs::exists(m / "ucrt64" / "bin" / "g++.exe", ec)) {
-        r.msys = m;
-        break;
-      }
   r.version = recomp_version_of(r.root);
   return r;
 }

@@ -25,6 +25,9 @@ struct RecompInfo {
 RecompInfo locate_recomp(const std::string& configured, const std::string& want = "");
 RecompInfo& recomp();
 
+// MSYS2 root: next to the recomp, the player's (env, PATH, installer, usual folders), then the launcher's own.
+fs::path locate_msys(const fs::path& recomp_root);
+
 // Finds game folders already prepared next to the recomp (profiles/<p>/game*) and in {data}/build/<g>/*,
 // and registers them as variants of the game. Returns the number added.
 int adopt_existing_variants(GameId g);
