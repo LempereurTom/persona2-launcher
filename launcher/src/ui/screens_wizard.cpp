@@ -258,7 +258,7 @@ void App::draw_wizard() {
           req.image = u8path(wiz.image);
           req.patch_id = wiz.patch_id;
           req.allow_download = true;  // asked just before
-          req.skip_hash = wiz.detect && !wiz.detect->sha1.empty();  // already hashed on the detection step
+          if (wiz.detect) req.known_sha1 = wiz.detect->sha1;  // hashed on the detection step: checked, not recomputed
           start_prepare(wiz.job, req);
           wiz.step = 3;
           wiz.t0 = now();
@@ -313,7 +313,7 @@ void App::draw_wizard() {
       draw(g, ANTON, 160, std::to_string(pct) + "%", px + 50, py + 10, big);
       float x = px + 50, y = py + 210;
       // ETA from elapsed time and progress
-      long long el = (long long)SDL_GetTicks() - job->started_ms.load();
+      long long el = std::max(0LL, now_ms() - job->started_ms.load());
       if (!job->done && p > .03) {
         long long rem = (long long)(el / p * (1 - p) / 1000);
         draw(g, BC_SB, 18, tr("w_eta") + " · " + std::to_string(rem / 60) + " min " + std::to_string(rem % 60) + " s", x, y, grey);
@@ -362,7 +362,10 @@ void App::draw_wizard() {
           written = full;
         }
       } else if (wiz.step == 4) {
-        draw(g, ANTON, 30, tr("w_done"), px + 760, py + ph - 150, t.ink);
+        std::string done_t = trf("w_done", {{"g", t.name}});
+        for (auto& ch : done_t)
+          if (ch >= 'a' && ch <= 'z') ch = char(ch - 32);
+        draw(g, ANTON, 30, done_t, px + 760, py + ph - 150, t.ink);
         GameId gg = game;
         button("wiz_play", tr("play"), "", px + 760, py + ph - 100, 4, Zone::Wiz, [this, gg] {
           go(Screen::Home, false);

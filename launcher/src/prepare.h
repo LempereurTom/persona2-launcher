@@ -19,6 +19,7 @@ struct PrepareRequest {
   bool force_rebuild = false; // recompile even if the exe exists
   bool allow_download = false;
   bool skip_hash = false;
+  std::string known_sha1;     // SHA-1 of the image already computed by the caller: still checked against the patch
   bool stage_only = false;    // stop after step 2 (game folder ready, nothing compiled, run or registered)
   fs::path existing_dir;      // rebuild only: an already prepared game folder (steps 0-2 skipped)
 };
@@ -53,6 +54,9 @@ void start_prepare(std::shared_ptr<PrepareJob> job, PrepareRequest req);
 // Synchronous version used by --prepare (prints "progress x text" lines).
 bool run_prepare(PrepareJob& job, const PrepareRequest& req);
 
+// Milliseconds on the monotonic clock PrepareJob::started_ms is measured with.
+long long now_ms();
+
 // Optimisation level of the recompiled code (setting l_optlevel: 0 -Og, 1 -O1, 2 -O2).
 std::string opt_flag(int level);                 // "g", "1", "2": PSPRECOMP_GENERATED_OPT_LEVEL
 std::string built_opt_flag(GameId g);            // level of the exe in place ("" none, "?" unknown)
@@ -62,6 +66,9 @@ int compile_estimate_s(GameId g, int level);     // last measured compile time, 
 // ep-fr. "" for the untouched games. A variant built from another version is outdated.
 std::string patch_version(const Patch& p);
 bool variant_outdated(GameId g);  // the active variant was built from an older patch
+// False when the game's exe was compiled from another EBOOT than this folder's (one exe per game: after
+// switching variant it must be recompiled). True when it matches or cannot be told.
+bool exe_matches_variant(GameId g, const fs::path& variant_dir);
 
 // Variant folder for a game + patch: {data}/build/<g>/<code>.
 fs::path variant_dir(GameId g, const std::string& patch_id);

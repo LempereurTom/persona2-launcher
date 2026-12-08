@@ -99,7 +99,7 @@ std::string fetch(PrepareJob& job, const std::string& url, const fs::path& out, 
   fs::create_directories(out.parent_path(), ec);
   fs::path part = out;
   part += L".part";
-  if (fs::exists(part, ec) && fs::file_size(part, ec) >= size) fs::remove(part, ec);
+  if (size && fs::exists(part, ec) && fs::file_size(part, ec) >= size) fs::remove(part, ec);  // nothing left to resume
   std::regex pct(R"(([0-9]+(\.[0-9])?)%)");
   for (int attempt = 0; attempt < 2; ++attempt) {
     job.add_log("Download " + url);
@@ -207,12 +207,14 @@ std::string install_recomp(PrepareJob& job, const std::string& ver) {
 // pacman -S list, as written in the ready stamp: a later launcher with more packages runs pacman again.
 std::string msys_packages() {
   std::string s;
-  for (auto& p : pin()["msys2"].value("packages", nlohmann::json::array())) s += p.get<std::string>() + " ";
+  if (!pin().contains("msys2")) return s;
+  for (auto& p : pin().at("msys2").value("packages", nlohmann::json::array())) s += p.get<std::string>() + " ";
   return trim(s);
 }
 
 std::string install_msys(PrepareJob& job) {
-  const auto& m = pin()["msys2"];
+  if (!pin().contains("msys2")) return "e_setup";
+  const auto& m = pin().at("msys2");
   std::error_code ec;
   fs::path dest = bundled_msys_dir();
   fs::path bash = dest / "usr" / "bin" / "bash.exe";
@@ -260,8 +262,8 @@ std::string install_msys(PrepareJob& job) {
       {"MSYS2 first start",
        "[ -d /etc/pacman.d/gnupg ] || { pacman-key --init && pacman-key --populate msys2; } && gpgconf --kill all; exit 0",
        .15, .25, 15},
-      {"MSYS2 update (1/2)", "pacman -Syuu --noconfirm --disable-download-timeout", .25, .32, 10},
-      {"MSYS2 update (2/2)", "pacman -Syuu --noconfirm --disable-download-timeout", .32, .40, 15},
+      {"MSYS2 update (1/2)", "pacman -Syu --noconfirm --disable-download-timeout", .25, .32, 10},
+      {"MSYS2 update (2/2)", "pacman -Syu --noconfirm --disable-download-timeout", .32, .40, 15},
       {"Build packages", "pacman -S --needed --noconfirm --disable-download-timeout " + pkgs + " && gpgconf --kill all",
        .40, .99, 150},
   };
@@ -297,7 +299,12 @@ std::vector<std::string> recomp_versions() {
   std::vector<std::string> v;
   if (pin().contains("versions"))
     for (auto& [k, _] : pin()["versions"].items()) v.push_back(k);
-  std::sort(v.rbegin(), v.rend());  // newest first
+  auto num = [](const std::string& s) {  // "v1.10" > "v1.2": compare the numbers, not the letters
+    std::vector<int> p;
+    for (auto& t : split(s.substr(s.empty() ? 0 : (s[0] == 'v' ? 1 : 0)), '.')) p.push_back(std::atoi(t.c_str()));
+    return p;
+  };
+  std::sort(v.begin(), v.end(), [&](const std::string& a, const std::string& b) { return num(a) > num(b); });  // newest first
   return v;
 }
 std::string default_recomp_version() { return pin().value("default", "v1.1"); }

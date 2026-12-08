@@ -55,11 +55,14 @@ std::vector<UpdateInfo> check_updates(bool force) {
   bool fresh = !force && c.value("checked", (int64_t)0) > now_unix() - 24 * 3600;
   if (!fresh) {
     nlohmann::json n = nlohmann::json::object();
-    n["checked"] = now_unix();
     n["launcher"] = latest_release(kLauncherRepo);
     n["recomp"] = latest_release(kRecompRepo);
-    c = n;
-    write_file_atomic(cache, c.dump(1));
+    // Offline (both requests failed): do not remember it as a check, try again next start.
+    if (n["launcher"].is_object() || n["recomp"].is_object()) {
+      n["checked"] = now_unix();
+      c = n;
+      write_file_atomic(cache, c.dump(1));
+    }
   }
   std::vector<UpdateInfo> found;
   auto consider = [&](const char* what, const std::string& current) {
