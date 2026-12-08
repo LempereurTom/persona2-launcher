@@ -103,7 +103,15 @@ bool variant_outdated(GameId g) {
   return !want.empty() && variant_patch_version(u8path(v->dir)) != want;
 }
 
-static long long now_ms() {
+bool exe_matches_variant(GameId g, const fs::path& dir) {
+  if (!recomp().ok() || !recomp().built(g)) return true;  // nothing to compare: game_status handles it
+  std::string built, flag;
+  read_marker(g, &built, &flag);
+  std::string code = elf_code_hash(dir / "EBOOT.ELF");
+  return built.empty() || code.empty() || built == code;
+}
+
+long long now_ms() {
   return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch())
       .count();
 }
@@ -270,14 +278,20 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     if (!patch->editions.empty() &&
         std::find(patch->editions.begin(), patch->editions.end(), info.disc_id) == patch->editions.end())
       return fail("e_wrongedition", 11);
-    if (!req.skip_hash && !patch->requires_sha1.empty() && info.format == "ISO") {
-      if (!hash_file(req.image, &sha1, nullptr, [&](double p) {
-            job.step_progress = p;
-            return !job.cancel;
-          }))
-        return fail(job.cancel ? "w_cancelled" : "hash failed");
-      job.add_log("SHA-1 " + sha1);
-      if (sha1 != patch->requires_sha1) return fail("e_wrongdump", 11);
+    if (!patch->requires_sha1.empty() && info.format == "ISO") {
+      if (!req.known_sha1.empty()) {
+        sha1 = req.known_sha1;  // hashed by the wizard's detection step: compare it, do not read the image twice
+      } else if (!req.skip_hash) {
+        if (!hash_file(req.image, &sha1, nullptr, [&](double p) {
+              job.step_progress = p;
+              return !job.cancel;
+            }))
+          return fail(job.cancel ? "w_cancelled" : "hash failed");
+      }
+      if (!sha1.empty()) {
+        job.add_log("SHA-1 " + sha1);
+        if (lower(sha1) != lower(patch->requires_sha1)) return fail("e_wrongdump", 11);
+      }
     }
 
     // 1. patch (or plain copy / CSO conversion) --------------------------------------
@@ -380,11 +394,9 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
     job.add_log("EBOOT code " + code_hash.substr(0, 12) + "…");
     job.step_progress = 1;
 
-    // swap the finished folder in place; saves of a previous preparation are kept
-    if (fs::exists(out / "ms0", ec)) {
-      fs::remove_all(work / "ms0", ec);
-      fs::rename(out / "ms0", work / "ms0", ec);
-    } else {
+    // swap the finished folder in place; saves of a previous preparation are kept (they stay in the old
+    // folder until the new one is in place, so a failed rename never loses them)
+    if (!fs::exists(out / "ms0", ec)) {
       // new folder (e.g. a patch update of an adopted folder): copy the saves of the variant with
       // the same patch, which is left as it is
       for (const Variant& v : store().st(g).variants) {
@@ -396,9 +408,27 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
         break;
       }
     }
-    fs::remove_all(out, ec);
+    fs::path old = out.parent_path() / (pathstr(out.filename()) + ".old");
+    fs::remove_all(old, ec);
+    bool had_old = fs::exists(out, ec);
+    if (had_old) {
+      fs::rename(out, old, ec);
+      if (ec) return fail("rename: " + ec.message());
+    }
     fs::rename(work, out, ec);
-    if (ec) return fail("rename: " + ec.message());
+    if (ec) {
+      std::string why = ec.message();
+      if (had_old) fs::rename(old, out, ec);  // put the previous folder (and its saves) back
+      return fail("rename: " + why);
+    }
+    if (had_old) {
+      if (fs::exists(old / "ms0", ec)) {
+        fs::remove_all(out / "ms0", ec);
+        fs::rename(old / "ms0", out / "ms0", ec);
+      }
+      if (ec) job.add_log("Saves kept in " + pathstr(old) + " (" + ec.message() + ")");
+      else fs::remove_all(old, ec);
+    }
     write_variant_marker(out, req.patch_id, patch ? patch_version(*patch) : "");
     job.add_log("Manifest (verify files)");
     if (!write_manifest(out, [&](double p) { return !job.cancel; })) return fail(job.cancel ? "w_cancelled" : "manifest");
@@ -488,7 +518,11 @@ bool run_prepare(PrepareJob& job, const PrepareRequest& req) {
   sr.run({pathstr(rc.exe(g)), "--smoke"}, [&](const std::string& l) {
     if (l.find("smoke OK") != std::string::npos) smoke_ok = true;
   });
-  if (!smoke_ok) return fail("e_smoke");
+  if (!smoke_ok) {
+    if (!job.error.empty()) job.add_log(job.error);  // e.g. "<exe> exit N": kept in the log, the player gets the translated message
+    job.error.clear();
+    return fail("e_smoke");
+  }
   job.error.clear();
   job.step_progress = 1;
   job.step = PrepareJob::kSteps;
